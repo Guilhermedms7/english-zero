@@ -33,8 +33,8 @@ afterEach(() => cleanup());
 describe('diagnóstico, desbloqueio e painel', () => {
   it('tela de seções mostra diagnóstico, leitura e painel por habilidade', () => {
     renderAt('/');
-    expect(screen.getByText(/Diagnóstico: onde começo/)).toBeInTheDocument();
-    expect(screen.getByText(/Leitura e escuta graduadas/)).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Diagnóstico/ })).toHaveAttribute('href', '/diagnostico');
+    expect(screen.getByRole('link', { name: /Leitura/ })).toHaveAttribute('href', '/leitura');
     expect(screen.getByRole('heading', { name: 'Progresso por habilidade' })).toBeInTheDocument();
     expect(screen.getByText(/Nenhum texto concluído ainda/)).toBeInTheDocument();
   });
@@ -54,7 +54,8 @@ describe('diagnóstico, desbloqueio e painel', () => {
   it('módulo bloqueado continua visível e oferece teste para desbloquear', () => {
     renderAt('/trilha/a2');
     expect(screen.getByText(/Fazer prova para desbloquear o A2/)).toBeInTheDocument();
-    expect(screen.getAllByText(/Fazer teste para desbloquear este módulo/).length).toBeGreaterThan(0);
+    fireEvent.click(screen.getAllByRole('button', { name: /bloqueado/ })[0]);
+    expect(screen.getByRole('link', { name: /Fazer teste para desbloquear este módulo/ })).toBeInTheDocument();
   });
 
   it('prova de módulo mostra critérios antes de começar (20 questões, 75%, máx. 5 erros)', async () => {
