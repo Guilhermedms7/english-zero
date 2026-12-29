@@ -30,7 +30,7 @@ describe('normalizeProgress (backup/localStorage)', () => {
     expect(p.newCardsDay).toBe(todayISO());
     expect(p.newCardsCount).toBe(0);
     expect(p.examBest.a1).toBe(100);
-    expect(p.settings.theme).toBe('light');
+    expect(p.settings.theme).toBe('dark');
     expect(p.settings.rate).toBeLessThanOrEqual(1.2);
     expect(p.settings.showTranslation).toBe(false);
     expect(p.settings.dailyGoalXp).toBe(50);
