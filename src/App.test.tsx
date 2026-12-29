@@ -8,8 +8,8 @@ import { ProgressProvider } from './context/ProgressContext';
 beforeEach(() => localStorage.clear());
 afterEach(() => cleanup());
 
-describe('navegação mobile', () => {
-  it('menu Mais dá acesso a Configurações e aos demais destinos', async () => {
+describe('sidebar e navegação', () => {
+  it('sidebar lista todas as ferramentas e Configurações abre as configurações', async () => {
     render(
       <MemoryRouter>
         <ProgressProvider>
@@ -17,14 +17,10 @@ describe('navegação mobile', () => {
         </ProgressProvider>
       </MemoryRouter>,
     );
-    const more = screen.getByRole('button', { name: 'Mais destinos' });
-    expect(more).toHaveAttribute('aria-expanded', 'false');
-    fireEvent.click(more);
-    expect(more).toHaveAttribute('aria-expanded', 'true');
-    for (const label of ['Gramática', 'Sons', 'Simulados', 'Config.']) {
+    for (const label of ['Trilha', 'Alfabeto', 'Flashcards', 'Vocabulário', 'Gramática', 'Sons', 'Leitura', 'Simulados', 'Diagnóstico', 'Configurações']) {
       expect(screen.getAllByRole('link', { name: new RegExp(label.replace('.', '\\.')) }).length).toBeGreaterThan(0);
     }
-    fireEvent.click(screen.getAllByRole('link', { name: /Config\./ }).at(-1)!);
+    fireEvent.click(screen.getAllByRole('link', { name: /Configurações/ })[0]);
     expect(await screen.findByRole('heading', { name: 'Configurações' })).toBeInTheDocument();
   });
 });

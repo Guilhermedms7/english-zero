@@ -31,12 +31,12 @@ beforeEach(() => localStorage.clear());
 afterEach(() => cleanup());
 
 describe('diagnóstico, desbloqueio e painel', () => {
-  it('tela de seções mostra diagnóstico, leitura e painel por habilidade', () => {
+  it('tela inicial mostra hero, seções do curso e revisão rápida', async () => {
     renderAt('/');
-    expect(screen.getByText(/Diagnóstico: onde começo/)).toBeInTheDocument();
-    expect(screen.getByText(/Leitura e escuta graduadas/)).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: 'Progresso por habilidade' })).toBeInTheDocument();
-    expect(screen.getByText(/Nenhum texto concluído ainda/)).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'english-zero' })).toBeInTheDocument();
+    expect(screen.getByText(/0 \/ 291 lições/)).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Seções do curso' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Revisão rápida' })).toBeInTheDocument();
   });
 
   it('diagnóstico responde 20 questões e sugere começar do A1 sem acertos', () => {
@@ -54,7 +54,9 @@ describe('diagnóstico, desbloqueio e painel', () => {
   it('módulo bloqueado continua visível e oferece teste para desbloquear', () => {
     renderAt('/trilha/a2');
     expect(screen.getByText(/Fazer prova para desbloquear o A2/)).toBeInTheDocument();
-    expect(screen.getAllByText(/Fazer teste para desbloquear este módulo/).length).toBeGreaterThan(0);
+    fireEvent.click(screen.getByRole('button', { name: /Bloqueados/ }));
+    expect(screen.getByRole('link', { name: /Fazer teste para desbloquear este módulo/ }))
+      .toHaveAttribute('href', '/desbloquear-modulo/m21');
   });
 
   it('prova de módulo mostra critérios antes de começar (20 questões, 75%, máx. 5 erros)', async () => {

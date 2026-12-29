@@ -33,11 +33,11 @@ function ReadingLibrary() {
 
   return (
     <div className="mx-auto max-w-5xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-grape-600">
         <ArrowLeft size={16} /> Trilha
       </Link>
-      <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-extrabold">
-        <BookOpen className="text-coral-500" /> Leitura e escuta graduadas
+      <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-black">
+        <BookOpen className="text-grape-500" /> Leitura e escuta graduadas
       </h1>
       <p className="mt-2 max-w-2xl text-ink-500 dark:text-ink-300">
         Textos que crescem com você: curtos no A1, artigos e entrevistas no B2 — só com o que
@@ -49,7 +49,7 @@ function ReadingLibrary() {
         {SECTIONS.map(({ id }) => (
           <button key={id} type="button" aria-pressed={id === section}
             onClick={() => setParams({ secao: id })}
-            className={`chip px-4 py-2 text-sm ${id === section ? 'bg-coral-500 text-white' : 'bg-ink-900 text-white dark:bg-ink-100 dark:text-ink-900'}`}>
+            className={`chip px-4 py-2 text-sm ${id === section ? 'bg-grape-600 hover:bg-grape-500 text-white shadow-[0_3px_0_0_#312e81]' : 'border-2 border-b-4 border-ink-200 bg-white text-ink-500 dark:border-ink-700 dark:bg-ink-900 dark:text-ink-300'}`}>
             {id}
           </button>
         ))}
@@ -63,11 +63,11 @@ function ReadingLibrary() {
             const words = t.paragraphs.reduce((n, p) => n + p.en.split(/\s+/).length, 0);
             return (
               <article key={t.id} className="card flex flex-col p-5">
-                <p className="text-xs font-extrabold uppercase tracking-wider text-coral-500">
+                <p className="text-xs font-extrabold uppercase tracking-wider text-grape-500">
                   {t.section} · {t.genre}
                 </p>
                 <h2 className="mt-1 font-display text-xl font-bold leading-tight">
-                  <Link to={`/leitura/${t.id}`} className="hover:text-coral-500">{t.title}</Link>
+                  <Link to={`/leitura/${t.id}`} className="hover:text-grape-600">{t.title}</Link>
                 </h2>
                 <p className="mt-2 flex items-center gap-3 text-sm text-ink-400">
                   <span className="inline-flex items-center gap-1"><Clock size={14} /> ~{t.minutes} min</span>
@@ -120,13 +120,13 @@ function ReadingTextPage({ textId }: { textId: string }) {
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-24 pt-6">
-      <Link to={`/leitura?secao=${text.section}`} className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
+      <Link to={`/leitura?secao=${text.section}`} className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-grape-600">
         <ArrowLeft size={16} /> Leitura {text.section}
       </Link>
-      <p className="mt-4 text-xs font-extrabold uppercase tracking-wider text-coral-500">
+      <p className="mt-4 text-xs font-extrabold uppercase tracking-wider text-grape-500">
         {text.section} · {text.genre} · ~{text.minutes} min {done && '· concluído ✓'}
       </p>
-      <h1 className="mt-1 font-display text-4xl font-extrabold">{text.title}</h1>
+      <h1 className="mt-1 font-display text-4xl font-black">{text.title}</h1>
 
       <button type="button" className="btn-soft mt-5"
         onClick={() => speakSequence(allSentences, { voice: progress.settings.voice, rate: progress.settings.rate, pauseMs: 300 })}>
@@ -160,11 +160,11 @@ function ReadingTextPage({ textId }: { textId: string }) {
         </section>
       )}
 
-      <h2 className="mt-10 font-display text-2xl font-bold">Você entendeu?</h2>
+      <h2 className="mt-10 font-display text-2xl font-black">Você entendeu?</h2>
       <div className="mt-4 space-y-6">
         {text.questions.map((q, i) => (
           <div key={i} className="card p-6">
-            <p className="mb-2 text-xs font-extrabold uppercase tracking-wider text-coral-500">{q.kind}</p>
+            <p className="mb-2 text-xs font-extrabold uppercase tracking-wider text-grape-500">{q.kind}</p>
             <ChoiceExercise
               prompt={q.prompt}
               options={q.options}

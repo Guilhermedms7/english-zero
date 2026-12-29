@@ -115,17 +115,17 @@ export default function DiagnosticPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-grape-600">
         <ArrowLeft size={16} /> Trilha
       </Link>
-      <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-extrabold">
-        {isUnlock ? <Lock className="text-coral-500" /> : <Compass className="text-coral-500" />}
+      <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-black">
+        {isUnlock ? <Lock className="text-grape-500" /> : <Compass className="text-grape-500" />}
         {title}
       </h1>
 
       {isUnlock && !started && (
         <div className="card mt-8 p-6 sm:p-8">
-          <h2 className="font-display text-2xl font-bold">Como funciona esta prova</h2>
+          <h2 className="font-display text-2xl font-black">Como funciona esta prova</h2>
           <ul className="mt-4 list-disc space-y-2 pl-5 leading-relaxed">
             <li><strong>{totalItems} questões</strong> sorteadas de um banco maior — refazer sorteia itens novos, então decorar respostas não adianta.</li>
             <li>Cobre <strong>gramática, vocabulário, escuta e produção digitada</strong> (escrever em inglês) {isModuleUnlock
@@ -199,7 +199,7 @@ export default function DiagnosticPage() {
           <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
             {SECTION_ORDER.map((s) => (
               <div key={s} className="rounded-2xl bg-ink-50 p-4 text-center dark:bg-ink-800">
-                <p className="text-xs font-extrabold uppercase tracking-wider text-coral-500">{s}</p>
+                <p className="text-xs font-extrabold uppercase tracking-wider text-grape-500">{s}</p>
                 <p className="mt-1 text-2xl font-extrabold">{placement.perSection[s].correct}/{placement.perSection[s].total}</p>
               </div>
             ))}
@@ -235,7 +235,7 @@ export default function DiagnosticPage() {
         <div className="card pop mt-8 p-6 sm:p-8">
           <h2 className="flex items-center gap-3 font-display text-3xl font-extrabold">
             {passed
-              ? <><CheckCircle2 className="text-mint-600" /> Você passou: {correct}/{activeItems.length} ({pct}%)</>
+              ? <><CheckCircle2 className="text-leaf-600" /> Você passou: {correct}/{activeItems.length} ({pct}%)</>
               : <><XCircle className="text-coral-500" /> Ainda não: {correct}/{activeItems.length} ({pct}%)</>}
           </h2>
           <p className="mt-3 leading-relaxed">

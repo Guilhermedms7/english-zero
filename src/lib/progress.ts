@@ -2,7 +2,7 @@ import type { Placement, Progress, Section, Settings, SrsCard } from '../types';
 import { todayISO } from './core';
 
 export const DEFAULT_SETTINGS: Settings = {
-  theme: 'light', voice: 'en-US', rate: 1, showTranslation: false,
+  theme: 'dark', voice: 'en-US', rate: 1, showTranslation: false,
   unlockAll: false, dailyGoalXp: 50, newCardsPerDay: 20,
 };
 
@@ -54,7 +54,7 @@ function normalizeSrs(v: unknown): Record<string, SrsCard> {
 function normalizeSettings(v: unknown): Settings {
   const s = isRecord(v) ? v : {};
   return {
-    theme: s.theme === 'dark' ? 'dark' : 'light',
+    theme: s.theme === 'light' ? 'light' : 'dark',
     voice: s.voice === 'en-GB' ? 'en-GB' : 'en-US',
     rate: num(s.rate, DEFAULT_SETTINGS.rate, 0.6, 1.2),
     showTranslation: s.showTranslation === true,

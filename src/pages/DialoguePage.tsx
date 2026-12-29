@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, PartyPopper, Play } from 'lucide-react';
+import { ArrowRight, PartyPopper, Play, X } from 'lucide-react';
 import { metaById } from '../data/curriculum';
 import { useModule } from '../lib/useContent';
 import { AudioBtn, ChoiceExercise, ProgressBar, RevealTranslation, SpeakPractice } from '../components/ui';
@@ -50,24 +50,29 @@ export default function DialoguePage() {
   };
 
   return (
-    <div className="mx-auto max-w-3xl px-4 pb-24 pt-6">
-      <Link to={`/trilha/${mod.section.toLowerCase()}`} className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
-        <ArrowLeft size={16} /> Seção {mod.section} · Módulo {mod.number}
-      </Link>
-      <h1 className="mt-3 font-display text-3xl font-extrabold">{mod.dialogue.title}</h1>
-      <p className="mt-1 text-ink-500 dark:text-ink-300">{mod.dialogue.setting} A tradução nasce oculta — tente entender antes de revelar.</p>
-      <div className="mt-5"><ProgressBar value={revealed} max={lines.length} /></div>
+    <div className="mx-auto min-h-screen max-w-2xl px-4 pb-36 pt-5">
+      <div className="flex items-center gap-3">
+        <Link to={`/trilha/${mod.section.toLowerCase()}`} aria-label={`Sair do diálogo e voltar à seção ${mod.section}`}
+          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-ink-400 transition hover:bg-ink-100 hover:text-ink-700 dark:hover:bg-ink-800">
+          <X size={26} strokeWidth={3} />
+        </Link>
+        <div className="flex-1"><ProgressBar value={revealed} max={lines.length} /></div>
+        <span className="text-sm font-extrabold text-ink-400">{Math.min(revealed, lines.length)}/{lines.length}</span>
+      </div>
+      <p className="mt-5 text-xs font-black uppercase tracking-widest text-grape-600 dark:text-grape-300">Seção {mod.section} · Módulo {mod.number} · Diálogo</p>
+      <h1 className="mt-1 font-display text-3xl font-black leading-tight sm:text-4xl">{mod.dialogue.title}</h1>
+      <p className="mt-1 text-lg font-semibold text-ink-500 dark:text-ink-300">{mod.dialogue.setting} A tradução nasce oculta — tente entender antes de revelar.</p>
 
       <div className="mt-6 space-y-4">
         {lines.slice(0, revealed).map((line, i) => {
           const isAna = line.speaker === 'Ana';
           return (
             <div key={i} className={`pop flex gap-3 ${isAna ? 'flex-row-reverse' : ''}`}>
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-honey-100 text-2xl" aria-hidden>
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-grape-300 bg-grape-100 dark:border-grape-700 dark:bg-grape-700/30 text-2xl " aria-hidden>
                 {AVATARS[line.speaker] ?? '🗣️'}
               </span>
-              <div className={`max-w-[80%] rounded-3xl p-4 ${isAna ? 'rounded-tr-md bg-ink-900 text-white' : 'card rounded-tl-md'}`}>
-                <p className={`text-xs font-extrabold uppercase tracking-wide ${isAna ? 'text-honey-300' : 'text-coral-500'}`}>{line.speaker}</p>
+              <div className={`max-w-[80%] rounded-3xl p-4 ${isAna ? 'rounded-tr-md border-2 border-grape-700 bg-grape-600 text-white shadow-[0_3px_0_0_#312e81]' : 'card rounded-tl-md'}`}>
+                <p className={`text-xs font-extrabold uppercase tracking-wide ${isAna ? 'text-grape-200' : 'text-grape-600 dark:text-grape-300'}`}>{line.speaker}</p>
                 <p className="mt-1 font-bold leading-relaxed">{line.en}</p>
                 <div className="mt-2 flex items-center gap-3">
                   <AudioBtn text={line.en} />
@@ -82,12 +87,12 @@ export default function DialoguePage() {
       </div>
 
 {mod.dialogue.choice && revealed > mod.dialogue.choice.afterLine && choiceIdx === null && (
-        <div className="card pop mt-6 p-5">
+        <div className="pop mt-6">
           <p className="font-bold">{mod.dialogue.choice.prompt}</p>
           <div className="mt-4 grid gap-3">
             {mod.dialogue.choice.options.map((opt, i) => (
               <button key={opt.en} type="button" onClick={() => setChoiceIdx(i)}
-                className="rounded-2xl border-2 border-ink-100 bg-white px-5 py-4 text-left font-semibold transition hover:border-ink-900 dark:border-ink-700 dark:bg-ink-900 dark:hover:border-ink-100">
+                className="option">
                 {opt.en}
                 <span className="mt-1 block text-sm font-medium text-ink-400">{opt.pt}</span>
               </button>
@@ -102,9 +107,9 @@ export default function DialoguePage() {
             return (
               <>
                 <div className="pop flex flex-row-reverse gap-3">
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-honey-100 text-2xl" aria-hidden>🙋‍♀️</span>
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-grape-300 bg-grape-100 dark:border-grape-700 dark:bg-grape-700/30 text-2xl " aria-hidden>🙋‍♀️</span>
                   <div className="max-w-[80%] rounded-3xl rounded-tr-md bg-ink-900 p-4 text-white">
-                    <p className="text-xs font-extrabold uppercase tracking-wide text-honey-300">Ana (sua escolha)</p>
+                    <p className="text-xs font-extrabold uppercase tracking-wide text-grape-200">Ana (sua escolha)</p>
                     <p className="mt-1 font-bold leading-relaxed">{opt.en}</p>
                     <div className="mt-2 flex items-center gap-3">
                       <AudioBtn text={opt.en} /><AudioBtn text={opt.en} slow />
@@ -113,11 +118,11 @@ export default function DialoguePage() {
                   </div>
                 </div>
                 <div className="pop flex gap-3">
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-honey-100 text-2xl" aria-hidden>
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-grape-300 bg-grape-100 dark:border-grape-700 dark:bg-grape-700/30 text-2xl " aria-hidden>
                     {AVATARS[opt.replySpeaker] ?? '🗣️'}
                   </span>
                   <div className="card max-w-[80%] rounded-3xl rounded-tl-md p-4">
-                    <p className="text-xs font-extrabold uppercase tracking-wide text-coral-500">{opt.replySpeaker}</p>
+                    <p className="text-xs font-extrabold uppercase tracking-wide text-grape-600 dark:text-grape-300">{opt.replySpeaker}</p>
                     <p className="mt-1 font-bold leading-relaxed">{opt.replyEn}</p>
                     <div className="mt-2 flex items-center gap-3">
                       <AudioBtn text={opt.replyEn} /><AudioBtn text={opt.replyEn} slow />
@@ -132,17 +137,21 @@ export default function DialoguePage() {
       )}
 
       {!allRevealed && (
-        <button type="button" className="btn-primary mt-6 w-full" onClick={() => setRevealed(revealed + 1)}>
-          Próxima fala <ArrowRight size={17} />
-        </button>
+        <div className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-ink-200 bg-[#eef2ff]/95 backdrop-blur dark:border-ink-800 dark:bg-ink-950/95">
+          <div className="mx-auto max-w-2xl px-4 py-4">
+            <button type="button" className="btn-primary w-full py-4 text-base" onClick={() => setRevealed(revealed + 1)}>
+              Próxima fala <ArrowRight size={18} strokeWidth={3} />
+            </button>
+          </div>
+        </div>
       )}
 
       {allRevealed && !finished && (
         <div className="mt-8 space-y-6">
           <button type="button" className="btn-soft w-full" onClick={playAll}><Play size={17} /> Ouvir o diálogo inteiro</button>
-          <h2 className="font-display text-2xl font-bold">Você entendeu?</h2>
+          <h2 className="font-display text-2xl font-black">Você entendeu?</h2>
           {quiz.map((q, i) => (
-            <div key={i} className="card p-6">
+            <div key={i}>
               <ChoiceExercise
                 prompt={q.prompt} options={q.options} answer={q.answer} explanation={q.explanation}
                 onSolved={(errors) => { setQuizDone((d) => ({ ...d, [i]: true })); addXp(Math.max(4, 10 - errors * 2)); }}
@@ -157,9 +166,9 @@ export default function DialoguePage() {
       )}
 
       {finished && (
-        <div className="card pop mt-8 p-8 text-center">
-          <PartyPopper className="mx-auto text-coral-500" size={44} />
-          <h2 className="mt-3 font-display text-3xl font-extrabold">Módulo {mod.number} concluído!</h2>
+        <div className="pop mt-10 text-center">
+          <PartyPopper className="mx-auto text-grape-500" size={52} />
+          <h2 className="mt-3 font-display text-3xl font-black">Módulo {mod.number} concluído!</h2>
           <p className="mt-2 text-ink-500 dark:text-ink-300">{mod.goal}</p>
           <button type="button" className="btn-primary mt-6" onClick={() => navigate(`/trilha/${mod.section.toLowerCase()}`)}>Voltar à seção {mod.section}</button>
         </div>

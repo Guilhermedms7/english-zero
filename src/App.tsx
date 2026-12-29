@@ -1,8 +1,15 @@
-import { lazy, Suspense, useState } from 'react';
-import { NavLink, Route, Routes, useLocation } from 'react-router-dom';
-import { AudioLines, BookOpenText, Ellipsis, Home, Layers, Settings, Trophy, Type } from 'lucide-react';
+import { lazy, Suspense, useEffect, useState } from 'react';
+import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom';
+import {
+  BookOpen, BookMarked, Compass, Flame, GraduationCap, Layers, LibraryBig,
+  MoreHorizontal, Settings, Trophy, Type, Volume2, X, Zap ,
+} from 'lucide-react';
 import TrailPage from './pages/TrailPage';
+import LogoMark from './components/LogoMark';
 import SectionPage from './pages/SectionPage';
+import { useProgress } from './context/ProgressContext';
+import { buildQueue, streakDays, todayISO } from './lib/core';
+import { MODULE_META, lessonKey } from './data/curriculum';
 
 // Páginas fora da abertura carregam sob demanda (com o conteúdo da seção).
 const LessonPage = lazy(() => import('./pages/LessonPage'));
@@ -17,50 +24,141 @@ const SettingsPage = lazy(() => import('./pages/SettingsPage'));
 const DiagnosticPage = lazy(() => import('./pages/DiagnosticPage'));
 const ReadingPage = lazy(() => import('./pages/ReadingPage'));
 const ProjectPage = lazy(() => import('./pages/ProjectPage'));
-import { useProgress } from './context/ProgressContext';
-import { Zap } from 'lucide-react';
 
-const NAV = [
-  { to: '/', label: 'Trilha', icon: Home },
+/**
+ * Navegação principal: sidebar compacta no desktop (todas as ferramentas,
+ * sem duplicar atalhos na página) e barra inferior no celular.
+ * Tema escuro neutro editorial — accent índigo só no estado ativo.
+ */
+const NAV_ESTUDO = [
+  { to: '/', label: 'Trilha', icon: BookOpen, end: true },
   { to: '/alfabeto', label: 'Alfabeto', icon: Type },
   { to: '/flashcards', label: 'Flashcards', icon: Layers },
-  { to: '/vocabulario', label: 'Vocabulário', icon: BookOpenText },
-  { to: '/gramatica', label: 'Gramática', icon: BookOpenText },
-  { to: '/sons', label: 'Sons', icon: AudioLines },
+  { to: '/vocabulario', label: 'Vocabulário', icon: LibraryBig },
+  { to: '/gramatica', label: 'Gramática', icon: BookMarked },
+  { to: '/sons', label: 'Sons', icon: Volume2 },
   { to: '/simulado', label: 'Simulados', icon: Trophy },
-  { to: '/configuracoes', label: 'Config.', icon: Settings },
+] as const;
+const NAV_PRATICA = [
+  { to: '/leitura', label: 'Leitura', icon: GraduationCap },
+  { to: '/diagnostico', label: 'Diagnóstico', icon: Compass },
+] as const;
+const NAV_CONFIG = { to: '/configuracoes', label: 'Configurações', icon: Settings } as const;
+const NAV = [...NAV_ESTUDO, ...NAV_PRATICA, NAV_CONFIG];
+
+const PAGE_TITLES: [string, string][] = [
+  ['/alfabeto', 'Alfabeto'], ['/flashcards', 'Flashcards'], ['/vocabulario', 'Vocabulário'],
+  ['/gramatica', 'Gramática'], ['/sons', 'Sons'], ['/leitura', 'Leitura e escuta'],
+  ['/simulado', 'Simulados'], ['/diagnostico', 'Diagnóstico'],
+  ['/desbloquear', 'Prova de desbloqueio'], ['/configuracoes', 'Configurações'],
+  ['/projeto', 'Projeto da seção'],
 ];
 
-const MOBILE_MAIN = NAV.slice(0, 4);
-const MOBILE_MORE = NAV.slice(4);
+// No celular cabem 4 destinos + "Mais" com o restante.
+const MOBILE_MAIN = ['/', '/flashcards', '/leitura', '/vocabulario'];
 
 export default function App() {
-  const { progress } = useProgress();
-  const [moreOpen, setMoreOpen] = useState(false);
   const { pathname } = useLocation();
-  const onTrail = pathname === '/' || pathname.startsWith('/trilha/');
+  const { progress } = useProgress();
+  const focused = pathname.startsWith('/licao/') || pathname.startsWith('/dialogo/');
+  const [moreOpen, setMoreOpen] = useState(false);
+
+  useEffect(() => { setMoreOpen(false); }, [pathname]);
+  useEffect(() => {
+    if (!moreOpen) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setMoreOpen(false); };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [moreOpen]);
+
+  const streak = streakDays(progress.studyDays);
+  const todayXp = progress.xpByDay[todayISO()] ?? 0;
+  const pageTitle = PAGE_TITLES.find(([prefix]) => pathname.startsWith(prefix))?.[1] ?? 'Trilha de Estudos';
+  // Badge dos flashcards: cartões na fila de hoje (vencidos + novos do teto).
+  const dueCount = buildQueue(
+    MODULE_META.flatMap((mod) => mod.vocabRefs
+      .filter(([, lesson]) => progress.completedLessons.includes(lessonKey(mod.id, lesson - 1)))
+      .map(([en]) => `${mod.id}:${en.toLowerCase()}`)),
+    progress.srs,
+    { newLimit: progress.settings.newCardsPerDay,
+      introducedToday: progress.newCardsDay === todayISO() ? progress.newCardsCount : 0 },
+  ).length;
+  const isActive = (to: string, end?: boolean) =>
+    end ? pathname === '/' || pathname.startsWith('/trilha/') || pathname.startsWith('/projeto/')
+      : pathname.startsWith(to);
+
+  const sideLink = ({ to, label, icon: Icon }: typeof NAV[number]) => {
+    const active = isActive(to, to === '/');
+    return (
+      <NavLink key={to} to={to} end={to === '/'} aria-current={active ? 'page' : undefined}
+        className={`ez-nav-item ${active ? 'ez-nav-active' : ''}`}>
+        <Icon size={19} strokeWidth={1.6} aria-hidden /> {label}
+        {to === '/flashcards' && dueCount > 0 && (
+          <span className="ez-nav-badge" aria-label={`${dueCount} cartões para revisar`}>{dueCount}</span>
+        )}
+      </NavLink>
+    );
+  };
+
   return (
     <div className="min-h-screen">
-      <header className="sticky top-0 z-40 border-b border-ink-100 bg-ink-50/85 backdrop-blur dark:border-ink-800 dark:bg-ink-950/85">
-        <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3">
-          <NavLink to="/" className="font-display text-2xl font-extrabold">
-            english<span className="text-coral-500">-zero</span>
-          </NavLink>
-          <nav className="ml-auto hidden items-center gap-1 md:flex">
-            {NAV.map(({ to, label }) => (
-              <NavLink key={to} to={to} end={to === '/'}
-                className={({ isActive }) => `rounded-full px-4 py-2 text-sm font-bold transition ${(to === '/' ? onTrail : isActive) ? 'bg-ink-900 text-white dark:bg-ink-100 dark:text-ink-900' : 'text-ink-500 hover:bg-ink-100 dark:text-ink-300 dark:hover:bg-ink-800'}`}>
-                {label}
-              </NavLink>
-            ))}
-          </nav>
-          <span className="chip ml-auto bg-honey-100 px-3 py-2 text-ink-900 md:ml-2">
-            <Zap size={14} className="text-honey-500" /> {progress.xp} XP
-          </span>
-        </div>
-      </header>
+      {!focused && (
+        <>
+          {/* Sidebar desktop */}
+          <aside className="ez-sidebar fixed inset-y-0 left-0 z-40 hidden w-[260px] flex-col md:flex">
+            <Link to="/" className="flex items-center gap-3 px-5 pb-2 pt-6" aria-label="english-zero — início">
+              <LogoMark />
+              <span className="text-lg font-semibold tracking-tight text-[var(--ez-text)]">
+                english-<span className="text-[var(--ez-accent)]">zero</span>
+              </span>
+            </Link>
+            <nav aria-label="Menu principal" className="mt-5 flex flex-col gap-1 overflow-y-auto px-3">
+              <p className="ez-nav-group">Estudo</p>
+              {NAV_ESTUDO.map(sideLink)}
+              <p className="ez-nav-group mt-5">Prática</p>
+              {NAV_PRATICA.map(sideLink)}
+            </nav>
+            <div className="mt-auto border-t border-[var(--ez-border)] px-3 py-3">
+              {sideLink(NAV_CONFIG)}
+            </div>
+          </aside>
 
-      <main className="pt-6">
+          {/* Top bar minimalista */}
+          <header className="ez-topbar sticky top-0 z-40 md:ml-[260px]">
+            <div className="mx-auto flex h-14 max-w-[1200px] items-center gap-4 px-4 sm:px-6">
+              <Link to="/" className="flex items-center gap-2.5 md:hidden" aria-label="english-zero — início">
+                <LogoMark />
+                <span className="font-semibold tracking-tight text-[var(--ez-text)]">english-zero</span>
+              </Link>
+              <nav aria-label="Você está aqui" className="hidden items-center gap-2 text-[15px] md:flex">
+                <Link to="/" className="font-medium text-[var(--ez-muted)] transition-colors hover:text-[var(--ez-text)]">Início</Link>
+                <span aria-hidden className="text-[var(--ez-muted)]">/</span>
+                <span aria-current="page" className="font-semibold text-[var(--ez-text)]">{pathname === '/' ? 'Trilha' : pageTitle}</span>
+              </nav>
+              <div className="ml-auto flex items-center gap-2 text-sm tabular-nums text-[var(--ez-muted)]"
+                aria-label={`Ofensiva de ${streak} dias, ${progress.xp} XP, meta de hoje ${todayXp} de ${progress.settings.dailyGoalXp} XP`}>
+                <span className="ez-pill ez-pill-streak" title="Ofensiva (dias seguidos)">
+                  <Flame size={15} strokeWidth={1.7} className="text-amber-500" aria-hidden /> {streak} {streak === 1 ? 'dia' : 'dias'}
+                </span>
+                <span className="ez-pill" title="XP total">
+                  <Zap size={15} strokeWidth={1.7} className="text-yellow-400" aria-hidden /> {progress.xp} XP
+                </span>
+                <span className="ez-pill" title="Meta diária">
+                  <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden className="-rotate-90">
+                    <circle cx="8" cy="8" r="6" fill="none" stroke="var(--ez-track)" strokeWidth="2.5" />
+                    <circle cx="8" cy="8" r="6" fill="none" stroke="var(--ez-accent)" strokeWidth="2.5" strokeLinecap="round"
+                      strokeDasharray={2 * Math.PI * 6}
+                      strokeDashoffset={2 * Math.PI * 6 * (1 - Math.min(todayXp / progress.settings.dailyGoalXp, 1))} />
+                  </svg>
+                  {todayXp}/{progress.settings.dailyGoalXp} XP
+                </span>
+              </div>
+            </div>
+          </header>
+        </>
+      )}
+
+      <main className={focused ? '' : 'md:ml-[260px]'}>
         <Suspense fallback={<div className="mx-auto max-w-2xl px-4 py-16 text-center"><p>Carregando…</p></div>}>
         <Routes>
           <Route path="/" element={<TrailPage />} />
@@ -85,33 +183,41 @@ export default function App() {
         </Suspense>
       </main>
 
-      {moreOpen && (
-        <div className="fixed inset-x-0 bottom-[68px] z-40 border-t border-ink-100 bg-white/95 backdrop-blur dark:border-ink-800 dark:bg-ink-900/95 md:hidden">
-          <div className="grid grid-cols-4">
-            {MOBILE_MORE.map(({ to, label, icon: Icon }) => (
-              <NavLink key={to} to={to} onClick={() => setMoreOpen(false)}
-                className={({ isActive }) => `flex flex-col items-center gap-1 py-3 text-[11px] font-bold ${isActive ? 'text-coral-500' : 'text-ink-400'}`}>
-                <Icon size={20} /> {label}
-              </NavLink>
-            ))}
-          </div>
-        </div>
+      {!focused && (
+        <>
+          {moreOpen && (
+            <div className="fixed inset-0 z-40 bg-black/50 md:hidden" onClick={() => setMoreOpen(false)} aria-hidden />
+          )}
+          <nav aria-label="Menu principal" className="ez-bottombar fixed inset-x-0 bottom-0 z-50 md:hidden">
+            {moreOpen && (
+              <div role="menu" aria-label="Mais destinos" className="ez-card mx-3 mb-2 grid grid-cols-3 gap-1 p-2">
+                {NAV.filter((i) => !MOBILE_MAIN.includes(i.to)).map(({ to, label, icon: Icon }) => (
+                  <NavLink key={to} to={to} role="menuitem"
+                    className={`flex flex-col items-center gap-1 rounded-xl px-2 py-3 text-sm ${isActive(to) ? 'font-semibold text-[var(--ez-accent-light)]' : 'text-[var(--ez-muted)]'}`}>
+                    <Icon size={20} strokeWidth={1.6} aria-hidden /> {label}
+                  </NavLink>
+                ))}
+              </div>
+            )}
+            <div className="grid grid-cols-5">
+              {NAV.filter((i) => MOBILE_MAIN.includes(i.to)).map(({ to, label, icon: Icon }) => {
+                const active = isActive(to, to === '/');
+                return (
+                  <NavLink key={to} to={to} end={to === '/'} aria-current={active ? 'page' : undefined}
+                    className={`flex flex-col items-center gap-1 py-2.5 text-xs ${active ? 'font-semibold text-[var(--ez-accent-light)]' : 'text-[var(--ez-muted)]'}`}>
+                    <Icon size={21} strokeWidth={1.6} aria-hidden /> {label}
+                  </NavLink>
+                );
+              })}
+              <button type="button" aria-expanded={moreOpen} aria-haspopup="menu"
+                onClick={() => setMoreOpen(!moreOpen)}
+                className="flex flex-col items-center gap-1 py-2.5 text-xs text-[var(--ez-muted)]">
+                {moreOpen ? <X size={21} strokeWidth={1.6} aria-hidden /> : <MoreHorizontal size={21} strokeWidth={1.6} aria-hidden />} Mais
+              </button>
+            </div>
+          </nav>
+        </>
       )}
-      <nav aria-label="Navegação principal" className="fixed inset-x-0 bottom-0 z-40 border-t border-ink-100 bg-white/95 backdrop-blur dark:border-ink-800 dark:bg-ink-900/95 md:hidden">
-        <div className="grid grid-cols-5">
-          {MOBILE_MAIN.map(({ to, label, icon: Icon }) => (
-            <NavLink key={to} to={to} end={to === '/'} onClick={() => setMoreOpen(false)}
-              className={({ isActive }) => `flex flex-col items-center gap-1 py-3 text-[11px] font-bold ${(to === '/' ? onTrail : isActive) ? 'text-coral-500' : 'text-ink-400'}`}>
-              <Icon size={20} /> {label}
-            </NavLink>
-          ))}
-          <button type="button" aria-expanded={moreOpen} aria-label="Mais destinos"
-            onClick={() => setMoreOpen((v) => !v)}
-            className={`flex flex-col items-center gap-1 py-3 text-[11px] font-bold ${moreOpen || MOBILE_MORE.some(({ to }) => pathname === to) ? 'text-coral-500' : 'text-ink-400'}`}>
-            <Ellipsis size={20} /> Mais
-          </button>
-        </div>
-      </nav>
     </div>
   );
 }

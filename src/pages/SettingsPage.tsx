@@ -36,8 +36,8 @@ export default function SettingsPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500"><ArrowLeft size={16} /> Trilha</Link>
-      <h1 className="mt-3 font-display text-4xl font-extrabold">Configurações</h1>
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-grape-600"><ArrowLeft size={16} /> Trilha</Link>
+      <h1 className="mt-3 font-display text-4xl font-black">Configurações</h1>
       <p className="mt-2 text-ink-500 dark:text-ink-300">Tudo fica salvo neste navegador (localStorage). Faça backup de vez em quando.</p>
 
       <div className="mt-8 space-y-4">
@@ -59,7 +59,7 @@ export default function SettingsPage() {
         <div className={row}>
           <div><p className="font-bold">Velocidade do áudio</p><p className="text-sm text-ink-500">{s.rate.toFixed(2)}×</p></div>
           <input type="range" min={0.6} max={1.2} step={0.05} value={s.rate}
-            onChange={(e) => setSettings({ rate: Number(e.target.value) })} className="w-48 accent-coral-500" />
+            onChange={(e) => setSettings({ rate: Number(e.target.value) })} className="w-52 shrink-0" aria-label="Velocidade do áudio" />
         </div>
 
         <div className={row}>
@@ -119,7 +119,7 @@ export default function SettingsPage() {
           <Link to="/diagnostico" className="btn-soft">Fazer diagnóstico</Link>
         </div>
 
-        {msg && <p className="rounded-2xl bg-honey-100 p-4 font-semibold text-ink-800">{msg}</p>}
+        {msg && <p className="rounded-2xl border border-grape-300 bg-grape-100 p-4 font-semibold text-ink-800 dark:border-grape-700 dark:bg-grape-700/20 dark:text-ink-100">{msg}</p>}
       </div>
     </div>
   );

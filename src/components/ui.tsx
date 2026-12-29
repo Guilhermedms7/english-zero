@@ -19,7 +19,7 @@ export function AudioBtn({ text, sequence, slow = false, label }: { text?: strin
         if (sequence) speakSequence(sequence, opts);
         else if (text) speak(text, opts);
       }}
-      className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-ink-900 text-white transition hover:bg-coral-500 dark:bg-ink-100 dark:text-ink-900"
+      className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-grape-600 hover:bg-grape-500 text-white shadow-[0_3px_0_0_#3730a3] transition  active:translate-y-0.5 active:shadow-none"
     >
       {slow ? <Turtle size={17} /> : <Volume2 size={17} />}
     </button>
@@ -31,7 +31,7 @@ export function RevealTranslation({ pt }: { pt: string }) {
   const [shown, setShown] = useState(progress.settings.showTranslation);
   if (shown) return <p className="text-sm text-ink-500 dark:text-ink-300">{pt}</p>;
   return (
-    <button type="button" onClick={() => setShown(true)} className="inline-flex items-center gap-1 text-xs font-bold text-ink-400 hover:text-coral-500">
+    <button type="button" onClick={() => setShown(true)} className="inline-flex items-center gap-1 text-xs font-bold text-ink-400 hover:text-grape-600">
       <Eye size={14} /> ver tradução
     </button>
   );
@@ -67,7 +67,7 @@ export function ChoiceExercise({ prompt, audio, audioSequence, options, answer, 
   return (
     <div className="pop">
       <div className="flex items-start gap-3">
-        <p className="flex-1 text-lg font-bold">{prompt}</p>
+        <p className="flex-1 text-xl font-extrabold leading-snug">{prompt}</p>
         {audio && <span className="flex gap-2"><AudioBtn text={audio} /><AudioBtn text={audio} slow /></span>}
         {audioSequence && <span className="flex gap-2"><AudioBtn sequence={audioSequence} label="Ouvir a soletração" /><AudioBtn sequence={audioSequence} slow label="Ouvir a soletração devagar" /></span>}
       </div>
@@ -82,27 +82,24 @@ export function ChoiceExercise({ prompt, audio, audioSequence, options, answer, 
               type="button"
               disabled={isPicked || solved}
               onClick={() => choose(opt)}
-              className={`flex items-center justify-between rounded-2xl border-2 px-5 py-4 text-left font-semibold transition ${
-                isRight ? 'border-mint-500 bg-mint-100 dark:bg-ink-800'
-                : isWrong ? 'border-coral-300 bg-coral-50 text-ink-400 line-through dark:bg-ink-800'
-                : 'border-ink-100 bg-white hover:border-ink-900 dark:border-ink-700 dark:bg-ink-900 dark:hover:border-ink-100'
-              }`}
+              className={`option ${isRight ? 'option-right' : isWrong ? 'option-wrong' : ''}`}
             >
               {opt}
-              {isRight && <Check className="text-mint-700" />}
+              {isRight && <Check className="text-leaf-600" strokeWidth={3.5} />}
               {isWrong && <X className="text-coral-500" />}
             </button>
           );
         })}
       </div>
       {errors === 1 && !solved && (
-        <p className="mt-4 flex items-center gap-2 rounded-2xl bg-honey-100 px-4 py-3 text-sm font-semibold text-ink-800">
-          <Lightbulb size={16} /> Quase! Pense de novo — a resposta certa continua aí. Errar custa um pouquinho de XP, mas faz parte.
+        <p className="pop -mx-4 mt-6 flex items-center gap-3 bg-coral-100 px-5 py-5 text-base font-extrabold text-coral-700 dark:bg-coral-700/25 dark:text-coral-200 sm:rounded-3xl">
+          <Lightbulb size={18} /> Quase! Pense de novo — a resposta certa continua aí. Errar custa um pouquinho de XP, mas faz parte.
         </p>
       )}
       {solved && (
-        <p className="mt-4 rounded-2xl bg-mint-100 px-4 py-3 text-sm font-medium text-ink-800 dark:bg-ink-800 dark:text-ink-100">
-          {errors === 0 ? 'Perfeito! ' : 'Isso! '}{explanation}
+        <p className="pop -mx-4 mt-6 flex items-start gap-3 bg-leaf-100 px-5 py-5 text-base font-extrabold text-leaf-800 dark:bg-leaf-800/40 dark:text-leaf-200 sm:rounded-3xl">
+          <Check className="mt-0.5 shrink-0 text-leaf-600" strokeWidth={3.5} />
+          <span>{errors === 0 ? 'Perfeito! ' : 'Isso! '}{explanation}</span>
         </p>
       )}
     </div>
@@ -132,7 +129,7 @@ function TypingExercise({ practice, onSolved }: { practice: Extract<Practice, { 
 
   return (
     <div className="pop">
-      <p className="text-lg font-bold">{practice.prompt}</p>
+      <p className="text-xl font-extrabold leading-snug">{practice.prompt}</p>
       <div className="mt-5 flex gap-3">
         <input
           value={value}
@@ -141,7 +138,7 @@ function TypingExercise({ practice, onSolved }: { practice: Extract<Practice, { 
           disabled={solved}
           placeholder="Digite em inglês…"
           autoCapitalize="off" autoCorrect="off"
-          className="min-w-0 flex-1 rounded-2xl border-2 border-ink-200 bg-white px-5 py-4 font-semibold outline-none focus:border-ink-900 dark:border-ink-700 dark:bg-ink-900"
+          className="min-w-0 flex-1 rounded-2xl border-2 border-b-4 border-ink-200 bg-ink-50 px-5 py-4 font-bold outline-none focus:border-grape-400 focus:bg-white dark:border-ink-700 dark:bg-ink-800 dark:focus:bg-ink-900"
         />
         <button type="button" onClick={submit} disabled={solved} className="btn-primary">Conferir</button>
       </div>
@@ -156,9 +153,9 @@ function TypingExercise({ practice, onSolved }: { practice: Extract<Practice, { 
           )}
         </div>
       )}
-      {showHint && !solved && <p className="mt-3 rounded-2xl bg-honey-100 px-4 py-3 text-sm font-semibold text-ink-800">{practice.hint}</p>}
+      {showHint && !solved && <p className="mt-3 rounded-2xl border border-honey-200 bg-honey-100 px-4 py-3 font-bold text-ink-800 dark:border-honey-500/30 dark:bg-honey-500/10 dark:text-ink-100">{practice.hint}</p>}
       {solved && (
-        <p className="mt-4 flex items-center gap-3 rounded-2xl bg-mint-100 px-4 py-3 text-sm font-medium text-ink-800 dark:bg-ink-800 dark:text-ink-100">
+        <p className="pop mt-4 flex items-center gap-3 rounded-2xl bg-leaf-100 px-4 py-3 font-bold text-leaf-800 dark:bg-leaf-800/40 dark:text-leaf-200">
           <span className="flex-1">{revealed ? `A resposta é “${practice.answerShown}”. ` : 'Isso! '}{practice.explanation}</span>
           <AudioBtn text={practice.answerShown} />
         </p>
@@ -181,12 +178,12 @@ function BlocksExercise({ practice, onSolved }: { practice: Extract<Practice, { 
 
   return (
     <div className="pop">
-      <p className="text-lg font-bold">{practice.prompt}</p>
-      <div className="mt-5 flex min-h-16 flex-wrap items-center gap-2 rounded-2xl border-2 border-dashed border-ink-200 p-3 dark:border-ink-700">
+      <p className="text-xl font-extrabold leading-snug">{practice.prompt}</p>
+      <div className="mt-5 flex min-h-16 flex-wrap items-center gap-2 rounded-2xl border-b-2 border-ink-200 p-3 dark:border-ink-700">
         {chosen.length === 0 && <span className="px-2 text-sm text-ink-400">Toque nas palavras na ordem certa…</span>}
         {chosen.map((bi, pos) => (
           <button key={pos} type="button" disabled={solved} onClick={() => setChosen(chosen.filter((_, p) => p !== pos))}
-            className="rounded-xl bg-ink-900 px-4 py-2 font-bold text-white dark:bg-ink-100 dark:text-ink-900">
+            className="rounded-xl border-2 border-b-4 border-ink-200 bg-white px-4 py-2 font-bold text-ink-800 dark:border-ink-700 dark:bg-ink-800 dark:text-ink-100">
             {blocks[bi].word}
           </button>
         ))}
@@ -195,7 +192,7 @@ function BlocksExercise({ practice, onSolved }: { practice: Extract<Practice, { 
         {blocks.map((b) => (
           <button key={b.i} type="button" disabled={chosen.includes(b.i) || solved}
             onClick={() => setChosen([...chosen, b.i])}
-            className="rounded-xl border-2 border-ink-100 bg-white px-4 py-2 font-bold transition hover:border-ink-900 disabled:opacity-30 dark:border-ink-700 dark:bg-ink-900">
+            className="rounded-xl border-2 border-b-4 border-ink-200 bg-white px-4 py-2 font-bold text-ink-800 shadow-[0_2px_0_0_#dde5ef] transition hover:bg-ink-50 active:translate-y-0.5 disabled:opacity-30 dark:border-ink-700 dark:bg-ink-900 dark:text-ink-100 dark:shadow-none">
             {b.word}
           </button>
         ))}
@@ -207,7 +204,7 @@ function BlocksExercise({ practice, onSolved }: { practice: Extract<Practice, { 
       )}
       {errors > 0 && !solved && <p className="mt-3 text-sm font-semibold text-coral-600">A ordem ainda não está certa. Toque numa palavra da frase para tirar e tente outra ordem.</p>}
       {solved && (
-        <p className="mt-4 flex items-center gap-3 rounded-2xl bg-mint-100 px-4 py-3 text-sm font-medium text-ink-800 dark:bg-ink-800 dark:text-ink-100">
+        <p className="pop mt-4 flex items-center gap-3 rounded-2xl bg-leaf-100 px-4 py-3 font-bold text-leaf-800 dark:bg-leaf-800/40 dark:text-leaf-200">
           <span className="flex-1">Perfeito! {practice.explanation}</span>
           <AudioBtn text={practice.audio} />
         </p>
@@ -216,11 +213,13 @@ function BlocksExercise({ practice, onSolved }: { practice: Extract<Practice, { 
   );
 }
 
-export function ProgressBar({ value, max }: { value: number; max: number }) {
+export function ProgressBar({ value, max, barClass = 'bg-grape-500', trackClass = 'bg-ink-200 dark:bg-ink-800' }: { value: number; max: number; barClass?: string; trackClass?: string }) {
   const pct = max === 0 ? 0 : Math.min(100, Math.round((value / max) * 100));
   return (
-    <div className="h-3 overflow-hidden rounded-full bg-ink-100 dark:bg-ink-800" role="progressbar" aria-valuenow={pct}>
-      <div className="h-full rounded-full bg-gradient-to-r from-honey-400 to-coral-500 transition-all" style={{ width: `${pct}%` }} />
+    <div className={`h-4 overflow-hidden rounded-full ${trackClass}`} role="progressbar" aria-valuenow={pct}>
+      <div className={`relative h-full rounded-full transition-all duration-500 ${barClass}`} style={{ width: `${pct}%` }}>
+        <span className="absolute inset-x-2 top-1 h-1.5 rounded-full bg-white/35" aria-hidden />
+      </div>
     </div>
   );
 }
@@ -259,11 +258,11 @@ export function SpeakPractice({ target, compact = false }: { target: string; com
   return (
     <div className={compact ? 'mt-2' : 'mt-6'}>
       <button type="button" onClick={start} disabled={state === 'listening'}
-        className={compact ? 'chip bg-coral-500 px-3 py-1.5 text-xs text-white disabled:opacity-60' : 'btn-primary disabled:opacity-60'}>
+        className={compact ? 'chip bg-grape-600 px-3 py-1.5 shadow-[0_3px_0_0_#312e81] text-xs text-white disabled:opacity-60' : 'btn-primary disabled:opacity-60'}>
         <Mic size={compact ? 13 : 17} /> {state === 'listening' ? 'Ouvindo… fale agora' : 'Falar e conferir'}
       </button>
       {state === 'done' && result && (
-        <div className="pop mx-auto mt-4 max-w-md rounded-2xl bg-mint-100 p-4 text-left text-sm text-ink-800 dark:bg-ink-800 dark:text-ink-100">
+        <div className="pop mx-auto mt-4 max-w-md rounded-2xl bg-leaf-100 p-4 text-left text-sm text-ink-800 dark:bg-ink-800 dark:text-ink-100">
           <p className="font-extrabold">Score de fala: {result.score}/100</p>
           <p className="mt-1">O navegador entendeu: “{result.transcript}”</p>
           <p className="mt-1">{feedback}</p>

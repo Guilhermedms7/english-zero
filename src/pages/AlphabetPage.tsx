@@ -37,10 +37,10 @@ export default function AlphabetPage() {
 
   return (
     <div className="mx-auto max-w-5xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-grape-600">
         <ArrowLeft size={16} /> Trilha
       </Link>
-      <h1 className="mt-3 font-display text-4xl font-extrabold">O alfabeto em inglês</h1>
+      <h1 className="mt-3 font-display text-4xl font-black">O alfabeto em inglês</h1>
       <p className="mt-2 max-w-2xl text-ink-500 dark:text-ink-300">
         Toque numa letra para ouvir o <strong>nome</strong> dela: A é “êi”, E é “í”, H é “êitch”, W é “dâbol-iú”.
         É assim que você soletra seu nome, e-mail e endereço em inglês.
@@ -55,7 +55,7 @@ export default function AlphabetPage() {
               onClick={() => { setSelected(l); sayLetter(l.letter); }}
               className={`rounded-2xl border-2 py-4 text-center transition active:scale-95 ${
                 selected.letter === l.letter
-                  ? 'border-coral-500 bg-coral-50 dark:bg-ink-800'
+                  ? 'border-grape-500 bg-grape-100/60 dark:bg-grape-700/20'
                   : 'border-ink-100 bg-white hover:border-ink-900 dark:border-ink-700 dark:bg-ink-900'
               }`}
             >
@@ -78,7 +78,7 @@ export default function AlphabetPage() {
               <p className="text-sm text-ink-500 dark:text-ink-300">{selected.example} = {selected.examplePt}</p>
             </div>
           </div>
-          {selected.note && <p className="mt-4 rounded-2xl bg-honey-100 p-4 text-sm font-medium text-ink-800">{selected.note}</p>}
+          {selected.note && <p className="mt-4 rounded-2xl border border-honey-200 bg-honey-100 p-4 text-sm font-medium text-ink-800 dark:border-honey-500/30 dark:bg-honey-500/10 dark:text-ink-100">{selected.note}</p>}
           <button
             type="button"
             className="btn-soft mt-5 w-full"
@@ -90,7 +90,7 @@ export default function AlphabetPage() {
       </div>
 
       <section className="card mt-10 p-6 sm:p-8">
-        <h2 className="flex items-center gap-2 font-display text-2xl font-bold"><SpellCheck className="text-coral-500" /> Treino de soletração</h2>
+        <h2 className="flex items-center gap-2 font-display text-2xl font-black"><SpellCheck className="text-grape-500" /> Treino de soletração</h2>
         <p className="mt-1 text-sm text-ink-500 dark:text-ink-300">Ouça as letras e descubra a palavra — como soletrar um nome ao telefone.</p>
         <div className="mt-5">
           <ChoiceExercise
