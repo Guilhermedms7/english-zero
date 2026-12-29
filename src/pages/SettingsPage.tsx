@@ -59,7 +59,7 @@ export default function SettingsPage() {
         <div className={row}>
           <div><p className="font-bold">Velocidade do áudio</p><p className="text-sm text-ink-500">{s.rate.toFixed(2)}×</p></div>
           <input type="range" min={0.6} max={1.2} step={0.05} value={s.rate}
-            onChange={(e) => setSettings({ rate: Number(e.target.value) })} className="w-48 accent-leaf-500" />
+            onChange={(e) => setSettings({ rate: Number(e.target.value) })} className="w-52 shrink-0" aria-label="Velocidade do áudio" />
         </div>
 
         <div className={row}>

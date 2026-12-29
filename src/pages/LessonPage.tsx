@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, Lightbulb, Mic, PartyPopper } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Lightbulb, Mic, PartyPopper, X } from 'lucide-react';
 import { metaById } from '../data/curriculum';
 import { loadModulesBefore, vocabOf } from '../data/content';
 import { useModule } from '../lib/useContent';
@@ -75,21 +75,23 @@ export default function LessonPage() {
   const shadow = lesson.examples[0];
 
   return (
-    <div className="mx-auto max-w-3xl px-4 pb-24 pt-6">
-      <Link to={`/trilha/${mod.section.toLowerCase()}`} className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-sky2-600">
-        <ArrowLeft size={16} /> Seção {mod.section} · Módulo {mod.number}
-      </Link>
-      <h1 className="mt-3 font-display text-3xl font-black">{lesson.title}</h1>
-      <p className="mt-1 text-ink-500 dark:text-ink-300">{lesson.focus}</p>
-      <div className="mt-5 flex items-center gap-3">
+    <div className="mx-auto flex min-h-screen max-w-2xl flex-col px-4 pb-36 pt-5">
+      <div className="flex items-center gap-3">
+        <Link to={`/trilha/${mod.section.toLowerCase()}`} aria-label={`Sair da lição e voltar à seção ${mod.section}`}
+          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-ink-400 transition hover:bg-ink-100 hover:text-ink-700 dark:hover:bg-ink-800">
+          <X size={26} strokeWidth={3} />
+        </Link>
         <div className="flex-1"><ProgressBar value={stepIdx} max={steps.length - 1} /></div>
-        <span className="text-sm font-bold text-ink-400">{stepIdx + 1}/{steps.length}</span>
+        <span className="text-sm font-extrabold text-ink-400">{stepIdx + 1}/{steps.length}</span>
       </div>
+      <p className="mt-5 text-xs font-black uppercase tracking-widest text-grape-600 dark:text-grape-300">Seção {mod.section} · Módulo {mod.number}</p>
+      <h1 className="mt-1 font-display text-3xl font-black leading-tight sm:text-4xl">{lesson.title}</h1>
+      <p className="mt-1 text-lg font-semibold text-ink-500 dark:text-ink-300">{lesson.focus}</p>
 
-      <div className="card mt-6 p-6 sm:p-8" key={stepIdx}>
+      <div className="mt-7 flex-1" key={stepIdx}>
         {step.kind === 'theory' && (
           <div className="pop space-y-4">
-            {lesson.theory.map((p, i) => <p key={i} className="leading-relaxed">{p}</p>)}
+            {lesson.theory.map((p, i) => <p key={i} className="text-lg font-medium leading-relaxed">{p}</p>)}
             <div className="rounded-2xl border-2 border-honey-200 bg-honey-100 p-4 text-ink-800 dark:border-honey-500/30 dark:bg-honey-500/10 dark:text-ink-100">
               <p className="flex items-center gap-2 font-extrabold"><Lightbulb size={17} /> {lesson.tip.title}</p>
               <p className="mt-1 text-sm leading-relaxed">{lesson.tip.text}</p>
@@ -97,10 +99,10 @@ export default function LessonPage() {
             <div className="space-y-3 pt-2">
               <h2 className="font-display text-xl font-black">Exemplos</h2>
               {lesson.examples.map((ex, i) => (
-                <div key={i} className="flex items-start gap-3 rounded-2xl border-2 border-ink-100 bg-white p-4 dark:border-ink-800 dark:bg-ink-800/60">
+                <div key={i} className="flex items-start gap-3 border-b-2 border-ink-200/70 py-4 dark:border-ink-800">
                   <AudioBtn text={ex.en} />
                   <div>
-                    <p className="font-bold">{ex.en}</p>
+                    <p className="text-lg font-extrabold">{ex.en}</p>
                     <RevealTranslation pt={ex.pt} />
                     {ex.note && <p className="mt-1 text-xs text-ink-400">{ex.note}</p>}
                   </div>
@@ -184,7 +186,8 @@ export default function LessonPage() {
         )}
       </div>
 
-      <div className="sticky bottom-20 z-20 mt-6 flex justify-between gap-3 rounded-3xl border-2 border-ink-200 bg-white/95 p-3 shadow-card backdrop-blur dark:border-ink-800 dark:bg-ink-900/95 md:bottom-4">
+      <div className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-ink-200 bg-[#f1f0fb]/95 backdrop-blur dark:border-ink-800 dark:bg-ink-950/95">
+        <div className="mx-auto flex max-w-2xl items-center justify-between gap-3 px-4 py-4">
         <button type="button" className="btn-soft" disabled={stepIdx === 0} onClick={() => setStepIdx(stepIdx - 1)}>
           <ArrowLeft size={17} /> Voltar
         </button>
@@ -193,10 +196,11 @@ export default function LessonPage() {
             {lessonIdx < 2 ? 'Próxima lição' : 'Ir para o diálogo'} <ArrowRight size={17} />
           </button>
         ) : (
-          <button type="button" className="btn-primary" disabled={!canAdvance} onClick={() => setStepIdx(stepIdx + 1)}>
-            Continuar <ArrowRight size={17} />
+          <button type="button" className="btn-primary flex-1 px-10 py-4 text-base sm:flex-none" disabled={!canAdvance} onClick={() => setStepIdx(stepIdx + 1)}>
+            Continuar <ArrowRight size={18} strokeWidth={3} />
           </button>
         )}
+        </div>
       </div>
     </div>
   );
