@@ -65,8 +65,8 @@ export default function LessonPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
-        <ArrowLeft size={16} /> Trilha · Módulo {mod.number} ({mod.section})
+      <Link to={`/trilha/${mod.section.toLowerCase()}`} className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
+        <ArrowLeft size={16} /> Seção {mod.section} · Módulo {mod.number}
       </Link>
       <h1 className="mt-3 font-display text-3xl font-extrabold">{lesson.title}</h1>
       <p className="mt-1 text-ink-500 dark:text-ink-300">{lesson.focus}</p>

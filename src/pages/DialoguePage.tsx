@@ -49,8 +49,8 @@ export default function DialoguePage() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
-        <ArrowLeft size={16} /> Trilha · Módulo {mod.number} ({mod.section})
+      <Link to={`/trilha/${mod.section.toLowerCase()}`} className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
+        <ArrowLeft size={16} /> Seção {mod.section} · Módulo {mod.number}
       </Link>
       <h1 className="mt-3 font-display text-3xl font-extrabold">{mod.dialogue.title}</h1>
       <p className="mt-1 text-ink-500 dark:text-ink-300">{mod.dialogue.setting} A tradução nasce oculta — tente entender antes de revelar.</p>
@@ -109,7 +109,7 @@ export default function DialoguePage() {
           <PartyPopper className="mx-auto text-coral-500" size={44} />
           <h2 className="mt-3 font-display text-3xl font-extrabold">Módulo {mod.number} concluído!</h2>
           <p className="mt-2 text-ink-500 dark:text-ink-300">{mod.goal}</p>
-          <button type="button" className="btn-primary mt-6" onClick={() => navigate('/')}>Voltar à trilha</button>
+          <button type="button" className="btn-primary mt-6" onClick={() => navigate(`/trilha/${mod.section.toLowerCase()}`)}>Voltar à seção {mod.section}</button>
         </div>
       )}
     </div>
