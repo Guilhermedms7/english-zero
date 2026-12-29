@@ -122,7 +122,7 @@ export default function LessonPage() {
                   <div className="flex items-start justify-between gap-2">
                     <div>
                       <p className="text-lg font-extrabold">{v.en} <span className="text-sm font-semibold text-ink-400">{v.ipa}</span></p>
-                      <p className="text-sm"><span className="font-extrabold text-leaf-600 dark:text-leaf-300">{v.pt}</span> · <span className="text-ink-400">{v.pos}</span></p>
+                      <p className="text-sm"><span className="font-extrabold text-grape-600 dark:text-grape-300">{v.pt}</span> · <span className="text-ink-400">{v.pos}</span></p>
                     </div>
                     <AudioBtn text={v.en} />
                   </div>
@@ -153,7 +153,7 @@ export default function LessonPage() {
 
         {step.kind === 'shadowing' && shadow && (
           <div className="pop text-center">
-            <Mic className="mx-auto text-sky2-500" size={40} />
+            <Mic className="mx-auto text-grape-500" size={40} />
             <h2 className="mt-3 font-display text-2xl font-black">Agora é sua voz</h2>
             <p className="mx-auto mt-2 max-w-md text-sm text-ink-500 dark:text-ink-300">
               Ouça a frase devagar e depois no ritmo normal. Repita em voz alta imitando o ritmo —
@@ -171,7 +171,7 @@ export default function LessonPage() {
 
         {step.kind === 'done' && (
           <div className="pop text-center">
-            <PartyPopper className="mx-auto text-honey-500" size={52} />
+            <PartyPopper className="mx-auto text-grape-500" size={52} />
             <h2 className="mt-3 font-display text-3xl font-black">Lição concluída!</h2>
             <p className="mt-2 text-ink-500 dark:text-ink-300">
               Você ganhou <strong>{xpEarned + 20} XP</strong> e desbloqueou {vocab.length} palavras nos flashcards.
