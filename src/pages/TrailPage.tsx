@@ -1,145 +1,219 @@
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, BookOpen, CheckCircle2, Compass, Flame, Zap, Layers, Type, AudioLines, Trophy, Play } from 'lucide-react';
-import { MODULE_META, STATS, lessonKey } from '../data/curriculum';
+import { ArrowRight, Check, Volume2 } from 'lucide-react';
+import { MODULE_META, STATS, isExpansion, lessonKey } from '../data/curriculum';
+import { loadModule } from '../data/content';
 import { useProgress } from '../context/ProgressContext';
-import { ProgressBar } from '../components/ui';
-import { streakDays, todayISO, isDue, isNew } from '../lib/core';
+import { streakDays, todayISO } from '../lib/core';
 import { SECTIONS, nextStep, sectionPath, sectionProgress } from '../lib/trail';
-import SkillPanel from '../components/SkillPanel';
-import { SECTION_COLORS } from '../lib/sectionColors';
-
-const SHORTCUTS = [
-  { to: '/alfabeto', label: 'Alfabeto', icon: Type, circle: 'bg-sky2-500 shadow-[0_4px_0_0_#0369a1]' },
-  { to: '/sons', label: 'Sons', icon: AudioLines, circle: 'bg-grape-500 shadow-[0_4px_0_0_#6425c9]' },
-  { to: '/flashcards', label: 'Flashcards', icon: Layers, circle: 'bg-tang-500 shadow-[0_4px_0_0_#c2410c]' },
-  { to: '/simulado', label: 'Simulados', icon: Trophy, circle: 'bg-honey-400 shadow-[0_4px_0_0_#b45309]' },
-  { to: '/diagnostico', label: 'Diagnóstico', icon: Compass, circle: 'bg-coral-500 shadow-[0_4px_0_0_#b21e36]' },
-  { to: '/leitura', label: 'Leitura', icon: BookOpen, circle: 'bg-sky2-600 shadow-[0_4px_0_0_#075985]' },
-];
+import { speak } from '../services/speech';
+import type { Section } from '../types';
 
 /**
- * Tela de seções: hero compacto de continuar, atalhos redondos e as seções
- * como banners grandes empilhados na cor de cada uma. Os módulos de cada
- * seção vivem no mapa dela (/trilha/a1 … /trilha/b2).
+ * Tela inicial no conceito "dicionário bilíngue com marcas de estudo":
+ * frase da próxima lição em Literata com marca-texto amarelo, módulos como
+ * índice de livro e abas de nível na lateral, como as de um dicionário.
+ * Só visual/organização — lógica, dados e rotas são os mesmos de antes.
  */
 export default function TrailPage() {
-  const { progress } = useProgress();
-  const doneLessons = progress.completedLessons.length;
+  const { progress, isModuleUnlocked } = useProgress();
+  const next = nextStep(progress);
+  const [section, setSection] = useState<Section>(next?.section ?? 'A1');
+  const [phrase, setPhrase] = useState<{ en: string; pt: string } | null>(null);
+
+  // Frase real da próxima lição: o conteúdo do módulo carrega sob demanda
+  // (chunk da seção), sem baixar o curso inteiro na abertura.
+  const nextKey = next ? `${next.moduleId}:${next.to}` : '';
+  useEffect(() => {
+    if (!next) { setPhrase({ en: 'You did it. The whole course is yours now.', pt: 'Você conseguiu. O curso inteiro é seu agora.' }); return; }
+    let alive = true;
+    setPhrase(null);
+    loadModule(next.moduleId).then((mod) => {
+      if (!alive || !mod) return;
+      const lessonMatch = next.to.match(/\/licao\/[^/]+\/(\d+)/);
+      if (lessonMatch) {
+        const lesson = mod.lessons[Number(lessonMatch[1]) - 1];
+        const ex = lesson?.examples[0];
+        if (ex) setPhrase({ en: ex.en, pt: ex.pt });
+      } else {
+        const line = mod.dialogue.lines[0];
+        if (line) setPhrase({ en: line.en, pt: line.pt });
+      }
+    }).catch(() => { /* sem frase, o restante da tela continua de pé */ });
+    return () => { alive = false; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [nextKey]);
+
   const streak = streakDays(progress.studyDays);
   const todayXp = progress.xpByDay[todayISO()] ?? 0;
-  const dueCount = MODULE_META.reduce((n, mod) => n + mod.vocabRefs.filter(([en, lesson]) => {
-    if (!progress.completedLessons.includes(lessonKey(mod.id, lesson - 1))) return false;
-    const card = progress.srs[`${mod.id}:${en.toLowerCase()}`];
-    return !isNew(card) && isDue(card);
-  }).length, 0);
-  const next = nextStep(progress);
+  // Palavras já ensinadas: vocabulário das lições concluídas (índice leve).
+  const wordsLearned = useMemo(() => MODULE_META.reduce((n, mod) => n + mod.vocabRefs.filter(
+    ([, lesson]) => progress.completedLessons.includes(lessonKey(mod.id, lesson - 1)),
+  ).length, 0), [progress.completedLessons]);
+  const wordsPct = Math.round((wordsLearned / STATS.vocab) * 1000) / 10;
+
+  const sectionInfo = SECTIONS.find((s) => s.id === section)!;
+  const modules = MODULE_META.filter((m) => m.section === section);
 
   return (
-    <div className="mx-auto max-w-3xl px-4 pb-28">
-      <header className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-ink-900 via-[#2a1a5e] to-grape-700 px-6 py-7 text-white shadow-[0_6px_0_0_#101b2e] sm:px-8">
-        <div className="pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full border-[2.5rem] border-white/[0.07]" aria-hidden />
-        <div className="pointer-events-none absolute -bottom-24 right-32 h-48 w-48 rounded-full bg-coral-500/15" aria-hidden />
-        <p className="chip bg-white/25 text-white">Do zero ao B2 · teoria em português</p>
-        <h1 className="mt-3 font-display text-4xl font-black leading-none">english-zero</h1>
-        <p className="mt-2 max-w-md font-semibold text-white/85">
-          {STATS.modules} módulos, {STATS.lessons} lições e {STATS.vocab} palavras com áudio —
-          sem ser cobrado por nada que ainda não foi ensinado.
+    <div className="dict font-ui mx-auto max-w-5xl px-4 pb-28 text-base sm:px-6">
+      {/* 1 · A próxima lição, como verbete em destaque */}
+      <section aria-label="Próxima lição" className="pt-4 sm:pt-8">
+        <p className="text-sm text-[#4A5878] dark:text-[#A7B2CC]">
+          {next ? <>Próxima lição · {next.label}</> : 'Curso concluído'}
         </p>
-        <div className="mt-4 flex flex-wrap gap-2 text-sm font-bold">
-          <span className="chip bg-white/20 px-3 py-1.5"><Zap size={15} className="text-honey-300" fill="currentColor" /> {progress.xp} XP</span>
-          <span className="chip bg-white/20 px-3 py-1.5"><Flame size={15} className="text-honey-300" fill="currentColor" /> {streak} {streak === 1 ? 'dia' : 'dias'} seguidos</span>
-          <span className="chip bg-white/20 px-3 py-1.5">Meta de hoje: {todayXp}/{progress.settings.dailyGoalXp} XP</span>
-        </div>
-        <div className="mt-4 flex items-center gap-3">
-          <div className="flex-1"><ProgressBar value={doneLessons} max={STATS.lessons} barClass="bg-honey-400" trackClass="bg-black/25" /></div>
-          <span className="text-xs font-extrabold">{doneLessons}/{STATS.lessons} lições</span>
-        </div>
-        {next && (
-          <Link to={next.to} className="btn mt-5 w-full !justify-start bg-coral-500 px-6 py-4 text-left text-white shadow-[0_4px_0_0_#b21e36] hover:bg-coral-400 active:translate-y-1 active:shadow-none">
-            <Play size={22} fill="currentColor" className="shrink-0" />
-            <span className="min-w-0">
-              <span className="block text-base leading-tight">Continuar de onde parei</span>
-              <span className="block truncate text-xs font-bold normal-case tracking-normal text-white/85">{next.label}</span>
-            </span>
-          </Link>
+        {phrase ? (
+          <>
+            <p lang="en" className="font-en mt-4 max-w-3xl text-4xl leading-snug sm:text-5xl sm:leading-tight">
+              <span className="marker">{phrase.en}</span>
+            </p>
+            <p className="mt-4 max-w-3xl text-lg text-[#4A5878] dark:text-[#A7B2CC]">{phrase.pt}</p>
+          </>
+        ) : (
+          <p className="font-en mt-4 text-4xl leading-snug text-[#8A94AC] sm:text-5xl" aria-hidden>…</p>
         )}
-      </header>
+        <div className="mt-7 flex flex-wrap items-center gap-3">
+          {next ? (
+            <Link to={next.to} className="dict-btn-primary">
+              Continuar lição <ArrowRight size={18} aria-hidden />
+            </Link>
+          ) : (
+            <Link to={sectionPath('A1')} className="dict-btn-primary">
+              Revisar desde o A1 <ArrowRight size={18} aria-hidden />
+            </Link>
+          )}
+          {phrase && (
+            <button type="button" className="dict-btn-quiet"
+              onClick={() => speak(phrase.en, { voice: progress.settings.voice, rate: progress.settings.rate })}>
+              <Volume2 size={18} aria-hidden /> Ouvir a frase
+            </button>
+          )}
+        </div>
 
-      <nav className="mt-7 flex gap-2 overflow-x-auto pb-2" aria-label="Atalhos">
-        {SHORTCUTS.map(({ to, label, icon: Icon, circle }) => (
-          <Link key={to} to={to} className="group flex w-[4.75rem] shrink-0 flex-col items-center gap-2 text-center">
-            <span className={`relative flex h-16 w-16 items-center justify-center rounded-full text-white transition group-active:translate-y-1 group-active:shadow-none ${circle}`}>
-              <Icon size={28} strokeWidth={2.5} />
-              {to === '/flashcards' && dueCount > 0 && (
-                <span className="absolute -right-1 -top-1 flex h-6 min-w-6 items-center justify-center rounded-full border-2 border-white bg-coral-500 px-1 text-[11px] font-black text-white dark:border-ink-950">{dueCount}</span>
-              )}
-            </span>
-            <span className="text-xs font-extrabold leading-tight text-ink-600 dark:text-ink-200">{label}</span>
-          </Link>
-        ))}
-      </nav>
+        {/* Progresso de aprendizado em destaque; XP/sequência/meta uma vez só, discretos */}
+        <div className="mt-10 max-w-3xl">
+          <p className="text-lg">
+            <strong className="font-bold">{wordsLearned.toLocaleString('pt-BR')}</strong> de {STATS.vocab.toLocaleString('pt-BR')} palavras
+            <span className="text-[#4A5878] dark:text-[#A7B2CC]"> · {progress.completedLessons.length} de {STATS.lessons} lições</span>
+          </p>
+          <div className="mt-2 h-2.5 overflow-hidden rounded-full bg-[#E3E7F0] dark:bg-[#26314F]" role="progressbar"
+            aria-valuenow={wordsLearned} aria-valuemin={0} aria-valuemax={STATS.vocab} aria-label="Palavras aprendidas">
+            <div className="h-full rounded-full bg-[#FFE14D]" style={{ width: `${Math.max(wordsPct, wordsLearned > 0 ? 1 : 0)}%` }} />
+          </div>
+          <p className="mt-3 text-sm text-[#4A5878] dark:text-[#A7B2CC]">
+            {progress.xp} XP · sequência de {streak} {streak === 1 ? 'dia' : 'dias'} · meta de hoje: {todayXp} de {progress.settings.dailyGoalXp} XP
+          </p>
+        </div>
+      </section>
 
-      <h2 className="mt-8 font-display text-3xl font-black">Seções do curso</h2>
-      <p className="mt-1 font-semibold text-ink-500 dark:text-ink-300">Toque numa seção para abrir o mapa dela.</p>
+      {/* 2 + 3 · Índice de módulos com abas de dicionário na lateral */}
+      <div className="mt-14 lg:grid lg:grid-cols-[minmax(0,1fr)_7.5rem] lg:gap-0">
+        <section aria-label={`Módulos do ${section}`} className="min-w-0 lg:border-r lg:border-[#D8DEEA] lg:pr-10 dark:lg:border-[#26314F]">
+          {/* Abas no topo no celular */}
+          <div className="mb-6 flex gap-2 lg:hidden" role="tablist" aria-label="Nível">
+            {SECTIONS.map(({ id }) => {
+              const p = sectionProgress(progress, id);
+              const active = id === section;
+              return (
+                <button key={id} type="button" role="tab" aria-selected={active} onClick={() => setSection(id)}
+                  className={`rounded-t-lg border border-b-0 px-3 py-2 text-left ${active
+                    ? 'border-[#D8DEEA] bg-white font-bold dark:border-[#26314F] dark:bg-[#141D33]'
+                    : 'border-transparent text-[#4A5878] dark:text-[#A7B2CC]'}`}>
+                  {id}
+                  <span className="block text-xs font-normal">{p.pct}% concluído</span>
+                </button>
+              );
+            })}
+          </div>
 
-      <div className="mt-5 flex flex-col gap-5">
-        {SECTIONS.map(({ id, num, title, desc, canDo }) => {
-          const p = sectionProgress(progress, id);
-          const current = next?.section === id;
-          const state = p.complete ? 'Concluída' : current ? 'Você está aqui' : p.started ? 'Em andamento' : 'A começar';
-          const colors = SECTION_COLORS[id];
-          return (
-            <article key={id} className={`relative overflow-hidden rounded-[2rem] px-6 py-6 text-white ${colors.banner} ${current ? 'ring-4 ring-ink-900/15 dark:ring-white/25' : ''}`}>
-              <span className="pointer-events-none absolute -bottom-7 right-3 select-none font-display text-[7rem] font-black leading-none text-white/10" aria-hidden>{id}</span>
-              <div className="relative">
-                <div className="flex items-start justify-between gap-3">
-                  <p className="text-xs font-black uppercase tracking-widest text-white/85">Seção {num} · {id}</p>
-                  <span className="chip shrink-0 bg-white/25 text-white">
-                    {p.complete && <CheckCircle2 size={14} />} {state}
+          <h2 className="text-2xl font-bold">
+            Seção {sectionInfo.num} · {section} — {sectionInfo.title}
+          </h2>
+          <p className="mt-1 max-w-2xl text-[#4A5878] dark:text-[#A7B2CC]">{sectionInfo.canDo}</p>
+          <p className="mt-2 text-sm">
+            <Link to={sectionPath(section)} className="dict-link">Abrir a seção {section}</Link>
+            {section !== 'A1' && !progress.sectionUnlocks.includes(section) && !progress.settings.unlockAll
+              && sectionProgress(progress, section).done === 0 && (
+              <> · <Link to={`/desbloquear/${section.toLowerCase()}`} className="dict-link">fazer a prova para desbloquear a seção</Link></>
+            )}
+          </p>
+
+          <ol className="mt-6">
+            {modules.map((mod) => {
+              const globalIdx = MODULE_META.findIndex((m) => m.id === mod.id);
+              const unlocked = isModuleUnlocked(globalIdx);
+              const lessonsDone = mod.lessonTitles.filter((_, i) => progress.completedLessons.includes(lessonKey(mod.id, i))).length;
+              const done = lessonsDone === mod.lessonTitles.length && progress.completedDialogues.includes(mod.id);
+              const current = next?.moduleId === mod.id;
+              const sample = mod.vocabRefs.slice(0, 4).map(([en]) => en).join(' · ');
+              const row = (
+                <>
+                  <span className="w-10 shrink-0 pt-0.5 text-right tabular-nums text-[#4A5878] dark:text-[#A7B2CC]">
+                    {isExpansion(mod) ? '—' : mod.number}
                   </span>
-                </div>
-                <h3 className="mt-1 font-display text-3xl font-black leading-tight">
-                  <Link to={sectionPath(id)} className="hover:underline">{title}</Link>
-                </h3>
-                <p className="mt-1 max-w-md text-sm font-semibold text-white/90">{desc}</p>
-                <p className="mt-1 max-w-md text-sm font-bold">{canDo}</p>
-                <div className="mt-5 flex items-center gap-3">
-                  <div className="flex-1"><ProgressBar value={p.done} max={p.total} barClass="bg-white" trackClass="bg-black/25" /></div>
-                  <span className="text-sm font-extrabold">{p.pct}%</span>
-                </div>
-                <p className="mt-2 text-xs font-bold text-white/85">
-                  {p.modulesDone} de {p.modulesTotal} módulos concluídos · {p.done} de {p.total} passos (lições + diálogos)
-                </p>
-                <div className="mt-5 flex flex-wrap gap-2">
-                  {current && next ? (
-                    <>
-                      <Link to={next.to} className="btn bg-white text-ink-900 shadow-[0_4px_0_0_rgb(0_0_0/0.25)] hover:bg-ink-50 active:translate-y-1 active:shadow-none">
-                        <Play size={16} fill="currentColor" /> Continuar
-                      </Link>
-                      <Link to={sectionPath(id)} className="btn border-2 border-white/60 text-white hover:bg-white/15 active:translate-y-0.5">
-                        Abrir seção <ArrowRight size={15} strokeWidth={3} />
-                      </Link>
-                    </>
-                  ) : (
-                    <Link to={sectionPath(id)} className="btn bg-white text-ink-900 shadow-[0_4px_0_0_rgb(0_0_0/0.25)] hover:bg-ink-50 active:translate-y-1 active:shadow-none">
-                      {p.complete ? 'Revisar' : p.started ? 'Abrir seção' : 'Começar'} <ArrowRight size={15} strokeWidth={3} />
+                  <span className="min-w-0 flex-1">
+                    <span className={`block leading-snug ${done || current ? 'font-bold' : ''}`}>
+                      {current ? <span className="marker">{mod.title}</span> : mod.title}
+                      {done && <Check size={16} className="ml-2 inline text-[#1E7F52] dark:text-[#4CC38A]" aria-label="concluído" />}
+                      {current && <span className="ml-2 text-sm font-normal text-[#4A5878] dark:text-[#A7B2CC]">você está aqui</span>}
+                    </span>
+                    <span lang="en" className="font-en mt-0.5 block truncate text-[0.95rem] italic text-[#4A5878] dark:text-[#A7B2CC]">{sample}</span>
+                  </span>
+                  <span className="shrink-0 pt-0.5 text-sm tabular-nums text-[#4A5878] dark:text-[#A7B2CC]">
+                    {done ? 'feito' : lessonsDone > 0 ? `${lessonsDone} de 4` : ''}
+                  </span>
+                </>
+              );
+              return (
+                <li key={mod.id} className="border-t border-[#D8DEEA] first:border-t-0 dark:border-[#26314F]">
+                  {unlocked ? (
+                    <Link to={sectionPath(section)} className="dict-row flex items-start gap-4 px-2 py-3.5"
+                      aria-label={`Módulo ${mod.number}: ${mod.title}`}>
+                      {row}
                     </Link>
+                  ) : (
+                    <div className="flex items-start gap-4 px-2 py-3.5 text-[#8A94AC] dark:text-[#5E6B8C]">
+                      {row}
+                      <Link to={`/desbloquear-modulo/${mod.id}`} className="dict-link shrink-0 pt-0.5 text-sm">
+                        fazer teste
+                      </Link>
+                    </div>
                   )}
-                </div>
-              </div>
-            </article>
-          );
-        })}
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+
+        {/* Abas laterais de dicionário (desktop) */}
+        <nav aria-label="Nível" className="hidden lg:block">
+          <div className="sticky top-24 flex flex-col gap-2 pt-16">
+            {SECTIONS.map(({ id, num }) => {
+              const p = sectionProgress(progress, id);
+              const active = id === section;
+              return (
+                <button key={id} type="button" aria-pressed={active} onClick={() => setSection(id)}
+                  className={`rounded-r-lg border border-l-0 px-3 py-3 text-left transition-colors ${active
+                    ? 'border-[#D8DEEA] bg-white font-bold dark:border-[#26314F] dark:bg-[#141D33]'
+                    : 'border-transparent text-[#4A5878] hover:text-[#16213E] dark:text-[#A7B2CC] dark:hover:text-white'}`}>
+                  <span className="block text-lg leading-none">{id}</span>
+                  <span className="mt-1 block text-xs font-normal">seção {num} · {p.pct}%</span>
+                  <span className="mt-2 block h-1.5 overflow-hidden rounded-full bg-[#E3E7F0] dark:bg-[#26314F]" aria-hidden>
+                    <span className="block h-full bg-[#FFE14D]" style={{ width: `${p.pct}%` }} />
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </nav>
       </div>
 
-      <SkillPanel />
-
-      <footer className="mt-10 rounded-[1.75rem] border-2 border-b-4 border-honey-300 bg-honey-100 p-6 text-sm text-ink-800 dark:border-honey-500/30 dark:bg-honey-500/10 dark:text-ink-100">
-        <p className="font-extrabold">Um selo honesto</p>
-        <p className="mt-1 font-medium">
+      <footer className="mt-16 max-w-3xl border-t border-[#D8DEEA] pt-6 text-sm leading-relaxed text-[#4A5878] dark:border-[#26314F] dark:text-[#A7B2CC]">
+        <p>
           O english-zero cobre o núcleo do A1 ao B2 do Quadro Europeu (CEFR) — gramática, vocabulário de alta
-          frequência, escuta, leitura, escrita guiada e fala com feedback do navegador. Ele não é um curso oficial
-          nem garante nota em exame: é um caminho completo, do zero à independência, com base sólida em cada nível.
+          frequência, escuta, leitura, escrita guiada e fala com feedback do navegador. Não é um curso oficial
+          nem garante nota em exame: é um caminho completo, do zero à independência, sem cobrar nada que ainda
+          não foi ensinado.
         </p>
       </footer>
     </div>

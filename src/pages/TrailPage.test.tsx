@@ -33,28 +33,31 @@ function seedProgress(patch: Record<string, unknown>) {
 beforeEach(() => localStorage.clear());
 afterEach(() => cleanup());
 
-describe('tela de seções', () => {
-  it('mostra um card por seção com progresso, sem listar os módulos', () => {
+describe('tela inicial (dicionário)', () => {
+  it('mostra frase da próxima lição, palavras aprendidas e índice da seção atual', async () => {
     renderAt('/');
-    for (const title of ['Primeiros passos', 'Ganhando autonomia', 'Fluência em construção', 'Independência total']) {
-      expect(screen.getByRole('heading', { name: title })).toBeInTheDocument();
-    }
-    expect(screen.getByText(/0 de 28 módulos concluídos/)).toBeInTheDocument(); // A1 com expansão
-    expect(screen.getByText(/0 de 20 módulos concluídos/)).toBeInTheDocument(); // B2
-    // Módulos não aparecem na tela de seções.
-    expect(screen.queryByText('Olá! Primeiras palavras')).not.toBeInTheDocument();
+    // Frase real do primeiro exemplo da próxima lição, com tradução e áudio.
+    expect(await screen.findByText('Hello! Welcome!')).toBeInTheDocument();
+    expect(screen.getByText('Olá! Bem-vindo(a)!')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Ouvir a frase/ })).toBeInTheDocument();
+    expect(screen.getByText(/de 3\.098 palavras/)).toBeInTheDocument();
+    // Índice de módulos do A1, com palavras em inglês e teste discreto no fechado.
+    expect(screen.getByRole('heading', { name: /Seção 1 · A1 — Primeiros passos/ })).toBeInTheDocument();
+    expect(screen.getByText('Olá! Primeiras palavras')).toBeInTheDocument();
+    expect(screen.getAllByRole('link', { name: 'fazer teste' }).length).toBeGreaterThan(0);
+    // Abas de nível com quanto foi concluído.
+    expect(screen.getAllByText(/0% concluído|seção 4 · 0%/).length).toBeGreaterThan(0);
   });
 
-  it('Continuar da seção atual vai direto à próxima lição', () => {
+  it('Continuar lição vai direto à próxima lição e marca onde o aluno está', () => {
     seedProgress({ completedLessons: ['m01-l1', 'm01-l2', 'm01-l3'], completedDialogues: ['m01'] });
     renderAt('/');
-    expect(screen.getByText('Você está aqui')).toBeInTheDocument();
-    const continuar = screen.getAllByRole('link', { name: /Continuar/ });
-    expect(continuar.some((a) => a.getAttribute('href') === '/licao/m02/1')).toBe(true);
-    expect(screen.getByRole('link', { name: /Abrir seção/ })).toHaveAttribute('href', '/trilha/a1');
+    expect(screen.getByText('você está aqui')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Continuar lição/ })).toHaveAttribute('href', '/licao/m02/1');
+    expect(screen.getByRole('link', { name: /Abrir a seção A1/ })).toHaveAttribute('href', '/trilha/a1');
   });
 
-  it('seção concluída ganha estado e botão Revisar', () => {
+  it('seção concluída aparece nas abas e o índice marca módulos feitos', () => {
     const a1 = Array.from({ length: 20 }, (_, i) => `m${String(i + 1).padStart(2, '0')}`);
     const expansion = Array.from({ length: 8 }, (_, i) => `m${81 + i}`);
     const ids = [...a1, ...expansion];
@@ -63,9 +66,9 @@ describe('tela de seções', () => {
       completedDialogues: ids,
     });
     renderAt('/');
-    expect(screen.getByText('Concluída')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /Revisar/ })).toHaveAttribute('href', '/trilha/a1');
-    expect(screen.getByText(/28 de 28 módulos concluídos/)).toBeInTheDocument();
+    // Próxima lição já é do A2; a aba do A1 mostra 100%.
+    expect(screen.getAllByText(/100% concluído|seção 1 · 100%/).length).toBeGreaterThan(0);
+    expect(screen.getByRole('heading', { name: /Seção 2 · A2/ })).toBeInTheDocument();
   });
 });
 
@@ -103,6 +106,6 @@ describe('página da seção', () => {
 
   it('seção inválida volta para a tela de seções', () => {
     renderAt('/trilha/c1');
-    expect(screen.getByRole('heading', { name: 'Seções do curso' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /Seção 1 · A1/ })).toBeInTheDocument();
   });
 });
