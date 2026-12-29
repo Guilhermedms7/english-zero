@@ -31,12 +31,11 @@ beforeEach(() => localStorage.clear());
 afterEach(() => cleanup());
 
 describe('diagnóstico, desbloqueio e painel', () => {
-  it('tela de seções mostra diagnóstico, leitura e painel por habilidade', () => {
+  it('tela inicial mostra progresso de palavras e índice de módulos', async () => {
     renderAt('/');
-    expect(screen.getByRole('link', { name: /Diagnóstico/ })).toHaveAttribute('href', '/diagnostico');
-    expect(screen.getByRole('link', { name: /Leitura/ })).toHaveAttribute('href', '/leitura');
-    expect(screen.getByRole('heading', { name: 'Progresso por habilidade' })).toBeInTheDocument();
-    expect(screen.getByText(/Nenhum texto concluído ainda/)).toBeInTheDocument();
+    expect(await screen.findByText('Hello! Welcome!')).toBeInTheDocument();
+    expect(screen.getByText(/de 3\.098 palavras/)).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /Seção 1 · A1/ })).toBeInTheDocument();
   });
 
   it('diagnóstico responde 20 questões e sugere começar do A1 sem acertos', () => {
