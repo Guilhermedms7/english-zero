@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import type { Progress, ReviewGrade, Settings } from '../types';
 import { scheduleReview, todayISO } from '../lib/core';
-import { MODULES, lessonKey } from '../data/curriculum';
+import { MODULE_META, lessonKey } from '../data/curriculum';
 import { DEFAULT_SETTINGS, emptyProgress, normalizeProgress } from '../lib/progress';
 
 export { DEFAULT_SETTINGS };
@@ -84,15 +84,15 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     importProgress: (p) => { const n = normalizeProgress(p); if (n) setProgress(n); },
     isLessonDone: (moduleId, lessonIdx) => progress.completedLessons.includes(lessonKey(moduleId, lessonIdx)),
     isModuleDone: (moduleId) => {
-      const mod = MODULES.find((m) => m.id === moduleId);
-      return !!mod && mod.lessons.every((_, i) => progress.completedLessons.includes(lessonKey(moduleId, i)))
+      const mod = MODULE_META.find((m) => m.id === moduleId);
+      return !!mod && mod.lessonTitles.every((_, i) => progress.completedLessons.includes(lessonKey(moduleId, i)))
         && progress.completedDialogues.includes(moduleId);
     },
     isModuleUnlocked: (index) => {
       if (progress.settings.unlockAll || index === 0) return true;
-      const prev = MODULES[index - 1];
+      const prev = MODULE_META[index - 1];
       if (!prev) return true;
-      return prev.lessons.every((_, i) => progress.completedLessons.includes(lessonKey(prev.id, i)));
+      return prev.lessonTitles.every((_, i) => progress.completedLessons.includes(lessonKey(prev.id, i)));
     },
   }), [progress, touch]);
 

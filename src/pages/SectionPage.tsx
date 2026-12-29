@@ -1,11 +1,11 @@
 import { useMemo, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { ArrowLeft, Check, ChevronDown, Lock, MessagesSquare, Play, Search } from 'lucide-react';
-import { MODULES, isExpansion, lessonKey, moduleLabel } from '../data/curriculum';
+import { MODULE_META, isExpansion, lessonKey, moduleLabel } from '../data/curriculum';
 import { useProgress } from '../context/ProgressContext';
 import { ProgressBar } from '../components/ui';
 import { SECTIONS, nextStep, parseSection, sectionPath, sectionProgress } from '../lib/trail';
-import type { CourseModule } from '../types';
+import type { ModuleMeta } from '../types';
 
 /**
  * Página de UMA seção (/trilha/a1 … /trilha/b2): só os módulos dela,
@@ -27,7 +27,7 @@ export default function SectionPage() {
 
   // Grupo onde o aluno está nasce aberto; o outro, recolhido.
   const [openGroups, setOpenGroups] = useState<Record<string, boolean>>(() => {
-    const nextMod = next ? MODULES.find((m) => m.id === next.moduleId) : undefined;
+    const nextMod = next ? MODULE_META.find((m) => m.id === next.moduleId) : undefined;
     const inExpansion = !!nextMod && nextMod.section === section && isExpansion(nextMod);
     return { curso: !inExpansion, expansao: inExpansion };
   });
@@ -35,16 +35,17 @@ export default function SectionPage() {
   if (!section) return <Navigate to="/" replace />;
   const meta = SECTIONS.find((s) => s.id === section)!;
   const p = sectionProgress(progress, section);
-  const sectionModules = MODULES.filter((m) => m.section === section);
+  const sectionModules = MODULE_META.filter((m) => m.section === section);
 
-  const matches = (mod: CourseModule) => {
+  const matches = (mod: ModuleMeta) => {
     if (!searching) return true;
     const q = query.trim().toLowerCase();
     return mod.title.toLowerCase().includes(q)
       || mod.subtitle.toLowerCase().includes(q)
       || mod.goal.toLowerCase().includes(q)
       || String(mod.number) === q
-      || mod.lessons.some((l) => l.title.toLowerCase().includes(q) || l.focus.toLowerCase().includes(q));
+      || mod.lessonTitles.some((t) => t.toLowerCase().includes(q))
+      || mod.lessonFocus.some((f) => f.toLowerCase().includes(q));
   };
 
   const groups = [
@@ -53,11 +54,11 @@ export default function SectionPage() {
   ].filter((g) => g.mods.length > 0 || !searching);
   const anyMatch = groups.some((g) => g.mods.length > 0);
 
-  const renderModule = (mod: CourseModule) => {
-    const index = MODULES.indexOf(mod);
+  const renderModule = (mod: ModuleMeta) => {
+    const index = MODULE_META.indexOf(mod);
     const unlocked = isModuleUnlocked(index);
     const done = isModuleDone(mod.id);
-    const lessonsDone = mod.lessons.filter((_, i) => progress.completedLessons.includes(lessonKey(mod.id, i))).length;
+    const lessonsDone = mod.lessonTitles.filter((_, i) => progress.completedLessons.includes(lessonKey(mod.id, i))).length;
     return (
       <article key={mod.id} className={`card p-5 ${unlocked ? '' : 'opacity-60'}`}>
         <div className="flex items-start gap-4">
@@ -73,7 +74,7 @@ export default function SectionPage() {
         </div>
         <div className="mt-4"><ProgressBar value={lessonsDone + (progress.completedDialogues.includes(mod.id) ? 1 : 0)} max={4} /></div>
         <div className="mt-4 flex flex-wrap gap-2">
-          {mod.lessons.map((_, i) => {
+          {mod.lessonTitles.map((_, i) => {
             const lessonDone = progress.completedLessons.includes(lessonKey(mod.id, i));
             const lessonUnlocked = unlocked && (i === 0 || progress.completedLessons.includes(lessonKey(mod.id, i - 1)) || progress.settings.unlockAll);
             return lessonUnlocked ? (
@@ -94,7 +95,7 @@ export default function SectionPage() {
             <span className="chip bg-ink-100 px-4 py-2 text-sm text-ink-400 dark:bg-ink-800"><Lock size={12} /> Diálogo</span>
           )}
         </div>
-        <p className="mt-3 text-xs text-ink-400">{mod.vocab.length} palavras novas · {mod.subtitle}</p>
+        <p className="mt-3 text-xs text-ink-400">{mod.vocabCount} palavras novas · {mod.subtitle}</p>
       </article>
     );
   };

@@ -1,25 +1,27 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, BookOpenText, Search } from 'lucide-react';
-import { ALL_VOCAB, MODULES, moduleLabel } from '../data/curriculum';
+import { moduleLabel, STATS } from '../data/curriculum';
+import { useAllModules, useAllVocab } from '../lib/useContent';
 import { AudioBtn } from '../components/ui';
 
 export function VocabPage() {
   const [query, setQuery] = useState('');
   const [section, setSection] = useState<'all' | 'A1' | 'A2' | 'B1' | 'B2'>('all');
+  const allVocab = useAllVocab();
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return ALL_VOCAB.filter((v) =>
+    return (allVocab ?? []).filter((v) =>
       (section === 'all' || v.section === section) &&
       (!q || v.en.toLowerCase().includes(q) || v.pt.toLowerCase().includes(q)),
     ).slice(0, 300);
-  }, [query, section]);
+  }, [allVocab, query, section]);
 
   return (
     <div className="mx-auto max-w-5xl px-4 pb-24 pt-6">
       <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500"><ArrowLeft size={16} /> Trilha</Link>
       <h1 className="mt-3 font-display text-4xl font-extrabold">Vocabulário do curso</h1>
-      <p className="mt-2 text-ink-500 dark:text-ink-300">{ALL_VOCAB.length} palavras e expressões ensinadas na trilha, na ordem em que aparecem.</p>
+      <p className="mt-2 text-ink-500 dark:text-ink-300">{STATS.vocab} palavras e expressões ensinadas na trilha, na ordem em que aparecem.</p>
       <div className="mt-6 flex flex-wrap gap-3">
         <label className="flex min-w-64 flex-1 items-center gap-2 rounded-2xl border-2 border-ink-100 bg-white px-4 py-3 dark:border-ink-700 dark:bg-ink-900">
           <Search size={18} className="text-ink-400" />
@@ -55,6 +57,7 @@ export function VocabPage() {
 
 export function GrammarPage() {
   const [open, setOpen] = useState<string | null>(null);
+  const modules = useAllModules();
   return (
     <div className="mx-auto max-w-4xl px-4 pb-24 pt-6">
       <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500"><ArrowLeft size={16} /> Trilha</Link>
@@ -64,7 +67,7 @@ export function GrammarPage() {
         <section key={section} className="mt-10">
           <h2 className="font-display text-2xl font-extrabold">{{ A1: 'Seção 1 · A1', A2: 'Seção 2 · A2', B1: 'Seção 3 · B1', B2: 'Seção 4 · B2' }[section]}</h2>
           <div className="mt-4 space-y-3">
-            {MODULES.filter((m) => m.section === section).map((mod) => (
+            {(modules ?? []).filter((m) => m.section === section).map((mod) => (
               <div key={mod.id} className="card overflow-hidden">
                 <button type="button" className="flex w-full items-center gap-4 p-5 text-left"
                   onClick={() => setOpen(open === mod.id ? null : mod.id)}>

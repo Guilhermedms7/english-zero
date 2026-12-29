@@ -71,3 +71,21 @@ export interface Progress {
   examBest: Record<string, number>;
   settings: Settings;
 }
+
+/** Metadados leves de um módulo (src/data/moduleIndex.json), sem o conteúdo
+ * completo — é o que a tela inicial, a página de seção e o progresso usam. */
+export interface ModuleMeta {
+  id: string;
+  section: Section;
+  number: number;
+  title: string;
+  subtitle: string;
+  goal: string;
+  icon: string;
+  lessonTitles: string[];
+  lessonFocus: string[];
+  dialogueTitle: string;
+  vocabCount: number;
+  /** [palavra, lição em que é ensinada] */
+  vocabRefs: [string, number][];
+}

@@ -1,7 +1,11 @@
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
 import { answerMatches, buildQueue, normalizeAnswer, scheduleReview, seeded, shuffle, streakDays } from './core';
 import { lessonPractice } from './exercises';
-import { MODULES } from '../data/curriculum';
+import { loadAllModules } from '../data/content';
+import type { CourseModule } from '../types';
+
+let MODULES: CourseModule[] = [];
+beforeAll(async () => { MODULES = await loadAllModules(); });
 
 describe('core', () => {
   it('shuffle mantém os elementos e muda a ordem com rng fixo', () => {

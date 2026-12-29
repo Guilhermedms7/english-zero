@@ -40,14 +40,21 @@ texts.delete('');
 const list = [...texts].filter((t) => t.length <= 180);
 console.log(`Total de áudios a processar: ${list.length}`);
 
+// Texto como deve ser FALADO: o TTS em inglês soletra "Ana" (A-N-A);
+// "Anna" ele lê como nome. A chave do manifesto continua sendo o texto
+// exibido; o arquivo é gerado (e nomeado) a partir do texto falado.
+// Manter em sincronia com spokenText() em src/services/speech.ts.
+const spokenText = (text) => text.replace(/\bAna(?='s\b|\b)/g, 'Anna');
+
 const manifest = {};
 async function fetchAudio(text) {
-  const hash = crypto.createHash('md5').update(text).digest('hex').slice(0, 12);
+  const spoken = spokenText(text);
+  const hash = crypto.createHash('md5').update(spoken).digest('hex').slice(0, 12);
   const fileName = `${hash}.mp3`;
   const filePath = path.join(audioDir, fileName);
   manifest[text] = `audio/${fileName}`;
   if (fs.existsSync(filePath) && fs.statSync(filePath).size > 100) return;
-  const url = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q=${encodeURIComponent(text)}`;
+  const url = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q=${encodeURIComponent(spoken)}`;
   const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' } });
   if (!res.ok) throw new Error(`HTTP ${res.status} para "${text}"`);
   const buffer = Buffer.from(await res.arrayBuffer());

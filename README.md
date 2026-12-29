@@ -29,8 +29,10 @@ ninguém é cobrado por nada que ainda não foi ensinado.
   720 B1 + 625 B2; cumulativo 925 / 1.753 / 2.473 / 3.098 contra 900 / 1.700 / 2.400 /
   3.000 do Oxford 3000), sem duplicações, com reciclagem deliberada de vocabulário
   antigo nos diálogos e exemplos dos módulos seguintes.
-- **Trilha navegável**: barra fixa A1/A2/B1/B2 com progresso por seção, botão
-  “continuar de onde parei”, seções recolhíveis e busca por módulo/tema — sem rolagem infinita.
+- **Trilha navegável**: tela de seções A1–B2 com progresso por nível e página
+  própria por seção (só os módulos dela), botão “continuar de onde parei”,
+  grupos recolhíveis e busca por módulo/tema — sem rolagem infinita. O conteúdo
+  de cada seção carrega sob demanda, então a abertura não baixa o curso inteiro.
 - Cada módulo: **3 lições** (teoria em PT-BR, dica para brasileiros, exemplos com áudio,
   palavras novas com IPA, checagens e prática gerada) + **1 diálogo** com tradução
   oculta (clique para revelar).
