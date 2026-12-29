@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Check, Layers, Lock, RotateCcw, Volume2 } from 'lucide-react';
+import { ArrowRight, BookOpen, Check, Compass, Flame, Layers, Lock, Play, RotateCcw, Target, Trophy, Volume2, Zap } from 'lucide-react';
 import { MODULE_META, STATS, lessonKey } from '../data/curriculum';
 import { loadModule } from '../data/content';
 import { useProgress } from '../context/ProgressContext';
-import { buildQueue, isNew, todayISO } from '../lib/core';
+import { buildQueue, isNew, streakDays, todayISO } from '../lib/core';
 import { SECTIONS, nextStep, sectionPath, sectionProgress } from '../lib/trail';
 import { speak } from '../services/speech';
 import type { ReviewGrade, VocabItem } from '../types';
@@ -23,6 +23,8 @@ export default function TrailPage() {
   const lessonsPct = Math.round((lessonsDone / STATS.lessons) * 1000) / 10;
   const currentSection = next?.section;
   const [nextWhere, nextTitle] = next ? next.label.split(' — ') : [null, null];
+  const streak = streakDays(progress.studyDays);
+  const todayXp = progress.xpByDay[todayISO()] ?? 0;
 
   return (
     <div className="mx-auto max-w-[1200px] px-4 pb-28 pt-6 sm:px-6 md:pb-12">
@@ -30,10 +32,10 @@ export default function TrailPage() {
         {/* ── Coluna principal ─────────────────────────────── */}
         <div className="min-w-0">
           <section aria-label="Continuar estudando" className="ez-card p-6 sm:p-8">
-            <p className="ez-seal">Do zero ao B2 · teoria em português</p>
-            <h1 className="mt-4 text-4xl font-semibold tracking-tight text-[var(--ez-text)]">english-zero</h1>
+            <p className="ez-seal tracking-[0.14em]">Do zero ao B2 · teoria em português</p>
+            <h1 className="mt-4 text-4xl font-bold tracking-tight text-[var(--ez-text)]">english-zero</h1>
             <p className="mt-2.5 max-w-xl leading-relaxed text-[var(--ez-muted)]">
-              {STATS.modules} módulos, {STATS.lessons} lições e {STATS.vocab.toLocaleString('pt-BR')} palavras
+              {STATS.modules} módulos • {STATS.lessons} lições • {STATS.vocab.toLocaleString('pt-BR')} palavras
               com áudio — sem ser cobrado por nada que ainda não foi ensinado.
             </p>
 
@@ -41,7 +43,7 @@ export default function TrailPage() {
               <div className="flex items-baseline justify-between gap-4 text-sm">
                 <span className="text-[var(--ez-muted)]">Progresso geral do curso</span>
                 <span className="shrink-0 tabular-nums text-[var(--ez-muted)]">
-                  {lessonsDone} / {STATS.lessons} lições
+                  {lessonsDone} / {STATS.lessons} lições concluídas
                 </span>
               </div>
               <div className="ez-progress mt-2.5" role="progressbar" aria-valuenow={lessonsDone}
@@ -50,11 +52,17 @@ export default function TrailPage() {
               </div>
             </div>
 
-            <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
+            <p className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-medium text-[var(--ez-muted)]">
+              <span className="inline-flex items-center gap-1.5"><Zap size={15} className="text-yellow-400" aria-hidden /> {progress.xp.toLocaleString('pt-BR')} XP acumulados</span>
+              <span className="inline-flex items-center gap-1.5"><Flame size={15} className="text-amber-500" aria-hidden /> {streak} {streak === 1 ? 'dia seguido' : 'dias seguidos'}</span>
+              <span className="inline-flex items-center gap-1.5"><Target size={15} className="text-[var(--ez-accent-light)]" aria-hidden /> Meta de hoje: {todayXp}/{progress.settings.dailyGoalXp} XP</span>
+            </p>
+
+            <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
               {next ? (
                 <>
-                  <Link to={next.to} className="ez-btn-primary">
-                    Continuar lição
+                  <Link to={next.to} className="ez-btn-primary px-7 py-3.5 shadow-[0_8px_24px_rgb(79_70_229/0.35)]">
+                    <Play size={18} fill="currentColor" aria-hidden /> Continuar lição
                   </Link>
                   <p className="min-w-0">
                     <span className="block text-[11px] font-semibold uppercase tracking-wider text-[var(--ez-muted)]">
@@ -91,7 +99,7 @@ export default function TrailPage() {
 
                 if (locked) {
                   return (
-                    <article key={s.id} className="ez-card flex items-center justify-between gap-4 px-6 py-5">
+                    <article key={s.id} className="ez-card flex items-center justify-between gap-4 px-6 py-5 opacity-70">
                       <div className="min-w-0">
                         <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
                           <span className="ez-section-label">Seção {s.num} · {s.id}</span>
@@ -125,7 +133,7 @@ export default function TrailPage() {
                           </span>
                         )}
                       </p>
-                      <span className="shrink-0 text-sm tabular-nums text-[var(--ez-muted)]">{p.pct}%</span>
+                      <span className="shrink-0 text-2xl font-bold tabular-nums text-[var(--ez-text)]">{p.pct}%</span>
                     </div>
                     <h3 className="mt-3 text-lg font-semibold text-[var(--ez-text)]">{s.title}</h3>
                     <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-[var(--ez-muted)]">{s.desc}</p>
@@ -134,11 +142,11 @@ export default function TrailPage() {
                       <div className="ez-progress-fill" style={{ width: `${p.pct}%` }} />
                     </div>
                     <p className="mt-2.5 text-sm tabular-nums text-[var(--ez-muted)]">
-                      {p.modulesDone}/{p.modulesTotal} módulos concluídos · {p.done}/{p.total} passos
+                      {p.modulesDone} de {p.modulesTotal} módulos concluídos · {p.done} de {p.total} passos
                     </p>
                     <div className="mt-5 flex flex-wrap items-center gap-3">
                       {step && (
-                        <Link to={step.to} className="ez-btn-dark ez-btn-sm">Continuar</Link>
+                        <Link to={step.to} className="ez-btn-primary ez-btn-sm">Continuar</Link>
                       )}
                       <Link to={sectionPath(s.id)} className="ez-btn-quiet ez-btn-sm">
                         Abrir seção <ArrowRight size={15} strokeWidth={1.7} aria-hidden />
@@ -165,16 +173,19 @@ export default function TrailPage() {
           <QuickReview />
 
           <section aria-label="Outras ferramentas" className="ez-card p-6">
-            <h2 className="text-base font-semibold text-[var(--ez-text)]">Também por aqui</h2>
+            <h2 className="text-base font-semibold text-[var(--ez-text)]">Atalhos de prática</h2>
             <ul className="mt-2 flex flex-col text-sm">
               {[
-                { to: '/diagnostico', label: 'Diagnóstico: onde começo?' },
-                { to: '/leitura', label: 'Leitura e escuta graduadas' },
-                { to: '/simulado', label: 'Simulados A1–B2' },
-              ].map(({ to, label }) => (
+                { to: '/diagnostico', label: 'Diagnóstico: onde começo?', icon: Compass },
+                { to: '/leitura', label: 'Leitura e escuta graduadas', icon: BookOpen },
+                { to: '/simulado', label: 'Simulados A1–B2', icon: Trophy },
+              ].map(({ to, label, icon: Icon }) => (
                 <li key={to} className="border-t border-[var(--ez-border)] first:border-t-0">
                   <Link to={to} className="ez-row-link">
-                    {label} <ArrowRight size={15} strokeWidth={1.7} aria-hidden />
+                    <span className="inline-flex items-center gap-2.5">
+                      <Icon size={17} strokeWidth={1.7} className="text-[var(--ez-accent-light)]" aria-hidden /> {label}
+                    </span>
+                    <ArrowRight size={15} strokeWidth={1.7} aria-hidden />
                   </Link>
                 </li>
               ))}
