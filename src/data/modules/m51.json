@@ -95,7 +95,7 @@
       "title": "Muito melhor, um pouco melhor",
       "focus": "much / far / a bit + comparativo; by far + superlativo",
       "theory": [
-        "Para dizer que a diferença é grande, coloque much, far, a lot ou considerably/significantly antes do comparativo: This modern apartment is much bigger and far more popular. · The new system is far more efficient. · Sales grew significantly faster this year. Far soa um pouco mais forte e formal que much.",
+        "Para dizer que a diferença é grande, coloque much, far, a lot ou significantly antes do comparativo: This modern apartment is much bigger and far more popular. · The new system is far more efficient. · Sales grew significantly faster this year. Far soa um pouco mais forte e formal que much. Já quite (bastante, bem) vem antes de adjetivo comum, sem comparativo: The test was quite difficult.",
         "Para uma diferença pequena, use a bit, a little ou slightly: Today is a bit colder than yesterday. · Her second presentation was slightly better. E even reforça uma surpresa: The second hotel was even cheaper than the first. (O segundo hotel era ainda mais barato que o primeiro.)",
         "Com superlativos, by far marca uma vitória clara: She is by far the most experienced person on the team. (Ela é, de longe, a pessoa mais experiente da equipe.) Atenção: não use very antes de comparativo — very better não existe; o reforço certo é much better."
       ],
@@ -199,8 +199,8 @@
           "pt": "A casa deles, com seu quintal e sua garagem, tem o dobro do tamanho da nossa."
         },
         {
-          "en": "Compared with last year, the service is much more reliable, according to customer comments.",
-          "pt": "Comparado com o ano passado, o serviço é bem mais confiável, segundo os comentários dos clientes."
+          "en": "Compared with last year, the service is much more reliable, according to our customers.",
+          "pt": "Comparado com o ano passado, o serviço é bem mais confiável, segundo os nossos clientes."
         }
       ],
       "checks": [
@@ -378,13 +378,14 @@
       "examplePt": "Este café é um pouco mais forte."
     },
     {
-      "en": "considerably",
-      "pt": "consideravelmente",
-      "ipa": "/kənˈsɪdərəbli/",
+      "en": "quite",
+      "pt": "bastante, bem",
+      "ipa": "/kwaɪt/",
       "pos": "advérbio",
       "lesson": 2,
-      "exampleEn": "The new apartment is considerably bigger.",
-      "examplePt": "O novo apartamento é consideravelmente maior."
+      "exampleEn": "The test was quite difficult, but I passed.",
+      "examplePt": "A prova foi bem difícil, mas eu passei.",
+      "note": "quite + adjetivo: quite good, quite difficult. Não use antes de comparativo."
     },
     {
       "en": "significantly",

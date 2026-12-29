@@ -96,7 +96,8 @@
       "theory": [
         "O future perfect olha para um prazo futuro e diz que algo já estará concluído até lá: By Friday, I will have finished the report. (Até sexta, eu já terei terminado o relatório.) A fórmula é will have + particípio passado — o mesmo particípio do present perfect: finished, done, written, graduated.",
         "O marcador-chave é by (até, no máximo até): by tomorrow, by 2030, by the end of the year. By the time também funciona: By the time you arrive, we will have cooked dinner. (Quando você chegar, já teremos feito o jantar.) E by then resume um prazo já mencionado: The course ends in June; by then, she will have learned a lot.",
-        "Compare: I will finish the report on Friday (termino na sexta) × By Friday, I will have finished the report (na sexta, já estará pronto — talvez antes). Within marca o limite por dentro: within two weeks = dentro de duas semanas."
+        "Compare: I will finish the report on Friday (termino na sexta) × By Friday, I will have finished the report (na sexta, já estará pronto — talvez antes). Within marca o limite por dentro: within two weeks = dentro de duas semanas.",
+        "Só para reconhecer por enquanto: o future perfect continuous (will have been + verbo-ing) mede quanto tempo uma ação já estará durando num ponto do futuro: By June, she will have been studying English for three years. (Em junho, ela já estará estudando inglês há três anos.) Você não precisa produzir essa forma agora — basta entendê-la quando ela aparecer num texto ou numa prova. Para falar, o future perfect simples (will have studied) resolve quase tudo."
       ],
       "tip": {
         "title": "Macete",
@@ -122,6 +123,10 @@
         {
           "en": "Will you have launched the app for every tablet by next month?",
           "pt": "Você já terá lançado o aplicativo para todos os tablets até o mês que vem?"
+        },
+        {
+          "en": "By June, she will have been studying English for three years.",
+          "pt": "Em junho, ela já estará estudando inglês há três anos."
         }
       ],
       "checks": [
@@ -157,14 +162,14 @@
           "audio": "By December, they will have moved."
         },
         {
-          "prompt": "Qual frase usa by corretamente?",
+          "prompt": "'By June, she will have been studying English for three years' significa que em junho…",
           "options": [
-            "I will have read the book by Sunday.",
-            "I will have read the book on by Sunday.",
-            "I will have read the book until Sunday."
+            "ela vai começar a estudar inglês",
+            "ela já estará estudando inglês há três anos",
+            "ela parou de estudar inglês"
           ],
-          "answer": 0,
-          "explanation": "By + prazo: by Sunday (até domingo)."
+          "answer": 1,
+          "explanation": "Future perfect continuous (will have been + -ing) mede a duração até um ponto futuro: há três anos em junho."
         }
       ]
     },

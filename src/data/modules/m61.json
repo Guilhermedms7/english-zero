@@ -423,13 +423,13 @@
       "examplePt": "No pior cenário, começamos de novo."
     },
     {
-      "en": "counterfactual",
-      "pt": "contrafactual (hipótese contrária ao fato)",
-      "ipa": "/ˌkaʊntərˈfæktʃuəl/",
-      "pos": "adjetivo/substantivo",
+      "en": "failure",
+      "pt": "fracasso, falha",
+      "ipa": "/ˈfeɪljər/",
+      "pos": "substantivo",
       "lesson": 1,
-      "exampleEn": "It's a counterfactual: it never happened.",
-      "examplePt": "É um contrafactual: nunca aconteceu."
+      "exampleEn": "Failure can teach us important lessons.",
+      "examplePt": "O fracasso pode nos ensinar lições importantes."
     },
     {
       "en": "actual",

@@ -175,7 +175,8 @@
       "theory": [
         "Às vezes a condição imaginária está no passado, mas o resultado aparece no presente. É o mixed conditional mais comum: If + had + particípio, would + verbo (sem have). If I had saved more money, I would be more comfortable now. A decisão foi ontem; o efeito imaginado é hoje. Palavras como now e today costumam marcar esse presente.",
         "O caminho inverso também existe: condição presente (geral) com resultado passado. If I were more organized, I would have finished the report yesterday. Aqui, ser organizado é uma característica atual; o resultado imaginado ficou no passado. Compare com calma: a metade com would have sempre aponta para o passado; would sozinho, para o presente/futuro.",
-        "Na prática, misture conforme o sentido, não por fórmula decorada. Pergunte: a condição é sobre quando? E o resultado? If Ana had taken that job in Chicago (passado), she would live there now (presente). Se os dois forem passado, volte ao third conditional do M61."
+        "Na prática, misture conforme o sentido, não por fórmula decorada. Pergunte: a condição é sobre quando? E o resultado? If Ana had taken that job in Chicago (passado), she would live there now (presente). Se os dois forem passado, volte ao third conditional do M61.",
+        "Nem toda condição usa if. As long as e provided (that) significam 'desde que', com presente simples depois deles (sem will): You can borrow my car as long as you drive carefully. Provided that é um pouco mais formal. E revise in case, do M35: ele mostra precaução, algo que você faz por garantia — Take a jacket in case it gets cold. (Leve uma jaqueta, caso esfrie.) Resumindo: as long as/provided that = a condição para algo valer; in case = a precaução para um imprevisto."
       ],
       "tip": {
         "title": "Cuidado, brasileiro!",
@@ -201,6 +202,10 @@
         {
           "en": "If she wore purple more often, she would have chosen that dress yesterday.",
           "pt": "Se ela usasse roxo com mais frequência, ela teria escolhido aquele vestido ontem."
+        },
+        {
+          "en": "You can borrow my car as long as you drive carefully.",
+          "pt": "Você pode pegar meu carro emprestado, desde que dirija com cuidado."
         }
       ],
       "checks": [
@@ -215,14 +220,14 @@
           "explanation": "Condição passada + resultado presente: would be (sem have)."
         },
         {
-          "prompt": "Qual frase é um mixed conditional?",
+          "prompt": "Complete: 'You can borrow my car ___ you drive carefully.'",
           "options": [
-            "If I leave earlier, I will be home soon.",
-            "If I had left earlier, I would have caught the train.",
-            "If I had left earlier, I would be home now."
+            "as long as",
+            "in case of",
+            "provided to"
           ],
-          "answer": 2,
-          "explanation": "Had left (passado) com would be… now (presente) mistura os tempos."
+          "answer": 0,
+          "explanation": "As long as (e provided that) introduzem a condição, com presente simples: as long as you drive carefully."
         },
         {
           "prompt": "Ouça e escolha o significado.",

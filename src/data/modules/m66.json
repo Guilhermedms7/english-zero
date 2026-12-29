@@ -18,7 +18,7 @@
       "theory": [
         "Em inglês, quando uma palavra negativa ou quase negativa abre a frase para dar ênfase, o auxiliar vem antes do sujeito, como numa pergunta. Compare: \"I have never seen such a big team.\" (normal) e \"Never have I seen such a big team.\" (enfático, mais formal). As palavras que disparam isso nesta lição são never (nunca), rarely e seldom (raramente) e hardly ever (quase nunca).",
         "A receita é: palavra negativa + auxiliar + sujeito + verbo principal. O auxiliar é o mesmo que você usaria numa pergunta: do/does no presente simples, did no passado, have/has no present perfect, can/could/will nos modais e o próprio be. Exemplos: \"Rarely does she arrive late.\" · \"Seldom did we travel in winter.\" · \"Hardly ever can he stay for dinner.\"",
-        "Scarcely e barely (mal, quase não) também abrem frases enfáticas, muito comuns com had: \"Scarcely had we sat down when the phone rang.\" Note que, fora do início da frase, essas palavras não invertem nada: \"She rarely arrives late.\" A inversão é um recurso de estilo: aparece em discursos, textos formais e falas dramáticas, não na conversa de todo dia."
+        "Barely (mal, quase não) também abre frases enfáticas, muito comum com had: \"Barely had we sat down when the phone rang.\" Note que, fora do início da frase, essas palavras não invertem nada: \"She rarely arrives late.\" A inversão é um recurso de estilo: aparece em discursos, textos formais e falas dramáticas, não na conversa de todo dia. E almost é quase: We almost missed the bus. (Quase perdemos o ônibus.)"
       ],
       "tip": {
         "title": "Cuidado, brasileiro!",
@@ -42,7 +42,7 @@
           "pt": "Quase nunca ela consegue explicar o instinto dela para os outros."
         },
         {
-          "en": "Scarcely had we reached the beach when the sunrise surprised us.",
+          "en": "Barely had we reached the beach when the sunrise surprised us.",
           "pt": "Mal tínhamos chegado à praia quando o nascer do sol nos surpreendeu."
         },
         {
@@ -182,7 +182,7 @@
       ],
       "tip": {
         "title": "Cuidado, brasileiro!",
-        "text": "No sooner combina com than, não com when: \"No sooner had we arrived than…\". Já scarcely e barely combinam com when. E lembre: depois da inversão, o verbo principal fica na forma que o auxiliar pede (had + particípio, did + forma base)."
+        "text": "No sooner combina com than, não com when: \"No sooner had we arrived than…\". Já barely combina com when. E lembre: depois da inversão, o verbo principal fica na forma que o auxiliar pede (had + particípio, did + forma base)."
       },
       "examples": [
         {
@@ -215,7 +215,7 @@
             "then"
           ],
           "answer": 0,
-          "explanation": "No sooner combina com than; scarcely/barely combinam com when."
+          "explanation": "No sooner combina com than; barely combina com when."
         },
         {
           "prompt": "Complete: \"Under no circumstances ___ your password.\"",
@@ -271,13 +271,13 @@
       "examplePt": "Ele quase nunca chega atrasado."
     },
     {
-      "en": "scarcely",
-      "pt": "mal, quase não",
-      "ipa": "/ˈskersli/",
+      "en": "almost",
+      "pt": "quase",
+      "ipa": "/ˈɔlˌmoʊst/",
       "pos": "advérbio",
       "lesson": 1,
-      "exampleEn": "Scarcely had we sat down when she called.",
-      "examplePt": "Mal tínhamos nos sentado quando ela ligou."
+      "exampleEn": "We almost missed the bus this morning.",
+      "examplePt": "Quase perdemos o ônibus hoje de manhã."
     },
     {
       "en": "barely",

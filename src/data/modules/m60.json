@@ -53,8 +53,8 @@
       },
       {
         "speaker": "Manager",
-        "en": "Well done, Ana. A new position will open soon, and you should apply for it. Keep going — the next level of your career starts here.",
-        "pt": "Muito bem, Ana. Um novo cargo abrirá em breve, e você deveria se candidatar. Continue — o próximo nível da sua carreira começa aqui."
+        "en": "Well done, Ana. A new position will open soon, and you should apply for it. Keep going — focus on your next step, and your career will grow.",
+        "pt": "Muito bem, Ana. Um novo cargo abrirá em breve, e você deveria se candidatar. Continue — foque no seu próximo passo, e sua carreira vai crescer."
       }
     ],
     "setting": "Sala de reunião, segunda de manhã: Ana apresenta os resultados para a gerente e a equipe.",
@@ -282,15 +282,15 @@
           "pt": "Se eu tivesse mais tempo, praticaria escrita num diário todo dia."
         },
         {
-          "en": "Keep going, and good luck: the next level is closer than you think.",
-          "pt": "Continue, e boa sorte: o próximo nível está mais perto do que você pensa."
+          "en": "Keep going, and good luck: focus on one small step at a time.",
+          "pt": "Continue, e boa sorte: foque em um passo pequeno de cada vez."
         }
       ],
       "focus": "mock test / section / listening / writing / study plan",
       "theory": [
         "O mock test é o simulado: prova de treino no formato real, sem valer nota oficial. Ele tem sections (seções): listening (escuta), reading (leitura, do M39), writing (escrita) e speaking (fala). Cada seção tem um time limit, limite de tempo — e estratégia (strategy) é como você usa esse tempo: leia as perguntas antes do áudio, não trave numa questão só. Na prática: anotações rápidas durante a escuta e review (revisão, do M40) nos dias anteriores, respostas claras na answer sheet — nada de absent (ausente) no dia: chegue cedo, nem que seja sua sixth (sexta) tentativa — e, depois do simulado, um study plan com o próximo foco.",
         "Na revisão integradora, passe pelo B1 inteiro com exemplos seus: present perfect continuous (I've been studying for a year), past perfect (The meeting had ended when I arrived), reported speech, passiva, segundo condicional, relative clauses, deduction, used to, phrasal verbs, comparativos, futuro contínuo e so/such. Um exemplo verdadeiro de cada um vale mais que dez regras decoradas.",
-        "Feche com honestidade: qual é sua strength (ponto forte) e sua weakness (ponto fraco)? Focus é focar: Next month, I'll focus on listening. E a frase que leva para o B2: keep going — continue. Você começou do zero e agora apresenta um projeto em inglês. O próximo nível (next level) espera, sem pressa e sem promessa mágica: só prática."
+        "Feche com honestidade: qual é sua strength (ponto forte) e sua weakness (ponto fraco)? Focus é focar: Next month, I'll focus on listening. E a frase que leva para o B2: keep going — continue. Você começou do zero e agora apresenta um projeto em inglês. O B2 espera, sem pressa e sem promessa mágica: só prática."
       ],
       "tip": {
         "text": "Simulado não é 'simulated test': é mock test ou practice test. E weakness não é defeito de caráter — é só o próximo foco de estudo.",
@@ -576,13 +576,14 @@
       "pt": "continue, não pare"
     },
     {
-      "en": "next level",
-      "exampleEn": "B2 is the next level.",
-      "examplePt": "B2 é o próximo nível.",
-      "ipa": "/nekst ˈlevəl/",
+      "en": "focus on",
+      "pt": "focar em, concentrar-se em",
+      "ipa": "/ˈfoʊkəs ɑn/",
+      "pos": "phrasal verb",
       "lesson": 3,
-      "pos": "substantivo",
-      "pt": "próximo nível"
+      "exampleEn": "This month, I want to focus on listening.",
+      "examplePt": "Este mês, quero focar na escuta.",
+      "note": "focus on + substantivo ou verbo-ing."
     }
   ]
 }

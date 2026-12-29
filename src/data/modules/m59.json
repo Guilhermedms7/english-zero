@@ -38,8 +38,8 @@
       },
       {
         "speaker": "Maya",
-        "en": "Then tonight we cook your favorite food, you put away your phone, no work emails, and I clean up after. That's the plan!",
-        "pt": "Então hoje à noite cozinhamos sua comida favorita, você guarda seu celular, nada de e-mails de trabalho, e eu limpo depois. Esse é o plano!"
+        "en": "Then tonight we cook your favorite food, you turn off your phone, no work emails, and I wash the dishes after. That's the plan!",
+        "pt": "Então hoje à noite cozinhamos sua comida favorita, você desliga seu celular, nada de e-mails de trabalho, e eu lavo a louça depois. Esse é o plano!"
       },
       {
         "speaker": "Ana",
@@ -132,7 +132,7 @@
       ],
       "focus": "delighted / anxious / lonely / touched / overwhelmed",
       "theory": [
-        "Você já diz happy, sad, angry, worried e nervous. Agora a precisão emocional: delighted é muito feliz/encantado, anxious é ansioso, lonely é solitário (sentir-se sozinho, mesmo com gente perto), jealous é ciumento/invejoso, ashamed é envergonhado do que fez e uneasy é inquieto, desconfortável sem saber bem por quê. Touched é emocionado, tocado por um gesto, e hopeful é esperançoso.",
+        "Você já diz happy, sad, angry, worried e nervous. Agora a precisão emocional: delighted é muito feliz/encantado, anxious é ansioso, lonely é solitário (sentir-se sozinho, mesmo com gente perto), jealous é ciumento/invejoso e ashamed é envergonhado do que fez. Touched é emocionado, tocado por um gesto, e hopeful é esperançoso. Attitude é a atitude: a positive attitude ajuda em dias difíceis.",
         "Além de excited (animado), dois sentimentos do trabalho moderno: frustrated, frustrado quando algo não anda, e overwhelmed, sobrecarregado quando é coisa demais ao mesmo tempo. Frases que abrem conversa: I've been feeling anxious lately. · I feel overwhelmed with work this week. Repare no present perfect continuous para sentimento que dura.",
         "Padrões com adjetivo que você já viu no M36 crescem aqui: be afraid of, be proud of, e agora be grateful for (grato por), be disappointed with (decepcionado com) e be jealous of (com ciúme/inveja de). E relieved é aliviado. E o verbo feel continua seu amigo: How do you feel? — I feel relieved, thank you for asking."
       ],
@@ -254,14 +254,14 @@
           "prompt": "Ouça e escolha o significado."
         },
         {
-          "answer": 1,
-          "explanation": "Apologize é pedir desculpas; forgive é perdoar.",
+          "prompt": "Complete: 'I don't like spicy food.' — '___ do I.'",
           "options": [
-            "perdoar",
-            "pedir desculpas",
-            "discutir"
+            "So",
+            "Neither",
+            "Both"
           ],
-          "prompt": "Apologize é…"
+          "answer": 1,
+          "explanation": "Para concordar com uma frase negativa: Neither do I. Com frase afirmativa, seria So do I."
         }
       ],
       "examples": [
@@ -284,13 +284,18 @@
         {
           "en": "A warm hug can cheer up a sad, embarrassed friend.",
           "pt": "Um abraço caloroso pode animar uma amiga triste e envergonhada."
+        },
+        {
+          "en": "I love spicy food. — So do I!",
+          "pt": "Eu adoro comida picante. — Eu também!"
         }
       ],
       "focus": "trust / support / apologize / forgive / get along",
       "theory": [
         "Relationship é o relacionamento; o que o sustenta: trust (confiança/confiar), support (apoio/apoiar), patience (paciência) e empathy (empatia — entender o sentimento do outro). Uma pessoa understanding é compreensiva. E boundary é o limite saudável: dizer não também é cuidar da relação.",
         "Quando algo quebra: argue é discutir/brigar, argument é a discussão. O conserto: apologize (pedir desculpas — I apologize for being late), forgive (perdoar) e make up (fazer as pazes). O oposto triste é break up (terminar um namoro). Entre amigos que se dão bem: get along — We get along really well.",
-        "Frases de empatia para guardar: I'm here for you — às vezes basta nod (acenar com a cabeça) e ouvir, sem stare (encarar) nem julgar. · That sounds really hard. · Do you want to talk about it? · A hug pode dizer o que palavras não dizem, e comfort é confortar/consolo. Cheer up é animar alguém (ou animar-se), affection é o carinho que mostramos em gestos pequenos e rely on é contar com: You can rely on me. Care about é se importar: I care about you. Console é consolar quem chora, e work things out é resolver as coisas conversando, até a relação ficar leve de novo."
+        "Frases de empatia para guardar: I'm here for you — às vezes basta nod (acenar com a cabeça) e ouvir, sem stare (encarar) nem julgar. · That sounds really hard. · Do you want to talk about it? · A hug pode dizer o que palavras não dizem, e comfort é confortar/consolo. Cheer up é animar alguém (ou animar-se), count on e rely on são contar com: You can count on me. You can rely on me. Care about é se importar: I care about you. Console é consolar quem chora, e work things out é resolver as coisas conversando, até a relação ficar leve de novo.",
+        "Para falar de dois: both (os dois, com verbo no plural: Both friends are here), either (qualquer um dos dois: Either day works for me) e neither (nenhum dos dois: Neither answer is correct). Com of: both of us, either of them, neither of them. E para concordar com alguém: com frase afirmativa, So + auxiliar + sujeito — I love spicy food. So do I. Com frase negativa, Neither + auxiliar + sujeito — I don't like spicy food. Neither do I. Na conversa informal, Me too e Me neither dizem o mesmo de forma curta."
       ],
       "tip": {
         "text": "Miss não é só 'senhorita': I miss you é 'sinto sua falta'. E sorry sozinho pede desculpa; para o pedido completo, I'm sorry for + -ing: I'm sorry for shouting.",
@@ -350,13 +355,13 @@
       "pt": "envergonhado (de algo feito)"
     },
     {
-      "en": "uneasy",
-      "exampleEn": "She felt uneasy about the silence.",
-      "examplePt": "Ela se sentiu inquieta com o silêncio.",
-      "ipa": "/ʌnˈiːzi/",
+      "en": "attitude",
+      "pt": "atitude",
+      "ipa": "/ˈætɪˌtud/",
+      "pos": "substantivo",
       "lesson": 1,
-      "pos": "adjetivo",
-      "pt": "inquieto, desconfortável"
+      "exampleEn": "A positive attitude helps you learn faster.",
+      "examplePt": "Uma atitude positiva ajuda você a aprender mais rápido."
     },
     {
       "en": "touched",
@@ -539,13 +544,13 @@
       "examplePt": "Eles conversaram e resolveram as coisas."
     },
     {
-      "en": "affection",
-      "exampleEn": "She shows affection with small gifts.",
-      "examplePt": "Ela mostra carinho com pequenos presentes.",
-      "ipa": "/əˈfekʃən/",
+      "en": "count on",
+      "pt": "contar com",
+      "ipa": "/kaʊnt ɑn/",
+      "pos": "phrasal verb",
       "lesson": 3,
-      "pos": "substantivo",
-      "pt": "carinho, afeto"
+      "exampleEn": "You can count on me when you need help.",
+      "examplePt": "Você pode contar comigo quando precisar de ajuda."
     },
     {
       "en": "care about",

@@ -120,8 +120,8 @@
           "pt": "Se você diversificar e reduzir as taxas, uma queda machuca menos."
         },
         {
-          "en": "Check the fees before you invest, and ask the teller at your branch about overdraft costs.",
-          "pt": "Verifique as taxas antes de investir e pergunte ao caixa da sua agência sobre os custos do cheque especial."
+          "en": "Check the fees before you invest, and ask at your branch about overdraft costs.",
+          "pt": "Verifique as taxas antes de investir e pergunte na sua agência sobre os custos do cheque especial."
         }
       ],
       "checks": [
@@ -174,7 +174,7 @@
       "theory": [
         "Retire é aposentar-se; retirement é a aposentadoria (o período e o planejamento). Uma pension é um benefício pago regularmente depois de aposentar, comum em empregos públicos e algumas empresas nos EUA.",
         "A ordem que consultores (advisors) costumam sugerir: primeiro um emergency fund (reserva para imprevistos), depois investir para metas long-term, como a aposentadoria, separando do dinheiro short-term, de metas próximas. A base é simples: income maior que expenses, todo mês.",
-        "Afford é 'ter condições de pagar': 'We can't afford a bigger apartment yet.' Com o future perfect, projete: 'By the time I retire, I will have saved for thirty years.' Wealth, patrimônio, se constrói devagar. Earnings são seus ganhos e spending, seus gastos; a diferença entre os dois constrói seu nest egg, a reserva para o futuro. Early retirement, aposentadoria antecipada, é possível para alguns; para todos, o plano é aproveitar os golden years, os anos dourados. Compound growth, o crescimento composto, recompensa a constância e vence qualquer promessa de get rich quick, enriquecer rápido."
+        "Afford é 'ter condições de pagar': 'We can't afford a bigger apartment yet.' Com o future perfect, projete: 'By the time I retire, I will have saved for thirty years.' Wealth, patrimônio, se constrói devagar. Earnings são seus ganhos e spending, seus gastos; a diferença entre os dois constrói seu nest egg, a reserva para o futuro. Early retirement, aposentadoria antecipada, é possível para alguns; para todos, o plano é aproveitar a aposentadoria com calma. A economia (economy) muda, mas compound growth, o crescimento composto, recompensa a constância e vence qualquer promessa de get rich quick, enriquecer rápido."
       ],
       "tip": {
         "title": "Macete americano",
@@ -438,13 +438,13 @@
       "examplePt": "Aposentadoria antecipada exige planejamento."
     },
     {
-      "en": "golden years",
-      "pt": "anos dourados, velhice tranquila",
-      "ipa": "/ˈɡoʊldən jɪrz/",
+      "en": "economy",
+      "pt": "economia",
+      "ipa": "/ɪˈkɑnəmi/",
       "pos": "substantivo",
       "lesson": 3,
-      "exampleEn": "Save for your golden years.",
-      "examplePt": "Economize para seus anos dourados."
+      "exampleEn": "The economy grew slowly last year.",
+      "examplePt": "A economia cresceu devagar no ano passado."
     },
     {
       "en": "pension",
@@ -559,8 +559,8 @@
       },
       {
         "speaker": "Ana",
-        "en": "But the stock market is volatile. What if I lose everything? What about housing costs if I lose my job?",
-        "pt": "Mas o mercado de ações é volátil. E se eu perder tudo? E os custos de moradia se eu perder meu emprego?"
+        "en": "But the stock market is volatile, and the economy changes. What if I lose everything? I don't want one failure to ruin my plan.",
+        "pt": "Mas o mercado de ações é volátil, e a economia muda. E se eu perder tudo? Não quero que um fracasso arruíne meu plano."
       },
       {
         "speaker": "Tom",
@@ -574,8 +574,8 @@
       },
       {
         "speaker": "Tom",
-        "en": "If you save a fixed amount every month, compound interest will help you. A raise at work can help too, if you save the extra money.",
-        "pt": "Se você economizar um valor fixo todo mês, os juros compostos vão ajudar. Um aumento no trabalho também pode ajudar, se você guardar o dinheiro extra."
+        "en": "If you save a fixed amount every month, compound interest will help you. As soon as you get a raise, save the extra money too.",
+        "pt": "Se você economizar um valor fixo todo mês, os juros compostos vão ajudar. Assim que você receber um aumento, guarde o dinheiro extra também."
       },
       {
         "speaker": "Ana",

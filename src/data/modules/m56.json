@@ -53,8 +53,8 @@
       },
       {
         "speaker": "Mr. Lee",
-        "en": "Perfect. A good tenant with the right mindset is worth more than a higher rent, even if the old kitchen is the only flaw.",
-        "pt": "Perfeito. Uma boa inquilina com a mentalidade certa vale mais que um aluguel maior, mesmo que a cozinha velha seja o único defeito."
+        "en": "Perfect. A good tenant who takes care of the apartment is worth more than a higher rent, even if the old kitchen is the only flaw.",
+        "pt": "Perfeito. Uma boa inquilina que cuida do apartamento vale mais que um aluguel maior, mesmo que a cozinha velha seja o único defeito."
       }
     ],
     "setting": "Ana recebe um aviso de aumento e liga para o proprietário do apartamento.",
@@ -126,14 +126,14 @@
           "pt": "Estou juntando dinheiro desde janeiro para comprar um laptop novo em promoção, com desconto."
         },
         {
-          "en": "The teller at my branch explained the statement from my mailbox to me.",
-          "pt": "O caixa da minha agência me explicou o extrato que chegou na minha caixa de correio."
+          "en": "Someone at my branch explained the statement from my mailbox to me.",
+          "pt": "Alguém da minha agência me explicou o extrato que chegou na minha caixa de correio."
         }
       ],
       "focus": "deposit / withdraw / balance / fee / statement",
       "theory": [
         "Você já conhece bank, account, money, cash e credit card. Agora o vocabulário fino: deposit é depositar (colocar dinheiro na conta) e withdraw é sacar (tirar dinheiro, no caixa eletrônico ou na agência). Balance é o saldo, statement é o extrato e fee é a taxa que o banco cobra por um serviço. Savings são as suas economias, o dinheiro guardado para o futuro.",
-        "Frases úteis do dia a dia: I'd like to deposit $200 into my account. · How much can I withdraw today? · What's my balance? · Is there a fee for this transfer? Transfer serve como verbo (transferir) e substantivo (a transferência). A agência física é a branch, e a pessoa que atende no balcão é o teller. Cuidado com o overdraft: gastar além do saldo, parecido com o cheque especial, e cobra taxas altas.",
+        "Frases úteis do dia a dia: I'd like to deposit $200 into my account. · How much can I withdraw today? · What's my balance? · Is there a fee for this transfer? Transfer serve como verbo (transferir) e substantivo (a transferência). A agência física é a branch. E business é negócio/empresa: She started a small business with her sister. Cuidado com o overdraft: gastar além do saldo, parecido com o cheque especial, e cobra taxas altas.",
         "Repare nos pares que os brasileiros confundem: lend é emprestar (você dá) e borrow é pegar emprestado (você recebe), ambos já vistos. Com dinheiro guardado, dizemos save money e, juntando aos poucos para um objetivo, save up for something: I'm saving up for a trip. O present perfect continuous do M41 aparece aqui naturalmente: I've been saving for six months."
       ],
       "tip": {
@@ -378,13 +378,14 @@
       "pt": "agência, filial"
     },
     {
-      "en": "teller",
-      "exampleEn": "The teller was very helpful.",
-      "examplePt": "O caixa foi muito prestativo.",
-      "ipa": "/ˈtelər/",
-      "lesson": 1,
+      "en": "business",
+      "pt": "negócio, empresa",
+      "ipa": "/ˈbɪznəs/",
       "pos": "substantivo",
-      "pt": "caixa de banco"
+      "lesson": 1,
+      "exampleEn": "She started a small business with her sister.",
+      "examplePt": "Ela começou um pequeno negócio com a irmã.",
+      "note": "pronúncia: BIZ-ness, duas sílabas."
     },
     {
       "en": "landlord",

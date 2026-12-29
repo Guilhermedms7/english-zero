@@ -35,8 +35,8 @@
           "pt": "Dormir pouco demais pode contribuir para mau humor e erros no trabalho."
         },
         {
-          "en": "The number of students increased last year, and healthy eating became more common in the school cafeteria.",
-          "pt": "O número de alunos aumentou no ano passado, e a alimentação saudável ficou mais comum na cantina da escola."
+          "en": "The number of students increased last year, and healthy eating became more common in the school restaurant.",
+          "pt": "O número de alunos aumentou no ano passado, e a alimentação saudável ficou mais comum no restaurante da escola."
         },
         {
           "en": "A heat wave can trigger a wildfire when the ground has almost no water.",
@@ -97,7 +97,8 @@
       "theory": [
         "Ciência se descreve com um kit de palavras: experiment (experimento) · laboratory (laboratório, ou só lab) · sample (amostra) · method (método) · process (processo). Os verbos do cientista: observe (observar) · measure (medir) · analyze (analisar — com z no inglês americano) · research (pesquisar; pesquisa). E o que sustenta uma conclusão é evidence (evidência, provas): The evidence suggests that the method works. Num estudo de nutrição, por exemplo: the survey measured each portion and calorie in junk food meals (o levantamento mediu cada porção e caloria em refeições de comida não saudável).",
         "Processos pedem voz passiva, porque o foco é o que acontece com as coisas, não quem faz: The samples are collected in the morning. · The water is measured every day. · The results are analyzed by computer. Você já domina a passiva presente, passada e avançada — aqui ela vira a voz oficial dos manuais, das receitas de laboratório e das descrições de tecnologia: The file is saved automatically. O agente com by só aparece quando ele é informação nova ou importante.",
-        "Descrever um processo é também ordenar etapas: First, the samples are collected. Then, they are measured in the laboratory. Finally, the results are analyzed and shared with the team. Essa sequência — passiva + conectores de ordem — é exatamente o que você precisa para explicar como um aplicativo, uma máquina ou um experimento funciona, sem travar no sujeito de cada frase."
+        "Descrever um processo é também ordenar etapas: First, the samples are collected. Then, they are measured in the laboratory. Finally, the results are analyzed and shared with the team. Essa sequência — passiva + conectores de ordem — é exatamente o que você precisa para explicar como um aplicativo, uma máquina ou um experimento funciona, sem travar no sujeito de cada frase.",
+        "Participle clauses resumem duas ações numa frase só, muito comuns em textos formais. Com -ing, a ação é ativa e simultânea ou é a razão: Walking home, she called her mother. (Andando para casa, ela ligou para a mãe.) Com particípio passado, o sentido é passivo: Built in 1900, the bridge is still strong. (Construída em 1900, a ponte continua forte.) Regra de ouro: o sujeito das duas partes precisa ser o mesmo — quem anda é ela; quem foi construída é a ponte."
       ],
       "tip": {
         "title": "Cuidado, brasileiro!",
@@ -109,8 +110,8 @@
           "pt": "Observamos as plantas todas as manhãs e medimos quanta água cada espécie precisa."
         },
         {
-          "en": "The samples are measured in the laboratory to check the carbon level in the water.",
-          "pt": "As amostras são medidas no laboratório para verificar o nível de carbono na água.",
+          "en": "The samples are measured in the laboratory to check the pollution level in the water.",
+          "pt": "As amostras são medidas no laboratório para verificar o nível de poluição na água.",
           "note": "passiva: o foco é nas amostras, não em quem mede"
         },
         {
@@ -124,6 +125,10 @@
         {
           "en": "The evidence suggests that the method works and that protein and fiber help people feel full.",
           "pt": "A evidência sugere que o método funciona e que proteína e fibra ajudam as pessoas a se sentir saciadas."
+        },
+        {
+          "en": "Walking home, she called her mother.",
+          "pt": "Andando para casa, ela ligou para a mãe."
         }
       ],
       "checks": [
@@ -138,14 +143,14 @@
           "explanation": "The samples are collected: sujeito que recebe a ação + be + particípio. É a voz típica dos processos."
         },
         {
-          "prompt": "Qual frase está correta?",
+          "prompt": "Qual frase usa participle clause corretamente?",
           "options": [
-            "I read a research yesterday.",
-            "I read some research yesterday.",
-            "I read researches yesterday."
+            "Walking home, she called her mother.",
+            "Walking home, the phone called her mother.",
+            "Walked home, she calls her mother yesterday."
           ],
-          "answer": 1,
-          "explanation": "Research é incontável: some research. Para um estudo específico, a study."
+          "answer": 0,
+          "explanation": "A ação de walking é da mesma pessoa (she): Walking home, she called her mother."
         },
         {
           "prompt": "Ouça e escolha o significado.",
@@ -172,9 +177,9 @@
     },
     {
       "title": "Dados e gráficos em palavras",
-      "focus": "dataset · diagram · trend · on average",
+      "focus": "technology · diagram · trend · on average",
       "theory": [
-        "Um conjunto de dados é um dataset: The dataset includes 500 students. (Data, dados, você já conhece.) Um diagram (diagrama) — como o chart e o graph que você já viu — mostra uma trend (tendência): The diagram shows a steady increase in the number of students. Steady é estável, constante: a steady increase, a steady decline. E quando os dados vêm de perguntas feitas a pessoas, é um survey (levantamento, pesquisa de opinião): The survey asked 500 students about sleep.",
+        "Technology (tecnologia) ajuda a organizar os dados: The data include 500 students. (Data, dados, você já conhece.) Um diagram (diagrama) — como o chart e o graph que você já viu — mostra uma trend (tendência): The diagram shows a steady increase in the number of students. Steady é estável, constante: a steady increase, a steady decline. E quando os dados vêm de perguntas feitas a pessoas, é um survey (levantamento, pesquisa de opinião): The survey asked 500 students about sleep.",
         "Para descrever o movimento: fluctuate (oscilar, subir e descer) e decline (cair, declínio — outro sentido da palavra que você conheceu como 'recusar um convite'): The rate of recycling fluctuated last year. · There was a significant decline in pollution in the city. Significant é significativo, considerável — o oposto de uma mudança pequena demais para importar. E roughly (aproximadamente) protege a sua precisão: Roughly 60 percent of the team works from home.",
         "Números pedem três companheiros: proportion (proporção, a parte de um todo) · average (média) · rate (taxa, índice). A large proportion of students work online. E lembre o par que você já conhece: 20 percent (com número, percent) × a high percentage (sem número, percentage). E a expressão pronta on average (em média): On average, people sleep roughly seven hours a night. Com trend, fluctuate, decline, steady e roughly, você descreve qualquer gráfico em palavras — habilidade central em apresentações e provas de nível B2."
       ],
@@ -449,13 +454,13 @@
       "note": "incontável: strong evidence"
     },
     {
-      "en": "dataset",
-      "pt": "conjunto de dados",
-      "ipa": "/ˈdeɪtəˌsɛt/",
+      "en": "technology",
+      "pt": "tecnologia",
+      "ipa": "/tɛkˈnɑlədʒi/",
       "pos": "substantivo",
       "lesson": 3,
-      "exampleEn": "The dataset includes 500 students.",
-      "examplePt": "O conjunto de dados inclui 500 alunos."
+      "exampleEn": "Technology changes how we work and study.",
+      "examplePt": "A tecnologia muda como trabalhamos e estudamos."
     },
     {
       "en": "diagram",
@@ -573,13 +578,13 @@
       },
       {
         "speaker": "Maya",
-        "en": "Exactly. The dataset shows a clear trend: the plants grow better with less water. Sustainable choices can protect endangered species in the city.",
-        "pt": "Exatamente. O conjunto de dados mostra uma tendência clara: as plantas crescem melhor com menos água. Escolhas sustentáveis podem proteger espécies ameaçadas na cidade."
+        "en": "Exactly. The data show a clear trend: the plants grow better with less water. Sustainable choices can protect endangered species in the city.",
+        "pt": "Exatamente. Os dados mostram uma tendência clara: as plantas crescem melhor com menos água. Escolhas sustentáveis podem proteger espécies ameaçadas na cidade."
       },
       {
         "speaker": "Ana",
-        "en": "Less water leads to healthier plants? That is surprising. I thought global warming always meant more extreme heat for every plant.",
-        "pt": "Menos água leva a plantas mais saudáveis? Isso é surpreendente. Eu achava que o aquecimento global sempre significava calor mais extremo para toda planta."
+        "en": "Less water leads to healthier plants? That doesn't make sense to me yet. I thought global warming always meant more extreme heat for every plant.",
+        "pt": "Menos água leva a plantas mais saudáveis? Isso ainda não faz sentido para mim. Eu achava que o aquecimento global sempre significava calor mais extremo para toda planta."
       },
       {
         "speaker": "Maya",
@@ -603,8 +608,8 @@
       },
       {
         "speaker": "Maya",
-        "en": "The evidence is strong, but we need one more week of research. Then we can share a clear diagram with the team.",
-        "pt": "A evidência é forte, mas precisamos de mais uma semana de pesquisa. Depois podemos compartilhar um diagrama claro com a equipe."
+        "en": "The evidence is strong, but we need one more week of research. In other words, we should not decide yet; then we can share a clear diagram with the team.",
+        "pt": "A evidência é forte, mas precisamos de mais uma semana de pesquisa. Em outras palavras, ainda não devemos decidir; depois podemos compartilhar um diagrama claro com a equipe."
       },
       {
         "speaker": "Ana",

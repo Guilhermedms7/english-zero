@@ -89,7 +89,7 @@
             "fossil",
             "solar"
           ],
-          "prompt": "Complete: 'Burning ___ fuels produces carbon emissions.'"
+          "prompt": "Complete: 'Burning ___ fuels produces harmful emissions.'"
         },
         {
           "answer": 1,
@@ -119,8 +119,8 @@
           "pt": "O aquecimento global está mudando a natureza e o clima no Brasil também."
         },
         {
-          "en": "Cars produce a lot of carbon emissions in big cities, for every passenger they carry.",
-          "pt": "Os carros produzem muitas emissões de carbono nas grandes cidades, por cada passageiro que levam."
+          "en": "Cars produce a lot of harmful emissions in big cities, for every passenger they carry.",
+          "pt": "Os carros produzem muitas emissões prejudiciais nas grandes cidades, por cada passageiro que levam."
         },
         {
           "en": "The temperature reached forty degrees last February.",
@@ -139,7 +139,7 @@
       "theory": [
         "Você já conhece climate, environment, pollution e planet. O nome do problema é global warming, o aquecimento global: a temperatura média (temperature, medida em degrees, graus) sobe porque gases na atmosphere seguram o calor — são os greenhouse gases, gases de efeito estufa, e o principal é o carbon dioxide, o CO2.",
         "De onde vem o carbono? Da queima de fossil fuels — combustíveis fósseis como petróleo, carvão e gás — em carros, fábricas e na geração de energia. Cada liberação é uma emission: Car emissions pollute the air. Repare: emission é o que sai; pollution é o resultado sujo no ar, na água e no solo.",
-        "Para falar de tendência, use o present perfect continuous e comparativos: Temperatures have been rising for decades. · Summers are hotter than they used to be (used to, do M48, para o passado habitual). E para prever: If we keep burning fossil fuels, heat waves will become more common — first conditional do M35 a serviço do planeta. Sua carbon footprint, pegada de carbono, soma as emissões das suas escolhas; e cada glacier, geleira, que derrete empurra o nível do mar para cima. Montanhas antes snowy (nevadas), que as pessoas climb (escalam) todo verão, perdem gelo todo ano."
+        "Para falar de tendência, use o present perfect continuous e comparativos: Temperatures have been rising for decades. · Summers are hotter than they used to be (used to, do M48, para o passado habitual). E para prever: If we keep burning fossil fuels, heat waves will become more common — first conditional do M35 a serviço do planeta. Thanks to (graças a) escolhas melhores, sua carbon footprint, pegada de carbono, pode diminuir; ela soma as emissões das suas escolhas; e cada glacier, geleira, que derrete empurra o nível do mar para cima. Montanhas antes snowy (nevadas), que as pessoas climb (escalam) todo verão, perdem gelo todo ano."
       ],
       "tip": {
         "text": "Degree é grau de temperatura e também diploma universitário — o contexto decide. E weather (tempo de hoje) não é climate (clima de décadas): 'The weather is hot today' mas 'The climate is changing'.",
@@ -346,13 +346,14 @@
       "pt": "combustível fóssil"
     },
     {
-      "en": "carbon",
-      "exampleEn": "Trees absorb carbon from the air.",
-      "examplePt": "As árvores absorvem carbono do ar.",
-      "ipa": "/ˈkɑːrbən/",
+      "en": "thanks to",
+      "pt": "graças a",
+      "ipa": "/θæŋks tu/",
+      "pos": "expressão",
       "lesson": 1,
-      "pos": "substantivo",
-      "pt": "carbono"
+      "exampleEn": "Thanks to your help, we finished early.",
+      "examplePt": "Graças à sua ajuda, terminamos cedo.",
+      "note": "thanks to costuma ser positivo; due to é neutro/negativo."
     },
     {
       "en": "atmosphere",

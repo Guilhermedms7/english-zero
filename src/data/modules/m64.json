@@ -191,12 +191,12 @@
           "pt": "A porta-voz disse que mora em Austin."
         },
         {
-          "en": "The tabloid claims prices are rising, but every reader should fact-check that claim.",
-          "pt": "O tabloide afirma que os preços estão subindo, mas todo leitor deveria checar essa afirmação."
+          "en": "The newspaper claims prices are rising, but every reader should fact-check that claim.",
+          "pt": "O jornal afirma que os preços estão subindo, mas todo leitor deveria checar essa afirmação."
         },
         {
-          "en": "She says the coverage is exclusive.",
-          "pt": "Ela diz que a cobertura é exclusiva."
+          "en": "She says the coverage is complete.",
+          "pt": "Ela diz que a cobertura é completa."
         },
         {
           "en": "She said every viewer can stream the show online.",
@@ -359,13 +359,13 @@
       "examplePt": "Ele pediu desculpas e reparou o atraso."
     },
     {
-      "en": "point the finger at",
-      "pt": "apontar o dedo para, culpar",
-      "ipa": "/pɔɪnt ðə ˈfɪŋɡər æt/",
-      "pos": "expressão",
+      "en": "look into",
+      "pt": "investigar, verificar",
+      "ipa": "/lʊk ˈɪntu/",
+      "pos": "phrasal verb",
       "lesson": 2,
-      "exampleEn": "Don't point the finger at others.",
-      "examplePt": "Não aponte o dedo para os outros."
+      "exampleEn": "The manager is looking into the problem.",
+      "examplePt": "A gerente está investigando o problema."
     },
     {
       "en": "refer to",

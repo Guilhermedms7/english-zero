@@ -212,7 +212,7 @@
       "theory": [
         "No M43 você aprendeu o reported speech: 'I am tired,' she said → She said (that) she was tired, com o verbo um passo para trás (backshift). Nas notícias, quatro verbos carregam tudo: say (dizer algo), tell (dizer a alguém: tell me/us/them), ask (perguntar ou pedir) e claim (afirmar sem prova completa — o jornalista não garante).",
         "Outros verbos de manchete: announce (anunciar oficialmente), confirm (confirmar), deny (negar), warn (alertar) e quote (citar as palavras exatas). According to introduz a fonte: According to the report, prices rose last month. Fact é fato comprovado e rumor é boato; quem fala oficialmente por uma empresa ou governo é o spokesperson, o porta-voz — a escala da certeza.",
-        "Compare: The company said it was sorry. (neutro) · The company claimed the product was safe. (afirmação sem garantia) · The company denied the rumor. (negou) · Police warned drivers about the storm. Escolher o verbo certo é escolher o quanto você acredita — e é exatamente isso que bons jornalistas fazem. No vocabulário da redação: press conference é a coletiva de imprensa, exclusive é a notícia exclusiva de um veículo, reportedly marca 'segundo relatos', um alert avisa do perigo, o interviewee é quem responde à entrevista e tabloid é o jornal sensacionalista. Verify e fact-check são os verbos de quem não compartilha sem checar."
+        "Compare: The company said it was sorry. (neutro) · The company claimed the product was safe. (afirmação sem garantia) · The company denied the rumor. (negou) · Police warned drivers about the storm. Escolher o verbo certo é escolher o quanto você acredita — e é exatamente isso que bons jornalistas fazem. No vocabulário da redação: press conference é a coletiva de imprensa, reportedly marca 'segundo relatos', um alert avisa do perigo e o interviewee é quem responde à entrevista. Dois verbos de notícia: take place é acontecer/realizar-se (The press conference will take place on Friday) e break out é começar de repente (A fire broke out last night). Verify e fact-check são os verbos de quem não compartilha sem checar."
       ],
       "tip": {
         "text": "Tell sempre pede a pessoa: tell me, tell us, tell Ana. Sem pessoa, use say: She said hello. E claim não é 'reclamar' (complain): claim é afirmar/alegar.",
@@ -405,13 +405,14 @@
       "lesson": 2
     },
     {
-      "en": "exclusive",
-      "pt": "exclusiva (notícia)",
-      "ipa": "/ɪkˈskluːsɪv/",
-      "pos": "adjetivo, substantivo",
-      "exampleEn": "The interview was an exclusive for our channel.",
-      "examplePt": "A entrevista foi uma exclusiva do nosso canal.",
-      "lesson": 2
+      "en": "break out",
+      "pt": "começar de repente (guerra, incêndio, doença)",
+      "ipa": "/breɪk aʊt/",
+      "pos": "phrasal verb",
+      "lesson": 2,
+      "exampleEn": "A fire broke out in the building last night.",
+      "examplePt": "Um incêndio começou de repente no prédio ontem à noite.",
+      "note": "passado: broke out."
     },
     {
       "en": "verify",
@@ -459,13 +460,14 @@
       "lesson": 2
     },
     {
-      "en": "tabloid",
-      "pt": "jornal sensacionalista",
-      "ipa": "/ˈtæblɔɪd/",
-      "pos": "substantivo",
-      "exampleEn": "Tabloids love famous people.",
-      "examplePt": "Jornais sensacionalistas adoram pessoas famosas.",
-      "lesson": 2
+      "en": "take place",
+      "pt": "acontecer, realizar-se",
+      "ipa": "/teɪk pleɪs/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "The meeting will take place on Friday morning.",
+      "examplePt": "A reunião vai acontecer na sexta de manhã.",
+      "note": "take place é para eventos planejados; happen é mais geral."
     },
     {
       "en": "spokesperson",

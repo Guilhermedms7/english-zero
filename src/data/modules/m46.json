@@ -38,13 +38,13 @@
         "speaker": "Ana"
       },
       {
-        "en": "This rooftop is beautiful. Is it the place where your company has lunch?",
-        "pt": "Este terraço é lindo. É o lugar onde sua empresa almoça?",
+        "en": "This balcony is beautiful. Is it the place where your company has lunch?",
+        "pt": "Esta varanda é linda. É o lugar onde sua empresa almoça?",
         "speaker": "Maya"
       },
       {
-        "en": "Sometimes. The cafeteria downstairs, which is bigger, is where we eat every day. The elevator is out of order today, so we took the stairs.",
-        "pt": "Às vezes. A lanchonete lá embaixo, que é maior, é onde comemos todos os dias. O elevador está fora de serviço hoje, então subimos de escada.",
+        "en": "Sometimes. The restaurant downstairs, which is bigger, is where we eat every day. The elevator is out of order today, so we took the stairs.",
+        "pt": "Às vezes. O restaurante lá embaixo, que é maior, é onde comemos todos os dias. O elevador está fora de serviço hoje, então subimos de escada.",
         "speaker": "Ana"
       },
       {
@@ -58,17 +58,17 @@
         "speaker": "Ana"
       },
       {
-        "en": "Then let me introduce myself to her. I want to thank the woman who organized this party!",
-        "pt": "Então deixe-me me apresentar a ela. Quero agradecer à mulher que organizou esta festa!",
+        "en": "Then let me introduce myself to her. I'm glad I showed up tonight!",
+        "pt": "Então deixe-me me apresentar a ela. Que bom que apareci hoje à noite!",
         "speaker": "Maya"
       },
       {
-        "en": "Great idea. And later I will show you the office where we work.",
-        "pt": "Ótima ideia. E depois vou te mostrar o escritório onde trabalhamos.",
+        "en": "Great idea. We should get together again next month. And later I will show you the office where we work.",
+        "pt": "Ótima ideia. Devemos nos reunir de novo no mês que vem. E depois vou te mostrar o escritório onde trabalhamos.",
         "speaker": "Ana"
       }
     ],
-    "setting": "Ana apresenta colegas e amigos a Maya numa festa no terraço do prédio da empresa.",
+    "setting": "Ana apresenta colegas e amigos a Maya numa festa na varanda do prédio da empresa.",
     "title": "Quem é quem na festa da empresa"
   },
   "goal": "Ligar ideias com who, which, that, whose e where para identificar pessoas e coisas e acrescentar informações sem repetir frases curtas.",
@@ -167,7 +167,7 @@
             "whose",
             "where"
           ],
-          "prompt": "Complete: “The cafeteria ___ we have lunch is near here.”"
+          "prompt": "Complete: “The restaurant ___ we have lunch is near here.”"
         },
         {
           "answer": 1,
@@ -207,20 +207,20 @@
           "pt": "A oficina que o Tom usa fica atrás da casa dele, na direção do rio. Um mecânico trabalha lá aos sábados."
         },
         {
-          "en": "This is the cafeteria where we have lunch on Fridays. The waiter is friendly, and the baker makes fresh bread every morning.",
-          "pt": "Esta é a lanchonete onde almoçamos às sextas. O garçom é simpático, e o padeiro faz pão fresco toda manhã."
+          "en": "This is the restaurant where we have lunch on Fridays. The waiter is friendly, and the baker makes fresh bread every morning.",
+          "pt": "Este é o restaurante onde almoçamos às sextas. O garçom é simpático, e o padeiro faz pão fresco toda manhã."
         },
         {
           "en": "The woman whose car is red is our new manager. She worked as a designer before.",
           "pt": "A mulher cujo carro é vermelho é nossa nova gerente. Ela trabalhava como designer antes."
         },
         {
-          "en": "I love the rooftop where we watch the sunset. It is a convenient place for the whole team.",
-          "pt": "Adoro o terraço onde assistimos ao pôr do sol. É um lugar conveniente para a equipe inteira."
+          "en": "I love the balcony where we watch the sunset. It is a convenient place for the whole team.",
+          "pt": "Adoro a varanda onde assistimos ao pôr do sol. É um lugar conveniente para a equipe inteira."
         },
         {
-          "en": "The hallway which leads to the kitchen is dark. The stairs at the end go down to the yard.",
-          "pt": "O corredor que leva à cozinha é escuro. As escadas no fim descem para o quintal."
+          "en": "The stairs which lead to the kitchen are dark. The door at the end goes down to the yard.",
+          "pt": "As escadas que levam à cozinha são escuras. A porta no fim desce para o quintal."
         },
         {
           "en": "Do you remember the town where Maya was born? She was a small girl there, and the distance from my town is only an hour by bus.",
@@ -230,7 +230,7 @@
       "focus": "which / that · where · whose",
       "theory": [
         "Para coisas, animais e ideias, use which ou that: “The studio that we rented is small” ou “The studio which we rented is small”. No inglês americano do dia a dia, that é mais comum nas orações defining; which aparece mais na escrita e nas orações com vírgulas, que você verá na próxima lição. Como nas pessoas, that pode sumir quando é objeto: “The book (that) I bought yesterday is great”.",
-        "Para lugares, where substitui “in/at + which” e já traz a ideia de “onde”: “The cafeteria where we have lunch is near the office” (o lugar onde almoçamos). Não acrescente outra preposição no fim: nada de “where we have lunch in”. Compare: “the city where I was born” (lugar) × “the city that I visited” (a cidade como objeto da visita). Se depois do lugar vem sujeito + verbo com sentido de “lá dentro”, where é a escolha natural.",
+        "Para lugares, where substitui “in/at + which” e já traz a ideia de “onde”: “The restaurant where we have lunch is near the office” (o lugar onde almoçamos). Não acrescente outra preposição no fim: nada de “where we have lunch in”. Compare: “the city where I was born” (lugar) × “the city that I visited” (a cidade como objeto da visita). Se depois do lugar vem sujeito + verbo com sentido de “lá dentro”, where é a escolha natural.",
         "Whose mostra posse e vale para pessoas e, às vezes, coisas: “The neighbor whose dog barks at night is friendly” (o vizinho cujo cachorro late à noite). Whose sempre vem seguido de um substantivo (whose dog, whose car, whose hometown) e nunca leva vírgula antes em oração defining. Não confunda whose (cujo/de quem) com who's (who is): a pronúncia é igual, mas a escrita muda tudo."
       ],
       "tip": {
@@ -517,31 +517,32 @@
       "pt": "oficina; workshop"
     },
     {
-      "en": "cafeteria",
-      "exampleEn": "This is the cafeteria where we have lunch.",
-      "examplePt": "Esta é a lanchonete onde almoçamos.",
-      "ipa": "/ˌkæfəˈtɪriə/",
+      "en": "get together",
+      "pt": "reunir-se, encontrar-se",
+      "ipa": "/ɡɛt təˈɡɛðər/",
+      "pos": "phrasal verb",
       "lesson": 3,
-      "pos": "substantivo",
-      "pt": "lanchonete, refeitório"
+      "exampleEn": "Let's get together for dinner this weekend.",
+      "examplePt": "Vamos nos reunir para jantar neste fim de semana."
     },
     {
-      "en": "hallway",
-      "exampleEn": "The hallway that leads to the kitchen is dark.",
-      "examplePt": "O corredor que leva à cozinha é escuro.",
-      "ipa": "/ˈhɑlˌweɪ/",
+      "en": "show up",
+      "pt": "aparecer, chegar",
+      "ipa": "/ʃoʊ ʌp/",
+      "pos": "phrasal verb",
       "lesson": 3,
-      "pos": "substantivo",
-      "pt": "corredor"
+      "exampleEn": "Tom showed up late for the meeting.",
+      "examplePt": "O Tom apareceu atrasado para a reunião."
     },
     {
-      "en": "rooftop",
-      "exampleEn": "The rooftop where we watch the sunset is beautiful.",
-      "examplePt": "O terraço onde assistimos ao pôr do sol é lindo.",
-      "ipa": "/ˈruftɑp/",
+      "en": "sign up",
+      "pt": "inscrever-se",
+      "ipa": "/saɪn ʌp/",
+      "pos": "phrasal verb",
       "lesson": 3,
-      "pos": "substantivo",
-      "pt": "terraço (no telhado)"
+      "exampleEn": "She signed up for a Spanish course yesterday.",
+      "examplePt": "Ela se inscreveu num curso de espanhol ontem.",
+      "note": "sign up for + curso/atividade."
     },
     {
       "en": "courtyard",

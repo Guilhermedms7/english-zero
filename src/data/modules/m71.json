@@ -15,11 +15,11 @@
   "lessons": [
     {
       "title": "O e-mail formal, peça por peça",
-      "focus": "Dear Ms. Carter, · concerning · Sincerely,",
+      "focus": "Dear Ms. Carter, · concerning · Best regards,",
       "theory": [
-        "Registro (register) é o 'tom de roupa' da língua: a mesma mensagem pode ir de terno ou de camiseta. No registro formal, evitamos contrações demais, gírias e exclamações em excesso, e preferimos frases completas e vocabulário preciso. Gíria é slang: slang combina com amigos, não com a gerente. Antes de escrever, pergunte: quem é o recipient (destinatário)? Qual é a minha relação com essa pessoa? Um e-mail para a sua manager pede um tom; uma mensagem para o Tom, outro.",
+        "Registro (register) é o 'tom de roupa' da língua: a mesma mensagem pode ir de terno ou de camiseta. No registro formal, evitamos contrações demais, gírias e exclamações em excesso, e preferimos frases completas e vocabulário preciso. Gíria combina com amigos, não com a gerente. Basicamente (basically), o registro mostra respeito; e geralmente (generally) escrevemos com mais cuidado para chefes. Antes de escrever, pergunte: quem vai receber o e-mail? Qual é a minha relação com essa pessoa? Um e-mail para a sua manager pede um tom; uma mensagem para o Tom, outro.",
         "A estrutura do e-mail formal tem peças fixas. Antes da greeting, a subject line (linha de assunto) resume o tema: Subject: Meeting on Friday. A greeting (saudação) é Dear + título + sobrenome: Dear Ms. Carter, · Dear Mr. Lee, · Dear Dr. Santos. Na primeira frase, diga o objetivo: I am writing concerning… (Escrevo a respeito de…) ou I am writing to inquire about… (Escrevo para pedir informações sobre…). Concerning é uma versão formal de about (regarding, que você já conhece, faz o mesmo papel), e inquire é o equivalente formal de ask — no inglês americano, escreve-se inquire, com i. Para pedir algo, request funciona como substantivo e verbo: a request (uma solicitação), to request (solicitar). Um detalhe prático: a clear heading and careful spelling make the message easy to read (um título claro e a ortografia cuidadosa tornam a mensagem fácil de ler).",
-        "O fecho também tem fórmula: Thank you for your time. (Obrigado pelo seu tempo.) e depois Sincerely, (Atenciosamente,) ou Best regards, (Saudações, — regards são cumprimentos). Abaixo, o sender (remetente) assina o nome completo. Compare com o informal: Hi Tom, Thanks a lot! See you soon. — perfeito para um amigo, arriscado para uma chefe que você mal conhece. Registro não é certo ou errado: é adequado ou inadequado para a situação."
+        "O fecho também tem fórmula: Thank you for your time. (Obrigado pelo seu tempo.) e depois Best regards, (Saudações, — regards são cumprimentos). Abaixo, o sender (remetente) assina o nome completo. Compare com o informal: Hi Tom, Thanks a lot! See you soon. — perfeito para um amigo, arriscado para uma chefe que você mal conhece. Registro não é certo ou errado: é adequado ou inadequado para a situação."
       ],
       "tip": {
         "title": "Cuidado, brasileiro!",
@@ -39,8 +39,8 @@
           "pt": "Você poderia, por favor, anexar a lista de preços e confirmar meu endereço de e-mail?"
         },
         {
-          "en": "Thank you for your time, and best wishes to your daughter. Sincerely, Ana",
-          "pt": "Obrigada pelo seu tempo, e votos de felicidade para sua filha. Atenciosamente, Ana"
+          "en": "Thank you for your time, and best wishes to your daughter. Best regards, Ana",
+          "pt": "Obrigada pelo seu tempo, e votos de felicidade para sua filha. Saudações, Ana"
         },
         {
           "en": "Hi Tom, thanks a lot for your help yesterday! My husband and I are having a get-together on Saturday — come along if you can!",
@@ -85,10 +85,10 @@
           "options": [
             "Thanks a bunch!",
             "See ya!",
-            "Sincerely,"
+            "Best regards,"
           ],
           "answer": 2,
-          "explanation": "Sincerely, é o fecho formal clássico. Thanks a bunch e See ya são bem informais."
+          "explanation": "Best regards, é um fecho formal clássico. Thanks a bunch e See ya são bem informais."
         }
       ]
     },
@@ -263,13 +263,13 @@
       "note": "resume o tema do e-mail"
     },
     {
-      "en": "slang",
-      "pt": "gíria",
-      "ipa": "/slæŋ/",
-      "pos": "substantivo",
+      "en": "immediately",
+      "pt": "imediatamente",
+      "ipa": "/ɪˈmidiətli/",
+      "pos": "advérbio",
       "lesson": 1,
-      "exampleEn": "Slang is fine with friends, not in a formal email.",
-      "examplePt": "Gíria tudo bem com amigos, não num e-mail formal."
+      "exampleEn": "Please call me immediately if there is a problem.",
+      "examplePt": "Por favor, ligue para mim imediatamente se houver um problema."
     },
     {
       "en": "greeting",
@@ -281,13 +281,13 @@
       "examplePt": "'Dear Ms. Lee' é uma saudação formal."
     },
     {
-      "en": "recipient",
-      "pt": "destinatário(a)",
-      "ipa": "/rɪˈsɪpiənt/",
-      "pos": "substantivo",
+      "en": "generally",
+      "pt": "geralmente, em geral",
+      "ipa": "/ˈdʒɛnərəli/",
+      "pos": "advérbio",
       "lesson": 1,
-      "exampleEn": "Who is the recipient of this email?",
-      "examplePt": "Quem é o destinatário deste e-mail?"
+      "exampleEn": "Generally, I work from home on Fridays.",
+      "examplePt": "Geralmente, trabalho de casa às sextas."
     },
     {
       "en": "sender",
@@ -328,13 +328,13 @@
       "examplePt": "Ela fez uma solicitação de mais tempo."
     },
     {
-      "en": "sincerely",
-      "pt": "atenciosamente (fecho de e-mail)",
-      "ipa": "/sɪnˈsɪrli/",
+      "en": "basically",
+      "pt": "basicamente",
+      "ipa": "/ˈbeɪsɪkli/",
       "pos": "advérbio",
       "lesson": 1,
-      "exampleEn": "Thank you. Sincerely, Ana",
-      "examplePt": "Obrigada. Atenciosamente, Ana"
+      "exampleEn": "Basically, we need more time to finish.",
+      "examplePt": "Basicamente, precisamos de mais tempo para terminar."
     },
     {
       "en": "regards",
@@ -564,8 +564,8 @@
       },
       {
         "speaker": "Tom",
-        "en": "Much better. Mention the reminder you received, but use hedging. Don't say the schedule is impossible.",
-        "pt": "Muito melhor. Mencione o lembrete que você recebeu, mas use hedging. Não diga que o horário é impossível."
+        "en": "Much better. Mention the reminder you received, but use hedging. Moreover, don't say the schedule is impossible.",
+        "pt": "Muito melhor. Mencione o lembrete que você recebeu, mas use hedging. Além disso, não diga que o horário é impossível."
       },
       {
         "speaker": "Ana",
@@ -584,13 +584,13 @@
       },
       {
         "speaker": "Tom",
-        "en": "Perfect. Add 'at your convenience', attach the timetable, and close with 'Sincerely, Ana.'",
-        "pt": "Perfeito. Acrescente 'quando for conveniente para você', anexe o horário e feche com 'Atenciosamente, Ana'."
+        "en": "Perfect. Add 'at your convenience', attach the timetable, and close with 'Best regards, Ana.'",
+        "pt": "Perfeito. Acrescente 'quando for conveniente para você', anexe o horário e feche com 'Saudações, Ana'."
       },
       {
         "speaker": "Ana",
-        "en": "Done! I also wrote 'as discussed' and checked every capital letter in her email address twice.",
-        "pt": "Pronto! Também escrevi 'conforme conversado' e verifiquei cada letra maiúscula do endereço de e-mail dela duas vezes."
+        "en": "Done! I also wrote 'as discussed' and pointed out that Monday works better for the team.",
+        "pt": "Pronto! Também escrevi 'conforme conversado' e apontei que segunda-feira funciona melhor para a equipe."
       },
       {
         "speaker": "Tom",

@@ -279,8 +279,8 @@
           "pt": "A Ana parece cansada porque vem respondendo mensagens no smartphone o dia todo, e a bateria dele está quase vazia."
         },
         {
-          "en": "A good team leader listens to comments and helps new colleagues set up a computer and a keyboard.",
-          "pt": "Uma boa líder de equipe escuta os comentários e ajuda os colegas novos a configurar um computador e um teclado."
+          "en": "A good team leader took over the project and helps new colleagues set up a computer and a keyboard.",
+          "pt": "Uma boa líder de equipe assumiu o projeto e ajuda os colegas novos a configurar um computador e um teclado."
         },
         {
           "en": "She is going to oversee a bigger project next month, so she needs to download the old reports and upload the new ones.",
@@ -293,7 +293,7 @@
       ],
       "focus": "success, cooperation, initiative, little by little",
       "theory": [
-        "Uma promoção é um success (sucesso) que nasce de hard work (trabalho duro) e cooperation (cooperação). Ana agradece a cooperação da equipe e a confidence (confiança, palavra que você já conhece) da Ms. Carter. To direct (dirigir) bem uma equipe, ela ouve comments (comentários sobre o trabalho) e dá crédito ao trabalho dos colegas: She gives her team credit for good work. (Ela reconhece o mérito da equipe pelo bom trabalho.)",
+        "Uma promoção é um success (sucesso) que nasce de hard work (trabalho duro) e cooperation (cooperação). Ana agradece a cooperação da equipe e a confidence (confiança, palavra que você já conhece) da Ms. Carter. To direct (dirigir) bem uma equipe, ela assumiu a equipe (she took over the team — take over é assumir o controle de algo) e dá crédito ao trabalho dos colegas: She gives her team credit for good work. (Ela reconhece o mérito da equipe pelo bom trabalho.)",
         "O present perfect continuous também mostra resultado visível de uma ação recente: Ana looks tired because she has been working all day. (A Ana parece cansada porque vem trabalhando o dia todo.) E para falar do futuro próximo com planos, você já sabe usar going to: She is going to oversee a bigger project next month.",
         "Crescer na carreira é little by little (pouco a pouco). Ana has been improving her English and her confidence, and she has been taking initiative (tomando iniciativa) — e o bonus (bônus) chegou. E você? How long have you been studying English? Responda em voz alta com a sua história."
       ],
@@ -554,13 +554,14 @@
       "pt": "supervisionar (projeto/equipe)"
     },
     {
-      "en": "comments",
-      "exampleEn": "Can I share some comments about the project?",
-      "examplePt": "Posso compartilhar alguns comentários sobre o projeto?",
-      "ipa": "/ˈkɑmənts/",
+      "en": "take over",
+      "pt": "assumir (controle, função)",
+      "ipa": "/teɪk ˈoʊvər/",
+      "pos": "phrasal verb",
       "lesson": 3,
-      "pos": "substantivo",
-      "pt": "comentários"
+      "exampleEn": "Ana took over the project when her manager left.",
+      "examplePt": "A Ana assumiu o projeto quando a gerente dela saiu.",
+      "note": "passado: took over."
     },
     {
       "en": "give credit",
