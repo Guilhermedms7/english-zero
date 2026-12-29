@@ -92,6 +92,7 @@ describe('página da seção', () => {
 
   it('busca filtra dentro da seção e avisa quando nada combina', () => {
     renderAt('/trilha/a1');
+    fireEvent.click(screen.getByRole('button', { name: 'Buscar nesta seção' }));
     const input = screen.getByLabelText('Buscar módulo na seção A1');
     fireEvent.change(input, { target: { value: 'Vida prática' } });
     expect(screen.getByText('Vida prática em casa e na rua')).toBeInTheDocument();

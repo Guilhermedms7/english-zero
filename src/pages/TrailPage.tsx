@@ -8,17 +8,25 @@ import { SECTIONS, nextStep, sectionPath, sectionProgress } from '../lib/trail';
 import SkillPanel from '../components/SkillPanel';
 import { SECTION_COLORS } from '../lib/sectionColors';
 
+const SHORTCUTS = [
+  { to: '/alfabeto', label: 'Alfabeto', icon: Type, circle: 'bg-sky2-500 shadow-[0_4px_0_0_#0369a1]' },
+  { to: '/sons', label: 'Sons', icon: AudioLines, circle: 'bg-grape-500 shadow-[0_4px_0_0_#6425c9]' },
+  { to: '/flashcards', label: 'Flashcards', icon: Layers, circle: 'bg-tang-500 shadow-[0_4px_0_0_#c2410c]' },
+  { to: '/simulado', label: 'Simulados', icon: Trophy, circle: 'bg-honey-400 shadow-[0_4px_0_0_#b45309]' },
+  { to: '/diagnostico', label: 'Diagnóstico', icon: Compass, circle: 'bg-coral-500 shadow-[0_4px_0_0_#b21e36]' },
+  { to: '/leitura', label: 'Leitura', icon: BookOpen, circle: 'bg-sky2-600 shadow-[0_4px_0_0_#075985]' },
+];
+
 /**
- * Tela de seções: um card grande por nível (A1–B2). Os módulos de cada seção
- * vivem na página própria dela (/trilha/a1 … /trilha/b2) — nada de tudo na
- * mesma página.
+ * Tela de seções: hero compacto de continuar, atalhos redondos e as seções
+ * como banners grandes empilhados na cor de cada uma. Os módulos de cada
+ * seção vivem no mapa dela (/trilha/a1 … /trilha/b2).
  */
 export default function TrailPage() {
   const { progress } = useProgress();
   const doneLessons = progress.completedLessons.length;
   const streak = streakDays(progress.studyDays);
   const todayXp = progress.xpByDay[todayISO()] ?? 0;
-  // Contagem de cartões vencidos a partir do índice leve (sem baixar o curso).
   const dueCount = MODULE_META.reduce((n, mod) => n + mod.vocabRefs.filter(([en, lesson]) => {
     if (!progress.completedLessons.includes(lessonKey(mod.id, lesson - 1))) return false;
     const card = progress.srs[`${mod.id}:${en.toLowerCase()}`];
@@ -27,91 +35,93 @@ export default function TrailPage() {
   const next = nextStep(progress);
 
   return (
-    <div className="mx-auto max-w-5xl px-4 pb-24">
-      <header className="relative overflow-hidden rounded-[2rem] bg-leaf-500 px-6 py-10 text-white shadow-[0_6px_0_0_#0f803c] sm:px-10">
-        <div className="absolute -right-10 -top-10 select-none text-[11rem] opacity-10 floaty" aria-hidden>🇺🇸</div>
+    <div className="mx-auto max-w-2xl px-4 pb-28">
+      <header className="relative overflow-hidden rounded-[2rem] bg-grape-600 px-6 py-7 text-white shadow-[0_6px_0_0_#4c1d95]">
+        <div className="absolute -right-8 -top-10 select-none text-[9rem] opacity-10 floaty" aria-hidden>🇺🇸</div>
         <p className="chip bg-white/25 text-white">Do zero ao B2 · teoria em português</p>
-        <h1 className="mt-4 font-display text-4xl font-black sm:text-5xl">english-zero</h1>
-        <p className="mt-3 max-w-xl font-semibold text-leaf-50">
-          Inglês de verdade, passo a passo: {STATS.modules} módulos, {STATS.lessons} lições,
-          {' '}{STATS.vocab} palavras e diálogos com áudio — sem ser cobrado por nada que ainda não foi ensinado.
+        <h1 className="mt-3 font-display text-4xl font-black leading-none">english-zero</h1>
+        <p className="mt-2 max-w-md font-semibold text-grape-100">
+          {STATS.modules} módulos, {STATS.lessons} lições e {STATS.vocab} palavras com áudio —
+          sem ser cobrado por nada que ainda não foi ensinado.
         </p>
-        <div className="mt-6 flex flex-wrap gap-3 text-sm font-bold">
+        <div className="mt-4 flex flex-wrap gap-2 text-sm font-bold">
           <span className="chip bg-white/20 px-3 py-1.5"><Zap size={15} className="text-honey-300" fill="currentColor" /> {progress.xp} XP</span>
           <span className="chip bg-white/20 px-3 py-1.5"><Flame size={15} className="text-honey-300" fill="currentColor" /> {streak} {streak === 1 ? 'dia' : 'dias'} seguidos</span>
           <span className="chip bg-white/20 px-3 py-1.5">Meta de hoje: {todayXp}/{progress.settings.dailyGoalXp} XP</span>
         </div>
-        <div className="mt-5 max-w-md"><ProgressBar value={doneLessons} max={STATS.lessons} barClass="bg-honey-400" trackClass="bg-leaf-700/50" /></div>
-        <p className="mt-2 text-sm font-bold text-leaf-100">{doneLessons} de {STATS.lessons} lições concluídas</p>
+        <div className="mt-4 flex items-center gap-3">
+          <div className="flex-1"><ProgressBar value={doneLessons} max={STATS.lessons} barClass="bg-honey-400" trackClass="bg-black/25" /></div>
+          <span className="text-xs font-extrabold">{doneLessons}/{STATS.lessons} lições</span>
+        </div>
         {next && (
-          <Link to={next.to} className="btn mt-6 inline-flex items-center gap-2 bg-white text-leaf-700 shadow-[0_4px_0_0_#b3f2c6] hover:bg-leaf-50 active:translate-y-1 active:shadow-none">
-            <Play size={18} /> Continuar de onde parei
-            <span className="hidden font-semibold opacity-80 sm:inline">· {next.label}</span>
+          <Link to={next.to} className="btn mt-5 w-full bg-coral-500 text-white shadow-[0_4px_0_0_#b21e36] hover:bg-coral-400 active:translate-y-1 active:shadow-none">
+            <Play size={18} fill="currentColor" /> Continuar de onde parei
+            <span className="hidden font-semibold normal-case tracking-normal opacity-90 sm:inline">· {next.label}</span>
           </Link>
         )}
       </header>
 
-      <nav className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3" aria-label="Atalhos">
-        <Link to="/alfabeto" className="card flex items-center gap-3 p-4 font-extrabold hover:border-sky2-300"><Type className="text-sky2-500" /> Alfabeto com som</Link>
-        <Link to="/sons" className="card flex items-center gap-3 p-4 font-extrabold hover:border-grape-300"><AudioLines className="text-grape-500" /> Sons difíceis</Link>
-        <Link to="/flashcards" className="card flex items-center gap-3 p-4 font-extrabold hover:border-tang-300">
-          <Layers className="text-tang-500" /> Flashcards {dueCount > 0 && <span className="chip bg-coral-500 text-white">{dueCount} vencidos</span>}
-        </Link>
-        <Link to="/simulado" className="card flex items-center gap-3 p-4 font-extrabold hover:border-honey-300"><Trophy className="text-honey-500" /> Simulados</Link>
-        <Link to="/diagnostico" className="card flex items-center gap-3 p-4 font-extrabold hover:border-leaf-300"><Compass className="text-leaf-500" /> Diagnóstico: onde começo?</Link>
-        <Link to="/leitura" className="card flex items-center gap-3 p-4 font-extrabold hover:border-coral-300"><BookOpen className="text-coral-500" /> Leitura e escuta graduadas</Link>
+      <nav className="mt-7 flex gap-2 overflow-x-auto pb-2" aria-label="Atalhos">
+        {SHORTCUTS.map(({ to, label, icon: Icon, circle }) => (
+          <Link key={to} to={to} className="group flex w-[4.75rem] shrink-0 flex-col items-center gap-2 text-center">
+            <span className={`relative flex h-16 w-16 items-center justify-center rounded-full text-white transition group-active:translate-y-1 group-active:shadow-none ${circle}`}>
+              <Icon size={28} strokeWidth={2.5} />
+              {to === '/flashcards' && dueCount > 0 && (
+                <span className="absolute -right-1 -top-1 flex h-6 min-w-6 items-center justify-center rounded-full border-2 border-white bg-coral-500 px-1 text-[11px] font-black text-white dark:border-ink-950">{dueCount}</span>
+              )}
+            </span>
+            <span className="text-xs font-extrabold leading-tight text-ink-600 dark:text-ink-200">{label}</span>
+          </Link>
+        ))}
       </nav>
 
-      <h2 className="mt-10 font-display text-3xl font-black">Seções do curso</h2>
-      <p className="mt-1 text-ink-500 dark:text-ink-300">Escolha uma seção para ver os módulos dela.</p>
+      <h2 className="mt-8 font-display text-3xl font-black">Seções do curso</h2>
+      <p className="mt-1 font-semibold text-ink-500 dark:text-ink-300">Toque numa seção para abrir o mapa dela.</p>
 
-      <div className="mt-6 grid gap-4 sm:grid-cols-2">
+      <div className="mt-5 flex flex-col gap-5">
         {SECTIONS.map(({ id, num, title, desc, canDo }) => {
           const p = sectionProgress(progress, id);
           const current = next?.section === id;
           const state = p.complete ? 'Concluída' : current ? 'Você está aqui' : p.started ? 'Em andamento' : 'A começar';
           const colors = SECTION_COLORS[id];
           return (
-            <article key={id} className={`card flex flex-col overflow-hidden ${current ? `ring-4 ${colors.ring}` : ''}`}>
-              <div className={`${colors.banner} px-6 py-4 text-white`}>
+            <article key={id} className={`relative overflow-hidden rounded-[2rem] px-6 py-6 text-white ${colors.banner} ${current ? 'ring-4 ring-ink-900/15 dark:ring-white/25' : ''}`}>
+              <span className="pointer-events-none absolute -bottom-7 right-3 select-none font-display text-[7rem] font-black leading-none text-white/10" aria-hidden>{id}</span>
+              <div className="relative">
                 <div className="flex items-start justify-between gap-3">
-                  <p className="text-xs font-black uppercase tracking-widest text-white/85">
-                    Seção {num} · {id}
-                  </p>
+                  <p className="text-xs font-black uppercase tracking-widest text-white/85">Seção {num} · {id}</p>
                   <span className="chip shrink-0 bg-white/25 text-white">
                     {p.complete && <CheckCircle2 size={14} />} {state}
                   </span>
                 </div>
-                <h3 className="mt-1 font-display text-2xl font-black leading-tight">
+                <h3 className="mt-1 font-display text-3xl font-black leading-tight">
                   <Link to={sectionPath(id)} className="hover:underline">{title}</Link>
                 </h3>
-              </div>
-              <div className="flex flex-1 flex-col px-6 pb-6">
-              <p className="mt-2 text-sm text-ink-500 dark:text-ink-300">{desc}</p>
-              <p className="mt-2 text-sm font-semibold">{canDo}</p>
-              <div className="mt-5 flex items-center gap-3">
-                <div className="flex-1"><ProgressBar value={p.done} max={p.total} barClass={colors.bar} /></div>
-                <span className="text-sm font-extrabold">{p.pct}%</span>
-              </div>
-              <p className="mt-2 text-xs font-bold text-ink-400">
-                {p.modulesDone} de {p.modulesTotal} módulos concluídos · {p.done} de {p.total} passos (lições + diálogos)
-              </p>
-              <div className="mt-auto flex flex-wrap gap-2 pt-5">
-                {current && next ? (
-                  <>
-                    <Link to={next.to} className="btn-primary inline-flex items-center gap-2">
-                      <Play size={16} /> Continuar
+                <p className="mt-1 max-w-md text-sm font-semibold text-white/90">{desc}</p>
+                <p className="mt-1 max-w-md text-sm font-bold">{canDo}</p>
+                <div className="mt-5 flex items-center gap-3">
+                  <div className="flex-1"><ProgressBar value={p.done} max={p.total} barClass="bg-white" trackClass="bg-black/25" /></div>
+                  <span className="text-sm font-extrabold">{p.pct}%</span>
+                </div>
+                <p className="mt-2 text-xs font-bold text-white/85">
+                  {p.modulesDone} de {p.modulesTotal} módulos concluídos · {p.done} de {p.total} passos (lições + diálogos)
+                </p>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {current && next ? (
+                    <>
+                      <Link to={next.to} className="btn bg-white text-ink-900 shadow-[0_4px_0_0_rgb(0_0_0/0.25)] hover:bg-ink-50 active:translate-y-1 active:shadow-none">
+                        <Play size={16} fill="currentColor" /> Continuar
+                      </Link>
+                      <Link to={sectionPath(id)} className="btn border-2 border-white/60 text-white hover:bg-white/15 active:translate-y-0.5">
+                        Abrir seção <ArrowRight size={15} strokeWidth={3} />
+                      </Link>
+                    </>
+                  ) : (
+                    <Link to={sectionPath(id)} className="btn bg-white text-ink-900 shadow-[0_4px_0_0_rgb(0_0_0/0.25)] hover:bg-ink-50 active:translate-y-1 active:shadow-none">
+                      {p.complete ? 'Revisar' : p.started ? 'Abrir seção' : 'Começar'} <ArrowRight size={15} strokeWidth={3} />
                     </Link>
-                    <Link to={sectionPath(id)} className="btn-soft">
-                      Abrir seção <ArrowRight size={14} />
-                    </Link>
-                  </>
-                ) : (
-                  <Link to={sectionPath(id)} className={`${p.complete ? 'btn-soft' : 'btn-primary inline-flex items-center gap-2'}`}>
-                    {p.complete ? 'Revisar' : p.started ? 'Abrir seção' : 'Começar'} <ArrowRight size={14} />
-                  </Link>
-                )}
-              </div>
+                  )}
+                </div>
               </div>
             </article>
           );
@@ -120,9 +130,9 @@ export default function TrailPage() {
 
       <SkillPanel />
 
-      <footer className="mt-14 rounded-3xl border-2 border-honey-200 bg-honey-100 p-6 text-sm text-ink-800 dark:border-honey-500/30 dark:bg-honey-500/10 dark:text-ink-100">
-        <p className="font-bold">Um selo honesto</p>
-        <p className="mt-1">
+      <footer className="mt-10 rounded-[1.75rem] border-2 border-b-4 border-honey-300 bg-honey-100 p-6 text-sm text-ink-800 dark:border-honey-500/30 dark:bg-honey-500/10 dark:text-ink-100">
+        <p className="font-extrabold">Um selo honesto</p>
+        <p className="mt-1 font-medium">
           O english-zero cobre o núcleo do A1 ao B2 do Quadro Europeu (CEFR) — gramática, vocabulário de alta
           frequência, escuta, leitura, escrita guiada e fala com feedback do navegador. Ele não é um curso oficial
           nem garante nota em exame: é um caminho completo, do zero à independência, com base sólida em cada nível.
