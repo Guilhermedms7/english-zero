@@ -1,0 +1,607 @@
+{
+  "canDo": [
+    "Nomeio meios de transporte e digo como vou aos lugares",
+    "Uso can/can't para habilidade e permissão",
+    "Faço perguntas com what, where, when, who, why e how"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "How do you go to school, Ana?",
+        "pt": "Como você vai para a escola, Ana?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I go by bus. And you?",
+        "pt": "Eu vou de ônibus. E você?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I go by bike. I can ride very fast.",
+        "pt": "Eu vou de bicicleta. Eu sei pedalar muito rápido.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I can't ride a bike. Why do you go by bike?",
+        "pt": "Eu não sei andar de bicicleta. Por que você vai de bicicleta?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Because the bus is slow. When does your bus leave?",
+        "pt": "Porque o ônibus é lento. Quando o seu ônibus sai?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "It leaves at seven thirty. I wait for it every day.",
+        "pt": "Ele sai às sete e meia. Eu espero por ele todos os dias.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Which bus do you take?",
+        "pt": "Qual ônibus você pega?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "The number ten. It arrives at school at eight.",
+        "pt": "O número dez. Ele chega à escola às oito.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Can you swim? We swim on Saturday.",
+        "pt": "Você sabe nadar? Nós vamos ao parque no sábado.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Yes, I can! I love swimming.",
+        "pt": "Sim, eu sei! Eu adoro nadar.",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Ana e Tom conversam no ponto de ônibus de manhã.",
+    "title": "Como você vai para a escola?"
+  },
+  "goal": "Falar de transporte, dizer o que você sabe ou pode fazer e fazer perguntas completas com what, where, when, who, why e how.",
+  "icon": "🚌",
+  "id": "m10",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Meio de transporte usa by: by bus.",
+          "options": [
+            "with",
+            "by",
+            "on"
+          ],
+          "prompt": "Complete: I go to work ___ bus."
+        },
+        {
+          "answer": 1,
+          "explanation": "A exceção é on foot: We go on foot.",
+          "options": [
+            "by foot",
+            "on foot",
+            "with foot"
+          ],
+          "prompt": "Como se diz 'a pé' em inglês?"
+        },
+        {
+          "answer": 0,
+          "audio": "She goes to work by train.",
+          "explanation": "By train significa de trem: She goes to work by train.",
+          "options": [
+            "Ela vai para o trabalho de trem.",
+            "Ela vai para o trabalho de ônibus.",
+            "Ela vai para o trabalho a pé."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 0,
+          "explanation": "Wait pede for: wait for the bus.",
+          "options": [
+            "for",
+            "to",
+            "at"
+          ],
+          "prompt": "Complete: I wait ___ the bus every day."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I go to school by bus.",
+          "pt": "Eu vou para a escola de ônibus."
+        },
+        {
+          "en": "She goes to work by train.",
+          "pt": "Ela vai para o trabalho de trem."
+        },
+        {
+          "en": "We go to the park on foot.",
+          "pt": "Nós vamos ao parque a pé."
+        },
+        {
+          "en": "The train leaves at nine.",
+          "pt": "O trem sai às nove."
+        },
+        {
+          "en": "I wait for the bus every morning.",
+          "pt": "Eu espero o ônibus toda manhã."
+        }
+      ],
+      "focus": "meios de transporte e by/on",
+      "theory": [
+        "Os meios de transporte essenciais: bus (ônibus), train (trem), subway (metrô), taxi, car, bike (bicicleta), motorcycle (moto), plane (avião) e boat (barco). Para dizer como você vai a algum lugar, use by + transporte, sem artigo: by bus · by train · by car · by bike. A exceção é a pé: on foot.",
+        "Repare: não dizemos 'by foot' nem 'with bus'. O padrão é I go to school by bus · She goes to work by train · We go on foot. E o verbo go muda com he/she/it, como você já sabe: goes.",
+        "Para horários e viagens, três verbos ajudam muito: arrive (chegar), leave (sair/partir) e wait (esperar). The train leaves at nine · The bus arrives at ten · I wait for the bus every day. Wait pede for antes da coisa esperada: wait for the bus."
+      ],
+      "tip": {
+        "text": "By bus, by car, by train, by bike — sempre by e sem artigo. Só 'a pé' foge da regra: on foot. Nunca 'by foot'.",
+        "title": "By + transporte, on foot"
+      },
+      "title": "By bus, on foot: transporte"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Can não muda e o verbo fica na forma base: She can drive.",
+          "options": [
+            "She can drives.",
+            "She can drive.",
+            "She cans drive."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Não saber/não poder é can't: I can't swim.",
+          "options": [
+            "can",
+            "can't",
+            "am not"
+          ],
+          "prompt": "Complete: I ___ swim. (não sei)"
+        },
+        {
+          "answer": 0,
+          "audio": "Can you swim?",
+          "explanation": "A pergunta foi 'Can you swim?', então a resposta é 'Yes, I can.'",
+          "options": [
+            "Yes, I can.",
+            "Yes, I do.",
+            "Yes, I am."
+          ],
+          "prompt": "Ouça a pergunta e escolha a melhor resposta."
+        },
+        {
+          "answer": 1,
+          "explanation": "Can I…? pede permissão: Posso sentar aqui?",
+          "options": [
+            "Eu sei sentar aqui?",
+            "Posso sentar aqui?",
+            "Você senta aqui?"
+          ],
+          "prompt": "O que significa 'Can I sit here?'"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I can swim very well.",
+          "pt": "Eu sei nadar muito bem."
+        },
+        {
+          "en": "She can drive a car.",
+          "pt": "Ela sabe dirigir um carro."
+        },
+        {
+          "en": "He can't speak Portuguese.",
+          "pt": "Ele não sabe falar português."
+        },
+        {
+          "en": "Can you help me, please?",
+          "pt": "Você pode me ajudar, por favor?"
+        },
+        {
+          "en": "Can I sit here?",
+          "pt": "Posso sentar aqui?"
+        }
+      ],
+      "focus": "can/can't para habilidade e permissão",
+      "theory": [
+        "Can expressa habilidade (saber/conseguir fazer) e permissão (poder). A estrutura é simples e não muda com a pessoa: I can swim · She can drive · They can speak English. Depois de can, o verbo fica na forma base, sem to e sem -s: She can drive, nunca 'She can drives' nem 'She can to drive'.",
+        "A negativa é can't (cannot): I can't swim · He can't drive. A pronúncia de can't em inglês americano é /kænt/, com a vogal bem aberta — diferente de can /kən/ na fala rápida. Preste atenção: a diferença entre 'posso' e 'não posso' mora nesse som e no t final.",
+        "Para perguntar, can vai para o início: Can you swim? — Yes, I can. / No, I can't. Can I sit here? (Posso sentar aqui?) é permissão. E o pedido educado que você usou na loja agora faz sentido: Can I try it on?"
+      ],
+      "tip": {
+        "text": "Nada de 'she cans' ou 'he can to drive'. Can é igual para todo mundo e o verbo depois dele fica na forma base: She can drive.",
+        "title": "Can não muda nunca"
+      },
+      "title": "I can, I can't: saber e poder"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Lugar pede where: Where does she live?",
+          "options": [
+            "What",
+            "Where",
+            "When"
+          ],
+          "prompt": "Complete: ___ does she live?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Why se responde com because: Because I like it.",
+          "options": [
+            "Because I like it.",
+            "Why I like it.",
+            "At nine."
+          ],
+          "prompt": "Qual é a melhor resposta para 'Why do you study English?'"
+        },
+        {
+          "answer": 0,
+          "audio": "When does the train leave?",
+          "explanation": "When pergunta quando: When does the train leave?",
+          "options": [
+            "Quando o trem sai?",
+            "Onde o trem sai?",
+            "Quem sai de trem?"
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Meio de transporte se pergunta com how: How do you go to school?",
+          "options": [
+            "Who",
+            "How",
+            "What"
+          ],
+          "prompt": "Complete: ___ do you go to school? By bus."
+        }
+      ],
+      "examples": [
+        {
+          "en": "What do you do?",
+          "pt": "O que você faz? (trabalho)"
+        },
+        {
+          "en": "Where does Maya live?",
+          "pt": "Onde a Maya mora?"
+        },
+        {
+          "en": "When does the bus leave?",
+          "pt": "Quando o ônibus sai?"
+        },
+        {
+          "en": "Who is that woman?",
+          "pt": "Quem é aquela mulher?"
+        },
+        {
+          "en": "Why do you study English? Because I like it.",
+          "pt": "Por que você estuda inglês? Porque eu gosto."
+        },
+        {
+          "en": "How do you go to work? By train.",
+          "pt": "Como você vai para o trabalho? De trem."
+        }
+      ],
+      "focus": "perguntas wh- completas",
+      "theory": [
+        "Você já usou várias palavras de pergunta soltas. Agora o mapa completo: what (o quê/qual) · where (onde) · when (quando) · who (quem) · why (por quê) · how (como). Elas abrem a pergunta e o resto segue o padrão que você conhece: What do you do? · Where does she live? · When does the train leave?",
+        "Com o verbo be, a ordem é palavra-wh + be + sujeito: Where is the station? · Who is that man? · How are you? Com verbos comuns, entra do/does: What do you like? · Why does he study English? Repare que a resposta de why começa com because (porque): Why do you study English? — Because I like it.",
+        "How também combina com outras palavras: How old are you? (idade) · How much is it? (preço) · How many…? (quantidade contável). E how do you go…? pergunta o meio: How do you go to school? — By bus."
+      ],
+      "tip": {
+        "text": "Pergunta com why (por quê) se responde com because (porque): Why do you study English? — Because I like it. Não confunda os dois: why pergunta, because responde.",
+        "title": "Why pede because"
+      },
+      "title": "What, where, when, who, why, how"
+    }
+  ],
+  "number": 10,
+  "section": "A1",
+  "subtitle": "Transporte, can/can't e perguntas com wh-",
+  "title": "Ir e vir",
+  "vocab": [
+    {
+      "en": "bus",
+      "exampleEn": "I go to school by bus.",
+      "examplePt": "Eu vou para a escola de ônibus.",
+      "ipa": "/bʌs/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "ônibus"
+    },
+    {
+      "en": "train",
+      "exampleEn": "The train leaves at nine.",
+      "examplePt": "O trem sai às nove.",
+      "ipa": "/treɪn/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "trem"
+    },
+    {
+      "en": "subway",
+      "exampleEn": "She goes by subway every day.",
+      "examplePt": "Ela vai de metrô todos os dias.",
+      "ipa": "/ˈsʌbweɪ/",
+      "lesson": 1,
+      "note": "No inglês britânico, underground ou tube.",
+      "pos": "substantivo",
+      "pt": "metrô"
+    },
+    {
+      "en": "taxi",
+      "exampleEn": "We go to the airport by taxi.",
+      "examplePt": "Nós vamos ao aeroporto de táxi.",
+      "ipa": "/ˈtæksi/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "táxi"
+    },
+    {
+      "en": "car",
+      "exampleEn": "He can drive a car.",
+      "examplePt": "Ele sabe dirigir um carro.",
+      "ipa": "/kɑːr/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "carro"
+    },
+    {
+      "en": "bike",
+      "exampleEn": "I ride my bike on weekends.",
+      "examplePt": "Eu ando de bicicleta nos fins de semana.",
+      "ipa": "/baɪk/",
+      "lesson": 1,
+      "note": "Ride a bike = andar de bicicleta. Passado de ride: rode.",
+      "pos": "substantivo",
+      "pt": "bicicleta"
+    },
+    {
+      "en": "motorcycle",
+      "exampleEn": "My brother has a motorcycle.",
+      "examplePt": "Meu irmão tem uma moto.",
+      "ipa": "/ˈmoʊtərsaɪkəl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "moto"
+    },
+    {
+      "en": "plane",
+      "exampleEn": "The plane arrives at ten.",
+      "examplePt": "O avião chega às dez.",
+      "ipa": "/pleɪn/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "avião"
+    },
+    {
+      "en": "boat",
+      "exampleEn": "We go by boat on weekends.",
+      "examplePt": "Nós vamos de barco nos fins de semana.",
+      "ipa": "/boʊt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "barco"
+    },
+    {
+      "en": "ticket",
+      "exampleEn": "I have a train ticket.",
+      "examplePt": "Eu tenho uma passagem de trem.",
+      "ipa": "/ˈtɪkɪt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "passagem; ingresso; bilhete"
+    },
+    {
+      "en": "driver",
+      "exampleEn": "The bus driver is friendly.",
+      "examplePt": "O motorista do ônibus é simpático.",
+      "ipa": "/ˈdraɪvər/",
+      "lesson": 3,
+      "note": "Friendly = simpático(a).",
+      "pos": "substantivo",
+      "pt": "motorista"
+    },
+    {
+      "en": "trip",
+      "exampleEn": "I like this trip very much.",
+      "examplePt": "Eu gosto muito desta viagem.",
+      "ipa": "/trɪp/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "viagem (curta)"
+    },
+    {
+      "en": "travel",
+      "exampleEn": "They travel by train every year.",
+      "examplePt": "Eles viajam de trem todos os anos.",
+      "ipa": "/ˈtrævəl/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "viajar"
+    },
+    {
+      "en": "arrive",
+      "exampleEn": "The bus arrives at eight.",
+      "examplePt": "O ônibus chega às oito.",
+      "ipa": "/əˈraɪv/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "chegar"
+    },
+    {
+      "en": "leave",
+      "exampleEn": "The train leaves at nine.",
+      "examplePt": "O trem sai às nove.",
+      "ipa": "/liːv/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "sair; partir; deixar"
+    },
+    {
+      "en": "wait",
+      "exampleEn": "I wait for the bus every day.",
+      "examplePt": "Eu espero o ônibus todos os dias.",
+      "ipa": "/weɪt/",
+      "lesson": 1,
+      "note": "Wait for + coisa esperada.",
+      "pos": "verbo",
+      "pt": "esperar"
+    },
+    {
+      "en": "ride",
+      "exampleEn": "Can you ride a bike?",
+      "examplePt": "Você sabe andar de bicicleta?",
+      "ipa": "/raɪd/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "andar de (bike, cavalo)"
+    },
+    {
+      "en": "fly",
+      "exampleEn": "Birds can fly.",
+      "examplePt": "Pássaros sabem voar.",
+      "ipa": "/flaɪ/",
+      "lesson": 2,
+      "note": "Bird = pássaro. Passado de fly: flew.",
+      "pos": "verbo",
+      "pt": "voar; pilotar"
+    },
+    {
+      "en": "swim",
+      "exampleEn": "She can swim very well.",
+      "examplePt": "Ela sabe nadar muito bem.",
+      "ipa": "/swɪm/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "nadar"
+    },
+    {
+      "en": "sing",
+      "exampleEn": "Maya can sing very well.",
+      "examplePt": "Maya sabe cantar muito bem.",
+      "ipa": "/sɪŋ/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "cantar"
+    },
+    {
+      "en": "dance",
+      "exampleEn": "I can't dance, but I like music.",
+      "examplePt": "Eu não sei dançar, mas gosto de música.",
+      "ipa": "/dæns/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "dançar"
+    },
+    {
+      "en": "draw",
+      "exampleEn": "He can draw animals.",
+      "examplePt": "Ele sabe desenhar animais.",
+      "ipa": "/drɔː/",
+      "lesson": 2,
+      "note": "Animal = animal. Passado de draw: drew.",
+      "pos": "verbo",
+      "pt": "desenhar"
+    },
+    {
+      "en": "language",
+      "exampleEn": "English is a language.",
+      "examplePt": "Inglês é um idioma.",
+      "ipa": "/ˈlæŋɡwɪdʒ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "língua; idioma"
+    },
+    {
+      "en": "why",
+      "exampleEn": "Why do you study English?",
+      "examplePt": "Por que você estuda inglês?",
+      "ipa": "/waɪ/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "por quê"
+    },
+    {
+      "en": "because",
+      "exampleEn": "I study English because I like it.",
+      "examplePt": "Eu estudo inglês porque eu gosto.",
+      "ipa": "/bɪˈkɔːz/",
+      "lesson": 3,
+      "pos": "conjunção",
+      "pt": "porque"
+    },
+    {
+      "en": "how",
+      "exampleEn": "How do you go to work?",
+      "examplePt": "Como você vai para o trabalho?",
+      "ipa": "/haʊ/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "como"
+    },
+    {
+      "en": "which",
+      "exampleEn": "Which bus goes to the station?",
+      "examplePt": "Qual ônibus vai para a estação?",
+      "ipa": "/wɪtʃ/",
+      "lesson": 3,
+      "pos": "pronome",
+      "pt": "qual; quais"
+    },
+    {
+      "en": "fast",
+      "exampleEn": "The train is fast.",
+      "examplePt": "O trem é rápido.",
+      "ipa": "/fæst/",
+      "lesson": 1,
+      "pos": "adjetivo/advérbio",
+      "pt": "rápido(a)"
+    },
+    {
+      "en": "slow",
+      "exampleEn": "This bus is slow.",
+      "examplePt": "Este ônibus é lento.",
+      "ipa": "/sloʊ/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "lento(a); devagar"
+    },
+    {
+      "en": "easy",
+      "exampleEn": "English is not easy, but I like it.",
+      "examplePt": "Inglês não é fácil, mas eu gosto.",
+      "ipa": "/ˈiːzi/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "fácil"
+    },
+    {
+      "en": "difficult",
+      "exampleEn": "This question is difficult.",
+      "examplePt": "Esta pergunta é difícil.",
+      "ipa": "/ˈdɪfɪkəlt/",
+      "lesson": 2,
+      "note": "Question = pergunta.",
+      "pos": "adjetivo",
+      "pt": "difícil"
+    },
+    {
+      "en": "safe",
+      "exampleEn": "The subway is safe.",
+      "examplePt": "O metrô é seguro.",
+      "ipa": "/seɪf/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "seguro(a)"
+    }
+  ]
+}

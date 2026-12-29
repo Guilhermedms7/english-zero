@@ -1,0 +1,603 @@
+{
+  "canDo": [
+    "Peço troca ou reembolso com educação",
+    "Falo de preços, desconto e formas de pagamento",
+    "Entendo avisos como 'sold out' e 'out of order'"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Excuse me, I bought this jacket yesterday, but it is broken.",
+        "pt": "Com licença, comprei esta jaqueta ontem, mas ela está quebrada.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I'm sorry about that. Do you have the receipt?",
+        "pt": "Sinto muito por isso. Você tem o recibo?",
+        "speaker": "Cashier"
+      },
+      {
+        "en": "Yes, here it is. Can I exchange the jacket?",
+        "pt": "Sim, aqui está. Posso trocar a jaqueta?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Of course. We have the same jacket in blue and black.",
+        "pt": "Claro. Temos a mesma jaqueta em azul e preto.",
+        "speaker": "Cashier"
+      },
+      {
+        "en": "Can I try the blue one on?",
+        "pt": "Posso experimentar a azul?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Sure. The fitting room is over there, next to the entrance.",
+        "pt": "Claro. O provador fica ali, ao lado da entrada.",
+        "speaker": "Cashier"
+      },
+      {
+        "en": "This one is perfect. Is there a price difference?",
+        "pt": "Esta está perfeita. Há diferença de preço?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "No, it is the same price. And today it is on sale, so here is a small refund too.",
+        "pt": "Não, é o mesmo preço. E hoje ela está em promoção, então aqui está um pequeno reembolso também.",
+        "speaker": "Cashier"
+      },
+      {
+        "en": "What a nice surprise! Thank you for the great service.",
+        "pt": "Que surpresa boa! Obrigada pelo ótimo atendimento.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "You're welcome. Keep the new receipt, please.",
+        "pt": "De nada. Guarde o novo recibo, por favor.",
+        "speaker": "Cashier"
+      }
+    ],
+    "setting": "Ana comprou uma jaqueta ontem, mas ela está quebrada. Ela volta à loja com o recibo.",
+    "title": "Trocando a jaqueta"
+  },
+  "goal": "Comprar, pagar, trocar um produto com defeito e entender placas e avisos comuns.",
+  "icon": "🛍️",
+  "id": "m37",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Refund é o reembolso. Receipt é o recibo e discount é desconto.",
+          "options": [
+            "Can I get a refund, please?",
+            "Can I get a receipt, please?",
+            "Can I get a discount, please?"
+          ],
+          "prompt": "Você quer o dinheiro de volta. O que você pede?"
+        },
+        {
+          "answer": 1,
+          "explanation": "O bloco é pay for: pay for the tickets. Em português 'pagar os ingressos' não tem preposição, mas em inglês o for aparece.",
+          "options": [
+            "to",
+            "for",
+            "of"
+          ],
+          "prompt": "Complete: 'I paid ___ the tickets by card.'"
+        },
+        {
+          "answer": 2,
+          "audio": "Can I try it on?",
+          "explanation": "Try on é experimentar roupa. Devolver seria take back.",
+          "options": [
+            "Posso devolver?",
+            "Posso pagar agora?",
+            "Posso experimentar?"
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 0,
+          "explanation": "Broken é quebrado/com defeito. Sold out é esgotado e on sale é em promoção.",
+          "options": [
+            "broken",
+            "on sale",
+            "sold out"
+          ],
+          "prompt": "O celular parou de funcionar. Ele está…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Excuse me, this shirt is too small. Can I exchange it?",
+          "pt": "Com licença, esta camisa está pequena demais. Posso trocar?"
+        },
+        {
+          "en": "Do you have the receipt?",
+          "pt": "Você tem o recibo?"
+        },
+        {
+          "en": "The phone is broken. Can I get a refund?",
+          "pt": "O celular está quebrado. Posso ter o reembolso?"
+        },
+        {
+          "en": "Where is the fitting room?",
+          "pt": "Onde fica o provador?"
+        },
+        {
+          "en": "I paid for the shoes by card.",
+          "pt": "Paguei os sapatos no cartão."
+        },
+        {
+          "en": "She took the dress back to the store.",
+          "pt": "Ela devolveu o vestido à loja."
+        }
+      ],
+      "focus": "receipt, refund, exchange, take back",
+      "theory": [
+        "Quando algo vem com defeito ou no tamanho errado, você volta à loja: I bought this jacket yesterday, but it is broken / too small. Can I exchange it? (Posso trocar?) Se quiser o dinheiro de volta: Can I get a refund, please? Guarde sempre o receipt (recibo/nota), porque a loja quase sempre pede: Do you have the receipt?",
+        "Combinações úteis: try on (experimentar roupa) · take back (devolver à loja) · pay for (pagar por) · look for (procurar) · put on (vestir) · take off (tirar roupa/sapato). Note o pay for: em inglês você paga for a thing — I paid for the shoes.",
+        "Na loja, palavras do dia a dia: customer (cliente) · cashier (caixa, a pessoa) · shelf (prateleira) · aisle (corredor) · basket (cestinha) · cart (carrinho) · fitting room (provador). Perguntas prontas: Where is the fitting room? · Do you have this in a bigger size? · Can I try it on?"
+      ],
+      "tip": {
+        "text": "Exchange é trocar o produto; refund é o dinheiro de volta. E atenção: 'change', que você já conhece como 'mudar', também pode ser pode ser o troco (coins and bills) ou o verbo trocar de roupa (change clothes) — o contexto decide.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Na loja: trocar, devolver e pedir reembolso"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Off depois do número indica desconto: 20% off = 20% de desconto.",
+          "options": [
+            "20% mais caro",
+            "20% de desconto",
+            "20 produtos grátis"
+          ],
+          "prompt": "Uma placa diz '20% off'. Isso significa…"
+        },
+        {
+          "answer": 2,
+          "explanation": "Pay by card é a forma fixa. Para dinheiro vivo: pay in cash.",
+          "options": [
+            "Can I pay with cash card?",
+            "Can I pay in card?",
+            "Can I pay by card?"
+          ],
+          "prompt": "Como você diz 'Posso pagar no cartão?'"
+        },
+        {
+          "answer": 0,
+          "audio": "Keep the change.",
+          "explanation": "Keep the change = fique com o troco. Change aqui é o troco, não 'mudança'.",
+          "options": [
+            "Keep the change.",
+            "Keep the chance.",
+            "Keep the chain."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Excuse me + I think amacia a reclamação. As outras soam como briga e dificultam a solução.",
+          "options": [
+            "This bill is wrong! Fix it now!",
+            "Excuse me, I think there is a mistake on the bill.",
+            "You made a mistake. I want my money."
+          ],
+          "prompt": "Qual reclamação é a mais educada?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can I pay in cash?",
+          "pt": "Posso pagar em dinheiro?"
+        },
+        {
+          "en": "These shoes are on sale: 30% off!",
+          "pt": "Estes sapatos estão em promoção: 30% de desconto!"
+        },
+        {
+          "en": "Keep the change, thank you.",
+          "pt": "Fique com o troco, obrigado."
+        },
+        {
+          "en": "Excuse me, I think there is a mistake on the bill.",
+          "pt": "Com licença, acho que há um erro na conta."
+        },
+        {
+          "en": "It was a bargain: only five dollars.",
+          "pt": "Foi uma pechincha: só cinco dólares."
+        },
+        {
+          "en": "Do you take credit cards?",
+          "pt": "Vocês aceitam cartão de crédito?"
+        }
+      ],
+      "focus": "cash, credit card, debit card, discount, on sale",
+      "theory": [
+        "Formas de pagar: pay in cash (em dinheiro) · pay by card (no cartão) · credit card (cartão de crédito) · debit card (cartão de débito). Você já conhece change (mudar); como substantivo, também é o troco: Keep the change (fique com o troco). A conta de um serviço é bill; a nota de dinheiro também é bill no inglês americano (a ten-dollar bill), e moeda é coin.",
+        "Promoções: on sale (em promoção) · discount (desconto) · 20% off (20% de desconto) · bargain (pechincha, ótimo preço) · price tag (etiqueta de preço). Perguntas úteis: How much is it with the discount? · Is it on sale? · Can I pay by card?",
+        "Para reclamar sem brigar, use a estrutura educada: Excuse me, I think there is a mistake. The price tag says ten dollars, but I paid fifteen. Começar com Excuse me e I think amacia a reclamação e resolve quase tudo."
+      ],
+      "tip": {
+        "text": "'Actually' não é 'atualmente' — é 'na verdade'. E 'pretend' não é 'pretender': é 'fingir'. Para pretender/planejar, use plan to ou intend to.",
+        "title": "Falso amigo"
+      },
+      "title": "Dinheiro: preços, desconto e pagamento"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Sold out = esgotado. Não há mais ingressos para vender.",
+          "options": [
+            "a bilheteria está fechada para almoço",
+            "os ingressos estão em promoção",
+            "não há mais ingressos"
+          ],
+          "prompt": "Na bilheteria, um aviso diz 'SOLD OUT'. Isso quer dizer que…"
+        },
+        {
+          "answer": 0,
+          "explanation": "Out of order significa fora de funcionamento: o elevador está quebrado.",
+          "options": [
+            "usar a escada",
+            "empurrar a porta",
+            "esperar na fila"
+          ],
+          "prompt": "Um aviso no elevador diz 'OUT OF ORDER'. Você deve…"
+        },
+        {
+          "answer": 1,
+          "audio": "Free entry today.",
+          "explanation": "Free entry = entrada gratuita. Delivery seria entrega e repair, conserto.",
+          "options": [
+            "A entrega é grátis.",
+            "A entrada é grátis.",
+            "O conserto é grátis."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Made in + lugar = feito em/no lugar. É uma estrutura para reconhecer em placas e etiquetas.",
+          "options": [
+            "feito para o Brasil",
+            "vendido no Brasil",
+            "feito no Brasil"
+          ],
+          "prompt": "'Made in Brazil' em uma etiqueta significa…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The tickets are sold out.",
+          "pt": "Os ingressos estão esgotados."
+        },
+        {
+          "en": "Sorry, the elevator is out of order.",
+          "pt": "Desculpe, o elevador está fora de funcionamento."
+        },
+        {
+          "en": "This bag was made in Brazil.",
+          "note": "só reconhecimento por enquanto",
+          "pt": "Esta bolsa foi feita no Brasil."
+        },
+        {
+          "en": "Please use the other entrance.",
+          "pt": "Por favor, use a outra entrada."
+        },
+        {
+          "en": "Is there a guarantee for the phone?",
+          "pt": "O celular tem garantia?"
+        },
+        {
+          "en": "Delivery is free this week.",
+          "pt": "A entrega é grátis esta semana."
+        }
+      ],
+      "focus": "sold out, out of order, no entry, emergency exit, made in…",
+      "theory": [
+        "Avisos em inglês são curtos e diretos. Os mais comuns: Entrance (entrada) · Exit (saída) · No entry (entrada proibida) · Emergency exit (saída de emergência) · Push (empurre) · Pull (puxe) · Open (aberto) · Closed (fechado) · Sold out (esgotado) · Out of order (fora de funcionamento, quebrado) · No smoking (proibido fumar) · Free entry (entrada gratuita).",
+        "Você também vai ver frases como Made in Brazil (feito no Brasil) e Written by… (escrito por…). Não precisa produzir essa estrutura agora — basta reconhecer: made in + lugar indica onde algo foi feito. É leitura de sobrevivência, muito cobrada em provas de nível A2.",
+        "Serviços: repair (consertar/reparo) · service (serviço/atendimento) · guarantee ou warranty (garantia) · delivery (entrega) · line (fila; no britânico, queue). Frases prontas: The elevator is out of order. · Tickets are sold out. · Is delivery free?"
+      ],
+      "tip": {
+        "text": "Em placas, não procure frase completa: procure a palavra-chave. 'Sold out' na bilheteria = não há mais ingressos. 'Out of order' no elevador = use a escada.",
+        "title": "Dica de leitura"
+      },
+      "title": "Placas e avisos do dia a dia"
+    }
+  ],
+  "number": 37,
+  "section": "A2",
+  "subtitle": "Lojas, dinheiro, reclamações educadas e avisos",
+  "title": "Comprando e resolvendo problemas",
+  "vocab": [
+    {
+      "en": "receipt",
+      "exampleEn": "Keep the receipt, please.",
+      "examplePt": "Guarde o recibo, por favor.",
+      "ipa": "/rɪˈsit/",
+      "lesson": 1,
+      "note": "o p não é pronunciado",
+      "pos": "substantivo",
+      "pt": "recibo, nota"
+    },
+    {
+      "en": "refund",
+      "exampleEn": "Can I get a refund?",
+      "examplePt": "Posso ter um reembolso?",
+      "ipa": "/ˈrifʌnd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "reembolso"
+    },
+    {
+      "en": "exchange",
+      "exampleEn": "Can I exchange this shirt?",
+      "examplePt": "Posso trocar esta camisa?",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "trocar (produto)"
+    },
+    {
+      "en": "customer",
+      "exampleEn": "The customer is always right.",
+      "examplePt": "O cliente sempre tem razão.",
+      "ipa": "/ˈkʌstəmər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "cliente"
+    },
+    {
+      "en": "cashier",
+      "exampleEn": "Ask the cashier for help.",
+      "examplePt": "Peça ajuda ao caixa.",
+      "ipa": "/kæˈʃɪr/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "caixa (pessoa)"
+    },
+    {
+      "en": "shelf",
+      "exampleEn": "The milk is on that shelf.",
+      "examplePt": "O leite está naquela prateleira.",
+      "ipa": "/ʃelf/",
+      "lesson": 1,
+      "note": "plural: shelves",
+      "pos": "substantivo",
+      "pt": "prateleira"
+    },
+    {
+      "en": "aisle",
+      "exampleEn": "Rice is in aisle three.",
+      "examplePt": "O arroz fica no corredor três.",
+      "ipa": "/aɪl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "corredor (de loja)"
+    },
+    {
+      "en": "basket",
+      "exampleEn": "Put the bread in the basket.",
+      "examplePt": "Coloque o pão na cestinha.",
+      "ipa": "/ˈbæskɪt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "cestinha"
+    },
+    {
+      "en": "fitting room",
+      "exampleEn": "The fitting room is over there.",
+      "examplePt": "O provador fica ali.",
+      "ipa": "/ˈfɪtɪŋ rum/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "provador"
+    },
+    {
+      "en": "take back",
+      "exampleEn": "I took the shoes back yesterday.",
+      "examplePt": "Devolvi os sapatos ontem.",
+      "ipa": "/teɪk bæk/",
+      "lesson": 1,
+      "pos": "verbo frasal",
+      "pt": "devolver (à loja)"
+    },
+    {
+      "en": "pay for",
+      "exampleEn": "Who paid for dinner?",
+      "examplePt": "Quem pagou o jantar?",
+      "ipa": "/peɪ fɔr/",
+      "lesson": 1,
+      "pos": "verbo + preposição",
+      "pt": "pagar por"
+    },
+    {
+      "en": "broken",
+      "exampleEn": "My watch is broken.",
+      "examplePt": "Meu relógio está quebrado.",
+      "ipa": "/ˈbroʊkən/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "quebrado, com defeito"
+    },
+    {
+      "en": "cash",
+      "exampleEn": "I only have cash today.",
+      "examplePt": "Hoje só tenho dinheiro vivo.",
+      "ipa": "/kæʃ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "dinheiro (vivo)"
+    },
+    {
+      "en": "credit card",
+      "exampleEn": "She paid by credit card.",
+      "examplePt": "Ela pagou no cartão de crédito.",
+      "ipa": "/ˈkredɪt kɑrd/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "cartão de crédito"
+    },
+    {
+      "en": "price tag",
+      "exampleEn": "The price tag says twenty dollars.",
+      "examplePt": "A etiqueta de preço diz vinte dólares.",
+      "ipa": "/praɪs tæɡ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "etiqueta de preço"
+    },
+    {
+      "en": "bill",
+      "exampleEn": "Can we have the bill, please?",
+      "examplePt": "Podemos pedir a conta, por favor?",
+      "ipa": "/bɪl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "conta; nota de dinheiro"
+    },
+    {
+      "en": "coin",
+      "exampleEn": "I need a coin for the bus.",
+      "examplePt": "Preciso de uma moeda para o ônibus.",
+      "ipa": "/kɔɪn/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "moeda"
+    },
+    {
+      "en": "debit card",
+      "exampleEn": "Can I pay by debit card?",
+      "examplePt": "Posso pagar no cartão de débito?",
+      "ipa": "/ˈdebɪt kɑrd/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "cartão de débito"
+    },
+    {
+      "en": "discount",
+      "exampleEn": "Students get a discount.",
+      "examplePt": "Estudantes têm desconto.",
+      "ipa": "/ˈdɪskaʊnt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "desconto"
+    },
+    {
+      "en": "on sale",
+      "exampleEn": "These bags are on sale.",
+      "examplePt": "Estas bolsas estão em promoção.",
+      "ipa": "/ɑn seɪl/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "em promoção"
+    },
+    {
+      "en": "bargain",
+      "exampleEn": "That jacket was a bargain.",
+      "examplePt": "Aquela jaqueta foi uma pechincha.",
+      "ipa": "/ˈbɑrɡən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "pechincha"
+    },
+    {
+      "en": "complain",
+      "exampleEn": "He complained about the noise.",
+      "examplePt": "Ele reclamou do barulho.",
+      "ipa": "/kəmˈpleɪn/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "reclamar"
+    },
+    {
+      "en": "no entry",
+      "exampleEn": "The sign says: no entry.",
+      "examplePt": "A placa diz: entrada proibida.",
+      "ipa": "/noʊ ˈentri/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "entrada proibida"
+    },
+    {
+      "en": "emergency exit",
+      "exampleEn": "The emergency exit is at the back.",
+      "examplePt": "A saída de emergência fica nos fundos.",
+      "ipa": "/ɪˈmɜrdʒənsi ˈeɡzɪt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "saída de emergência"
+    },
+    {
+      "en": "sold out",
+      "exampleEn": "The concert is sold out.",
+      "examplePt": "O show está esgotado.",
+      "ipa": "/soʊld aʊt/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "esgotado"
+    },
+    {
+      "en": "out of order",
+      "exampleEn": "The printer is out of order.",
+      "examplePt": "A impressora está fora de funcionamento.",
+      "ipa": "/aʊt ʌv ˈɔrdər/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "fora de funcionamento"
+    },
+    {
+      "en": "repair",
+      "exampleEn": "Can you repair my bike?",
+      "examplePt": "Você pode consertar minha bicicleta?",
+      "ipa": "/rɪˈper/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "consertar; conserto"
+    },
+    {
+      "en": "guarantee",
+      "exampleEn": "The guarantee is for one year.",
+      "examplePt": "A garantia é de um ano.",
+      "ipa": "/ˌɡerənˈti/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "garantia"
+    },
+    {
+      "en": "delivery",
+      "exampleEn": "Delivery takes two days.",
+      "examplePt": "A entrega leva dois dias.",
+      "ipa": "/dɪˈlɪvəri/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "entrega"
+    },
+    {
+      "en": "line",
+      "exampleEn": "There is a long line today.",
+      "examplePt": "Há uma fila longa hoje.",
+      "ipa": "/laɪn/",
+      "lesson": 3,
+      "note": "No inglês britânico, fila é queue.",
+      "pos": "substantivo",
+      "pt": "fila"
+    },
+    {
+      "en": "service",
+      "exampleEn": "The service here is excellent.",
+      "examplePt": "O atendimento aqui é excelente.",
+      "ipa": "/ˈsɜrvɪs/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "serviço, atendimento"
+    }
+  ]
+}

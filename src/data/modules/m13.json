@@ -1,0 +1,621 @@
+{
+  "canDo": [
+    "Digo minha profissão e pergunto a dos outros",
+    "Falo da minha rotina de trabalho e estudo",
+    "Uso at, on e in para falar de horários, dias e meses"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Tom, what do you do?",
+        "pt": "Tom, qual é a sua profissão?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I'm a programmer. I work for a big company.",
+        "pt": "Sou programador. Trabalho para uma empresa grande.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Do you work in an office every day?",
+        "pt": "Você trabalha num escritório todo dia?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Usually, yes. But today I'm working at home.",
+        "pt": "Geralmente, sim. Mas hoje estou trabalhando em casa.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "And you, Maya? What do you do?",
+        "pt": "E você, Maya? Qual é a sua profissão?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I'm a designer. I work in an office near the park.",
+        "pt": "Sou designer. Trabalho num escritório perto do parque.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Maya is busy. She has a meeting at three today.",
+        "pt": "A Maya está ocupada. Ela tem uma reunião às três hoje.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Yes, and Ana has an exam on Friday!",
+        "pt": "Sim, e a Ana tem uma prova na sexta-feira!",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Yes! I study in the evening every day.",
+        "pt": "Sim! Estudo à noite todo dia.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Good luck, Ana. You're learning fast!",
+        "pt": "Boa sorte, Ana. Você está aprendendo rápido!",
+        "speaker": "Tom"
+      }
+    ],
+    "setting": "Ana encontra Tom e Maya num café depois da aula. Ela quer saber o que eles fazem da vida.",
+    "title": "Café com os amigos"
+  },
+  "goal": "Falar da minha profissão e dos meus estudos, e dizer quando as coisas acontecem.",
+  "icon": "💼",
+  "id": "m13",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Antes de profissão usamos a/an, e engineer começa com som de vogal: an engineer.",
+          "options": [
+            "an",
+            "— (nada)",
+            "a"
+          ],
+          "prompt": "Complete: \"She is ___ engineer.\""
+        },
+        {
+          "answer": 1,
+          "explanation": "What do you do? pergunta a profissão. What are you doing now? pergunta o que a pessoa está fazendo agora.",
+          "options": [
+            "How do you work?",
+            "What do you do?",
+            "What are you doing now?"
+          ],
+          "prompt": "Qual pergunta pede a profissão da pessoa?"
+        },
+        {
+          "answer": 2,
+          "audio": "He's a driver.",
+          "explanation": "Você ouviu \"He's a driver\" — driver é motorista. Singer é cantor e writer é escritor.",
+          "options": [
+            "He's a singer.",
+            "He's a writer.",
+            "He's a driver."
+          ],
+          "prompt": "Ouça e escolha a profissão que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Trabalhar para uma empresa é work for a company. In é para o local (in an office) e at para instituições (at a school).",
+          "options": [
+            "at",
+            "for",
+            "in"
+          ],
+          "prompt": "Complete: \"Tom works ___ a company.\""
+        }
+      ],
+      "examples": [
+        {
+          "en": "What do you do?",
+          "pt": "Qual é a sua profissão?"
+        },
+        {
+          "en": "I'm a student. I study English.",
+          "pt": "Sou estudante. Estudo inglês."
+        },
+        {
+          "en": "Maya is a designer. She works in an office.",
+          "pt": "A Maya é designer. Ela trabalha num escritório."
+        },
+        {
+          "en": "He's a police officer.",
+          "pt": "Ele é policial."
+        },
+        {
+          "en": "Ms. Carter is a teacher. She works at a school.",
+          "pt": "A Ms. Carter é professora. Ela trabalha numa escola."
+        }
+      ],
+      "focus": "I'm a teacher · He works in an office",
+      "theory": [
+        "A pergunta para profissão é: What do you do? (O que você faz? / Qual é sua profissão?). A resposta usa be + a/an + profissão: I'm a teacher. (Sou professora.) · He's an engineer. (Ele é engenheiro.) · She's a nurse. (Ela é enfermeira.) · They're students. (Eles são estudantes.) O a/an nunca some: \"I am engineer\" está errado.",
+        "Profissões deste módulo: teacher (professor/a), student (estudante), engineer (engenheiro/a), nurse (enfermeiro/a), cook (cozinheiro/a), waiter (garçom/garçonete), singer (cantor/a), actor (ator/atriz), farmer (fazendeiro/a), police officer (policial), firefighter (bombeiro/a), writer (escritor/a), programmer (programador/a), designer (designer), manager (gerente) e driver (motorista). Quase todas servem para homem e mulher, sem mudar a palavra. E ainda: artist (artista), scientist (cientista), lawyer (advogado/a), baker (padeiro/a) e mechanic (mecânico/a).",
+        "Para o local de trabalho: work in an office (trabalhar num escritório), work in a hospital (num hospital), work at a school (numa escola), work for a company (para uma empresa). E repare na diferença: job é o emprego/cargo (I have a new job. = Tenho um emprego novo.), e work é o verbo trabalhar ou o trabalho em geral (I work every day. = Trabalho todo dia.)."
+      ],
+      "tip": {
+        "text": "Em português dizemos \"sou professor\", sem artigo. Em inglês, o a/an é obrigatório antes da profissão: I'm a teacher, she's an engineer. Esquecer esse a é um dos erros mais comuns de brasileiros — e dos mais fáceis de corrigir.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "What do you do? Profissões"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Com she (Ms. Carter), o present simple pede -es: teaches. Teach sozinho é para I/you/we/they.",
+          "options": [
+            "teaching",
+            "teach",
+            "teaches"
+          ],
+          "prompt": "Complete: \"Ms. Carter ___ English.\" (ensina)"
+        },
+        {
+          "answer": 0,
+          "explanation": "Homework é incontável: sem a e sem -s. I have homework today.",
+          "options": [
+            "I have homework today.",
+            "I have a homework today.",
+            "I have homeworks today."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 1,
+          "audio": "The lesson starts at nine.",
+          "explanation": "Você ouviu \"The lesson starts at nine\" — start é começar. Finish seria terminar.",
+          "options": [
+            "A reunião é às nove.",
+            "A aula começa às nove.",
+            "A aula termina às nove."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "Meeting é reunião. Exam é prova e lesson é lição/aula.",
+          "options": [
+            "lesson",
+            "exam",
+            "meeting"
+          ],
+          "prompt": "Como se diz \"reunião\" em inglês?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I study English every day.",
+          "pt": "Estudo inglês todo dia."
+        },
+        {
+          "en": "Ms. Carter teaches our class.",
+          "pt": "A Ms. Carter ensina nossa turma."
+        },
+        {
+          "en": "I have a meeting at three.",
+          "pt": "Tenho uma reunião às três."
+        },
+        {
+          "en": "The exam is on Friday.",
+          "pt": "A prova é na sexta-feira."
+        },
+        {
+          "en": "Are you free today? I'm busy.",
+          "pt": "Você está livre hoje? Estou ocupado."
+        }
+      ],
+      "focus": "class, lesson, homework, exam · start/finish",
+      "theory": [
+        "Três verbos que brasileiros confundem: study (estudar), learn (aprender) e teach (ensinar). I study English every day. (Estudo inglês todo dia.) · I'm learning English. (Estou aprendendo inglês.) · Ms. Carter teaches English. (A Ms. Carter ensina inglês.) Repare no teaches com -es, como você viu no módulo 6: he/she/it pede -s no present simple.",
+        "O vocabulário da rotina: class (aula/turma), lesson (lição/aula), homework (lição de casa), exam (prova/exame) e meeting (reunião). Frases do dia a dia: I have English class today. (Tenho aula de inglês hoje.) · I have a meeting at three. (Tenho uma reunião às três.) · The lesson starts at nine. (A aula começa às nove.) · Class finishes at eleven. (A aula termina às onze.) Start é começar e finish é terminar. As matérias da escola: math (matemática), science (ciências), history (história) e geography (geografia) — subject é a palavra para matéria.",
+        "Dois adjetivos para o seu dia: busy (ocupado) e free (livre). I'm busy today. (Estou ocupado hoje.) · Are you free on Saturday? (Você está livre no sábado?) E para o relógio da rotina: early (cedo) e late (tarde/atrasado): I start work early. (Começo a trabalhar cedo.) · Don't be late! (Não se atrase!)"
+      ],
+      "tip": {
+        "text": "Homework (lição de casa) é incontável: dizemos I have homework, sem a e sem plural — nada de \"homeworks\". E learn não é \"estudar\": você study (estuda) para learn (aprender). I study English and I'm learning a lot! (Estudo inglês e estou aprendendo muito!)",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Study, learn, teach: a vida de estudante"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Every day indica rotina, então present simple com -ies para she: studies. Is studying seria para agora.",
+          "options": [
+            "is studying",
+            "studies",
+            "study"
+          ],
+          "prompt": "Complete: \"She ___ English every day.\""
+        },
+        {
+          "answer": 2,
+          "explanation": "Dia pede on (on Monday) e hora pede at (at three). A escadinha: at hora, on dia, in mês.",
+          "options": [
+            "at / on",
+            "in / at",
+            "on / at"
+          ],
+          "prompt": "Complete: \"The meeting is ___ Monday ___ three.\""
+        },
+        {
+          "answer": 0,
+          "audio": "Today he's working at home.",
+          "explanation": "Você ouviu \"Today he's working at home\" — today + continuous indica algo temporário, só hoje.",
+          "options": [
+            "Hoje ele está trabalhando em casa.",
+            "Ele está em casa agora, sem trabalhar.",
+            "Ele trabalha em casa todo dia."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 0,
+          "explanation": "A exceção famosa: at night. Já in the morning e in the evening usam in.",
+          "options": [
+            "I study at night.",
+            "I study on night.",
+            "I study in the night."
+          ],
+          "prompt": "Qual frase está correta?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Tom works every day, but today he's working at home.",
+          "pt": "O Tom trabalha todo dia, mas hoje ele está trabalhando em casa."
+        },
+        {
+          "en": "Class starts at nine o'clock.",
+          "pt": "A aula começa às nove horas."
+        },
+        {
+          "en": "We have a meeting on Monday.",
+          "pt": "Temos uma reunião na segunda-feira."
+        },
+        {
+          "en": "Ana is studying in the evening.",
+          "pt": "A Ana está estudando à noite."
+        },
+        {
+          "en": "My birthday is in May.",
+          "pt": "Meu aniversário é em maio."
+        }
+      ],
+      "focus": "present simple × continuous · at 7, on Monday, in June",
+      "theory": [
+        "Agora você tem dois presentes e precisa escolher: present simple para rotina e fatos (I work every day. = Trabalho todo dia.), present continuous para o momento ou algo temporário (I'm working now. = Estou trabalhando agora.). Compare: Maya works in an office. (rotina dela) · Today she's working at home. (só hoje) · Ana studies English every day. · Right now she's studying for an exam. As palavras-chave ajudam: every day, usually, always pedem simple; now, right now, today pedem continuous.",
+        "Para dizer quando, três preposições dividem o trabalho. At para horas: at seven (às sete), at three o'clock. On para dias: on Monday (na segunda), on Friday, on Saturday. In para meses, estações e partes do dia: in June (em junho), in winter (no inverno), in the morning (de manhã), in the afternoon (à tarde), in the evening (à noite, no começo da noite). A exceção famosa: at night (à noite) usa at, não in.",
+        "Juntando tudo: I start work at nine. (Começo a trabalhar às nove.) · We have class on Tuesday and Thursday. (Temos aula na terça e na quinta.) · My exam is in December. (Minha prova é em dezembro.) · I study in the evening. (Estudo à noite.) Guarde o trio como uma escadinha: at + hora, on + dia, in + mês."
+      ],
+      "tip": {
+        "text": "Pense do menor para o maior: at seven (hora) → on Monday (dia) → in June (mês). Quanto maior o período, \"mais dentro\" você está: in. E a única exceção para decorar: at night.",
+        "title": "Macete da escadinha"
+      },
+      "title": "Rotina ou agora? E at/on/in com tempo"
+    }
+  ],
+  "number": 13,
+  "section": "A1",
+  "subtitle": "Profissões, rotina × agora, e at/on/in com tempo",
+  "title": "Trabalho e estudos",
+  "vocab": [
+    {
+      "en": "job",
+      "exampleEn": "I have a new job.",
+      "examplePt": "Tenho um emprego novo.",
+      "ipa": "/dʒɑb/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "emprego, cargo"
+    },
+    {
+      "en": "artist",
+      "pt": "artista",
+      "ipa": "/ˈɑrtɪst/",
+      "pos": "substantivo",
+      "exampleEn": "She's an artist.",
+      "examplePt": "Ela é artista.",
+      "lesson": 1
+    },
+    {
+      "en": "office",
+      "exampleEn": "Maya works in an office.",
+      "examplePt": "A Maya trabalha num escritório.",
+      "ipa": "/ˈɔfɪs/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "escritório"
+    },
+    {
+      "en": "company",
+      "exampleEn": "He works for a big company.",
+      "examplePt": "Ele trabalha para uma empresa grande.",
+      "ipa": "/ˈkʌmpəni/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "empresa"
+    },
+    {
+      "en": "scientist",
+      "pt": "cientista",
+      "ipa": "/ˈsaɪəntɪst/",
+      "pos": "substantivo",
+      "exampleEn": "He's a scientist.",
+      "examplePt": "Ele é cientista.",
+      "lesson": 1
+    },
+    {
+      "en": "lawyer",
+      "pt": "advogado, advogada",
+      "ipa": "/ˈlɔjər/",
+      "pos": "substantivo",
+      "exampleEn": "She's a lawyer.",
+      "examplePt": "Ela é advogada.",
+      "lesson": 1
+    },
+    {
+      "en": "engineer",
+      "exampleEn": "He's an engineer.",
+      "examplePt": "Ele é engenheiro.",
+      "ipa": "/ˌɛndʒɪˈnɪr/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "engenheiro, engenheira"
+    },
+    {
+      "en": "nurse",
+      "exampleEn": "She's a nurse. She works in a hospital.",
+      "examplePt": "Ela é enfermeira. Ela trabalha num hospital.",
+      "ipa": "/nɜrs/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "enfermeiro, enfermeira"
+    },
+    {
+      "en": "waiter",
+      "exampleEn": "The waiter is kind.",
+      "examplePt": "O garçom é gentil.",
+      "ipa": "/ˈweɪtər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "garçom, garçonete"
+    },
+    {
+      "en": "singer",
+      "exampleEn": "She's a singer.",
+      "examplePt": "Ela é cantora.",
+      "ipa": "/ˈsɪŋər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "cantor, cantora"
+    },
+    {
+      "en": "actor",
+      "exampleEn": "He's an actor.",
+      "examplePt": "Ele é ator.",
+      "ipa": "/ˈæktər/",
+      "lesson": 1,
+      "note": "Hoje actor serve para ator e atriz.",
+      "pos": "substantivo",
+      "pt": "ator, atriz"
+    },
+    {
+      "en": "farmer",
+      "exampleEn": "The farmer works outside.",
+      "examplePt": "O fazendeiro trabalha lá fora.",
+      "ipa": "/ˈfɑrmər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "fazendeiro, fazendeira"
+    },
+    {
+      "en": "baker",
+      "pt": "padeiro, padeira",
+      "ipa": "/ˈbeɪkər/",
+      "pos": "substantivo",
+      "exampleEn": "The baker works early in the morning.",
+      "examplePt": "O padeiro trabalha cedo de manhã.",
+      "lesson": 2
+    },
+    {
+      "en": "police officer",
+      "exampleEn": "She's a police officer.",
+      "examplePt": "Ela é policial.",
+      "ipa": "/pəˈlis ˈɔfɪsər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "policial"
+    },
+    {
+      "en": "firefighter",
+      "exampleEn": "The firefighter is strong.",
+      "examplePt": "O bombeiro é forte.",
+      "ipa": "/ˈfaɪərˌfaɪtər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "bombeiro, bombeira"
+    },
+    {
+      "en": "writer",
+      "exampleEn": "She's a writer.",
+      "examplePt": "Ela é escritora.",
+      "ipa": "/ˈraɪtər/",
+      "lesson": 2,
+      "note": "O w é mudo: writer soa \"RÁI-ter\".",
+      "pos": "substantivo",
+      "pt": "escritor, escritora"
+    },
+    {
+      "en": "programmer",
+      "exampleEn": "Tom is a programmer.",
+      "examplePt": "O Tom é programador.",
+      "ipa": "/ˈproʊˌɡræmər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "programador, programadora"
+    },
+    {
+      "en": "designer",
+      "exampleEn": "Maya is a designer.",
+      "examplePt": "A Maya é designer.",
+      "ipa": "/dɪˈzaɪnər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "designer"
+    },
+    {
+      "en": "manager",
+      "exampleEn": "The manager is busy today.",
+      "examplePt": "O gerente está ocupado hoje.",
+      "ipa": "/ˈmænɪdʒər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "gerente"
+    },
+    {
+      "en": "mechanic",
+      "pt": "mecânico, mecânica",
+      "ipa": "/məˈkænɪk/",
+      "pos": "substantivo",
+      "exampleEn": "He's a mechanic.",
+      "examplePt": "Ele é mecânico.",
+      "lesson": 2
+    },
+    {
+      "en": "meeting",
+      "exampleEn": "I have a meeting at three.",
+      "examplePt": "Tenho uma reunião às três.",
+      "ipa": "/ˈmitɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "reunião"
+    },
+    {
+      "en": "class",
+      "exampleEn": "We have English class today.",
+      "examplePt": "Temos aula de inglês hoje.",
+      "ipa": "/klæs/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "aula; turma"
+    },
+    {
+      "en": "lesson",
+      "exampleEn": "The lesson starts at nine.",
+      "examplePt": "A aula começa às nove.",
+      "ipa": "/ˈlɛsən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "lição, aula"
+    },
+    {
+      "en": "homework",
+      "exampleEn": "I have homework today.",
+      "examplePt": "Tenho lição de casa hoje.",
+      "ipa": "/ˈhoʊmˌwɜrk/",
+      "lesson": 2,
+      "note": "Incontável: sem a, sem plural.",
+      "pos": "substantivo",
+      "pt": "lição de casa"
+    },
+    {
+      "en": "exam",
+      "exampleEn": "The exam is on Friday.",
+      "examplePt": "A prova é na sexta-feira.",
+      "ipa": "/ɪɡˈzæm/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "prova, exame"
+    },
+    {
+      "en": "math",
+      "pt": "matemática",
+      "ipa": "/mæθ/",
+      "pos": "substantivo",
+      "exampleEn": "I study math on Mondays.",
+      "examplePt": "Estudo matemática às segundas.",
+      "note": "Nos EUA é math; no inglês britânico, maths.",
+      "lesson": 2
+    },
+    {
+      "en": "learn",
+      "exampleEn": "I'm learning English.",
+      "examplePt": "Estou aprendendo inglês.",
+      "ipa": "/lɜrn/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "aprender"
+    },
+    {
+      "en": "science",
+      "pt": "ciências",
+      "ipa": "/ˈsaɪəns/",
+      "pos": "substantivo",
+      "exampleEn": "Science is interesting.",
+      "examplePt": "Ciências é interessante.",
+      "lesson": 2
+    },
+    {
+      "en": "busy",
+      "exampleEn": "I'm busy today.",
+      "examplePt": "Estou ocupado hoje.",
+      "ipa": "/ˈbɪzi/",
+      "lesson": 3,
+      "note": "Busy soa \"BÍ-zi\", apesar da escrita com u.",
+      "pos": "adjetivo",
+      "pt": "ocupado"
+    },
+    {
+      "en": "free",
+      "exampleEn": "Are you free on Saturday?",
+      "examplePt": "Você está livre no sábado?",
+      "ipa": "/fri/",
+      "lesson": 3,
+      "note": "Free é livre (tempo) e também grátis (preço).",
+      "pos": "adjetivo",
+      "pt": "livre; grátis"
+    },
+    {
+      "en": "history",
+      "pt": "história (matéria)",
+      "ipa": "/ˈhɪstəri/",
+      "pos": "substantivo",
+      "exampleEn": "We have history class on Tuesday.",
+      "examplePt": "Temos aula de história na terça.",
+      "lesson": 3
+    },
+    {
+      "en": "geography",
+      "pt": "geografia",
+      "ipa": "/dʒiˈɑɡrəfi/",
+      "pos": "substantivo",
+      "exampleEn": "I like geography.",
+      "examplePt": "Geografia é minha matéria favorita.",
+      "note": "favorite = favorito; subject = matéria.",
+      "lesson": 3
+    },
+    {
+      "en": "university",
+      "pt": "universidade",
+      "ipa": "/ˌjunɪˈvɜrsəti/",
+      "pos": "substantivo",
+      "exampleEn": "Ana studies at a university.",
+      "examplePt": "A Ana estuda numa universidade.",
+      "lesson": 3
+    },
+    {
+      "en": "college",
+      "pt": "faculdade",
+      "ipa": "/ˈkɑlɪdʒ/",
+      "pos": "substantivo",
+      "exampleEn": "He's a college student.",
+      "examplePt": "Ele é estudante universitário.",
+      "lesson": 3
+    }
+  ]
+}

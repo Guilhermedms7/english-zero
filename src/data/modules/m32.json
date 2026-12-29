@@ -1,0 +1,597 @@
+{
+  "canDo": [
+    "Uso phrasal verbs comuns de tecnologia",
+    "Peço e dou instruções simples no celular e no computador",
+    "Comparo aparelhos e falo de preço e bateria",
+    "Escrevo mensagens curtas e claras"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Tom, could you help me set up my new phone?",
+        "pt": "Tom, você poderia me ajudar a configurar meu celular novo?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Sure! Turn it on first.",
+        "pt": "Claro! Ligue-o primeiro.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "OK. Now I need to log in to my account, but I forgot my password.",
+        "pt": "Tá. Agora eu preciso entrar na minha conta, mas esqueci minha senha.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Click here and create a new password. Never share it with anyone.",
+        "pt": "Clique aqui e crie uma senha nova. Nunca a compartilhe com ninguém.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Done! Now I'm downloading my favorite apps.",
+        "pt": "Pronto! Agora estou baixando meus aplicativos favoritos.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "This phone is much faster than your old one.",
+        "pt": "Este celular é muito mais rápido que o seu antigo.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Yes, and the screen is bigger. How long does the battery last?",
+        "pt": "Sim, e a tela é maior. Quanto tempo a bateria dura?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "It lasts all day. But don't forget your charger when you travel.",
+        "pt": "Ela dura o dia todo. Mas não esqueça seu carregador quando viajar.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Good idea. Look, I'm uploading our photos now.",
+        "pt": "Boa ideia. Olha, estou enviando nossas fotos agora.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Great! Share the best one with Maya.",
+        "pt": "Ótimo! Compartilhe a melhor com a Maya.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I will. Thanks for your help, Tom!",
+        "pt": "Vou compartilhar. Obrigada pela ajuda, Tom!",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Ana comprou um celular novo e pede ajuda a Tom para configurar tudo.",
+    "title": "O celular novo da Ana"
+  },
+  "goal": "Falar de celular, computador e internet, pedir ajuda com tecnologia e comparar aparelhos.",
+  "icon": "📱",
+  "id": "m32",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Com pronome, a palavrinha vem depois dele: Turn it off.",
+          "options": [
+            "on it",
+            "it",
+            "off it"
+          ],
+          "prompt": "Complete: \"The TV is too loud. Turn ___ off, please.\""
+        },
+        {
+          "answer": 2,
+          "explanation": "Look up significa procurar uma informação, como uma palavra no dicionário.",
+          "options": [
+            "Olhar para cima e ver uma palavra",
+            "Escrever uma palavra nova",
+            "Procurar uma palavra (no dicionário, por exemplo)"
+          ],
+          "prompt": "O que significa \"look up a word\"?"
+        },
+        {
+          "answer": 0,
+          "audio": "I can't log in to my account.",
+          "explanation": "A frase ouvida foi I can't log in to my account (não consigo entrar na minha conta).",
+          "options": [
+            "I can't log in to my account.",
+            "I can log in to my account.",
+            "I can't log out of my account."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "Com o pronome it, o phrasal verb se separa: send it back.",
+          "options": [
+            "Send back it to the store.",
+            "Send to back it the store.",
+            "Send it back to the store."
+          ],
+          "prompt": "Qual frase está correta?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Turn on the computer, please.",
+          "pt": "Ligue o computador, por favor."
+        },
+        {
+          "en": "Turn it off before you leave.",
+          "pt": "Desligue-o antes de sair."
+        },
+        {
+          "en": "I can't log in to my account.",
+          "pt": "Eu não consigo entrar na minha conta."
+        },
+        {
+          "en": "Look up the word in the dictionary.",
+          "pt": "Procure a palavra no dicionário."
+        },
+        {
+          "en": "He set up the new printer yesterday.",
+          "pt": "Ele configurou a impressora nova ontem."
+        },
+        {
+          "en": "The phone was broken, so I sent it back.",
+          "pt": "O celular estava quebrado, então eu o devolvi."
+        }
+      ],
+      "focus": "turn on/off · log in/out · look up · set up · send back",
+      "theory": [
+        "Phrasal verbs são verbos com uma palavrinha depois (on, off, up, in, out) que muda o sentido. Na tecnologia, os mais úteis são: turn on (ligar), turn off (desligar), log in (entrar na conta), log out (sair da conta), look up (procurar uma informação), set up (configurar; montar) e send back (devolver enviando). Você já conhece alguns de viagem e compras, como check in e try on.",
+        "Com substantivos, a palavrinha pode vir antes ou depois: Turn on the computer ou Turn the computer on — os dois estão certos. Mas com pronomes (it, them), ela vem no meio, obrigatoriamente: Turn it on, nunca Turn on it. O mesmo vale para look it up e send it back.",
+        "Cuidado com o sentido literal: look up não é \"olhar para cima\" quando você procura uma palavra no dicionário, e set up não é \"colocar para cima\". Aprenda cada phrasal verb como um bloco único, com um exemplo seu: I look up new words every day."
+      ],
+      "tip": {
+        "text": "Pronome no meio, sempre: turn it on, turn it off, look it up, send it back. Se você lembrar só de uma regra dos phrasal verbs, que seja essa.",
+        "title": "Macete do pronome"
+      },
+      "title": "Ligar, desligar, entrar: phrasal verbs"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Download é baixar da internet para o aparelho.",
+          "options": [
+            "Baixar um aplicativo",
+            "Apagar um aplicativo",
+            "Comprar um celular"
+          ],
+          "prompt": "O que significa \"download an app\"?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Depois de don't, o verbo fica na forma base: Don't delete.",
+          "options": [
+            "deleting",
+            "delete",
+            "to delete"
+          ],
+          "prompt": "Complete: \"Don't ___ that file! I need it.\""
+        },
+        {
+          "answer": 2,
+          "audio": "Could you help me update my phone?",
+          "explanation": "O pedido foi Could you help me update my phone?, então a resposta aceita ajudar.",
+          "options": [
+            "Yes, I am from Brazil.",
+            "No, I don't like coffee.",
+            "Sure, give me your phone."
+          ],
+          "prompt": "Ouça o pedido e escolha a melhor resposta."
+        },
+        {
+          "answer": 1,
+          "explanation": "Arquivo é file: Save the file.",
+          "options": [
+            "Save the line.",
+            "Save the file.",
+            "Save the actual."
+          ],
+          "prompt": "Como se diz \"Salve o arquivo\"?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I downloaded a new app yesterday.",
+          "pt": "Eu baixei um aplicativo novo ontem."
+        },
+        {
+          "en": "She is uploading a video now.",
+          "pt": "Ela está enviando um vídeo agora."
+        },
+        {
+          "en": "Save the file before you close it.",
+          "pt": "Salve o arquivo antes de fechá-lo."
+        },
+        {
+          "en": "Don't delete those photos!",
+          "pt": "Não apague essas fotos!"
+        },
+        {
+          "en": "Could you help me update my phone?",
+          "pt": "Você poderia me ajudar a atualizar meu celular?"
+        },
+        {
+          "en": "Never share your password.",
+          "pt": "Nunca compartilhe sua senha."
+        }
+      ],
+      "focus": "download / upload / save / delete / share · instruções com imperativos",
+      "theory": [
+        "Para usar aparelhos, você precisa de verbos de ação: download (baixar), upload (enviar para a internet), save (salvar), delete (apagar), share (compartilhar), click (clicar), print (imprimir) e update (atualizar). Eles funcionam como verbos normais: I downloaded the app. She is uploading a photo. Don't delete that file!",
+        "Dar instruções em inglês é fácil com imperativos, que você já conhece das direções e das receitas: Click here. Save the file. Don't share your password. Para pedir ajuda de forma educada, junte could you ou can you: Could you help me set up my phone?",
+        "Duas palavras que confundem brasileiros: file é arquivo (não \"fila\"), e actual significa real, de verdade — não \"atual\". Para \"atual\", use current ou updated. E lembre: password é senha, e nunca se compartilha: Never share your password with anyone."
+      ],
+      "tip": {
+        "text": "File = arquivo. Actual = real/de verdade (the actual price = o preço de verdade). Para \"atual\", diga current. Esses falsos amigos aparecem muito em tecnologia.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "No celular e no computador"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Adjetivos curtos ganham -er no comparativo: fast → faster.",
+          "options": [
+            "faster",
+            "more fast",
+            "fastest"
+          ],
+          "prompt": "Complete: \"This phone is ___ than mine.\""
+        },
+        {
+          "answer": 1,
+          "explanation": "Adjetivos longos usam more: more useful than.",
+          "options": [
+            "It's usefuler than the old one.",
+            "It's more useful than the old one.",
+            "It's the more useful than the old one."
+          ],
+          "prompt": "Qual frase compara corretamente?"
+        },
+        {
+          "answer": 0,
+          "audio": "How long does the battery last?",
+          "explanation": "A pergunta foi How long does the battery last?, então a resposta fala da duração da bateria.",
+          "options": [
+            "It lasts all day.",
+            "It is on the table.",
+            "Yes, I bought it yesterday."
+          ],
+          "prompt": "Ouça a pergunta e escolha a melhor resposta."
+        },
+        {
+          "answer": 0,
+          "explanation": "A palavra mais comum e segura é laptop. Notebook em inglês é principalmente \"caderno\" (também existe notebook computer, mas laptop é o uso do dia a dia).",
+          "options": [
+            "laptop",
+            "cellphone",
+            "keyboard"
+          ],
+          "prompt": "Como se diz \"notebook\" (computador) em inglês?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "This laptop is faster than mine.",
+          "pt": "Este notebook é mais rápido que o meu."
+        },
+        {
+          "en": "The new phone is more expensive, but the camera is better.",
+          "pt": "O celular novo é mais caro, mas a câmera é melhor."
+        },
+        {
+          "en": "How long does the battery last?",
+          "pt": "Quanto tempo a bateria dura?"
+        },
+        {
+          "en": "It lasts all day.",
+          "pt": "Ela dura o dia todo."
+        },
+        {
+          "en": "This tablet is lighter than that one.",
+          "pt": "Este tablet é mais leve que aquele."
+        },
+        {
+          "en": "Hi Maya, I sent you the file. Thanks!",
+          "pt": "Oi, Maya, eu te enviei o arquivo. Obrigado(a)!"
+        }
+      ],
+      "focus": "comparativos revisados · faster / cheaper / more useful · mensagens curtas",
+      "theory": [
+        "Para escolher um aparelho, compare: This phone is faster than mine (este celular é mais rápido que o meu). The battery is better. It's more expensive, but it's more useful. Você já sabe formar comparativos desde o M19; aqui eles ganham vocabulário novo: fast, slow, cheap, expensive, useful, light, heavy e o tamanho da tela, screen.",
+        "Perguntas úteis na loja ou para um amigo: How long does the battery last? (quanto tempo a bateria dura?), How much memory does it have? e Is it easy to use? Respostas curtas: It lasts all day. It has a lot of memory. Yes, it's very easy.",
+        "Nas mensagens, o inglês é curto e direto, mas continua educado: Hi Tom, I can't log in. Can you help me? Thanks! Evite escrever tudo em maiúsculas (parece grito) e termine pedidos com please ou thanks. Clareza vale mais que velocidade."
+      ],
+      "tip": {
+        "text": "\"Celular\" em inglês americano é cell phone ou só phone; smartphone é o aparelho em si. Não diga cellular para o aparelho — cellular é o adjetivo da rede. E \"notebook\" para computador é laptop.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Comparando aparelhos e mandando mensagens"
+    }
+  ],
+  "number": 32,
+  "section": "A2",
+  "subtitle": "Aparelhos, internet e phrasal verbs do dia a dia",
+  "title": "Tecnologia e mensagens",
+  "vocab": [
+    {
+      "en": "turn on",
+      "exampleEn": "Turn on the computer, please.",
+      "examplePt": "Ligue o computador, por favor.",
+      "ipa": "/tɜːrn ɑːn/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "ligar (aparelho)"
+    },
+    {
+      "en": "turn off",
+      "exampleEn": "Turn it off before you leave.",
+      "examplePt": "Desligue-o antes de sair.",
+      "ipa": "/tɜːrn ɔːf/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "desligar (aparelho)"
+    },
+    {
+      "en": "log in",
+      "exampleEn": "I can't log in to my account.",
+      "examplePt": "Eu não consigo entrar na minha conta.",
+      "ipa": "/lɔːɡ ɪn/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "entrar (na conta)"
+    },
+    {
+      "en": "log out",
+      "exampleEn": "Log out when you finish.",
+      "examplePt": "Saia da conta quando terminar.",
+      "ipa": "/lɔːɡ aʊt/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "sair (da conta)"
+    },
+    {
+      "en": "look up",
+      "exampleEn": "Look up the word in the dictionary.",
+      "examplePt": "Procure a palavra no dicionário.",
+      "ipa": "/lʊk ʌp/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "procurar (informação)"
+    },
+    {
+      "en": "set up",
+      "exampleEn": "He set up the new printer yesterday.",
+      "examplePt": "Ele configurou a impressora nova ontem.",
+      "ipa": "/set ʌp/",
+      "lesson": 1,
+      "note": "Passado: set up (não muda).",
+      "pos": "verbo",
+      "pt": "configurar; montar"
+    },
+    {
+      "en": "send back",
+      "exampleEn": "The phone was broken, so I sent it back.",
+      "examplePt": "O celular estava quebrado, então eu o devolvi.",
+      "ipa": "/send bæk/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "devolver (enviando)"
+    },
+    {
+      "en": "account",
+      "exampleEn": "I have an account on this website.",
+      "examplePt": "Eu tenho uma conta neste site.",
+      "ipa": "/əˈkaʊnt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "conta (de usuário)"
+    },
+    {
+      "en": "password",
+      "exampleEn": "Never share your password.",
+      "examplePt": "Nunca compartilhe sua senha.",
+      "ipa": "/ˈpæswɜːrd/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "senha"
+    },
+    {
+      "en": "website",
+      "exampleEn": "The school website is very useful.",
+      "examplePt": "O site da escola é muito útil.",
+      "ipa": "/ˈwebsaɪt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "site"
+    },
+    {
+      "en": "app",
+      "exampleEn": "I downloaded a new app yesterday.",
+      "examplePt": "Eu baixei um aplicativo novo ontem.",
+      "ipa": "/æp/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "aplicativo"
+    },
+    {
+      "en": "download",
+      "exampleEn": "Download the file and save it.",
+      "examplePt": "Baixe o arquivo e salve-o.",
+      "ipa": "/ˌdaʊnˈloʊd/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "baixar (da internet)"
+    },
+    {
+      "en": "upload",
+      "exampleEn": "She is uploading a video now.",
+      "examplePt": "Ela está enviando um vídeo agora.",
+      "ipa": "/ˌʌpˈloʊd/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "enviar (para a internet)"
+    },
+    {
+      "en": "file",
+      "exampleEn": "Save the file before you close it.",
+      "examplePt": "Salve o arquivo antes de fechá-lo.",
+      "ipa": "/faɪl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "arquivo"
+    },
+    {
+      "en": "delete",
+      "exampleEn": "Don't delete those photos!",
+      "examplePt": "Não apague essas fotos!",
+      "ipa": "/dɪˈliːt/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "apagar; excluir"
+    },
+    {
+      "en": "share",
+      "exampleEn": "Share the photo with your friends.",
+      "examplePt": "Compartilhe a foto com seus amigos.",
+      "ipa": "/ʃer/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "compartilhar"
+    },
+    {
+      "en": "click",
+      "exampleEn": "Click here to log in.",
+      "examplePt": "Clique aqui para entrar.",
+      "ipa": "/klɪk/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "clicar"
+    },
+    {
+      "en": "update",
+      "exampleEn": "Could you help me update my phone?",
+      "examplePt": "Você poderia me ajudar a atualizar meu celular?",
+      "ipa": "/ˌʌpˈdeɪt/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "atualizar; atualização"
+    },
+    {
+      "en": "screen",
+      "exampleEn": "This phone has a big screen.",
+      "examplePt": "Este celular tem uma tela grande.",
+      "ipa": "/skriːn/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "tela"
+    },
+    {
+      "en": "keyboard",
+      "exampleEn": "The keyboard is very light.",
+      "examplePt": "O teclado é muito leve.",
+      "ipa": "/ˈkiːbɔːrd/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "teclado"
+    },
+    {
+      "en": "battery",
+      "exampleEn": "How long does the battery last?",
+      "examplePt": "Quanto tempo a bateria dura?",
+      "ipa": "/ˈbætəri/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "bateria"
+    },
+    {
+      "en": "charger",
+      "exampleEn": "I forgot my charger at home.",
+      "examplePt": "Eu esqueci meu carregador em casa.",
+      "ipa": "/ˈtʃɑːrdʒər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "carregador"
+    },
+    {
+      "en": "laptop",
+      "exampleEn": "This laptop is faster than mine.",
+      "examplePt": "Este notebook é mais rápido que o meu.",
+      "ipa": "/ˈlæptɑːp/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "notebook (computador)"
+    },
+    {
+      "en": "tablet",
+      "exampleEn": "This tablet is lighter than that one.",
+      "examplePt": "Este tablet é mais leve que aquele.",
+      "ipa": "/ˈtæblət/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "tablet"
+    },
+    {
+      "en": "device",
+      "exampleEn": "You can use the app on any device.",
+      "examplePt": "Você pode usar o aplicativo em qualquer aparelho.",
+      "ipa": "/dɪˈvaɪs/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "aparelho; dispositivo"
+    },
+    {
+      "en": "software",
+      "exampleEn": "The new software is faster.",
+      "examplePt": "O programa novo é mais rápido.",
+      "ipa": "/ˈsɔːftwer/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "programa; software"
+    },
+    {
+      "en": "connection",
+      "exampleEn": "The internet connection is slow today.",
+      "examplePt": "A conexão de internet está lenta hoje.",
+      "ipa": "/kəˈnekʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "conexão"
+    },
+    {
+      "en": "online",
+      "exampleEn": "I bought the phone online.",
+      "examplePt": "Eu comprei o celular on-line.",
+      "ipa": "/ˌɑːnˈlaɪn/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "on-line; na internet"
+    },
+    {
+      "en": "smartphone",
+      "exampleEn": "This smartphone has a great camera.",
+      "examplePt": "Este smartphone tem uma ótima câmera.",
+      "ipa": "/ˈsmɑːrtfoʊn/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "smartphone; celular inteligente"
+    },
+    {
+      "en": "headphones",
+      "exampleEn": "I listen to music with my headphones.",
+      "examplePt": "Eu ouço música com meus fones de ouvido.",
+      "ipa": "/ˈhedfoʊnz/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "fones de ouvido"
+    }
+  ]
+}

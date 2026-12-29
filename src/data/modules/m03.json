@@ -1,0 +1,635 @@
+{
+  "canDo": [
+    "Nomeio os membros da família",
+    "Uso my, your, his, her, our e their",
+    "Uso o 's de posse (Ana's mother)",
+    "Digo o que tenho com have/has e pergunto who"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "This is a photo of my family.",
+        "pt": "Esta é uma foto da minha família.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Who is she?",
+        "pt": "Quem é ela?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "She's my mother. Her name is Maria.",
+        "pt": "Ela é minha mãe. O nome dela é Maria.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "And who is he?",
+        "pt": "E quem é ele?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "He's my father. His name is Carlos.",
+        "pt": "Ele é meu pai. O nome dele é Carlos.",
+        "speaker": "Ana"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Is Lucas your brother?",
+        "pt": "O Lucas é seu irmão?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Yes! I have one brother, Lucas.",
+        "pt": "Sim! Tenho um irmão, o Lucas."
+      },
+      {
+        "en": "How old is Lucas?",
+        "pt": "Quantos anos o Lucas tem?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "He's seventeen. And we have a pet too!",
+        "pt": "Ele tem dezessete. E nós temos um animal de estimação também!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Your family is nice, Ana!",
+        "pt": "Sua família é legal, Ana!",
+        "speaker": "Maya"
+      }
+    ],
+    "setting": "Ana mostra uma foto da família para Tom e Maya.",
+    "title": "A foto da família"
+  },
+  "goal": "Falar da sua família, dizer de quem são as coisas e o que você tem.",
+  "icon": "👨‍👩‍👧",
+  "id": "m03",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Dela é her: her father. His father seria 'o pai dele'.",
+          "options": [
+            "her father",
+            "his father",
+            "their father"
+          ],
+          "prompt": "Como se diz 'o pai dela'?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Sua irmã, falando de você: my sister. O her name confirma que é uma mulher.",
+          "options": [
+            "your",
+            "my",
+            "his"
+          ],
+          "prompt": "Complete: 'This is ___ sister. Her name is Maria.' (falando da sua irmã)"
+        },
+        {
+          "answer": 2,
+          "audio": "She's my sister.",
+          "explanation": "Você ouviu She's my sister: 'Ela é minha irmã'.",
+          "options": [
+            "Ele é meu irmão.",
+            "Ela é minha mãe.",
+            "Ela é minha irmã."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 0,
+          "explanation": "My não muda e mother é singular: My mother is happy.",
+          "options": [
+            "My mother is happy.",
+            "My mothers is happy.",
+            "Mine mother is happy."
+          ],
+          "prompt": "Qual frase está certa?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "This is my mother. She's Brazilian.",
+          "pt": "Esta é minha mãe. Ela é brasileira."
+        },
+        {
+          "en": "He's my brother. His name is Lucas.",
+          "pt": "Ele é meu irmão. O nome dele é Lucas."
+        },
+        {
+          "en": "Her father is American.",
+          "pt": "O pai dela é americano."
+        },
+        {
+          "en": "Our family is happy.",
+          "pt": "Nossa família é feliz."
+        },
+        {
+          "en": "Their sister is a student.",
+          "pt": "A irmã deles é aluna."
+        },
+        {
+          "en": "Your mother is nice!",
+          "pt": "Sua mãe é legal!"
+        }
+      ],
+      "focus": "my / your / his / her / our / their + família",
+      "theory": [
+        "Para dizer de quem é algo, o inglês usa palavras curtinhas antes do substantivo: my (meu/minha) · your (seu/sua, de você ou de vocês) · his (dele) · her (dela) · our (nosso/nossa) · their (deles/delas). Repare que elas não mudam com masculino/feminino nem com singular/plural: my mother (minha mãe), my father (meu pai), my friends (meus amigos) — o my é sempre my.",
+        "O ponto que mais confunde brasileiro é his × her: his é 'dele' e her é 'dela', e quem manda é o dono, não a coisa. His mother é a mãe dele; her father é o pai dela. Em português 'sua mãe' é ambíguo; em inglês você é obrigado a dizer de quem é.",
+        "Com os possessivos você apresenta a família: This is my mother. (Esta é minha mãe.) · She's my sister. (Ela é minha irmã.) · He's my brother. (Ele é meu irmão.) As palavras da família mais usadas: mother (mãe) · father (pai) · sister (irmã) · brother (irmão) · family (família). No dia a dia, mãe e pai também são mom e dad, as formas carinhosas."
+      ],
+      "tip": {
+        "text": "Antes de falar, pergunte: 'de quem é?' Se o dono é homem, his; se é mulher, her. 'A mãe dele' = his mother. 'O pai dela' = her father.",
+        "title": "His é dele, her é dela"
+      },
+      "title": "My mother, your father: possessivos"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "O dono vem primeiro com 's: Tom's sister.",
+          "options": [
+            "The sister of Tom",
+            "Tom's sister",
+            "Sister Tom's"
+          ],
+          "prompt": "Como se diz 'a irmã do Tom'?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Parents são o pai e a mãe. Avós são grandparents.",
+          "options": [
+            "meus parentes",
+            "meus avós",
+            "meus pais"
+          ],
+          "prompt": "'My parents' significa:"
+        },
+        {
+          "answer": 0,
+          "audio": "Ana's family is happy.",
+          "explanation": "Você ouviu Ana's family is happy: 'A família da Ana é feliz'.",
+          "options": [
+            "Ana's family is happy.",
+            "Ana is family happy.",
+            "Her family are happy."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Child tem plural especial: children. Nada de 'childs'.",
+          "options": [
+            "childs",
+            "children",
+            "childes"
+          ],
+          "prompt": "Qual é o plural de child?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ana's mother and father are Brazilian.",
+          "pt": "A mãe e o pai da Ana são brasileiros."
+        },
+        {
+          "en": "Tom's sister is seventeen.",
+          "pt": "A irmã do Tom tem dezessete anos."
+        },
+        {
+          "en": "Her grandparents are happy.",
+          "pt": "Os avós dela estão felizes."
+        },
+        {
+          "en": "They are husband and wife.",
+          "pt": "Eles são marido e mulher."
+        },
+        {
+          "en": "My aunt and my uncle are nice.",
+          "pt": "Minha tia e meu tio são legais."
+        },
+        {
+          "en": "Two children and three people.",
+          "pt": "Duas crianças e três pessoas."
+        }
+      ],
+      "focus": "parents / grandparents / children · 's de posse",
+      "theory": [
+        "A família completa: parents (pais, o casal) · son (filho) · daughter (filha) · husband (marido) · wife (esposa) · baby (bebê) · child (criança) · children (crianças) · grandmother (avó) · grandfather (avô) · aunt (tia) · uncle (tio) · cousin (primo/prima). Avó e avô no carinho são grandma e grandpa. Repare: parents é só 'os pais'; 'parentes' em geral é outra palavra, relatives.",
+        "Para dizer de quem é algo usando o nome da pessoa, coloque 's depois do nome: Ana's mother (a mãe da Ana) · Tom's sister (a irmã do Tom) · Maya's family (a família da Maya). É o contrário do português: em inglês o dono vem primeiro, depois a coisa. Ana's mother, palavra por palavra, é 'da Ana, a mãe'.",
+        "Duas palavras têm plural especial que você já encontra aqui: child vira children (crianças) e person (pessoa) vira people (pessoas/gente). Você estuda os plurais a fundo no próximo módulo; por enquanto, guarde esses dois pares como blocos: one child, two children · one person, two people."
+      ],
+      "tip": {
+        "text": "Parents são só o pai e a mãe. Para tios, primos e o resto da família, diga family: 'My family is big' cobre todo mundo. É o falso amigo número um deste módulo.",
+        "title": "Parents não é 'parentes'"
+      },
+      "title": "Ana's family: a família toda e o 's"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Com she, have vira has: She has two brothers.",
+          "options": [
+            "have",
+            "is",
+            "has"
+          ],
+          "prompt": "Complete: 'She ___ two brothers.'"
+        },
+        {
+          "answer": 0,
+          "explanation": "Quem é who: Who is she? What é 'o quê' e where é 'onde'.",
+          "options": [
+            "Who is she?",
+            "What is she?",
+            "Where is she?"
+          ],
+          "prompt": "Como se pergunta 'Quem é ela?'"
+        },
+        {
+          "answer": 1,
+          "audio": "I have one brother.",
+          "explanation": "Você ouviu I have one brother: 'Tenho um irmão'.",
+          "options": [
+            "Ele tem um irmão.",
+            "Tenho um irmão.",
+            "Tenho vinte anos."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Com they usa-se have: They have a pet. Has é só para he/she/it.",
+          "options": [
+            "They has a pet.",
+            "They is a pet.",
+            "They have a pet."
+          ],
+          "prompt": "Qual frase está certa?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I have one brother and two sisters.",
+          "pt": "Tenho um irmão e duas irmãs."
+        },
+        {
+          "en": "She has a pet. His name is Rex.",
+          "pt": "Ela tem um animal de estimação. O nome dele é Rex."
+        },
+        {
+          "en": "Who is he? — He's my uncle.",
+          "pt": "Quem é ele? — Ele é meu tio."
+        },
+        {
+          "en": "This is a photo of my family.",
+          "pt": "Esta é uma foto da minha família."
+        },
+        {
+          "en": "They have two children.",
+          "pt": "Eles têm duas crianças."
+        },
+        {
+          "en": "He is a man. She is a woman.",
+          "pt": "Ele é um homem. Ela é uma mulher."
+        }
+      ],
+      "focus": "have / has (posse) · Who is she?",
+      "theory": [
+        "Para dizer o que você tem, use have: I have · you have · we have · they have. Com he, she e it, o have vira has: he has · she has. Exemplos: I have one brother. (Tenho um irmão.) · She has two sisters. (Ela tem duas irmãs.) · They have a big family — repare que aqui já aparece o a (um/uma), que você estuda no próximo módulo; por enquanto, use números: one, two, three.",
+        "Cuidado com a idade: have é posse, não idade. 'Tenho vinte anos' continua sendo I'm twenty, como você viu no Módulo 2. Have entra para família, coisas e animais: I have a pet. (Tenho um animal de estimação.) · He has a phone. (Ele tem um telefone.)",
+        "Para perguntar quem é alguém, use who: Who is she? (Quem é ela?) — She's my cousin. (Ela é minha prima.) · Who is he? — He's Maya's uncle. (Ele é o tio da Maya.) E para mostrar uma foto: This is a photo of my family. (Esta é uma foto da minha família.) As palavras man (homem), woman (mulher), person (pessoa) e people (pessoas) fecham o vocabulário de gente deste módulo."
+      ],
+      "tip": {
+        "text": "Com he/she/it, have vira has — sempre. 'She have a brother' é erro que entrega o brasileiro na hora. Repita o bloco: he has, she has, it has.",
+        "title": "He has, she has"
+      },
+      "title": "I have a brother: have/has e who"
+    }
+  ],
+  "number": 3,
+  "section": "A1",
+  "subtitle": "Família, possessivos e o verbo have",
+  "title": "Minha família",
+  "vocab": [
+    {
+      "en": "my",
+      "exampleEn": "My mother is Brazilian.",
+      "examplePt": "Minha mãe é brasileira.",
+      "ipa": "/maɪ/",
+      "lesson": 1,
+      "pos": "possessivo",
+      "pt": "meu, minha"
+    },
+    {
+      "en": "your",
+      "exampleEn": "What's your name?",
+      "examplePt": "Qual é o seu nome?",
+      "ipa": "/jɔːr/",
+      "lesson": 1,
+      "pos": "possessivo",
+      "pt": "seu, sua (de você/vocês)"
+    },
+    {
+      "en": "his",
+      "exampleEn": "His sister is nice.",
+      "examplePt": "A irmã dele é legal.",
+      "ipa": "/hɪz/",
+      "lesson": 1,
+      "pos": "possessivo",
+      "pt": "dele"
+    },
+    {
+      "en": "her",
+      "exampleEn": "Her brother is happy.",
+      "examplePt": "O irmão dela está feliz.",
+      "ipa": "/hɜːr/",
+      "lesson": 1,
+      "pos": "possessivo",
+      "pt": "dela"
+    },
+    {
+      "en": "our",
+      "exampleEn": "Our family is happy.",
+      "examplePt": "Nossa família é feliz.",
+      "ipa": "/aʊər/",
+      "lesson": 1,
+      "pos": "possessivo",
+      "pt": "nosso, nossa"
+    },
+    {
+      "en": "their",
+      "exampleEn": "Their mother is a teacher.",
+      "examplePt": "A mãe deles é professora.",
+      "ipa": "/ðer/",
+      "lesson": 1,
+      "pos": "possessivo",
+      "pt": "deles, delas"
+    },
+    {
+      "en": "mother",
+      "exampleEn": "My mother is happy.",
+      "examplePt": "Minha mãe está feliz.",
+      "ipa": "/ˈmʌðər/",
+      "lesson": 1,
+      "note": "No dia a dia, também mom.",
+      "pos": "substantivo",
+      "pt": "mãe"
+    },
+    {
+      "en": "father",
+      "exampleEn": "Her father is American.",
+      "examplePt": "O pai dela é americano.",
+      "ipa": "/ˈfɑːðər/",
+      "lesson": 1,
+      "note": "No dia a dia, também dad.",
+      "pos": "substantivo",
+      "pt": "pai"
+    },
+    {
+      "en": "sister",
+      "exampleEn": "She's my sister.",
+      "examplePt": "Ela é minha irmã.",
+      "ipa": "/ˈsɪstər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "irmã"
+    },
+    {
+      "en": "brother",
+      "exampleEn": "He's my brother.",
+      "examplePt": "Ele é meu irmão.",
+      "ipa": "/ˈbrʌðər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "irmão"
+    },
+    {
+      "en": "family",
+      "exampleEn": "Our family is happy.",
+      "examplePt": "Nossa família é feliz.",
+      "ipa": "/ˈfæməli/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "família"
+    },
+    {
+      "en": "parents",
+      "exampleEn": "My parents are Brazilian.",
+      "examplePt": "Meus pais são brasileiros.",
+      "ipa": "/ˈperənts/",
+      "lesson": 2,
+      "note": "Não é 'parentes': parents são só o pai e a mãe.",
+      "pos": "substantivo",
+      "pt": "pais (pai e mãe)"
+    },
+    {
+      "en": "son",
+      "exampleEn": "Their son is ten.",
+      "examplePt": "O filho deles tem dez anos.",
+      "ipa": "/sʌn/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "filho"
+    },
+    {
+      "en": "daughter",
+      "exampleEn": "Her daughter is twelve.",
+      "examplePt": "A filha dela tem doze anos.",
+      "ipa": "/ˈdɔːtər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "filha"
+    },
+    {
+      "en": "husband",
+      "exampleEn": "Her husband is nice.",
+      "examplePt": "O marido dela é legal.",
+      "ipa": "/ˈhʌzbənd/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "marido"
+    },
+    {
+      "en": "wife",
+      "exampleEn": "His wife is a teacher.",
+      "examplePt": "A esposa dele é professora.",
+      "ipa": "/waɪf/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "esposa"
+    },
+    {
+      "en": "baby",
+      "exampleEn": "She is a baby.",
+      "examplePt": "Ela é um bebê.",
+      "ipa": "/ˈbeɪbi/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "bebê"
+    },
+    {
+      "en": "child",
+      "exampleEn": "One child.",
+      "examplePt": "Uma criança.",
+      "ipa": "/tʃaɪld/",
+      "lesson": 2,
+      "note": "Plural especial: children.",
+      "pos": "substantivo",
+      "pt": "criança"
+    },
+    {
+      "en": "children",
+      "exampleEn": "Two children.",
+      "examplePt": "Duas crianças.",
+      "ipa": "/ˈtʃɪldrən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "crianças"
+    },
+    {
+      "en": "grandmother",
+      "exampleEn": "My grandmother is seventy.",
+      "examplePt": "Minha avó tem setenta anos.",
+      "ipa": "/ˈɡrænmʌðər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "avó"
+    },
+    {
+      "en": "grandfather",
+      "exampleEn": "His grandfather is eighty.",
+      "examplePt": "O avô dele tem oitenta anos.",
+      "ipa": "/ˈɡrænfɑːðər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "avô"
+    },
+    {
+      "en": "grandma",
+      "exampleEn": "Grandma is happy!",
+      "examplePt": "A vovó está feliz!",
+      "ipa": "/ˈɡrænmɑː/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "vó, vovó"
+    },
+    {
+      "en": "grandpa",
+      "exampleEn": "Grandpa is nice.",
+      "examplePt": "O vovô é legal.",
+      "ipa": "/ˈɡrænpɑː/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "vô, vovô"
+    },
+    {
+      "en": "aunt",
+      "exampleEn": "My aunt is a teacher.",
+      "examplePt": "Minha tia é professora.",
+      "ipa": "/ænt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "tia"
+    },
+    {
+      "en": "uncle",
+      "exampleEn": "Her uncle is Canadian.",
+      "examplePt": "O tio dela é canadense.",
+      "ipa": "/ˈʌŋkəl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "tio"
+    },
+    {
+      "en": "cousin",
+      "exampleEn": "My cousin is fifteen.",
+      "examplePt": "Minha prima tem quinze anos.",
+      "ipa": "/ˈkʌzən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "primo, prima"
+    },
+    {
+      "en": "have",
+      "exampleEn": "I have one sister.",
+      "examplePt": "Tenho uma irmã.",
+      "ipa": "/hæv/",
+      "lesson": 3,
+      "note": "Com he/she/it vira has.",
+      "pos": "verbo",
+      "pt": "ter"
+    },
+    {
+      "en": "who",
+      "exampleEn": "Who is she?",
+      "examplePt": "Quem é ela?",
+      "ipa": "/huː/",
+      "lesson": 3,
+      "pos": "pronome",
+      "pt": "quem"
+    },
+    {
+      "en": "photo",
+      "exampleEn": "This is a photo of my family.",
+      "examplePt": "Esta é uma foto da minha família.",
+      "ipa": "/ˈfoʊtoʊ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "foto"
+    },
+    {
+      "en": "pet",
+      "exampleEn": "We have a pet.",
+      "examplePt": "Nós temos um animal de estimação.",
+      "ipa": "/pet/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "animal de estimação"
+    },
+    {
+      "en": "man",
+      "exampleEn": "My father is a man.",
+      "examplePt": "Meu pai é um homem.",
+      "ipa": "/mæn/",
+      "lesson": 3,
+      "note": "Plural especial: men.",
+      "pos": "substantivo",
+      "pt": "homem"
+    },
+    {
+      "en": "woman",
+      "exampleEn": "My mother is a woman.",
+      "examplePt": "Minha mãe é uma mulher.",
+      "ipa": "/ˈwʊmən/",
+      "lesson": 3,
+      "note": "Plural especial: women (pronuncia-se 'uímen').",
+      "pos": "substantivo",
+      "pt": "mulher"
+    },
+    {
+      "en": "person",
+      "exampleEn": "One person.",
+      "examplePt": "Uma pessoa.",
+      "ipa": "/ˈpɜːrsən/",
+      "lesson": 3,
+      "note": "Plural: people.",
+      "pos": "substantivo",
+      "pt": "pessoa"
+    },
+    {
+      "en": "people",
+      "exampleEn": "Three people.",
+      "examplePt": "Três pessoas.",
+      "ipa": "/ˈpiːpəl/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "pessoas, gente"
+    }
+  ]
+}

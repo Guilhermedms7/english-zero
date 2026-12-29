@@ -1,0 +1,617 @@
+{
+  "canDo": [
+    "Cumprimento e me despeço em inglês",
+    "Digo meu nome e pergunto o nome de alguém",
+    "Digo meu país e minha nacionalidade",
+    "Uso am, is e are com os pronomes"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Good morning! Welcome!",
+        "pt": "Bom dia! Bem-vinda!",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "Good morning, Ms. Carter. Thank you!",
+        "pt": "Bom dia, professora Carter. Obrigada!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "What's your name?",
+        "pt": "Qual é o seu nome?",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "My name is Ana. I'm from Brazil.",
+        "pt": "Meu nome é Ana. Eu sou do Brasil.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Hi, Ana! I'm Tom. I'm Canadian.",
+        "pt": "Oi, Ana! Eu sou o Tom. Eu sou canadense.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Hello, Ana! I'm Maya. I'm from Mexico.",
+        "pt": "Olá, Ana! Eu sou a Maya. Eu sou do México.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Nice to meet you!",
+        "pt": "Prazer em conhecê-los!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "How are you, Ana?",
+        "pt": "Como você está, Ana?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I'm fine and happy, thank you!",
+        "pt": "Estou bem e feliz, obrigada!",
+        "speaker": "Ana"
+      },
+      {
+        "speaker": "Ms. Carter",
+        "en": "Ana, Tom and Maya are friends!",
+        "pt": "Ana, Tom e Maya são amigos!"
+      }
+    ],
+    "setting": "Primeiro dia de aula de Ana na nova escola, de manhã.",
+    "title": "Ana conhece a turma"
+  },
+  "goal": "Cumprimentar, dizer seu nome e de onde você é.",
+  "icon": "👋",
+  "id": "m01",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "De manhã, o cumprimento é Good morning!. Good night! é despedida noturna e Goodbye! é 'tchau'.",
+          "options": [
+            "Good morning, Ms. Carter!",
+            "Good night, Ms. Carter!",
+            "Goodbye, Ms. Carter!"
+          ],
+          "prompt": "Você chega à aula às 9h da manhã. Como cumprimenta a professora?"
+        },
+        {
+          "answer": 1,
+          "audio": "Good evening!",
+          "explanation": "Você ouviu Good evening!, o 'boa noite' de quem está chegando.",
+          "options": [
+            "Good afternoon!",
+            "Good evening!",
+            "Goodbye!"
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "À tarde usa-se Good afternoon!. Good morning! é só de manhã.",
+          "options": [
+            "Good morning, Maya!",
+            "Good night, Maya!",
+            "Good afternoon, Maya!"
+          ],
+          "prompt": "Às 15h, você encontra a Maya na rua. O cumprimento certo é:"
+        },
+        {
+          "answer": 0,
+          "explanation": "Welcome! recebe quem chega, e à noite o cumprimento de chegada é Good evening!.",
+          "options": [
+            "Welcome! Good evening!",
+            "Good night! Bye!",
+            "Good morning! Welcome!"
+          ],
+          "prompt": "Ana chega à casa do Tom à noite e ele abre a porta. O que ele diz?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Hello! Welcome!",
+          "pt": "Olá! Bem-vindo(a)!"
+        },
+        {
+          "en": "Good morning, Ms. Carter!",
+          "pt": "Bom dia, professora Carter!"
+        },
+        {
+          "en": "Hi, Tom!",
+          "pt": "Oi, Tom!"
+        },
+        {
+          "en": "Good afternoon, Maya!",
+          "pt": "Boa tarde, Maya!"
+        },
+        {
+          "en": "Good evening! Welcome!",
+          "note": "Ao chegar, no começo da noite.",
+          "pt": "Boa noite! Bem-vindo(a)!"
+        },
+        {
+          "en": "Good night! Bye!",
+          "note": "Ao ir embora ou antes de dormir.",
+          "pt": "Boa noite! Tchau!"
+        }
+      ],
+      "focus": "hello / hi / good morning / goodbye",
+      "theory": [
+        "Em inglês, o cumprimento muda conforme a hora do dia. De manhã, diga Good morning! (bom dia). À tarde, Good afternoon! (boa tarde). Ao chegar em algum lugar no começo da noite, Good evening! (boa noite, ao chegar). E atenção: Good night! não é cumprimento de chegada — é o que você diz ao ir embora à noite ou antes de dormir, como o nosso 'boa noite, até amanhã'.",
+        "Hello! e Hi! servem a qualquer hora: hello é um pouco mais formal e hi é o 'oi' do dia a dia. Para se despedir, diga Goodbye! (adeus/tchau) ou, de forma mais leve, Bye! Quando alguém chega à sua casa, à sua escola ou à sua cidade, você recebe a pessoa com Welcome! (bem-vindo/a).",
+        "Repare que em inglês toda frase começa com letra maiúscula e as palavras de cumprimento são frases prontas: você não precisa montar nada, é só usar o bloco inteiro. Good morning, Ms. Carter! — Ms. (pronuncia-se 'miz') é a forma respeitosa de chamar uma mulher adulta, como 'senhora/professora', sem dizer se ela é casada ou não."
+      ],
+      "tip": {
+        "text": "Não chegue a um lugar às 20h dizendo Good night! — soa como se você já estivesse indo dormir. Ao chegar, é Good evening!; Good night! é só na despedida.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Hello! Cumprimentos do dia"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Com he, she e it, o verbo be é is: She is Maya (ou She's Maya).",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "prompt": "Complete: 'She ___ Maya.'"
+        },
+        {
+          "answer": 2,
+          "explanation": "We (nós) combina com are. They are friends seria 'Eles são amigos'.",
+          "options": [
+            "We is friends.",
+            "They are friends.",
+            "We are friends."
+          ],
+          "prompt": "Como se diz 'Nós somos amigos'?"
+        },
+        {
+          "answer": 0,
+          "audio": "I'm fine, thank you.",
+          "explanation": "Você ouviu I'm fine, thank you: 'Estou bem, obrigado(a)'.",
+          "options": [
+            "Eu estou bem, obrigado(a).",
+            "Ela está bem.",
+            "Como você está?"
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Com I, o be é am — e a contração é I'm: I'm Ana.",
+          "options": [
+            "I is Ana.",
+            "I'm Ana.",
+            "I are Ana."
+          ],
+          "prompt": "Qual frase está certa?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'm Ana.",
+          "pt": "Eu sou a Ana."
+        },
+        {
+          "en": "She's Maya. He's Tom.",
+          "pt": "Ela é a Maya. Ele é o Tom."
+        },
+        {
+          "en": "We are friends.",
+          "pt": "Nós somos amigos."
+        },
+        {
+          "en": "How are you? — I'm fine, thank you.",
+          "pt": "Como você está? — Estou bem, obrigado(a)."
+        },
+        {
+          "en": "They are students. She is a teacher.",
+          "note": "O a antes de profissão você estuda a fundo no Módulo 4; por enquanto, use o bloco pronto.",
+          "pt": "Eles são alunos. Ela é professora."
+        },
+        {
+          "en": "Sorry! Thank you!",
+          "pt": "Desculpe! Obrigado(a)!"
+        }
+      ],
+      "focus": "I / you / he / she / we / they + am / is / are",
+      "theory": [
+        "O verbo mais importante do inglês é be (ser/estar). Ele muda conforme a pessoa: I am (eu sou/estou) · you are (você é/está; vocês são/estão) · he is (ele é/está) · she is (ela é/está) · it is (ele/ela, para coisas e animais) · we are (nós somos/estamos) · they are (eles/elas são/estão). Repare: you serve tanto para 'você' quanto para 'vocês', e o verbo é sempre are.",
+        "No dia a dia, quase sempre usamos as contrações, que juntam o pronome e o verbo com apóstrofo: I'm (I am) · you're (you are) · he's (he is) · she's (she is) · it's (it is) · we're (we are) · they're (they are). Falar I'm Ana é o normal; I am Ana soa enfático, como 'eu SOU a Ana'.",
+        "Com be você já diz quem é, como está e de onde é: I'm Ana. She's Maya. We are friends. (Nós somos amigos.) Para perguntar como alguém está, use a frase pronta How are you? (Como você está?) e responda I'm fine, thank you. (Estou bem, obrigado/a.) Please (por favor), thank you (obrigado/a) e sorry (desculpe) são as três palavrinhas de educação que abrem qualquer porta."
+      ],
+      "tip": {
+        "text": "O pronome I (eu) é escrito sempre com letra maiúscula, em qualquer lugar da frase: 'Tom and I are friends.' É a única palavra de uma letra só com essa regra.",
+        "title": "O I é sempre maiúsculo"
+      },
+      "title": "I am Ana: pronomes e o verbo be"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Where are you from? pergunta de onde você é: I'm from Brazil.",
+          "options": [
+            "My name is Ana.",
+            "I'm fine, thank you.",
+            "I'm from Brazil."
+          ],
+          "prompt": "Alguém pergunta: 'Where are you from?' A resposta certa é:"
+        },
+        {
+          "answer": 0,
+          "explanation": "England é o país; a nacionalidade é English: She's English.",
+          "options": [
+            "English",
+            "England",
+            "American"
+          ],
+          "prompt": "Complete: 'She's from England. She's ___.'"
+        },
+        {
+          "answer": 1,
+          "audio": "How are you?",
+          "explanation": "Você ouviu How are you? (Como você está?).",
+          "options": [
+            "What's your name?",
+            "How are you?",
+            "Where are you from?"
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "Nacionalidade é adjetivo: I'm Brazilian. Brazil é o nome do país: I'm from Brazil.",
+          "options": [
+            "I am Brazil.",
+            "I from Brazilian.",
+            "I'm Brazilian."
+          ],
+          "prompt": "Como se diz 'Eu sou brasileiro'?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "What's your name? — My name is Ana.",
+          "pt": "Qual é o seu nome? — Meu nome é Ana."
+        },
+        {
+          "en": "Where are you from? — I'm from Brazil.",
+          "pt": "De onde você é? — Eu sou do Brasil."
+        },
+        {
+          "en": "I'm Brazilian. She's American.",
+          "pt": "Eu sou brasileira. Ela é americana (dos EUA)."
+        },
+        {
+          "en": "He's from Canada. He's Canadian.",
+          "pt": "Ele é do Canadá. Ele é canadense."
+        },
+        {
+          "en": "They're from Mexico and England.",
+          "pt": "Eles são do México e da Inglaterra."
+        },
+        {
+          "en": "Nice to meet you!",
+          "note": "Frase pronta para quando você conhece alguém.",
+          "pt": "Prazer em conhecê-lo(a)!"
+        }
+      ],
+      "focus": "Brazil / Brazilian · What's your name?",
+      "theory": [
+        "Para perguntar o nome de alguém, use a frase pronta What's your name? (Qual é o seu nome?) e responda My name is Ana. (Meu nome é Ana.) ou simplesmente I'm Ana. O your (seu/sua) e o my (meu/minha) você estuda com calma no Módulo 3; aqui, guarde as frases como blocos prontos.",
+        "Para dizer de onde você é, há duas formas: com o país, I'm from Brazil. (Eu sou do Brasil.) — e com a nacionalidade, I'm Brazilian. (Eu sou brasileiro/a.) A pergunta é Where are you from? (De onde você é?). Repare nos pares: Brazil → Brazilian · the United States → American · England → English · Canada → Canadian · Mexico → Mexican.",
+        "Países e nacionalidades são sempre com letra maiúscula em inglês, mesmo no meio da frase. E atenção com English: ele é a nacionalidade de quem é da Inglaterra (She's English. = Ela é inglesa.) e também o nome da língua (o inglês). Já American é quem é dos Estados Unidos — em inglês, the United States vem com the na frente."
+      ],
+      "tip": {
+        "text": "'Eu sou do Brasil' não é 'I am of Brazil': é I'm from Brazil. O from é quem faz o papel do nosso 'de' nessa frase.",
+        "title": "Não traduza palavra por palavra"
+      },
+      "title": "Where are you from? Países e nacionalidades"
+    }
+  ],
+  "number": 1,
+  "section": "A1",
+  "subtitle": "Cumprimentos, apresentações e o verbo be",
+  "title": "Olá! Primeiras palavras",
+  "vocab": [
+    {
+      "en": "hello",
+      "exampleEn": "Hello, Maya!",
+      "examplePt": "Olá, Maya!",
+      "ipa": "/həˈloʊ/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "olá"
+    },
+    {
+      "en": "hi",
+      "exampleEn": "Hi, Tom!",
+      "examplePt": "Oi, Tom!",
+      "ipa": "/haɪ/",
+      "lesson": 1,
+      "note": "Informal, para o dia a dia.",
+      "pos": "expressão",
+      "pt": "oi"
+    },
+    {
+      "en": "good morning",
+      "exampleEn": "Good morning, Ms. Carter!",
+      "examplePt": "Bom dia, professora Carter!",
+      "ipa": "/ɡʊd ˈmɔːrnɪŋ/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "bom dia"
+    },
+    {
+      "en": "good afternoon",
+      "exampleEn": "Good afternoon, Ana!",
+      "examplePt": "Boa tarde, Ana!",
+      "ipa": "/ɡʊd ˌæftərˈnuːn/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "boa tarde"
+    },
+    {
+      "en": "good evening",
+      "exampleEn": "Good evening! Welcome!",
+      "examplePt": "Boa noite! Bem-vindo(a)!",
+      "ipa": "/ɡʊd ˈiːvnɪŋ/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "boa noite (ao chegar)"
+    },
+    {
+      "en": "good night",
+      "exampleEn": "Good night, Tom!",
+      "examplePt": "Boa noite, Tom!",
+      "ipa": "/ɡʊd naɪt/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "boa noite (ao sair / dormir)"
+    },
+    {
+      "en": "goodbye",
+      "exampleEn": "Goodbye, Maya!",
+      "examplePt": "Tchau, Maya!",
+      "ipa": "/ɡʊdˈbaɪ/",
+      "lesson": 1,
+      "note": "A forma curta e leve é Bye!",
+      "pos": "expressão",
+      "pt": "adeus, tchau"
+    },
+    {
+      "en": "welcome",
+      "exampleEn": "Welcome, Ana!",
+      "examplePt": "Bem-vinda, Ana!",
+      "ipa": "/ˈwelkəm/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "bem-vindo(a)"
+    },
+    {
+      "en": "name",
+      "exampleEn": "My name is Ana.",
+      "examplePt": "Meu nome é Ana.",
+      "ipa": "/neɪm/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "nome"
+    },
+    {
+      "en": "student",
+      "exampleEn": "I'm a student.",
+      "examplePt": "Eu sou aluno(a).",
+      "ipa": "/ˈstuːdnt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "aluno(a), estudante"
+    },
+    {
+      "en": "teacher",
+      "exampleEn": "She's a teacher.",
+      "examplePt": "Ela é professora.",
+      "ipa": "/ˈtiːtʃər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "professor(a)"
+    },
+    {
+      "en": "friend",
+      "exampleEn": "Tom and Maya are friends.",
+      "examplePt": "Tom e Maya são amigos.",
+      "ipa": "/frend/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "amigo(a)"
+    },
+    {
+      "en": "happy",
+      "exampleEn": "I'm happy!",
+      "examplePt": "Estou feliz!",
+      "ipa": "/ˈhæpi/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "feliz"
+    },
+    {
+      "en": "fine",
+      "exampleEn": "I'm fine, thank you.",
+      "examplePt": "Estou bem, obrigado(a).",
+      "ipa": "/faɪn/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "bem"
+    },
+    {
+      "en": "nice",
+      "exampleEn": "Nice to meet you!",
+      "examplePt": "Prazer em conhecê-lo(a)!",
+      "ipa": "/naɪs/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "legal, agradável"
+    },
+    {
+      "en": "please",
+      "exampleEn": "Yes, please.",
+      "examplePt": "Sim, por favor.",
+      "ipa": "/pliːz/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "por favor"
+    },
+    {
+      "en": "thank you",
+      "exampleEn": "Thank you, Ms. Carter!",
+      "examplePt": "Obrigado(a), professora Carter!",
+      "ipa": "/ˈθæŋk juː/",
+      "lesson": 2,
+      "note": "O th de thank é o som com a língua entre os dentes.",
+      "pos": "expressão",
+      "pt": "obrigado(a)"
+    },
+    {
+      "en": "sorry",
+      "exampleEn": "Sorry, Tom!",
+      "examplePt": "Desculpe, Tom!",
+      "ipa": "/ˈsɑːri/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "desculpe"
+    },
+    {
+      "en": "yes",
+      "pt": "sim",
+      "ipa": "/jes/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "Yes, please.",
+      "examplePt": "Sim, por favor."
+    },
+    {
+      "en": "no",
+      "pt": "não",
+      "ipa": "/noʊ/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "No, thank you.",
+      "examplePt": "Não, obrigado(a)."
+    },
+    {
+      "en": "Brazil",
+      "exampleEn": "I'm from Brazil.",
+      "examplePt": "Eu sou do Brasil.",
+      "ipa": "/brəˈzɪl/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "Brasil"
+    },
+    {
+      "en": "Brazilian",
+      "exampleEn": "I'm Brazilian.",
+      "examplePt": "Eu sou brasileiro(a).",
+      "ipa": "/brəˈzɪliən/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "brasileiro(a)"
+    },
+    {
+      "en": "the United States",
+      "exampleEn": "She's from the United States.",
+      "examplePt": "Ela é dos Estados Unidos.",
+      "ipa": "/ðə juːˈnaɪtɪd steɪts/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "os Estados Unidos"
+    },
+    {
+      "en": "American",
+      "exampleEn": "He's American.",
+      "examplePt": "Ele é americano.",
+      "ipa": "/əˈmerɪkən/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "americano(a) (dos EUA)"
+    },
+    {
+      "en": "England",
+      "exampleEn": "Ms. Carter is from England.",
+      "examplePt": "A professora Carter é da Inglaterra.",
+      "ipa": "/ˈɪŋɡlənd/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "Inglaterra"
+    },
+    {
+      "en": "English",
+      "exampleEn": "She's English.",
+      "examplePt": "Ela é inglesa.",
+      "ipa": "/ˈɪŋɡlɪʃ/",
+      "lesson": 3,
+      "note": "English também é o nome da língua: o inglês.",
+      "pos": "adjetivo",
+      "pt": "inglês; inglês/inglesa"
+    },
+    {
+      "en": "Canada",
+      "exampleEn": "Tom is from Canada.",
+      "examplePt": "O Tom é do Canadá.",
+      "ipa": "/ˈkænədə/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "Canadá"
+    },
+    {
+      "en": "Canadian",
+      "exampleEn": "Tom is Canadian.",
+      "examplePt": "O Tom é canadense.",
+      "ipa": "/kəˈneɪdiən/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "canadense"
+    },
+    {
+      "en": "Mexico",
+      "exampleEn": "Maya is from Mexico.",
+      "examplePt": "A Maya é do México.",
+      "ipa": "/ˈmeksɪkoʊ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "México"
+    },
+    {
+      "en": "Mexican",
+      "exampleEn": "Maya is Mexican.",
+      "examplePt": "A Maya é mexicana.",
+      "ipa": "/ˈmeksɪkən/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "mexicano(a)"
+    },
+    {
+      "en": "from",
+      "exampleEn": "We're from Brazil.",
+      "examplePt": "Nós somos do Brasil.",
+      "ipa": "/frʌm/",
+      "lesson": 3,
+      "pos": "preposição",
+      "pt": "de (origem)"
+    },
+    {
+      "en": "and",
+      "exampleEn": "Ana and Tom are friends.",
+      "examplePt": "Ana e Tom são amigos.",
+      "ipa": "/ænd/",
+      "lesson": 3,
+      "pos": "conjunção",
+      "pt": "e"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+import { NavLink, Route, Routes } from 'react-router-dom';
+import { BookOpenText, Home, Layers, Settings, Trophy, Type } from 'lucide-react';
+import TrailPage from './pages/TrailPage';
+import LessonPage from './pages/LessonPage';
+import DialoguePage from './pages/DialoguePage';
+import AlphabetPage from './pages/AlphabetPage';
+import SoundsPage from './pages/SoundsPage';
+import FlashcardsPage from './pages/FlashcardsPage';
+import { GrammarPage, VocabPage } from './pages/LibraryPages';
+import ExamPage from './pages/ExamPage';
+import SettingsPage from './pages/SettingsPage';
+import { useProgress } from './context/ProgressContext';
+import { Zap } from 'lucide-react';
+
+const NAV = [
+  { to: '/', label: 'Trilha', icon: Home },
+  { to: '/alfabeto', label: 'Alfabeto', icon: Type },
+  { to: '/flashcards', label: 'Flashcards', icon: Layers },
+  { to: '/vocabulario', label: 'Vocabulário', icon: BookOpenText },
+  { to: '/gramatica', label: 'Gramática', icon: BookOpenText },
+  { to: '/simulado', label: 'Simulados', icon: Trophy },
+  { to: '/configuracoes', label: 'Config.', icon: Settings },
+];
+
+export default function App() {
+  const { progress } = useProgress();
+  return (
+    <div className="min-h-screen">
+      <header className="sticky top-0 z-40 border-b border-ink-100 bg-ink-50/85 backdrop-blur dark:border-ink-800 dark:bg-ink-950/85">
+        <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3">
+          <NavLink to="/" className="font-display text-2xl font-extrabold">
+            english<span className="text-coral-500">-zero</span>
+          </NavLink>
+          <nav className="ml-auto hidden items-center gap-1 md:flex">
+            {NAV.map(({ to, label }) => (
+              <NavLink key={to} to={to} end={to === '/'}
+                className={({ isActive }) => `rounded-full px-4 py-2 text-sm font-bold transition ${isActive ? 'bg-ink-900 text-white dark:bg-ink-100 dark:text-ink-900' : 'text-ink-500 hover:bg-ink-100 dark:text-ink-300 dark:hover:bg-ink-800'}`}>
+                {label}
+              </NavLink>
+            ))}
+          </nav>
+          <span className="chip ml-auto bg-honey-100 px-3 py-2 text-ink-900 md:ml-2">
+            <Zap size={14} className="text-honey-500" /> {progress.xp} XP
+          </span>
+        </div>
+      </header>
+
+      <main className="pt-6">
+        <Routes>
+          <Route path="/" element={<TrailPage />} />
+          <Route path="/licao/:moduleId/:lessonNum" element={<LessonPage />} />
+          <Route path="/dialogo/:moduleId" element={<DialoguePage />} />
+          <Route path="/alfabeto" element={<AlphabetPage />} />
+          <Route path="/sons" element={<SoundsPage />} />
+          <Route path="/flashcards" element={<FlashcardsPage />} />
+          <Route path="/vocabulario" element={<VocabPage />} />
+          <Route path="/gramatica" element={<GrammarPage />} />
+          <Route path="/simulado" element={<ExamPage />} />
+          <Route path="/configuracoes" element={<SettingsPage />} />
+          <Route path="*" element={<TrailPage />} />
+        </Routes>
+      </main>
+
+      <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-ink-100 bg-white/95 backdrop-blur dark:border-ink-800 dark:bg-ink-900/95 md:hidden">
+        <div className="grid grid-cols-5">
+          {NAV.slice(0, 5).map(({ to, label, icon: Icon }) => (
+            <NavLink key={to} to={to} end={to === '/'}
+              className={({ isActive }) => `flex flex-col items-center gap-1 py-3 text-[11px] font-bold ${isActive ? 'text-coral-500' : 'text-ink-400'}`}>
+              <Icon size={20} /> {label}
+            </NavLink>
+          ))}
+        </div>
+      </nav>
+    </div>
+  );
+}

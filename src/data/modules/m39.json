@@ -1,0 +1,608 @@
+{
+  "canDo": [
+    "Leio avisos e e-mails curtos e acho a informação pedida",
+    "Escuto diálogos curtos e identifico detalhes",
+    "Escrevo um e-mail curto e uma historinha simples",
+    "Respondo perguntas pessoais e descrevo uma foto"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Ms. Carter, I am worried about the listening part tomorrow.",
+        "pt": "Ms. Carter, estou preocupada com a parte de escuta de amanhã.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Read the options first. They tell you what to listen for.",
+        "pt": "Leia as opções primeiro. Elas dizem o que você deve procurar ao escutar.",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "And the numbers! Thirteen and thirty always confuse me.",
+        "pt": "E os números! Treze e trinta sempre me confundem.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Listen for the long -teen sound. Thirteen is longer than thirty.",
+        "pt": "Escute o som longo do -teen. Thirteen é mais longo que thirty.",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "What about the writing? My email is always too short.",
+        "pt": "E a escrita? Meu e-mail é sempre curto demais.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Answer every point in the question, and use connectors: and, but, because, then.",
+        "pt": "Responda a todos os pontos da questão e use conectores: and, but, because, then.",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "For the photo, I say what I see and what people are doing.",
+        "pt": "Para a foto, eu digo o que vejo e o que as pessoas estão fazendo.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Exactly. Simple, correct sentences. That is the key at this level.",
+        "pt": "Exatamente. Frases simples e corretas. Essa é a chave neste nível.",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "I feel more confident now. Thank you!",
+        "pt": "Sinto-me mais confiante agora. Obrigada!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "You worked hard all year. Good luck tomorrow, both of you!",
+        "pt": "Vocês trabalharam duro o ano todo. Boa sorte amanhã, vocês dois!",
+        "speaker": "Ms. Carter"
+      }
+    ],
+    "setting": "Ana e Tom conversam depois da aula sobre o simulado de amanhã. Ms. Carter dá as últimas dicas.",
+    "title": "Na véspera do simulado"
+  },
+  "goal": "Treinar as quatro habilidades no formato típico de uma prova de nível A2, com estratégia para cada parte.",
+  "icon": "📝",
+  "id": "m39",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Open from 9 to 6 = abre das 9h às 18h; closed on Sundays = fechada aos domingos.",
+          "options": [
+            "Às 18h, e não abre no domingo",
+            "Aos domingos, às 18h",
+            "Às 9h, de segunda a sábado"
+          ],
+          "prompt": "Aviso: 'The library is open from 9 to 6, Monday to Saturday. Closed on Sundays.' Quando a biblioteca fecha?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Because I have to work = porque tenho que trabalhar. O because entrega o motivo.",
+          "options": [
+            "Porque está doente",
+            "Porque tem que trabalhar",
+            "Porque vai viajar"
+          ],
+          "prompt": "E-mail: 'Hi Tom, I can't come to soccer on Saturday because I have to work. See you next week! Maya.' Por que Maya não vai ao futebol?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Dois adultos: 2 × $10 = $20. A criança menor de 12 não paga.",
+          "options": [
+            "$30",
+            "$10",
+            "$20"
+          ],
+          "prompt": "Aviso: 'Tickets: adults $10, children under 12 free.' Uma família com 2 adultos e 1 criança de 8 anos paga…"
+        },
+        {
+          "answer": 0,
+          "explanation": "She has time for her English class = ela tem tempo para a aula dela. Ela é aluna, não professora.",
+          "options": [
+            "Ela tem tempo para a aula de inglês dela.",
+            "Ela trabalha com crianças à noite.",
+            "Ela dá aula de inglês."
+          ],
+          "prompt": "Texto: 'Ana loves her new job. She works with children and finishes at 3 pm, so she has time for her English class.' O que Ana faz depois do trabalho?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "NOTICE: The pool is closed on Mondays.",
+          "pt": "AVISO: A piscina fecha às segundas-feiras."
+        },
+        {
+          "en": "Dear Ana, Thank you for your email. See you on Friday!",
+          "pt": "Cara Ana, Obrigado pelo seu e-mail. Vejo você na sexta!"
+        },
+        {
+          "en": "SALE: All shoes 50% off this weekend only.",
+          "pt": "PROMOÇÃO: Todos os sapatos com 50% de desconto só neste fim de semana."
+        },
+        {
+          "en": "Please turn off your phone during the film.",
+          "pt": "Por favor, desligue o celular durante o filme."
+        },
+        {
+          "en": "The museum is free for students on Sundays.",
+          "pt": "O museu é grátis para estudantes aos domingos."
+        }
+      ],
+      "focus": "estratégia de leitura + questões estilo prova",
+      "theory": [
+        "Provas de nível A2 costumam ter leitura de avisos (signs/notices), anúncios (advertisements), e-mails curtos, mensagens e textos simples com perguntas de múltipla escolha. Este simulado é um treino inspirado nesse formato — não é uma prova oficial nem tem aval de nenhuma instituição.",
+        "Estratégia que funciona: leia primeiro a pergunta, depois procure no texto só a informação pedida (um horário, um preço, um lugar). Não traduza o texto inteiro. As palavras-chave (keywords) da pergunta geralmente aparecem no texto ou têm sinônimo próximo.",
+        "Cuidado com distratores: as opções erradas costumam usar palavras do texto, mas com sentido trocado. Exemplo: o aviso diz 'The library closes at 6 on Fridays' e uma opção diz 'The library opens at 6 on Fridays' — a palavra 6 está lá, mas o sentido é outro. Títulos (headings) também ajudam: eles resumem cada parte do texto."
+      ],
+      "tip": {
+        "text": "Sublinhe números, horários e nomes no texto. Perguntas de A2 quase sempre pedem um detalhe concreto: que horas, quanto custa, onde, quem.",
+        "title": "Estratégia de prova"
+      },
+      "title": "Leitura: avisos, e-mails e textos curtos"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "audio": "The train leaves at five... oh wait, sorry, at five thirty.",
+          "explanation": "O falante corrige a informação: primeiro diz five, depois five thirty. Vale a correção.",
+          "options": [
+            "Às 5h",
+            "Às 5h30",
+            "Às 6h30"
+          ],
+          "prompt": "Ouça o diálogo e escolha: a que horas sai o trem?"
+        },
+        {
+          "answer": 2,
+          "audio": "That will be thirteen dollars, please.",
+          "explanation": "Thirteen (13) tem a terminação longa -teen. Thirty seria 30.",
+          "options": [
+            "$3",
+            "$30",
+            "$13"
+          ],
+          "prompt": "Ouça e escolha o preço."
+        },
+        {
+          "answer": 0,
+          "audio": "Let's meet outside the cinema at seven.",
+          "explanation": "Outside the cinema = do lado de fora, em frente ao cinema.",
+          "options": [
+            "Em frente ao cinema",
+            "Na estação",
+            "Dentro do cinema"
+          ],
+          "prompt": "Ouça e escolha onde eles vão se encontrar."
+        },
+        {
+          "answer": 1,
+          "audio": "The meeting moved to Friday morning.",
+          "explanation": "Moved to Friday morning = mudou para sexta de manhã. Moved aqui é 'foi remarcada'.",
+          "options": [
+            "Foi cancelada",
+            "Mudou para sexta de manhã",
+            "Começou mais cedo"
+          ],
+          "prompt": "Ouça e escolha o que aconteceu com a reunião."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The train to the airport leaves at six thirty.",
+          "pt": "O trem para o aeroporto sai às seis e meia."
+        },
+        {
+          "en": "That will be thirteen dollars, please.",
+          "pt": "Serão treze dólares, por favor."
+        },
+        {
+          "en": "Let's meet outside the cinema at seven.",
+          "pt": "Vamos nos encontrar em frente ao cinema às sete."
+        },
+        {
+          "en": "Sorry, we don't have that size in black.",
+          "pt": "Desculpe, não temos esse tamanho em preto."
+        },
+        {
+          "en": "The meeting moved to Friday morning.",
+          "pt": "A reunião mudou para sexta de manhã."
+        }
+      ],
+      "focus": "listening com perguntas de detalhe",
+      "theory": [
+        "Na parte de escuta de provas A2, você ouve conversas (conversations) curtas entre dois falantes (speakers) — loja, estação, telefone e responde sobre detalhes: horários, preços, lugares, planos. Normalmente o áudio toca duas vezes — use a primeira para entender a situação e a segunda para confirmar o detalhe.",
+        "Antes de ouvir, leia a pergunta (question) e as opções: elas dizem o que você deve procurar. Se as opções são horários, prepare o ouvido para números. Números são o detalhe mais cobrado — e o mais fácil de confundir: thirteen (13) × thirty (30), fifteen (15) × fifty (50).",
+        "Nem tudo que você ouve é a resposta: diálogos de prova costumam mencionar uma informação e depois corrigir. 'The train leaves at five… oh wait, at five thirty.' A resposta certa é a última informação, a corrigida. Preste atenção à voz (voice) de cada falante para saber quem diz o quê."
+      ],
+      "tip": {
+        "text": "Pratique os pares que confundem: 13/30, 14/40, 15/50, 16/60. A terminação -teen é longa e forte; -ty é curta. Ouça os checks desta lição mais de uma vez.",
+        "title": "Treino de ouvido"
+      },
+      "title": "Escuta: diálogos curtos e detalhes"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Cumprimento + agradecimento pelo convite: estrutura simples e correta de e-mail A2.",
+          "options": [
+            "Maya, invitation good. I come.",
+            "Dear invitation, thank you Maya.",
+            "Hi Maya, Thank you for the invitation!"
+          ],
+          "prompt": "Qual abertura de e-mail é a mais adequada para responder a um convite?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Children é plural: there are + playing para a ação na foto.",
+          "options": [
+            "There are children playing in the sea.",
+            "There are children play in the sea.",
+            "There is children playing in the sea."
+          ],
+          "prompt": "Descrevendo uma foto de praia, qual frase está correta?"
+        },
+        {
+          "answer": 1,
+          "audio": "Where are you from, and where do you live now?",
+          "explanation": "A pergunta pede origem e onde mora; a resposta usa from + país e live no presente.",
+          "options": [
+            "I live yesterday in Brazil.",
+            "I am from Brazil and I live here now.",
+            "Yes, I am Brazil."
+          ],
+          "prompt": "Ouça a pergunta da entrevista e escolha a melhor resposta."
+        },
+        {
+          "answer": 2,
+          "explanation": "In the end + passado correto (were, went) fecha a história com clareza.",
+          "options": [
+            "In the end, they happy and go home yesterday.",
+            "End happy home they went.",
+            "In the end, they were happy and went home."
+          ],
+          "prompt": "Para fechar uma historinha, qual frase funciona melhor?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Hi Tom, Thank you for your message. I can help you on Sunday.",
+          "pt": "Oi, Tom, Obrigado pela sua mensagem. Posso ajudar você no domingo."
+        },
+        {
+          "en": "First, the boy found a dog in the park. Then he took it home.",
+          "pt": "Primeiro, o menino achou um cachorro no parque. Depois, levou-o para casa."
+        },
+        {
+          "en": "In the photo, there is a woman cooking in a kitchen.",
+          "pt": "Na foto, há uma mulher cozinhando em uma cozinha."
+        },
+        {
+          "en": "They look happy because it is a sunny day.",
+          "pt": "Eles parecem felizes porque é um dia ensolarado."
+        },
+        {
+          "en": "In my free time, I like playing soccer with my friends.",
+          "pt": "No meu tempo livre, gosto de jogar futebol com meus amigos."
+        }
+      ],
+      "focus": "produção guiada estilo A2",
+      "theory": [
+        "Na escrita de nível A2, duas tarefas são clássicas: um e-mail curto (cerca de 25 palavras ou mais) respondendo a um convite ou pedindo informação, e uma historinha curta (cerca de 35 palavras ou mais) a partir de três imagens. O que conta: responder a todos os pontos pedidos, frases simples e corretas, conectores (and, but, because, then). Faça um rascunho (draft) rápido e confira a ortografia (spelling) e a pontuação (punctuation) no fim.",
+        "Modelo de e-mail: 'Hi Maya, Thank you for the invitation! I would love to come to your party on Saturday. Can I bring a cake? See you there! Ana.' Note a estrutura: cumprimento + agradecimento + resposta + pergunta ou detalhe + despedida.",
+        "Na fala, o formato típico é entrevista pessoal (nome, cidade, trabalho, hobbies, planos) e descrição de foto: diga o que vê (There is a family in a park), o que as pessoas estão fazendo (They are having a picnic) e um detalhe ou opinião (They look happy because the weather is sunny). Frases curtas e certas valem mais que frases longas com muitos erros."
+      ],
+      "tip": {
+        "text": "Escreva e fale só o que você sabe dizer com segurança. No nível A2, frase simples e correta ganha mais pontos que frase ambiciosa cheia de erros.",
+        "title": "Regra de ouro da produção"
+      },
+      "title": "Escrita e fala: e-mail curto, historinha e foto"
+    }
+  ],
+  "number": 39,
+  "section": "A2",
+  "subtitle": "Leitura, escuta, escrita e fala em formato de exame",
+  "title": "Simulado A2: treino de prova",
+  "vocab": [
+    {
+      "en": "instruction",
+      "exampleEn": "Read the instructions first.",
+      "examplePt": "Leia as instruções primeiro.",
+      "ipa": "/ɪnˈstrʌkʃən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "instrução"
+    },
+    {
+      "en": "paragraph",
+      "exampleEn": "The first paragraph is short.",
+      "examplePt": "O primeiro parágrafo é curto.",
+      "ipa": "/ˈperəɡræf/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "parágrafo"
+    },
+    {
+      "en": "detail",
+      "exampleEn": "Look for the detail in the text.",
+      "examplePt": "Procure o detalhe no texto.",
+      "ipa": "/ˈditeɪl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "detalhe"
+    },
+    {
+      "en": "advertisement",
+      "exampleEn": "The advertisement says: free entry on Sundays.",
+      "examplePt": "O anúncio diz: entrada grátis aos domingos.",
+      "ipa": "/ˌædvərˈtaɪzmənt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "anúncio, propaganda"
+    },
+    {
+      "en": "heading",
+      "exampleEn": "Read the heading of each paragraph.",
+      "examplePt": "Leia o título de cada parágrafo.",
+      "ipa": "/ˈhedɪŋ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "título (de texto ou parte)"
+    },
+    {
+      "en": "adult",
+      "exampleEn": "Adults pay ten dollars.",
+      "examplePt": "Adultos pagam dez dólares.",
+      "ipa": "/əˈdʌlt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "adulto"
+    },
+    {
+      "en": "keyword",
+      "exampleEn": "Underline the keywords in the question.",
+      "examplePt": "Sublinhe as palavras-chave da pergunta.",
+      "ipa": "/ˈkiwɜrd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "palavra-chave"
+    },
+    {
+      "en": "select",
+      "exampleEn": "Select one option for each question.",
+      "examplePt": "Selecione uma opção para cada pergunta.",
+      "ipa": "/sɪˈlekt/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "selecionar"
+    },
+    {
+      "en": "correct",
+      "exampleEn": "That answer is correct.",
+      "examplePt": "Essa resposta está correta.",
+      "ipa": "/kəˈrekt/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "correto"
+    },
+    {
+      "en": "mistake",
+      "exampleEn": "Don't worry about mistakes.",
+      "examplePt": "Não se preocupe com erros.",
+      "ipa": "/mɪˈsteɪk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "erro"
+    },
+    {
+      "en": "recording",
+      "exampleEn": "You will hear the recording twice.",
+      "examplePt": "Você vai ouvir a gravação duas vezes.",
+      "ipa": "/rɪˈkɔrdɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "gravação, áudio"
+    },
+    {
+      "en": "dialogue",
+      "exampleEn": "Listen to the dialogue twice.",
+      "examplePt": "Escute o diálogo duas vezes.",
+      "ipa": "/ˈdaɪəlɔɡ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "diálogo"
+    },
+    {
+      "en": "option",
+      "exampleEn": "Read the options before you listen.",
+      "examplePt": "Leia as opções antes de escutar.",
+      "ipa": "/ˈɑpʃən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "opção"
+    },
+    {
+      "en": "announcement",
+      "exampleEn": "Listen to the announcement at the station.",
+      "examplePt": "Escute o anúncio na estação.",
+      "ipa": "/əˈnaʊnsmənt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "anúncio, aviso falado"
+    },
+    {
+      "en": "speaker",
+      "exampleEn": "Listen to each speaker carefully.",
+      "examplePt": "Escute cada falante com atenção.",
+      "ipa": "/ˈspikər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "falante, quem fala"
+    },
+    {
+      "en": "voice",
+      "exampleEn": "Her voice is clear and slow.",
+      "examplePt": "A voz dela é clara e devagar.",
+      "ipa": "/vɔɪs/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "voz"
+    },
+    {
+      "en": "inside",
+      "exampleEn": "It is warm inside.",
+      "examplePt": "Está quentinho aqui dentro.",
+      "ipa": "/ˌɪnˈsaɪd/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "dentro, do lado de dentro"
+    },
+    {
+      "en": "conversation",
+      "exampleEn": "Listen to the conversation twice.",
+      "examplePt": "Escute a conversa duas vezes.",
+      "ipa": "/ˌkɑnvərˈseɪʃən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "conversa"
+    },
+    {
+      "en": "question",
+      "exampleEn": "Read the question before the text.",
+      "examplePt": "Leia a pergunta antes do texto.",
+      "ipa": "/ˈkwestʃən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "pergunta"
+    },
+    {
+      "en": "level",
+      "exampleEn": "This text is for level A2.",
+      "examplePt": "Este texto é para o nível A2.",
+      "ipa": "/ˈlevəl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "nível"
+    },
+    {
+      "en": "opinion",
+      "exampleEn": "In my opinion, the film was great.",
+      "examplePt": "Na minha opinião, o filme foi ótimo.",
+      "ipa": "/əˈpɪnjən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "opinião"
+    },
+    {
+      "en": "reason",
+      "exampleEn": "Give a reason for your answer.",
+      "examplePt": "Dê um motivo para sua resposta.",
+      "ipa": "/ˈrizən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "motivo, razão"
+    },
+    {
+      "en": "example",
+      "exampleEn": "For example, I like tea.",
+      "examplePt": "Por exemplo, eu gosto de chá.",
+      "ipa": "/ɪɡˈzæmpəl/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "exemplo"
+    },
+    {
+      "en": "describe",
+      "exampleEn": "Describe the photo, please.",
+      "examplePt": "Descreva a foto, por favor.",
+      "ipa": "/dɪˈskraɪb/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "descrever"
+    },
+    {
+      "en": "description",
+      "exampleEn": "Her description of the photo was clear.",
+      "examplePt": "A descrição dela da foto foi clara.",
+      "ipa": "/dɪˈskrɪpʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "descrição"
+    },
+    {
+      "en": "examiner",
+      "exampleEn": "The examiner asks you questions.",
+      "examplePt": "O examinador faz perguntas para você.",
+      "ipa": "/ɪɡˈzæmɪnər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "examinador"
+    },
+    {
+      "en": "candidate",
+      "exampleEn": "Each candidate answers questions.",
+      "examplePt": "Cada candidato responde perguntas.",
+      "ipa": "/ˈkændɪdət/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "candidato"
+    },
+    {
+      "en": "partner",
+      "exampleEn": "Work with a partner.",
+      "examplePt": "Trabalhe com um parceiro.",
+      "ipa": "/ˈpɑrtnər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "parceiro, dupla"
+    },
+    {
+      "en": "topic",
+      "exampleEn": "Choose a topic you like.",
+      "examplePt": "Escolha um tema de que você goste.",
+      "ipa": "/ˈtɑpɪk/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "tema, assunto"
+    },
+    {
+      "en": "score",
+      "exampleEn": "Her score was very good.",
+      "examplePt": "A pontuação dela foi muito boa.",
+      "ipa": "/skɔr/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "pontuação, nota"
+    },
+    {
+      "en": "draft",
+      "exampleEn": "Write a quick draft first.",
+      "examplePt": "Faça um rascunho rápido primeiro.",
+      "ipa": "/dræft/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "rascunho"
+    },
+    {
+      "en": "spelling",
+      "exampleEn": "Check your spelling at the end.",
+      "examplePt": "Confira sua ortografia no fim.",
+      "ipa": "/ˈspelɪŋ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "ortografia"
+    },
+    {
+      "en": "punctuation",
+      "exampleEn": "Good punctuation makes writing clear.",
+      "examplePt": "Boa pontuação deixa a escrita clara.",
+      "ipa": "/ˌpʌŋktʃuˈeɪʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "pontuação"
+    }
+  ]
+}

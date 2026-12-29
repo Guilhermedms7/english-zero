@@ -1,0 +1,599 @@
+{
+  "canDo": [
+    "Uso if + present com will para planos reais",
+    "Uso when para o que certamente vai acontecer",
+    "Reconheço unless como \"a menos que\"",
+    "Combino planos com amigos dependendo do tempo e de provas"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Ana, would you like to come to a picnic on Saturday?",
+        "pt": "Ana, você gostaria de vir a um piquenique no sábado?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I'd love to, if I finish my homework. I have an exam on Monday.",
+        "pt": "Eu adoraria, se eu terminar minha lição de casa. Eu tenho uma prova na segunda-feira.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "If you pass the exam, we'll celebrate with a barbecue!",
+        "pt": "Se você passar na prova, vamos comemorar com um churrasco!",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Deal! But what does the forecast say?",
+        "pt": "Combinado! Mas o que a previsão do tempo diz?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "It says it will be sunny. If it's sunny, we'll have the picnic in the park.",
+        "pt": "Ela diz que vai fazer sol. Se fizer sol, faremos o piquenique no parque.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "And if it rains, we'll watch a movie at my place.",
+        "pt": "E se chover, vamos assistir a um filme na minha casa.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Perfect. I'll bring my camera and some fruit.",
+        "pt": "Perfeito. Eu vou levar minha câmera e algumas frutas.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I'll invite two more guests, unless you want a small picnic.",
+        "pt": "Eu vou convidar mais dois convidados, a menos que você queira um piquenique pequeno.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Invite them! When I finish studying, I'll call you.",
+        "pt": "Convide-os! Quando eu terminar de estudar, eu te ligo.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Great. And Ana — if you need help with the exam, I'll help you tomorrow.",
+        "pt": "Ótimo. E Ana — se você precisar de ajuda com a prova, eu te ajudo amanhã.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Thanks, Tom. I promise I'll study hard tonight!",
+        "pt": "Obrigada, Tom. Eu prometo que vou estudar bastante hoje à noite!",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Ana, Maya e Tom combinam o fim de semana, mas tudo depende do tempo e da prova da Ana.",
+    "title": "O plano do sábado"
+  },
+  "goal": "Falar de planos que dependem de uma condição: se acontecer X, eu vou fazer Y.",
+  "icon": "🔮",
+  "id": "m35",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Depois de if, present simple: If it rains tomorrow…",
+          "options": [
+            "will rain",
+            "rains",
+            "rained"
+          ],
+          "prompt": "Complete: \"If it ___ tomorrow, we will stay at home.\""
+        },
+        {
+          "answer": 2,
+          "explanation": "First conditional: if + present (pass), will + verbo (I'll celebrate).",
+          "options": [
+            "If I will pass, I'll celebrate.",
+            "If I passes, I'll celebrate.",
+            "If I pass, I'll celebrate."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 0,
+          "audio": "If you don't study, you won't pass.",
+          "explanation": "A frase ouvida foi If you don't study, you won't pass.",
+          "options": [
+            "If you don't study, you won't pass.",
+            "If you study, you will pass easily.",
+            "You didn't study, so you won't pass."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "Depois de if, present simple com -s para she: If she invites me…",
+          "options": [
+            "If she will invite me, I'll go to the party.",
+            "If she invite me, I'll go to the party.",
+            "If she invites me, I'll go to the party."
+          ],
+          "prompt": "Como se diz \"Se ela me convidar, eu vou à festa\"?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "If it rains tomorrow, we will stay at home.",
+          "pt": "Se chover amanhã, ficaremos em casa."
+        },
+        {
+          "en": "If I pass my exam, I'll celebrate with my friends.",
+          "pt": "Se eu passar na minha prova, vou comemorar com meus amigos."
+        },
+        {
+          "en": "We will have a picnic if the weather is good.",
+          "pt": "Nós faremos um piquenique se o tempo estiver bom."
+        },
+        {
+          "en": "If you don't study, you won't pass.",
+          "pt": "Se você não estudar, não vai passar."
+        },
+        {
+          "en": "If she invites me, I'll go to the party.",
+          "pt": "Se ela me convidar, eu vou à festa."
+        },
+        {
+          "en": "I'll help you if you need me.",
+          "pt": "Eu te ajudo se você precisar de mim."
+        }
+      ],
+      "focus": "if + present simple, will + verbo",
+      "theory": [
+        "No módulo passado, você aprendeu o zero conditional para regras que sempre acontecem. Agora vem o first conditional, para condições reais do futuro: if + present simple, will + verbo. If it rains tomorrow, we will stay at home (se chover amanhã, ficaremos em casa). Repare: depois do if, o verbo fica no presente, mesmo falando do futuro — nunca diga If it will rain.",
+        "A ordem pode inverter, e a vírgula some: We will stay at home if it rains tomorrow. A parte com will mostra o resultado; a parte com if mostra a condição. Na negativa, use won't (will not): If you don't study, you won't pass the exam.",
+        "Esse padrão serve para planos de verdade: If I pass my exam, I'll celebrate with my friends. If the weather is good, we'll have a picnic. As contrações I'll, we'll e you'll são muito comuns na fala e deixam tudo mais natural."
+      ],
+      "tip": {
+        "text": "Em português dizemos \"se chover\" com futuro do subjuntivo. Em inglês, depois de if vai present simple: If it rains…, If I pass…, If she comes…. Will nunca entra na parte do if.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Se chover, ficamos em casa: first conditional"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "When indica certeza; if indica possibilidade.",
+          "options": [
+            "When I get home, I'll call you.",
+            "If I get home, I'll call you.",
+            "Unless I get home, I'll call you."
+          ],
+          "prompt": "Qual frase mostra certeza de que a pessoa vai chegar em casa?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Unless significa a menos que / se não.",
+          "options": [
+            "Porque",
+            "A menos que",
+            "Depois que"
+          ],
+          "prompt": "O que significa \"unless\" em \"We will go unless it rains\"?"
+        },
+        {
+          "answer": 2,
+          "audio": "When the exam finishes, we'll celebrate.",
+          "explanation": "A frase ouvida foi When the exam finishes, we'll celebrate.",
+          "options": [
+            "Se a prova for difícil, vamos comemorar.",
+            "A prova terminou e comemoramos.",
+            "Quando a prova terminar, vamos comemorar."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "O resultado da condição usa will: I'll cook dinner.",
+          "options": [
+            "cooked",
+            "will cook",
+            "cooks"
+          ],
+          "prompt": "Complete: \"If you're tired, I ___ dinner.\""
+        }
+      ],
+      "examples": [
+        {
+          "en": "When I get home, I'll call you.",
+          "pt": "Quando eu chegar em casa, eu te ligo."
+        },
+        {
+          "en": "If I get home early, I'll cook dinner.",
+          "pt": "Se eu chegar em casa cedo, eu faço o jantar."
+        },
+        {
+          "en": "We will go to the beach unless it rains.",
+          "pt": "Nós iremos à praia, a menos que chova."
+        },
+        {
+          "en": "If you're tired, I'll help you.",
+          "pt": "Se você estiver cansado(a), eu te ajudo."
+        },
+        {
+          "en": "When the exam finishes, we'll celebrate.",
+          "pt": "Quando a prova terminar, nós vamos comemorar."
+        },
+        {
+          "en": "I'll buy the tickets if they aren't too expensive.",
+          "pt": "Eu compro os ingressos se não forem caros demais."
+        }
+      ],
+      "focus": "when × if · unless (reconhecimento) · I'll… para promessas",
+      "theory": [
+        "If e when parecem iguais, mas não são: if é \"se\" — pode acontecer ou não; when é \"quando\" — vai acontecer com certeza, só não sabemos a hora. Compare: If I pass the exam, I'll celebrate (talvez eu passe) × When I pass the exam, I'll celebrate (tenho certeza de que vou passar). A estrutura é a mesma: when + present, will + verbo.",
+        "Você também vai ver unless, que significa \"a menos que\" ou \"se não\": We will go to the beach unless it rains (iremos à praia, a menos que chova). Neste nível, basta reconhecer unless ao ler e ouvir; para falar, prefira if…not, que você já domina: We won't go if it rains.",
+        "O will também faz promessas e ofertas na hora, como você viu no M24, e combina muito bem com condições: If you're tired, I'll cook dinner. If you help me today, I'll help you tomorrow. É o inglês dos combinados entre amigos."
+      ],
+      "tip": {
+        "text": "Certeza de que vai acontecer? When. Dúvida? If. When I get home, I'll call you (vou chegar, com certeza) × If I get home early, I'll call you (talvez eu chegue cedo).",
+        "title": "Macete da certeza"
+      },
+      "title": "When, unless e promessas"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Resultado da condição com will: we'll watch a movie.",
+          "options": [
+            "will watch",
+            "watched",
+            "watches"
+          ],
+          "prompt": "Complete o plano B: \"If it rains, we ___ a movie at my place.\""
+        },
+        {
+          "answer": 1,
+          "explanation": "Would you like to…? é o convite educado padrão.",
+          "options": [
+            "You come picnic Saturday?",
+            "Would you like to come to a picnic?",
+            "Come picnic now!"
+          ],
+          "prompt": "Qual convite está correto e educado?"
+        },
+        {
+          "answer": 0,
+          "audio": "Would you like to come to a picnic on Saturday?",
+          "explanation": "A pergunta foi um convite para um piquenique, então a resposta aceita e pergunta o horário.",
+          "options": [
+            "I'd love to! What time?",
+            "Yes, I am from Brazil.",
+            "No, the forecast is sunny."
+          ],
+          "prompt": "Ouça e escolha a melhor resposta."
+        },
+        {
+          "answer": 2,
+          "explanation": "Forecast é a previsão do tempo.",
+          "options": [
+            "Churrasco",
+            "Convite",
+            "Previsão do tempo"
+          ],
+          "prompt": "O que significa \"forecast\"?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The forecast says it will be sunny on Saturday.",
+          "pt": "A previsão diz que vai fazer sol no sábado."
+        },
+        {
+          "en": "If it's sunny, we can have a barbecue.",
+          "pt": "Se fizer sol, podemos fazer um churrasco."
+        },
+        {
+          "en": "If it rains, we'll watch a movie at my place.",
+          "pt": "Se chover, vamos assistir a um filme na minha casa."
+        },
+        {
+          "en": "Would you like to come to a picnic?",
+          "pt": "Você gostaria de vir a um piquenique?"
+        },
+        {
+          "en": "I'd love to, if I finish my homework.",
+          "pt": "Eu adoraria, se eu terminar minha lição de casa."
+        },
+        {
+          "en": "I'm going to invite Maya and Tom too.",
+          "pt": "Eu vou convidar a Maya e o Tom também."
+        }
+      ],
+      "focus": "planos com amigos · convites · previsão do tempo",
+      "theory": [
+        "Junte tudo para combinar planos: primeiro veja a previsão (forecast): The forecast says it will be sunny. Depois proponha com condição: If it's sunny, we can have a barbecue. E tenha um plano B: If it rains, we'll watch a movie at my place. Esse vai e volta é exatamente como amigos combinam o fim de semana em inglês.",
+        "Para convidar, recicle would you like e use invite: Would you like to come to a picnic on Saturday? I'm going to invite Maya and Tom too. Para aceitar com condição: I'd love to, if I finish my homework. Para recusar com educação: I'd love to, but I have to study.",
+        "Vocabulário de planos sociais: picnic (piquenique), barbecue (churrasco), party (festa), guest (convidado), celebrate (comemorar) e invitation (convite). Com ele e o first conditional, você já combina, aceita, recusa e muda planos como um falante de verdade do nível A2."
+      ],
+      "tip": {
+        "text": "\"Churrasco\" em inglês é barbecue (ou BBQ na escrita informal). E \"festa\" é party — mas party também pode ser \"partido político\"; pelo contexto, você sempre sabe qual é.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Combinando o fim de semana"
+    }
+  ],
+  "number": 35,
+  "section": "A2",
+  "subtitle": "O first conditional para o futuro real",
+  "title": "Planos e condições",
+  "vocab": [
+    {
+      "en": "foreign",
+      "exampleEn": "If you learn a foreign language, you will meet new people.",
+      "examplePt": "Se você aprender uma língua estrangeira, conhecerá pessoas novas.",
+      "ipa": "/ˈfɔːrən/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "estrangeiro"
+    },
+    {
+      "en": "pass",
+      "exampleEn": "If you don't study, you won't pass.",
+      "examplePt": "Se você não estudar, não vai passar.",
+      "ipa": "/pæs/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "passar (em prova)"
+    },
+    {
+      "en": "fail",
+      "exampleEn": "He is afraid to fail the exam.",
+      "examplePt": "Ele tem medo de reprovar na prova.",
+      "ipa": "/feɪl/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "reprovar; falhar"
+    },
+    {
+      "en": "tour",
+      "exampleEn": "If the weather is good, we will take a tour.",
+      "examplePt": "Se o tempo estiver bom, faremos um passeio.",
+      "ipa": "/tʊr/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "passeio; excursão"
+    },
+    {
+      "en": "flight",
+      "exampleEn": "If the flight is late, I will call you.",
+      "examplePt": "Se o voo atrasar, eu te ligo.",
+      "ipa": "/flaɪt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "voo"
+    },
+    {
+      "en": "hike",
+      "exampleEn": "If it is sunny, we will go for a hike.",
+      "examplePt": "Se fizer sol, faremos uma caminhada.",
+      "ipa": "/haɪk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "caminhada (na natureza)"
+    },
+    {
+      "en": "guest",
+      "exampleEn": "We will have ten guests at the party.",
+      "examplePt": "Nós teremos dez convidados na festa.",
+      "ipa": "/ɡest/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "convidado(a); hóspede"
+    },
+    {
+      "en": "tourist",
+      "exampleEn": "If you visit the city, you will see many tourists.",
+      "examplePt": "Se você visitar a cidade, verá muitos turistas.",
+      "ipa": "/ˈtʊrəst/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "turista"
+    },
+    {
+      "en": "barbecue",
+      "exampleEn": "We can have a barbecue on Saturday.",
+      "examplePt": "Nós podemos fazer um churrasco no sábado.",
+      "ipa": "/ˈbɑːrbəkjuː/",
+      "lesson": 3,
+      "note": "Na escrita informal: BBQ.",
+      "pos": "substantivo",
+      "pt": "churrasco"
+    },
+    {
+      "en": "guidebook",
+      "exampleEn": "If we travel, I will buy a guidebook.",
+      "examplePt": "Se viajarmos, eu vou comprar um guia de viagem.",
+      "ipa": "/ˈɡaɪdbʊk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "guia de viagem (livro)"
+    },
+    {
+      "en": "route",
+      "exampleEn": "If this route is busy, we will take another one.",
+      "examplePt": "Se esta rota estiver movimentada, pegaremos outra.",
+      "ipa": "/ruːt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "rota; caminho"
+    },
+    {
+      "en": "definitely",
+      "exampleEn": "If you study, you will definitely improve.",
+      "examplePt": "Se você estudar, com certeza vai melhorar.",
+      "ipa": "/ˈdefɪnətli/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "com certeza, definitivamente"
+    },
+    {
+      "en": "possibly",
+      "exampleEn": "We will possibly travel in July.",
+      "examplePt": "Possivelmente viajaremos em julho.",
+      "ipa": "/ˈpɑːsəbli/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "possivelmente"
+    },
+    {
+      "en": "choice",
+      "exampleEn": "It is your choice.",
+      "examplePt": "A escolha é sua.",
+      "ipa": "/tʃɔɪs/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "escolha"
+    },
+    {
+      "en": "otherwise",
+      "exampleEn": "Study, otherwise you will fail the test.",
+      "examplePt": "Estude, senão você vai reprovar na prova.",
+      "ipa": "/ˈʌðərwaɪz/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "senão, caso contrário"
+    },
+    {
+      "en": "pilot",
+      "exampleEn": "The pilot will speak to the passengers.",
+      "examplePt": "O piloto vai falar com os passageiros.",
+      "ipa": "/ˈpaɪlət/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "piloto"
+    },
+    {
+      "en": "in case",
+      "exampleEn": "Take an umbrella in case it rains.",
+      "examplePt": "Leve um guarda-chuva caso chova.",
+      "ipa": "/ɪn keɪs/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "caso, se por acaso"
+    },
+    {
+      "en": "sunscreen",
+      "exampleEn": "If it's sunny, don't forget the sunscreen.",
+      "examplePt": "Se fizer sol, não esqueça o protetor solar.",
+      "ipa": "/ˈsʌnskriːn/",
+      "lesson": 3,
+      "note": "Incontável.",
+      "pos": "substantivo",
+      "pt": "protetor solar"
+    },
+    {
+      "en": "camera",
+      "exampleEn": "I'll bring my camera to the picnic.",
+      "examplePt": "Eu vou levar minha câmera ao piquenique.",
+      "ipa": "/ˈkæmərə/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "câmera; máquina fotográfica"
+    },
+    {
+      "en": "plan B",
+      "exampleEn": "If it rains, our plan B is a movie.",
+      "examplePt": "Se chover, nosso plano B é um filme.",
+      "ipa": "/plæn biː/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "plano B"
+    },
+    {
+      "en": "get lost",
+      "exampleEn": "If we get lost, we'll ask for help.",
+      "examplePt": "Se nos perdermos, vamos pedir ajuda.",
+      "ipa": "/ɡet lɔːst/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "perder-se"
+    },
+    {
+      "en": "visitor",
+      "exampleEn": "If visitors come, we will show them the city.",
+      "examplePt": "Se visitantes vierem, mostraremos a cidade a eles.",
+      "ipa": "/ˈvɪzətər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "visitante"
+    },
+    {
+      "en": "postcard",
+      "exampleEn": "When I travel, I send postcards to my friends.",
+      "examplePt": "Quando eu viajo, envio cartões-postais para meus amigos.",
+      "ipa": "/ˈpoʊstkɑːrd/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "cartão-postal"
+    },
+    {
+      "en": "hopefully",
+      "exampleEn": "Hopefully, it won't rain tomorrow.",
+      "examplePt": "Tomara que não chova amanhã.",
+      "ipa": "/ˈhoʊpfəli/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "tomara, espero que"
+    },
+    {
+      "en": "actually",
+      "exampleEn": "Actually, I am busy on Saturday.",
+      "examplePt": "Na verdade, estou ocupado(a) no sábado.",
+      "ipa": "/ˈæktʃuəli/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "na verdade"
+    },
+    {
+      "en": "really",
+      "exampleEn": "If you really want, we can go.",
+      "examplePt": "Se você realmente quiser, podemos ir.",
+      "ipa": "/ˈrɪəli/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "realmente, muito"
+    },
+    {
+      "en": "unless",
+      "exampleEn": "We will go to the beach unless it rains.",
+      "examplePt": "Nós iremos à praia, a menos que chova.",
+      "ipa": "/ənˈles/",
+      "lesson": 2,
+      "note": "Neste nível, só reconhecimento: para falar, prefira if…not.",
+      "pos": "conjunção",
+      "pt": "a menos que"
+    },
+    {
+      "en": "at least",
+      "exampleEn": "If it rains, at least we have a plan B.",
+      "examplePt": "Se chover, pelo menos temos um plano B.",
+      "ipa": "/ət liːst/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "pelo menos"
+    },
+    {
+      "en": "afraid",
+      "exampleEn": "He is afraid to fail the exam.",
+      "examplePt": "Ele tem medo de reprovar na prova.",
+      "ipa": "/əˈfreɪd/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "com medo"
+    },
+    {
+      "en": "local",
+      "exampleEn": "If we eat local food, we will save money.",
+      "examplePt": "Se comermos comida local, economizaremos dinheiro.",
+      "ipa": "/ˈloʊkəl/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "local; da região"
+    }
+  ]
+}

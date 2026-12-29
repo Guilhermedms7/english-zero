@@ -1,0 +1,608 @@
+{
+  "canDo": [
+    "Descrevo sintomas e dores",
+    "Entendo receita e orientações simples",
+    "Dou e entendo conselhos de saúde"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Hello, Ana. What's the problem?",
+        "pt": "Olá, Ana. Qual é o problema?",
+        "speaker": "Doctor"
+      },
+      {
+        "en": "I've had a cough and a sore throat for three days.",
+        "pt": "Estou com tosse e dor de garganta há três dias.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Do you have a fever?",
+        "pt": "Você está com febre?",
+        "speaker": "Doctor"
+      },
+      {
+        "en": "Yes, since yesterday. And I feel dizzy sometimes.",
+        "pt": "Sim, desde ontem. E às vezes sinto tontura.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "You have the flu. You should rest and drink plenty of water.",
+        "pt": "Você está com gripe. Deveria descansar e beber bastante água.",
+        "speaker": "Doctor"
+      },
+      {
+        "en": "Do I need any medicine?",
+        "pt": "Preciso de algum remédio?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Take one pill twice a day, after meals.",
+        "pt": "Tome um comprimido duas vezes ao dia, depois das refeições.",
+        "speaker": "Doctor"
+      },
+      {
+        "en": "Can I go to class tomorrow?",
+        "pt": "Posso ir à aula amanhã?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "You shouldn't. Stay home for two days and recover.",
+        "pt": "Você não deveria. Fique em casa por dois dias e se recupere.",
+        "speaker": "Doctor"
+      },
+      {
+        "en": "OK, doctor. Thank you very much.",
+        "pt": "Está bem, doutor. Muito obrigada.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Take care of yourself, Ana. Get well soon!",
+        "pt": "Cuide-se, Ana. Melhore logo!",
+        "speaker": "Doctor"
+      }
+    ],
+    "setting": "Ana está com tosse e febre e vai a uma clínica perto da escola.",
+    "title": "Ana no médico"
+  },
+  "goal": "Descrever sintomas, entender orientações médicas e cuidar da saúde com should e have to.",
+  "icon": "🩺",
+  "id": "m30",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Sore throat = dor de garganta.",
+          "options": [
+            "sore",
+            "dizzy",
+            "fever"
+          ],
+          "prompt": "Complete: 'I have a ___ throat. It hurts to talk.'"
+        },
+        {
+          "answer": 2,
+          "explanation": "Hurt é o verbo 'doer': My ankle hurts.",
+          "options": [
+            "My ankle is pain.",
+            "I have ankle hurt.",
+            "My ankle hurts."
+          ],
+          "prompt": "Qual frase diz 'Meu tornozelo dói'?"
+        },
+        {
+          "answer": 1,
+          "audio": "I have a fever and a cough.",
+          "explanation": "A fever and a cough = febre e tosse.",
+          "options": [
+            "Dor de dente",
+            "Febre e tosse",
+            "Tontura"
+          ],
+          "prompt": "Ouça e escolha o sintoma."
+        },
+        {
+          "answer": 2,
+          "explanation": "Appointment é a consulta/horário marcado.",
+          "options": [
+            "a prescription",
+            "an ambulance",
+            "an appointment"
+          ],
+          "prompt": "Para marcar uma consulta, você pede…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I have a fever and a sore throat.",
+          "pt": "Estou com febre e dor de garganta."
+        },
+        {
+          "en": "She feels dizzy when she stands up.",
+          "pt": "Ela sente tontura quando se levanta."
+        },
+        {
+          "en": "My knee hurts when I run.",
+          "pt": "Meu joelho dói quando corro."
+        },
+        {
+          "en": "He hurt his shoulder at the gym.",
+          "pt": "Ele machucou o ombro na academia."
+        },
+        {
+          "en": "I need an appointment with the dentist.",
+          "pt": "Preciso de uma consulta com o dentista."
+        }
+      ],
+      "focus": "have a fever / a cough · feel dizzy · sore throat",
+      "theory": [
+        "Você já sabe dizer I have a headache e I feel tired. Agora amplie os sintomas: have the flu (estar com gripe), have a runny nose (estar com o nariz escorrendo), have a sore throat (estar com dor de garganta) e feel dizzy (sentir tontura). Sore significa 'dolorido/irritado': a sore throat, sore muscles depois do exercício. E ache é 'doer' de um jeito contínuo e chato: My back aches. (Minhas costas doem.)",
+        "O corpo em mais detalhe: forehead (testa), neck (pescoço), shoulder (ombro), chest (peito), stomach (estômago/barriga), back (costas), elbow (cotovelo), wrist (pulso), finger (dedo da mão), waist (cintura), hip (quadril), knee (joelho), ankle (tornozelo) e toe (dedo do pé). Para dor em geral, pain: I have a pain in my knee. E as dores com -ache que você já conhece ganham companhia: backache (dor nas costas) e earache (dor de ouvido).",
+        "Machucados do dia a dia: injury (lesão), a cut (um corte), a burn (uma queimadura). I hurt my wrist playing soccer. (Machuquei o pulso jogando futebol.) Se for sério, é emergency (emergência) e você chama an ambulance. Para o resto, marque um appointment (consulta/horário) com o doctor ou o dentist (dentista)."
+      ],
+      "tip": {
+        "text": "Pain é o substantivo 'dor' e hurt é o verbo. Diga My back hurts ou I have back pain — nunca 'I have a hurt'. E 'dor de cabeça' é headache, uma palavra só, como toothache (dor de dente) e stomachache.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "O que você está sentindo?"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Remédio se toma com take: take one pill.",
+          "options": [
+            "Take",
+            "Drink",
+            "Eat to"
+          ],
+          "prompt": "Complete a instrução: '___ one pill twice a day.'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Prescription é a receita do médico; recipe é de cozinha.",
+          "options": [
+            "recipe",
+            "prescription",
+            "receipt"
+          ],
+          "prompt": "A receita médica em inglês é…"
+        },
+        {
+          "answer": 2,
+          "audio": "You should rest and drink plenty of water.",
+          "explanation": "You should rest = você deveria descansar (conselho).",
+          "options": [
+            "Você deve trabalhar mais.",
+            "Você tem que ir ao hospital agora.",
+            "Você deveria descansar e beber água."
+          ],
+          "prompt": "Ouça o conselho e escolha o significado."
+        },
+        {
+          "answer": 0,
+          "explanation": "Since + ponto no tempo (Monday); for + duração.",
+          "options": [
+            "since",
+            "for",
+            "ago"
+          ],
+          "prompt": "Complete: 'I've had this cough ___ Monday.'"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I've had a headache since this morning.",
+          "pt": "Estou com dor de cabeça desde esta manhã."
+        },
+        {
+          "en": "Take one pill in the morning and one at night.",
+          "pt": "Tome um comprimido de manhã e um à noite."
+        },
+        {
+          "en": "You should rest for a few days.",
+          "pt": "Você deveria descansar por alguns dias."
+        },
+        {
+          "en": "You shouldn't drive when you feel dizzy.",
+          "pt": "Você não deveria dirigir quando sente tontura."
+        },
+        {
+          "en": "Do I need a prescription for this medicine?",
+          "pt": "Preciso de receita para este remédio?"
+        },
+        {
+          "en": "You have to finish all the pills.",
+          "pt": "Você tem que terminar todos os comprimidos."
+        }
+      ],
+      "focus": "prescription / medicine / pill · should × have to",
+      "theory": [
+        "Na consulta, o médico pergunta: What's the problem? / How do you feel? Você descreve: I've had a cough for three days. (Estou com tosse há três dias — present perfect com for, como no módulo 22.) Depois ele pode receitar: prescription é a receita médica, medicine é o remédio no geral, pill é o comprimido e painkiller é o analgésico (remédio para dor). Um exame de rotina é um checkup, e o lugar do atendimento pode ser uma clinic (clínica).",
+        "Na pharmacy (farmácia), as instruções vêm no rótulo e na fala: Take one pill twice a day. (Tome um comprimido duas vezes ao dia.) · Take it after meals. (Tome depois das refeições.) · Drink plenty of water. Repare: para remédio, o verbo é take, não drink: take medicine, take a pill.",
+        "Conselho × obrigação, como no módulo 25: should para conselho (You should rest and drink water), have to para obrigação real (You have to stay in bed for two days) e shouldn't para o que evitar (You shouldn't go to work today). Na saúde, essa diferença aparece o tempo todo — ouça com atenção."
+      ],
+      "tip": {
+        "text": "Remédio se 'toma' com take: take a pill, take your medicine. Drink é só para líquidos: drink water. E receita de médico é prescription; recipe é só de cozinha!",
+        "title": "Macete do take"
+      },
+      "title": "No médico e na farmácia"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Get well soon! = Melhore logo!",
+          "options": [
+            "Good luck yesterday!",
+            "Get well soon!",
+            "Feel sick soon!"
+          ],
+          "prompt": "Para desejar melhora a alguém doente, você diz…"
+        },
+        {
+          "answer": 0,
+          "explanation": "Recover = recuperar-se; is recovering = está se recuperando.",
+          "options": [
+            "recovering",
+            "recovery to",
+            "recovers yesterday"
+          ],
+          "prompt": "Complete: 'She is ___ well after the surgery.' (se recuperando)"
+        },
+        {
+          "answer": 2,
+          "audio": "Are you feeling better today?",
+          "explanation": "Are you feeling better? pergunta pela melhora.",
+          "options": [
+            "Você quer um remédio?",
+            "Você foi ao médico?",
+            "Você está se sentindo melhor?"
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Sugar é incontável: too much sugar.",
+          "options": [
+            "many",
+            "much",
+            "few"
+          ],
+          "prompt": "Complete o conselho: 'You shouldn't eat too ___ sugar.'"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Are you feeling better today?",
+          "pt": "Você está se sentindo melhor hoje?"
+        },
+        {
+          "en": "Get well soon! We miss you in class.",
+          "pt": "Melhore logo! Sentimos sua falta na aula."
+        },
+        {
+          "en": "You should get some exercise every day.",
+          "pt": "Você deveria fazer algum exercício todo dia."
+        },
+        {
+          "en": "A healthy diet gives you energy.",
+          "pt": "Uma alimentação saudável te dá energia."
+        },
+        {
+          "en": "Take care of yourself and rest.",
+          "pt": "Cuide-se e descanse."
+        }
+      ],
+      "focus": "recover · imperativos de cuidado · hábitos saudáveis",
+      "theory": [
+        "Recover é 'recuperar-se': She is recovering well. (Ela está se recuperando bem.) Para perguntar como alguém está depois de doente: Are you feeling better? (Você está se sentindo melhor?) E para desejar melhora: Get well soon! (Melhore logo!) — a frase que vai nos cartões.",
+        "Os imperativos de cuidado que você já conhece ganham companhia: Get some rest. (Descanse um pouco.) · Stay in bed. (Fique na cama.) · Don't work too hard. (Não trabalhe demais.) · Take care of yourself. (Cuide-se.) Esse último, take care, também é despedida carinhosa: Take care! See you soon!",
+        "Hábitos saudáveis fecham o módulo: healthy (saudável) × unhealthy, diet (alimentação/dieta), exercise (exercício — incontável no uso geral: get some exercise). Conselhos clássicos com should: You should eat more vegetables. · You shouldn't eat too much sugar. E a skin (pele), os bones (ossos) e os muscles (músculos) agradecem."
+      ],
+      "tip": {
+        "text": "Exercise como 'exercício físico' é incontável: do some exercise, get exercise. Já 'exercícios' de lição são exercises, contáveis. O contexto decide.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Recuperando-se e cuidando da saúde"
+    }
+  ],
+  "number": 30,
+  "section": "A2",
+  "subtitle": "Sintomas, corpo, remédios e conselhos",
+  "title": "Saúde: no médico e na farmácia",
+  "vocab": [
+    {
+      "en": "throat",
+      "exampleEn": "My throat is sore today.",
+      "examplePt": "Minha garganta está dolorida hoje.",
+      "ipa": "/θroʊt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "garganta"
+    },
+    {
+      "en": "flu",
+      "exampleEn": "I have the flu and I feel terrible.",
+      "examplePt": "Estou com gripe e me sinto péssimo.",
+      "ipa": "/flu/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "gripe",
+      "note": "Dizemos have the flu, com the."
+    },
+    {
+      "en": "runny nose",
+      "exampleEn": "I have a runny nose and a sore throat.",
+      "examplePt": "Estou com o nariz escorrendo e dor de garganta.",
+      "ipa": "/ˈrʌni noʊz/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "nariz escorrendo"
+    },
+    {
+      "en": "sneeze",
+      "exampleEn": "I sneeze a lot in spring.",
+      "examplePt": "Espiro muito na primavera.",
+      "ipa": "/sniz/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "espirrar"
+    },
+    {
+      "en": "dizzy",
+      "exampleEn": "I feel dizzy. I need to sit down.",
+      "examplePt": "Estou tonto. Preciso me sentar.",
+      "ipa": "/ˈdɪzi/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "tonto, com tontura"
+    },
+    {
+      "en": "pain",
+      "exampleEn": "I have a pain in my back.",
+      "examplePt": "Estou com uma dor nas costas.",
+      "ipa": "/peɪn/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "dor"
+    },
+    {
+      "en": "sore",
+      "exampleEn": "My muscles are sore after the gym.",
+      "examplePt": "Meus músculos estão doloridos depois da academia.",
+      "ipa": "/sɔr/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "dolorido, irritado"
+    },
+    {
+      "en": "injury",
+      "exampleEn": "His knee injury is serious.",
+      "examplePt": "A lesão no joelho dele é séria.",
+      "ipa": "/ˈɪndʒəri/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "lesão, machucado"
+    },
+    {
+      "en": "ache",
+      "exampleEn": "My back aches after work.",
+      "examplePt": "Minhas costas doem depois do trabalho.",
+      "ipa": "/eɪk/",
+      "lesson": 1,
+      "note": "O ch soa como k: /eɪk/.",
+      "pos": "verbo",
+      "pt": "doer (dor contínua)"
+    },
+    {
+      "en": "backache",
+      "exampleEn": "She has a backache today.",
+      "examplePt": "Ela está com dor nas costas hoje.",
+      "ipa": "/ˈbækeɪk/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "dor nas costas"
+    },
+    {
+      "en": "earache",
+      "exampleEn": "The baby has an earache.",
+      "examplePt": "O bebê está com dor de ouvido.",
+      "ipa": "/ˈɪreɪk/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "dor de ouvido"
+    },
+    {
+      "en": "toe",
+      "exampleEn": "My toes are cold.",
+      "examplePt": "Meus dedos do pé estão frios.",
+      "ipa": "/toʊ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "dedo (do pé)"
+    },
+    {
+      "en": "burn",
+      "exampleEn": "She has a small burn on her hand.",
+      "examplePt": "Ela tem uma pequena queimadura na mão.",
+      "ipa": "/bɜrn/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "queimadura; queimar"
+    },
+    {
+      "en": "painkiller",
+      "exampleEn": "Take a painkiller for the headache.",
+      "examplePt": "Tome um analgésico para a dor de cabeça.",
+      "ipa": "/ˈpeɪnˌkɪlər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "analgésico; remédio para dor"
+    },
+    {
+      "en": "pill",
+      "exampleEn": "Take one pill before bed.",
+      "examplePt": "Tome um comprimido antes de dormir.",
+      "ipa": "/pɪl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "comprimido"
+    },
+    {
+      "en": "clinic",
+      "exampleEn": "The clinic is next to the bank.",
+      "examplePt": "A clínica fica ao lado do banco.",
+      "ipa": "/ˈklɪnɪk/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "clínica"
+    },
+    {
+      "en": "prescription",
+      "exampleEn": "You need a prescription for this medicine.",
+      "examplePt": "Você precisa de receita para este remédio.",
+      "ipa": "/prɪˈskrɪpʃn/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "receita médica"
+    },
+    {
+      "en": "checkup",
+      "exampleEn": "I have a checkup at two.",
+      "examplePt": "Tenho um exame de rotina às duas.",
+      "ipa": "/ˈtʃekʌp/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "exame de rotina; check-up"
+    },
+    {
+      "en": "operation",
+      "exampleEn": "She is better after the operation.",
+      "examplePt": "Ela está melhor depois da operação.",
+      "ipa": "/ˌɑpəˈreɪʃən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "operação; cirurgia"
+    },
+    {
+      "en": "emergency",
+      "exampleEn": "Call 911 in an emergency.",
+      "examplePt": "Ligue 911 numa emergência.",
+      "ipa": "/ɪˈmɜrdʒənsi/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "emergência"
+    },
+    {
+      "en": "wheelchair",
+      "exampleEn": "He uses a wheelchair to get around.",
+      "examplePt": "Ele usa uma cadeira de rodas para se locomover.",
+      "ipa": "/ˈwiltʃer/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "cadeira de rodas"
+    },
+    {
+      "en": "hip",
+      "exampleEn": "I carry my bag on my hip.",
+      "examplePt": "Carrego minha bolsa no quadril.",
+      "ipa": "/hɪp/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "quadril"
+    },
+    {
+      "en": "waist",
+      "exampleEn": "My waist hurts after the workout.",
+      "examplePt": "Minha cintura dói depois do treino.",
+      "ipa": "/weɪst/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "cintura"
+    },
+    {
+      "en": "ankle",
+      "exampleEn": "She hurt her ankle playing soccer.",
+      "examplePt": "Ela machucou o tornozelo jogando futebol.",
+      "ipa": "/ˈæŋkl/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "tornozelo"
+    },
+    {
+      "en": "wrist",
+      "exampleEn": "I wear a watch on my wrist.",
+      "examplePt": "Uso um relógio no pulso.",
+      "ipa": "/rɪst/",
+      "lesson": 3,
+      "note": "o w é mudo",
+      "pos": "substantivo",
+      "pt": "pulso (do braço)"
+    },
+    {
+      "en": "elbow",
+      "exampleEn": "He hurt his elbow on the table.",
+      "examplePt": "Ele bateu o cotovelo na mesa.",
+      "ipa": "/ˈelboʊ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "cotovelo"
+    },
+    {
+      "en": "forehead",
+      "exampleEn": "My forehead feels hot.",
+      "examplePt": "Minha testa está quente.",
+      "ipa": "/ˈfɔrhed/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "testa"
+    },
+    {
+      "en": "chest",
+      "exampleEn": "He has a pain in his chest.",
+      "examplePt": "Ele está com uma dor no peito.",
+      "ipa": "/tʃest/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "peito"
+    },
+    {
+      "en": "recover",
+      "exampleEn": "She recovered quickly from the flu.",
+      "examplePt": "Ela se recuperou rápido da gripe.",
+      "ipa": "/rɪˈkʌvər/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "recuperar-se"
+    },
+    {
+      "en": "skin",
+      "exampleEn": "The sun is bad for your skin.",
+      "examplePt": "O sol faz mal para a pele.",
+      "ipa": "/skɪn/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "pele"
+    },
+    {
+      "en": "bone",
+      "exampleEn": "Milk is good for your bones.",
+      "examplePt": "Leite faz bem para os ossos.",
+      "ipa": "/boʊn/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "osso"
+    },
+    {
+      "en": "muscle",
+      "exampleEn": "Exercise makes your muscles strong.",
+      "examplePt": "Exercício deixa os músculos fortes.",
+      "ipa": "/ˈmʌsl/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "músculo"
+    }
+  ]
+}

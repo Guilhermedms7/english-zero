@@ -1,0 +1,582 @@
+{
+  "canDo": [
+    "Digo que algo talvez aconteça com may/might",
+    "Peço permissão e ajuda com educação",
+    "Faço e respondo convites e sugestões"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Would you like to go to the park on Saturday?",
+        "pt": "Vocês gostariam de ir ao parque no sábado?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I'd love to! What time?",
+        "pt": "Eu adoraria! Que horas?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "At ten. But it might rain in the afternoon.",
+        "pt": "Às dez. Mas talvez chova à tarde.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Maybe we can go in the morning and have lunch there.",
+        "pt": "Talvez a gente possa ir de manhã e almoçar lá.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Good suggestion. Could you bring your ball, Tom?",
+        "pt": "Boa sugestão. Você poderia trazer sua bola, Tom?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Of course. Ana, can I borrow your camera?",
+        "pt": "Claro. Ana, posso pegar sua câmera emprestada?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Sure. I'd rather take photos with my phone anyway.",
+        "pt": "Claro. Prefiro tirar fotos com meu celular mesmo.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Great! Do you mind if I invite my sister too?",
+        "pt": "Ótimo! Vocês se importam se eu convidar minha irmã também?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "No, not at all. Bring her along!",
+        "pt": "Não, de jeito nenhum. Traz ela junto!",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Perfect. See you both on Saturday at ten.",
+        "pt": "Perfeito. Vejo vocês dois no sábado às dez.",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Depois da aula, Maya convida Ana e Tom para um passeio.",
+    "title": "Um convite para sábado"
+  },
+  "goal": "Falar de possibilidades, pedir permissão e fazer pedidos e convites educados.",
+  "icon": "🙏",
+  "id": "m26",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Might + verbo na forma base, sem to e sem -s: It might rain.",
+          "options": [
+            "might to",
+            "might",
+            "mights"
+          ],
+          "prompt": "Complete: 'It ___ rain later, so take an umbrella.' (talvez chova)"
+        },
+        {
+          "answer": 0,
+          "explanation": "A negação vem depois de might: might not + verbo.",
+          "options": [
+            "She might not come.",
+            "She might come not.",
+            "She not might come."
+          ],
+          "prompt": "Qual frase diz 'Talvez ela não venha'?"
+        },
+        {
+          "answer": 2,
+          "audio": "He may know the answer.",
+          "explanation": "May know = talvez saiba: é possibilidade, não certeza.",
+          "options": [
+            "Ele certamente sabe.",
+            "Ele não sabe.",
+            "Talvez ele saiba."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Probably (provavelmente) é mais certo que maybe/might (talvez).",
+          "options": [
+            "maybe",
+            "probably",
+            "might"
+          ],
+          "prompt": "Qual palavra mostra MAIS certeza?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "It might rain this afternoon.",
+          "pt": "Talvez chova esta tarde."
+        },
+        {
+          "en": "Ana may be at the library.",
+          "pt": "A Ana talvez esteja na biblioteca."
+        },
+        {
+          "en": "We might not have time today.",
+          "pt": "Talvez a gente não tenha tempo hoje."
+        },
+        {
+          "en": "Maybe Tom is busy now.",
+          "pt": "Talvez o Tom esteja ocupado agora."
+        },
+        {
+          "en": "She probably knows the way.",
+          "pt": "Ela provavelmente sabe o caminho."
+        }
+      ],
+      "focus": "may / might + verbo · maybe / probably",
+      "theory": [
+        "Para dizer que algo é possível, mas não certo, use may ou might + verbo na forma base: It may rain today. (Talvez chova hoje.) · She might come to the party. (Talvez ela venha à festa.) Os dois significam quase o mesmo; might soa um pouquinho menos certo que may. Nenhum dos dois muda com he/she/it e nunca leva to: She might to come está errado.",
+        "Para negar a possibilidade, use may not ou might not: He might not know the answer. (Talvez ele não saiba a resposta.) Atenção: might not não é proibição, é só 'talvez não'. Para perguntar, o inglês prefere Do you think…?: Do you think it will rain? (Você acha que vai chover?)",
+        "Você também pode usar advérbios: maybe (talvez) no começo da frase — Maybe she is at home. — e probably (provavelmente) antes do verbo principal: She probably knows. Com o verbo be, probably vem depois: She is probably at home. Probably indica mais certeza que maybe."
+      ],
+      "tip": {
+        "text": "Maybe (uma palavra) é 'talvez'. May be (duas palavras) é o verbo may + be: She may be tired. Não confunda na escrita — e na fala, maybe vem no começo da frase, may be vem depois do sujeito.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "May e might: talvez"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Could you…? + please é a forma educada de pedir.",
+          "options": [
+            "Could you help me, please?",
+            "Help me.",
+            "You help me now."
+          ],
+          "prompt": "Qual pedido é o mais educado?"
+        },
+        {
+          "answer": 2,
+          "explanation": "May I…? pede permissão de forma formal e educada.",
+          "options": [
+            "Might to",
+            "Am",
+            "May"
+          ],
+          "prompt": "Complete: '___ I borrow your pen?' (pedindo permissão, formal)"
+        },
+        {
+          "answer": 1,
+          "explanation": "Como a pergunta é 'você se importa?', o 'pode' vem com No, not at all.",
+          "options": [
+            "Yes, please open.",
+            "No, not at all.",
+            "Yes, I open."
+          ],
+          "prompt": "— Do you mind if I open the window? — ___ (pode abrir, sem problema)"
+        },
+        {
+          "answer": 2,
+          "audio": "Can I borrow your pen for a moment?",
+          "explanation": "Borrow = pegar emprestado: ela quer usar a sua caneta por um momento.",
+          "options": [
+            "Emprestar a caneta dela para você",
+            "Comprar uma caneta",
+            "Pegar sua caneta emprestada"
+          ],
+          "prompt": "Ouça e escolha o que a pessoa quer."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Could you repeat that, please?",
+          "pt": "Você poderia repetir, por favor?"
+        },
+        {
+          "en": "May I come in, Ms. Carter?",
+          "pt": "Posso entrar, professora Carter?"
+        },
+        {
+          "en": "Do you mind if I close the door?",
+          "pt": "Você se importa se eu fechar a porta?"
+        },
+        {
+          "en": "Can I borrow your dictionary for a moment?",
+          "pt": "Posso pegar seu dicionário emprestado por um momento?"
+        },
+        {
+          "en": "Could you lend me a pen, please?",
+          "pt": "Você poderia me emprestar uma caneta, por favor?"
+        }
+      ],
+      "focus": "could you / can I / may I / do you mind…?",
+      "theory": [
+        "Você já conhece can para habilidade e permissão. Para pedir com mais educação, troque can por could: Could you help me, please? (Você poderia me ajudar, por favor?) · Could you speak more slowly? A resposta educada é Of course. / Sure. / Certainly. — e, se não der, Sorry, I can't right now.",
+        "Para pedir permissão para você mesmo fazer algo: Can I sit here? (Posso me sentar aqui?) é normal entre amigos; May I sit here? é mais formal, ótimo com professores e em lugares oficiais. Outra fórmula muito educada é Do you mind if I open the window? (Você se importa se eu abrir a janela?) — repare: para dizer 'não me importo, pode abrir', a resposta é No, not at all. ou Of course not. Responder só Yes aqui significa 'sim, eu me importo'!",
+        "Para pedir um favor com objetos, dois verbos que brasileiros confundem: borrow é pegar emprestado (Can I borrow your pen?) e lend é emprestar para alguém (Could you lend me your pen?). Quem recebe faz borrow; quem entrega faz lend."
+      ],
+      "tip": {
+        "text": "A pergunta é sobre se importar, então a resposta 'pode sim' começa com No: — Do you mind if I sit here? — No, not at all. Please sit down. Se você responder Yes achando que está aceitando, vai soar como recusa.",
+        "title": "Macete do Do you mind…?"
+      },
+      "title": "Could you…? Pedidos e permissão"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Would you like + to + verbo: Would you like to drink…?",
+          "options": [
+            "to drink",
+            "drink",
+            "drinking to"
+          ],
+          "prompt": "Complete a oferta: 'Would you like ___ some tea?'"
+        },
+        {
+          "answer": 1,
+          "explanation": "I'd rather + verbo na forma base, sem to.",
+          "options": [
+            "I'd rather to stay home.",
+            "I'd rather stay home.",
+            "I rather staying home."
+          ],
+          "prompt": "Qual frase diz 'Prefiro ficar em casa'?"
+        },
+        {
+          "answer": 2,
+          "audio": "Would you like to come to my house on Saturday?",
+          "explanation": "I'd love to! é o 'adoraria!' para aceitar convites.",
+          "options": [
+            "No, thank you.",
+            "I don't agree.",
+            "I'd love to!"
+          ],
+          "prompt": "Ouça e escolha a melhor resposta para aceitar o convite."
+        },
+        {
+          "answer": 0,
+          "explanation": "Why don't we + verbo na forma base sugere algo para todos.",
+          "options": [
+            "Why don't we take a break?",
+            "Why you don't take a break?",
+            "Why not we takes a break?"
+          ],
+          "prompt": "Qual frase faz uma sugestão para o grupo?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Would you like to have lunch with us?",
+          "pt": "Você gostaria de almoçar com a gente?"
+        },
+        {
+          "en": "I'd love to, but I have to study today.",
+          "pt": "Eu adoraria, mas tenho que estudar hoje."
+        },
+        {
+          "en": "I'd rather take the bus than walk.",
+          "pt": "Prefiro pegar o ônibus a ir a pé."
+        },
+        {
+          "en": "Why don't we study together tomorrow?",
+          "pt": "Por que a gente não estuda junto amanhã?"
+        },
+        {
+          "en": "That's a great suggestion. I agree.",
+          "pt": "É uma ótima sugestão. Concordo."
+        }
+      ],
+      "focus": "would you like…? · I'd rather · let's / why don't we…?",
+      "theory": [
+        "Para oferecer ou convidar com educação: Would you like some coffee? (Você gostaria de um café?) · Would you like to come with us? (Você gostaria de vir conosco?) Repare: would you like + substantivo, ou + to + verbo. Para aceitar: Yes, please. / I'd love to. Para recusar com gentileza: No, thank you. / I'd love to, but I can't today.",
+        "Para dizer o que você prefere entre duas opções, uma fórmula muito útil: I'd rather stay home. (Eu prefiro ficar em casa.) I'd rather + verbo na forma base, sem to. E instead significa 'em vez disso': Let's walk instead. (Vamos a pé, em vez disso.)",
+        "Para sugerir algo para o grupo: Let's go to the park. (Vamos ao parque.) ou Why don't we go to the park? (Por que a gente não vai ao parque?) Para concordar: Good idea! / I agree. Para discordar com educação: I'm not sure. / I don't agree, porque… — discordar explicando o motivo soa sempre melhor."
+      ],
+      "tip": {
+        "text": "Would you like…? não é pergunta sobre gosto em geral (isso é Do you like…?). Would you like é oferta para agora: Would you like some water? = Quer um pouco de água (agora)?",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Convites, ofertas e sugestões"
+    }
+  ],
+  "number": 26,
+  "section": "A2",
+  "subtitle": "Possibilidade, permissão e gentileza",
+  "title": "Talvez, posso? Pedidos educados",
+  "vocab": [
+    {
+      "en": "might",
+      "exampleEn": "It might rain this afternoon.",
+      "examplePt": "Talvez chova esta tarde.",
+      "ipa": "/maɪt/",
+      "lesson": 1,
+      "pos": "verbo modal",
+      "pt": "talvez (possibilidade)",
+      "note": "Might + verbo na forma base, sem to."
+    },
+    {
+      "en": "perhaps",
+      "exampleEn": "Perhaps we can meet tomorrow.",
+      "examplePt": "Talvez a gente possa se encontrar amanhã.",
+      "ipa": "/pərˈhæps/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "talvez (mais formal)"
+    },
+    {
+      "en": "could",
+      "exampleEn": "Could you help me, please?",
+      "examplePt": "Você poderia me ajudar, por favor?",
+      "ipa": "/kʊd/",
+      "lesson": 1,
+      "pos": "verbo modal",
+      "pt": "poderia (pedido educado / possibilidade)",
+      "note": "O l é mudo: /kʊd/."
+    },
+    {
+      "en": "likely",
+      "exampleEn": "Rain is likely this evening.",
+      "examplePt": "Chuva é provável esta noite.",
+      "ipa": "/ˈlaɪkli/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "provável"
+    },
+    {
+      "en": "unlikely",
+      "exampleEn": "Snow is unlikely in July here.",
+      "examplePt": "Neve é improvável em julho aqui.",
+      "ipa": "/ʌnˈlaɪkli/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "improvável"
+    },
+    {
+      "en": "certainly",
+      "exampleEn": "Certainly! You can sit here.",
+      "examplePt": "Claro! Você pode se sentar aqui.",
+      "ipa": "/ˈsɜrtnli/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "certamente, claro"
+    },
+    {
+      "en": "of course",
+      "exampleEn": "Of course I can help you.",
+      "examplePt": "Claro que posso te ajudar.",
+      "ipa": "/əv ˈkɔrs/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "claro, é claro"
+    },
+    {
+      "en": "permission",
+      "exampleEn": "You need permission to enter.",
+      "examplePt": "Você precisa de permissão para entrar.",
+      "ipa": "/pərˈmɪʃn/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "permissão"
+    },
+    {
+      "en": "possible",
+      "exampleEn": "Is it possible to change the date?",
+      "examplePt": "É possível mudar a data?",
+      "ipa": "/ˈpɑsəbl/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "possível"
+    },
+    {
+      "en": "impossible",
+      "exampleEn": "It is impossible to finish today.",
+      "examplePt": "É impossível terminar hoje.",
+      "ipa": "/ɪmˈpɑsəbl/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "impossível"
+    },
+    {
+      "en": "kind",
+      "exampleEn": "She is always kind to everyone.",
+      "examplePt": "Ela é sempre gentil com todo mundo.",
+      "ipa": "/kaɪnd/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "gentil; bondoso"
+    },
+    {
+      "en": "favor",
+      "exampleEn": "Could you do me a favor?",
+      "examplePt": "Você poderia me fazer um favor?",
+      "ipa": "/ˈfeɪvər/",
+      "lesson": 2,
+      "note": "grafia britânica: favour",
+      "pos": "substantivo",
+      "pt": "favor"
+    },
+    {
+      "en": "borrow",
+      "exampleEn": "Can I borrow your umbrella?",
+      "examplePt": "Posso pegar seu guarda-chuva emprestado?",
+      "ipa": "/ˈbɑroʊ/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "pegar emprestado"
+    },
+    {
+      "en": "lend",
+      "exampleEn": "I can lend you my umbrella.",
+      "examplePt": "Posso te emprestar meu guarda-chuva.",
+      "ipa": "/lend/",
+      "lesson": 2,
+      "note": "passado: lent",
+      "pos": "verbo",
+      "pt": "emprestar (para alguém)"
+    },
+    {
+      "en": "seat",
+      "exampleEn": "Is this seat free?",
+      "examplePt": "Este assento está livre?",
+      "ipa": "/sit/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "assento, lugar para sentar"
+    },
+    {
+      "en": "minute",
+      "exampleEn": "Wait a minute, please.",
+      "examplePt": "Espere um minuto, por favor.",
+      "ipa": "/ˈmɪnɪt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "minuto"
+    },
+    {
+      "en": "mind",
+      "exampleEn": "Do you mind if I sit here?",
+      "examplePt": "Você se importa se eu me sentar aqui?",
+      "ipa": "/maɪnd/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "importar-se"
+    },
+    {
+      "en": "ready",
+      "exampleEn": "Are you ready to go?",
+      "examplePt": "Você está pronto para ir?",
+      "ipa": "/ˈredi/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "pronto"
+    },
+    {
+      "en": "right now",
+      "exampleEn": "I can't talk right now. Sorry!",
+      "examplePt": "Não posso falar agora mesmo. Desculpe!",
+      "ipa": "/raɪt naʊ/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "agora mesmo"
+    },
+    {
+      "en": "rather",
+      "exampleEn": "I'd rather walk than drive.",
+      "examplePt": "Prefiro andar a dirigir.",
+      "ipa": "/ˈræðər/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "preferir (I'd rather)"
+    },
+    {
+      "en": "instead",
+      "exampleEn": "Let's take the train instead.",
+      "examplePt": "Vamos de trem, em vez disso.",
+      "ipa": "/ɪnˈsted/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "em vez disso"
+    },
+    {
+      "en": "get-together",
+      "exampleEn": "We're having a get-together on Saturday.",
+      "examplePt": "Nós vamos fazer um encontro no sábado.",
+      "ipa": "/ˈɡet təˌɡeðər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "encontro; reuniãozinha"
+    },
+    {
+      "en": "come along",
+      "exampleEn": "Would you like to come along with us?",
+      "examplePt": "Você gostaria de vir junto com a gente?",
+      "ipa": "/kʌm əˈlɔŋ/",
+      "lesson": 3,
+      "pos": "verbo frasal",
+      "pt": "vir junto; acompanhar"
+    },
+    {
+      "en": "say yes",
+      "exampleEn": "She said yes to the invitation.",
+      "examplePt": "Ela disse sim ao convite.",
+      "ipa": "/seɪ jes/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "dizer sim; aceitar"
+    },
+    {
+      "en": "decline",
+      "exampleEn": "He declined the invitation politely.",
+      "examplePt": "Ele recusou o convite com educação.",
+      "ipa": "/dɪˈklaɪn/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "recusar (com educação)"
+    },
+    {
+      "en": "help yourself",
+      "exampleEn": "Help yourself to some coffee.",
+      "examplePt": "Sirva-se de café.",
+      "ipa": "/help jɔrˈself/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "sirva-se; fique à vontade"
+    },
+    {
+      "en": "suggestion",
+      "exampleEn": "That is a good suggestion.",
+      "examplePt": "É uma boa sugestão.",
+      "ipa": "/səˈdʒestʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "sugestão"
+    },
+    {
+      "en": "suggest",
+      "exampleEn": "I suggest the park for Saturday.",
+      "examplePt": "Sugiro o parque para sábado.",
+      "ipa": "/səˈdʒest/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "sugerir"
+    },
+    {
+      "en": "agree",
+      "exampleEn": "I agree with you.",
+      "examplePt": "Concordo com você.",
+      "ipa": "/əˈɡri/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "concordar"
+    },
+    {
+      "en": "disagree",
+      "exampleEn": "I disagree, but I understand.",
+      "examplePt": "Discordo, mas entendo.",
+      "ipa": "/ˌdɪsəˈɡri/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "discordar"
+    }
+  ]
+}

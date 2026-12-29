@@ -1,0 +1,588 @@
+{
+  "canDo": [
+    "Faço reserva e check-in num hotel",
+    "Entendo avisos e etapas do aeroporto",
+    "Conto experiências de viagem"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Good evening. I have a reservation under the name Ana Silva.",
+        "pt": "Boa noite. Tenho uma reserva no nome de Ana Silva.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Welcome, Ms. Silva. A single room for three nights, right?",
+        "pt": "Bem-vinda, sra. Silva. Um quarto individual por três noites, certo?",
+        "speaker": "Receptionist"
+      },
+      {
+        "en": "That's right. Is breakfast included?",
+        "pt": "Isso mesmo. O café da manhã está incluído?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Yes, from seven to ten. Your room is on the fourth floor.",
+        "pt": "Sim, das sete às dez. Seu quarto fica no quarto andar.",
+        "speaker": "Receptionist"
+      },
+      {
+        "en": "Great. My flight was delayed, so I'm very tired.",
+        "pt": "Ótimo. Meu voo atrasou, então estou muito cansada.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I'm sorry to hear that. The elevator is over there.",
+        "pt": "Sinto muito. O elevador fica logo ali.",
+        "speaker": "Receptionist"
+      },
+      {
+        "en": "Thank you. Could you wake me up at six tomorrow?",
+        "pt": "Obrigada. Você poderia me acordar às seis amanhã?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Of course. And check-out is before eleven on Sunday.",
+        "pt": "Claro. E o check-out é antes das onze no domingo.",
+        "speaker": "Receptionist"
+      },
+      {
+        "en": "Perfect. I've never been to Chicago before!",
+        "pt": "Perfeito. Nunca estive em Chicago antes!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Then enjoy your stay, and sleep well tonight.",
+        "pt": "Então aproveite sua estadia e durma bem esta noite.",
+        "speaker": "Receptionist"
+      }
+    ],
+    "setting": "Depois de um voo atrasado, Ana faz check-in num hotel em Chicago.",
+    "title": "Ana chega ao hotel"
+  },
+  "goal": "Reservar hotel, passar pelo aeroporto e falar de viagens com o present perfect.",
+  "icon": "✈️",
+  "id": "m29",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Book é o verbo 'reservar': book a room.",
+          "options": [
+            "books",
+            "book",
+            "booking to"
+          ],
+          "prompt": "Complete: 'I'd like to ___ a room for two nights.'"
+        },
+        {
+          "answer": 0,
+          "explanation": "Double room = quarto para duas pessoas.",
+          "options": [
+            "a double room",
+            "a single room",
+            "a bathroom"
+          ],
+          "prompt": "Um quarto para duas pessoas é…"
+        },
+        {
+          "answer": 2,
+          "audio": "Is breakfast included?",
+          "explanation": "Is breakfast included? = O café da manhã está incluído?",
+          "options": [
+            "O café da manhã é às sete?",
+            "Posso tomar café no quarto?",
+            "O café da manhã está incluído?"
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Check out é a saída; check in é a chegada.",
+          "options": [
+            "check in",
+            "check out",
+            "take off"
+          ],
+          "prompt": "Ao sair do hotel, você faz…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'd like to book a double room for three nights.",
+          "pt": "Gostaria de reservar um quarto duplo por três noites."
+        },
+        {
+          "en": "Is breakfast included in the price?",
+          "pt": "O café da manhã está incluído no preço?"
+        },
+        {
+          "en": "I have a reservation under the name Tom Brown.",
+          "pt": "Tenho uma reserva no nome de Tom Brown."
+        },
+        {
+          "en": "Our room is on the fifth floor.",
+          "pt": "Nosso quarto fica no quinto andar."
+        },
+        {
+          "en": "What time do we have to check out?",
+          "pt": "Que horas temos que fazer check-out?"
+        }
+      ],
+      "focus": "book a room · single/double · check in/out",
+      "theory": [
+        "Para reservar, o verbo é book: I'd like to book a room for two nights. (Gostaria de reservar um quarto por duas noites.) Um quarto para uma pessoa é a single room; para duas, a double room. Perguntas essenciais: How much is it per night? (Quanto é por noite?) · Is breakfast included? (O café da manhã está incluído?) · Does the room have a view? (O quarto tem vista?)",
+        "Ao chegar, você faz check-in na reception (recepção): I have a reservation under the name Ana Silva. (Tenho uma reserva no nome de Ana Silva.) Ao sair, faz check-out e devolve a chave. O andar é floor — atenção: nos EUA, first floor é o térreo; no Reino Unido, first floor é o primeiro andar acima do térreo.",
+        "Durante a estadia, pedidos educados resolvem quase tudo: Could I have another towel, please? · The shower isn't working. (O chuveiro não está funcionando.) · Could you wake me up at six? (Você poderia me acordar às seis?) Wake up é o phrasal verb de 'acordar' que você já viu na lista de irregulares."
+      ],
+      "tip": {
+        "text": "Reservation é a reserva; book é o verbo reservar (e também 'livro'!). I'd like to book a table = gostaria de reservar uma mesa. E 'hotel' tem o h pronunciado: /hoʊˈtel/.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Reservando o hotel"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Get off é descer de trem/ônibus/avião.",
+          "options": [
+            "took off",
+            "checked in",
+            "got off"
+          ],
+          "prompt": "Complete: 'We ___ the train at the next station.' (descemos)"
+        },
+        {
+          "answer": 0,
+          "explanation": "Take off = decolar; land = pousar.",
+          "options": [
+            "take off",
+            "land",
+            "get in"
+          ],
+          "prompt": "O avião 'decola' em inglês é…"
+        },
+        {
+          "answer": 1,
+          "audio": "Flight 204 to Chicago is delayed.",
+          "explanation": "Delayed = atrasado.",
+          "options": [
+            "O voo foi cancelado.",
+            "O voo está atrasado.",
+            "O voo chegou mais cedo."
+          ],
+          "prompt": "Ouça o aviso e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Look for = procurar algo perdido.",
+          "options": [
+            "looking at",
+            "looking to",
+            "looking for"
+          ],
+          "prompt": "Complete: 'I'm ___ my passport. I can't find it.'"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our flight leaves from gate twelve.",
+          "pt": "Nosso voo sai do portão doze."
+        },
+        {
+          "en": "The plane took off twenty minutes late.",
+          "pt": "O avião decolou vinte minutos atrasado."
+        },
+        {
+          "en": "I'm looking for the baggage claim.",
+          "pt": "Estou procurando a retirada de bagagem."
+        },
+        {
+          "en": "We got off the bus near the hotel.",
+          "pt": "Descemos do ônibus perto do hotel."
+        },
+        {
+          "en": "Her flight was delayed because of the weather.",
+          "pt": "O voo dela atrasou por causa do clima."
+        }
+      ],
+      "focus": "get on/off · take off · boarding pass / gate / delay",
+      "theory": [
+        "A jornada no aeroporto tem palavras próprias: passport (passaporte), boarding pass (cartão de embarque), gate (portão), departure (partida), arrival (chegada) e baggage claim (retirada de bagagem). Sua mala é suitcase e a bagagem no geral é luggage — palavra incontável: How much luggage do you have?",
+        "Os phrasal verbs de transporte: get on (entrar em ônibus/trem/avião) e get off (descer): We got on the train at nine. Para carro, é get in / get out. O avião decola: take off; e pousa: land. The plane took off late but landed on time.",
+        "Imprevistos: delay é atraso (There is a delay of two hours) e delayed é 'atrasado': Our flight is delayed. Cancel é cancelar: They canceled the flight. Para procurar algo perdido: look for — I'm looking for my passport. E customs é a alfândega, onde podem perguntar: Anything to declare? (Algo a declarar?)"
+      ],
+      "tip": {
+        "text": "Transporte grande, você 'sobe': get on the bus/train/plane. Carro pequeno, você 'entra': get in the car. Descer é o par: get off (grande) e get out of (carro).",
+        "title": "Macete dos phrasal verbs"
+      },
+      "title": "No aeroporto"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Experiência (foi e voltou) usa been to.",
+          "options": [
+            "been",
+            "gone",
+            "go"
+          ],
+          "prompt": "Complete a pergunta de experiência: 'Have you ever ___ to Canada?'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Gone to = foi e ainda não voltou.",
+          "options": [
+            "ela já foi ao banco um dia e voltou",
+            "ela foi ao banco e ainda está lá",
+            "ela nunca foi ao banco"
+          ],
+          "prompt": "'Ana has gone to the bank' significa que…"
+        },
+        {
+          "answer": 0,
+          "audio": "I'll pick you up at the airport.",
+          "explanation": "Pick up = buscar alguém.",
+          "options": [
+            "Vou te buscar no aeroporto.",
+            "Vou te deixar no aeroporto.",
+            "Vou ao aeroporto sozinho."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Study abroad = estudar no exterior.",
+          "options": [
+            "away home",
+            "foreign",
+            "abroad"
+          ],
+          "prompt": "Complete: 'She wants to study ___ next year.' (no exterior)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Have you ever been abroad?",
+          "pt": "Você já foi ao exterior?"
+        },
+        {
+          "en": "I've been to the beach many times.",
+          "pt": "Já fui à praia muitas vezes."
+        },
+        {
+          "en": "Tom has gone to the airport to pick up Maya.",
+          "pt": "O Tom foi ao aeroporto buscar a Maya (e está lá)."
+        },
+        {
+          "en": "She bought a souvenir for her mother.",
+          "pt": "Ela comprou uma lembrancinha para a mãe."
+        },
+        {
+          "en": "Can you drop me off at the station?",
+          "pt": "Você pode me deixar na estação?"
+        }
+      ],
+      "focus": "present perfect de viagem · been to × gone to",
+      "theory": [
+        "Viagem é o tema perfeito para o present perfect de experiência: Have you ever been to the United States? (Você já foi aos Estados Unidos?) · I've never flown before. (Nunca voei antes.) · She has visited three countries. Sem data marcada, só a experiência na vida — exatamente o que você aprendeu nos módulos 21 e 22.",
+        "Um detalhe que muda tudo: been to significa 'foi e voltou' (experiência), gone to significa 'foi e ainda está lá': Ana has been to New York. (Ela já esteve em Nova York e voltou.) · Ana has gone to New York. (Ela foi para Nova York e está lá agora.) Para perguntar da experiência de alguém, use been: Have you been to Brazil?",
+        "Para buscar e deixar pessoas: pick up (buscar/pegar) e drop off (deixar): I'll pick you up at the airport. · Can you drop me off at the hotel? E abroad significa 'no exterior / para o exterior': She wants to study abroad. (Ela quer estudar no exterior.) Souvenir é a lembrancinha da viagem."
+      ],
+      "tip": {
+        "text": "Have you ever been to…? é a pergunta de experiência. Se a pessoa ainda está no lugar, é gone to. Trocar os dois muda a história: 'He has gone to work' = ele foi trabalhar e está lá.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Contando viagens"
+    }
+  ],
+  "number": 29,
+  "section": "A2",
+  "subtitle": "Reservas, check-in e phrasal verbs de viagem",
+  "title": "Viagem: hotel e aeroporto",
+  "vocab": [
+    {
+      "en": "reservation",
+      "exampleEn": "I made a reservation for Friday night.",
+      "examplePt": "Fiz uma reserva para sexta à noite.",
+      "ipa": "/ˌrezərˈveɪʃn/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "reserva"
+    },
+    {
+      "en": "reserve",
+      "exampleEn": "We reserved a double room online.",
+      "examplePt": "Nós reservamos um quarto duplo pela internet.",
+      "ipa": "/rɪˈzɜrv/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "reservar"
+    },
+    {
+      "en": "single room",
+      "exampleEn": "A single room is cheaper.",
+      "examplePt": "Um quarto individual é mais barato.",
+      "ipa": "/ˈsɪŋɡl rum/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "quarto individual"
+    },
+    {
+      "en": "double room",
+      "exampleEn": "We need a double room for two nights.",
+      "examplePt": "Precisamos de um quarto duplo por duas noites.",
+      "ipa": "/ˈdʌbl rum/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "quarto duplo"
+    },
+    {
+      "en": "reception",
+      "exampleEn": "Ask at reception for a taxi.",
+      "examplePt": "Peça um táxi na recepção.",
+      "ipa": "/rɪˈsepʃn/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "recepção (hotel)"
+    },
+    {
+      "en": "elevator",
+      "exampleEn": "The elevator is next to the stairs.",
+      "examplePt": "O elevador fica ao lado da escada.",
+      "ipa": "/ˈelɪveɪtər/",
+      "lesson": 1,
+      "note": "no Reino Unido: lift",
+      "pos": "substantivo",
+      "pt": "elevador"
+    },
+    {
+      "en": "towel",
+      "exampleEn": "Could I have another towel, please?",
+      "examplePt": "Posso pedir outra toalha, por favor?",
+      "ipa": "/ˈtaʊəl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "toalha"
+    },
+    {
+      "en": "view",
+      "exampleEn": "Our room has a view of the sea.",
+      "examplePt": "Nosso quarto tem vista para o mar.",
+      "ipa": "/vju/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "vista"
+    },
+    {
+      "en": "check in",
+      "exampleEn": "We checked in at three o'clock.",
+      "examplePt": "Fizemos check-in às três horas.",
+      "ipa": "/tʃek ɪn/",
+      "lesson": 1,
+      "pos": "verbo frasal",
+      "pt": "fazer check-in"
+    },
+    {
+      "en": "check out",
+      "exampleEn": "Guests check out before eleven.",
+      "examplePt": "Os hóspedes fazem check-out antes das onze.",
+      "ipa": "/tʃek aʊt/",
+      "lesson": 1,
+      "pos": "verbo frasal",
+      "pt": "fazer check-out"
+    },
+    {
+      "en": "boarding pass",
+      "exampleEn": "Show your boarding pass at the gate.",
+      "examplePt": "Mostre seu cartão de embarque no portão.",
+      "ipa": "/ˈbɔrdɪŋ pæs/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "cartão de embarque"
+    },
+    {
+      "en": "gate",
+      "exampleEn": "Our gate is number nine.",
+      "examplePt": "Nosso portão é o número nove.",
+      "ipa": "/ɡeɪt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "portão (aeroporto)"
+    },
+    {
+      "en": "departure",
+      "exampleEn": "The departure time is six thirty.",
+      "examplePt": "O horário de partida é seis e meia.",
+      "ipa": "/dɪˈpɑrtʃər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "partida"
+    },
+    {
+      "en": "arrival",
+      "exampleEn": "What is the arrival time in Miami?",
+      "examplePt": "Qual é o horário de chegada em Miami?",
+      "ipa": "/əˈraɪvl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "chegada"
+    },
+    {
+      "en": "delay",
+      "exampleEn": "There was a delay of one hour.",
+      "examplePt": "Houve um atraso de uma hora.",
+      "ipa": "/dɪˈleɪ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "atraso"
+    },
+    {
+      "en": "delayed",
+      "exampleEn": "The train is delayed today.",
+      "examplePt": "O trem está atrasado hoje.",
+      "ipa": "/dɪˈleɪd/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "atrasado"
+    },
+    {
+      "en": "cancel",
+      "exampleEn": "They canceled our flight.",
+      "examplePt": "Eles cancelaram nosso voo.",
+      "ipa": "/ˈkænsl/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "cancelar"
+    },
+    {
+      "en": "get on",
+      "exampleEn": "Get on the bus quickly, please.",
+      "examplePt": "Suba no ônibus rápido, por favor.",
+      "ipa": "/ɡet ɑn/",
+      "lesson": 2,
+      "pos": "verbo frasal",
+      "pt": "entrar/subir (ônibus, trem, avião)"
+    },
+    {
+      "en": "get off",
+      "exampleEn": "We get off at the next stop.",
+      "examplePt": "Descemos na próxima parada.",
+      "ipa": "/ɡet ɔf/",
+      "lesson": 2,
+      "pos": "verbo frasal",
+      "pt": "descer (ônibus, trem, avião)"
+    },
+    {
+      "en": "take off",
+      "exampleEn": "The plane takes off at noon.",
+      "examplePt": "O avião decola ao meio-dia.",
+      "ipa": "/teɪk ɔf/",
+      "lesson": 2,
+      "pos": "verbo frasal",
+      "pt": "decolar"
+    },
+    {
+      "en": "land",
+      "exampleEn": "We landed in Chicago at night.",
+      "examplePt": "Pousamos em Chicago à noite.",
+      "ipa": "/lænd/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "pousar"
+    },
+    {
+      "en": "carry-on",
+      "exampleEn": "My carry-on is small and light.",
+      "examplePt": "Minha bagagem de mão é pequena e leve.",
+      "ipa": "/ˈkæri ɑn/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "bagagem de mão"
+    },
+    {
+      "en": "checked bag",
+      "exampleEn": "My checked bag is very heavy.",
+      "examplePt": "Minha bagagem despachada está muito pesada.",
+      "ipa": "/tʃekt bæɡ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "bagagem despachada"
+    },
+    {
+      "en": "window seat",
+      "exampleEn": "I prefer a window seat on the plane.",
+      "examplePt": "Eu prefiro um assento na janela no avião.",
+      "ipa": "/ˈwɪndoʊ sit/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "assento na janela"
+    },
+    {
+      "en": "look for",
+      "exampleEn": "I'm looking for my keys.",
+      "examplePt": "Estou procurando minhas chaves.",
+      "ipa": "/lʊk fɔr/",
+      "lesson": 3,
+      "pos": "verbo frasal",
+      "pt": "procurar"
+    },
+    {
+      "en": "customs",
+      "exampleEn": "We waited a long time at customs.",
+      "examplePt": "Esperamos muito tempo na alfândega.",
+      "ipa": "/ˈkʌstəmz/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "alfândega"
+    },
+    {
+      "en": "baggage claim",
+      "exampleEn": "Meet me at baggage claim.",
+      "examplePt": "Me encontre na retirada de bagagem.",
+      "ipa": "/ˈbæɡɪdʒ kleɪm/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "retirada de bagagem"
+    },
+    {
+      "en": "pick up",
+      "exampleEn": "Dad picks me up after school.",
+      "examplePt": "Meu pai me busca depois da escola.",
+      "ipa": "/pɪk ʌp/",
+      "lesson": 3,
+      "pos": "verbo frasal",
+      "pt": "buscar, pegar (alguém)"
+    },
+    {
+      "en": "drop off",
+      "exampleEn": "Please drop me off at the corner.",
+      "examplePt": "Por favor, me deixe na esquina.",
+      "ipa": "/drɑp ɔf/",
+      "lesson": 3,
+      "pos": "verbo frasal",
+      "pt": "deixar (alguém em algum lugar)"
+    },
+    {
+      "en": "overseas",
+      "exampleEn": "He lived overseas for two years.",
+      "examplePt": "Ele morou no exterior por dois anos.",
+      "ipa": "/ˌoʊvərˈsiz/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "no exterior; para o exterior"
+    },
+    {
+      "en": "souvenir",
+      "exampleEn": "I bought a souvenir for my sister.",
+      "examplePt": "Comprei uma lembrancinha para minha irmã.",
+      "ipa": "/ˌsuvəˈnɪr/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "lembrancinha"
+    }
+  ]
+}

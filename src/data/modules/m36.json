@@ -1,0 +1,601 @@
+{
+  "canDo": [
+    "Digo como me sinto e o que causa esse sentimento",
+    "Descrevo a personalidade de alguém",
+    "Uso wait for, listen to, depend on e outras combinações fixas"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Are you OK, Ana? You look worried.",
+        "pt": "Você está bem, Ana? Você parece preocupada.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I am a bit nervous. My presentation is today.",
+        "pt": "Estou um pouco nervosa. Minha apresentação é hoje.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Don't be afraid of mistakes. Everyone makes mistakes.",
+        "pt": "Não tenha medo de erros. Todo mundo comete erros.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I know, but I am shy. Speaking in front of people is hard for me.",
+        "pt": "Eu sei, mas sou tímida. Falar na frente das pessoas é difícil para mim.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "You are hard-working and independent. Your presentation is interesting!",
+        "pt": "Você é trabalhadora e independente. Sua apresentação é interessante!",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Thank you. I practiced at home yesterday.",
+        "pt": "Obrigada. Eu pratiquei em casa ontem.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "See? You are ready. I agree with Ms. Carter: you are more confident now.",
+        "pt": "Viu? Você está pronta. Concordo com a Ms. Carter: você está mais confiante agora.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I hope so. Are you waiting for Tom?",
+        "pt": "Espero que sim. Você está esperando o Tom?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Yes, he is bringing the photos. Look, he is coming!",
+        "pt": "Sim, ele está trazendo as fotos. Olha, ele está vindo!",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Great. I feel excited now, not worried. Let's go!",
+        "pt": "Ótimo. Agora me sinto animada, não preocupada. Vamos!",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Ana vai apresentar um trabalho na escola de inglês e está nervosa. Maya conversa com ela no corredor.",
+    "title": "Antes da apresentação"
+  },
+  "goal": "Descrever sentimentos e pessoas sem confundir bored com boring, e usar combinações fixas como wait for e listen to.",
+  "icon": "💛",
+  "id": "m36",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "O livro causa o tédio, então usamos a forma em -ing: boring. Bored descreveria quem sente.",
+          "options": [
+            "boring",
+            "bore",
+            "bored"
+          ],
+          "prompt": "Complete: 'I don't like this book. It is very ___.'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Quem sente usa -ed: I am excited. Exciting descreveria a festa: The party is exciting.",
+          "options": [
+            "I am excite about the party.",
+            "I am excited about the party.",
+            "I am exciting about the party."
+          ],
+          "prompt": "Como você diz 'Estou animado com a festa'?"
+        },
+        {
+          "answer": 2,
+          "audio": "She is interested in art.",
+          "explanation": "Ela sente o interesse: interested in. Interesting descreveria uma coisa interessante.",
+          "options": [
+            "She is interesting in art.",
+            "She interests in art.",
+            "She is interested in art."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 0,
+          "explanation": "A caminhada causa o cansaço: tiring. Quem sente é você: I am tired.",
+          "options": [
+            "tiring",
+            "tired",
+            "tire"
+          ],
+          "prompt": "Complete: 'The long walk was ___, so now I am tired.'"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I am bored. This film is boring.",
+          "pt": "Estou entediada. Este filme é entediante."
+        },
+        {
+          "en": "Maya is excited about the trip.",
+          "pt": "A Maya está animada com a viagem."
+        },
+        {
+          "en": "The game was exciting.",
+          "pt": "O jogo foi empolgante."
+        },
+        {
+          "en": "Are you interested in music?",
+          "pt": "Você tem interesse em música?"
+        },
+        {
+          "en": "We were surprised by the news.",
+          "pt": "Ficamos surpresos com a notícia."
+        },
+        {
+          "en": "A walk in the park is relaxing.",
+          "pt": "Uma caminhada no parque é relaxante."
+        }
+      ],
+      "focus": "adjetivos em -ed × -ing",
+      "theory": [
+        "Muitos adjetivos de sentimento vêm em pares. A forma em -ed descreve quem sente: I am bored (eu estou entediado), she is excited (ela está animada). A forma em -ing descreve a coisa ou situação que causa o sentimento: the film is boring (o filme é entediante), the news is exciting (a notícia é empolgante).",
+        "Compare os pares mais úteis: bored/boring (entediado/entediante) · interested/interesting (interessado/interessante) · excited/exciting (animado/empolgante) · surprised/surprising (surpreso/surpreendente) · worried/worrying (preocupado/preocupante) · relaxed/relaxing (relaxado/relaxante) · tired/tiring (cansado/cansativo) · annoyed/annoying (irritado/irritante).",
+        "Um truque simples: se você pode trocar por 'eu me sinto…', use -ed. Se pode trocar por 'isso causa…', use -ing. Pessoas também podem ser -ing quando causam o sentimento nos outros: He is boring significa que ele entedia as pessoas — bem diferente de He is bored, ele está entediado."
+      ],
+      "tip": {
+        "text": "Dizer 'I am boring' querendo dizer 'estou entediado' é o erro clássico: você acabou de dizer que é uma pessoa entediante. Para o seu sentimento, quase sempre é -ed: I am bored, I am tired, I am interested.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Bored ou boring? Quem sente e o que causa"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Generous é generoso. Rude é grosseiro e lazy é preguiçoso.",
+          "options": [
+            "lazy",
+            "generous",
+            "rude"
+          ],
+          "prompt": "Uma pessoa que sempre ajuda os outros e divide o que tem é…"
+        },
+        {
+          "answer": 2,
+          "explanation": "Não dizer 'por favor' e 'obrigado' é rude (grosseiro). Polite é o contrário: educado.",
+          "options": [
+            "brave",
+            "polite",
+            "rude"
+          ],
+          "prompt": "Complete: 'Don't be ___. Say please and thank you.'"
+        },
+        {
+          "answer": 0,
+          "audio": "He is a bit shy.",
+          "explanation": "A bit shy = um pouco tímido. Shy não tem relação com brave (corajoso) nem lazy (preguiçoso).",
+          "options": [
+            "Ele é um pouco tímido.",
+            "Ele é muito bravo.",
+            "Ele é bastante preguiçoso."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "O adjetivo é hard-working. Cuidado: hardly significa 'quase não', então 'she works hardly' diz o contrário.",
+          "options": [
+            "She works hardly.",
+            "She is hard-working.",
+            "She is hard work."
+          ],
+          "prompt": "Qual frase descreve uma pessoa trabalhadora?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ana is confident and independent.",
+          "pt": "A Ana é confiante e independente."
+        },
+        {
+          "en": "My teacher is patient with us.",
+          "pt": "Minha professora é paciente conosco."
+        },
+        {
+          "en": "He is honest, but a bit shy.",
+          "pt": "Ele é honesto, mas um pouco tímido."
+        },
+        {
+          "en": "Be careful! The floor is wet.",
+          "pt": "Cuidado! O chão está molhado."
+        },
+        {
+          "en": "She is hard-working and never lazy.",
+          "pt": "Ela é trabalhadora e nunca preguiçosa."
+        },
+        {
+          "en": "It is rude to look at your phone at dinner.",
+          "pt": "É grosseiro olhar o celular no jantar."
+        }
+      ],
+      "focus": "confident, patient, honest, generous…",
+      "theory": [
+        "Para descrever como uma pessoa é, usamos be + adjetivo: She is confident (ela é confiante), He is patient (ele é paciente). Alguns adjetivos úteis: kind (gentil) · polite (educado) · rude (grosseiro) · honest (honesto) · generous (generoso) · shy (tímido) · nervous (nervoso, ansioso) · brave (corajoso) · helpful (prestativo, que ajuda) · lazy (preguiçoso) · hard-working (trabalhador) · independent (independente) · serious (sério).",
+        "Note que alguns adjetivos mudam de sentido conforme o contexto: serious pode ser 'sério' (pessoa) ou 'grave' (problema). E careful é 'cuidadoso'; o oposto, careless, é 'descuidado'. Para suavizar, use quite (bastante) ou a bit (um pouco): He is a bit shy (ele é um pouco tímido).",
+        "Para dar exemplos do comportamento, ligue com because: Maya is generous because she always helps her friends. Isso deixa sua descrição muito mais forte do que só listar adjetivos."
+      ],
+      "tip": {
+        "text": "Sympathetic não é 'simpático': significa 'compreensivo, que demonstra compaixão'. Para 'simpático', use friendly ou nice: Tom is friendly.",
+        "title": "Falso amigo"
+      },
+      "title": "Descrevendo pessoas: personalidade"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "O bloco é wait for: I'm waiting for the bus. Em português 'esperar o ônibus' não tem preposição, mas em inglês o for é obrigatório.",
+          "options": [
+            "of",
+            "to",
+            "for"
+          ],
+          "prompt": "Complete: 'I am waiting ___ the bus.'"
+        },
+        {
+          "answer": 0,
+          "explanation": "Listen pede to: listen to music. Sem preposição, a frase fica errada.",
+          "options": [
+            "She listens to music every day.",
+            "She listens at music every day.",
+            "She listens music every day."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 1,
+          "audio": "It depends on you.",
+          "explanation": "O bloco é depend on: It depends on you (depende de você).",
+          "options": [
+            "It depends of you.",
+            "It depends on you.",
+            "It depends in you."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "Be afraid of é o bloco fixo: afraid of spiders (medo de aranhas).",
+          "options": [
+            "from",
+            "with",
+            "of"
+          ],
+          "prompt": "Complete: 'Tom is afraid ___ spiders.'"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I am waiting for Maya.",
+          "pt": "Estou esperando a Maya."
+        },
+        {
+          "en": "Listen to the teacher, please.",
+          "pt": "Escutem a professora, por favor."
+        },
+        {
+          "en": "It depends on the weather.",
+          "pt": "Depende do clima."
+        },
+        {
+          "en": "Ana is afraid of dogs.",
+          "pt": "A Ana tem medo de cachorros."
+        },
+        {
+          "en": "We are proud of you!",
+          "pt": "Estamos orgulhosos de você!"
+        },
+        {
+          "en": "What are you thinking about?",
+          "pt": "No que você está pensando?"
+        }
+      ],
+      "focus": "wait for · listen to · depend on · afraid of",
+      "theory": [
+        "Em inglês, muitos verbos pedem uma preposição fixa, e ela não é a mesma do português. Aprenda o bloco inteiro: wait for (esperar por) · listen to (escutar) · look at (olhar para) · talk about (falar sobre) · think about (pensar sobre) · depend on (depender de) · agree with (concordar com) · belong to (pertencer a) · laugh at (rir de) · smile at (sorrir para).",
+        "O mesmo vale para adjetivos: be afraid of (ter medo de) · be proud of (ter orgulho de) · be interested in (ter interesse em) · be good at (ser bom em) · be tired of (estar cansado de algo, farto). Note que 'esperar alguém' em português não tem preposição, mas em inglês é wait for someone — sem o for, a frase fica incompleta.",
+        "Nas perguntas, a preposição fica no fim: Who are you waiting for? (Por quem você está esperando?) · What are you listening to? (O que você está escutando?) Isso soa estranho para brasileiros, mas é o inglês natural do dia a dia."
+      ],
+      "tip": {
+        "text": "Nunca decore o verbo sozinho: decore a frase. Em vez de 'wait = esperar', guarde 'I'm waiting for the bus'. O bloco inteiro fica na memória e a preposição vem junto.",
+        "title": "Macete de memorização"
+      },
+      "title": "Combinações fixas: verbo + preposição"
+    }
+  ],
+  "number": 36,
+  "section": "A2",
+  "subtitle": "Sentimentos, personalidade e verbo + preposição",
+  "title": "Como você se sente?",
+  "vocab": [
+    {
+      "en": "bored",
+      "exampleEn": "I am bored at home.",
+      "examplePt": "Estou entediada em casa.",
+      "ipa": "/bɔrd/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "entediado"
+    },
+    {
+      "en": "boring",
+      "exampleEn": "This lesson is not boring.",
+      "examplePt": "Esta lição não é entediante.",
+      "ipa": "/ˈbɔrɪŋ/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "entediante"
+    },
+    {
+      "en": "excited",
+      "exampleEn": "We are excited about the party.",
+      "examplePt": "Estamos animados com a festa.",
+      "ipa": "/ɪkˈsaɪtɪd/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "animado, empolgado"
+    },
+    {
+      "en": "tiring",
+      "exampleEn": "The long walk was tiring.",
+      "examplePt": "A caminhada longa foi cansativa.",
+      "ipa": "/ˈtaɪərɪŋ/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "cansativo"
+    },
+    {
+      "en": "interested",
+      "exampleEn": "Are you interested in art?",
+      "examplePt": "Você tem interesse em arte?",
+      "ipa": "/ˈɪntrəstɪd/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "interessado"
+    },
+    {
+      "en": "annoying",
+      "exampleEn": "That noise is really annoying.",
+      "examplePt": "Esse barulho é muito irritante.",
+      "ipa": "/əˈnɔɪɪŋ/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "irritante, chato"
+    },
+    {
+      "en": "surprised",
+      "exampleEn": "I was surprised by the price.",
+      "examplePt": "Fiquei surpresa com o preço.",
+      "ipa": "/sərˈpraɪzd/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "surpreso"
+    },
+    {
+      "en": "surprising",
+      "exampleEn": "The result was surprising.",
+      "examplePt": "O resultado foi surpreendente.",
+      "ipa": "/sərˈpraɪzɪŋ/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "surpreendente"
+    },
+    {
+      "en": "worried",
+      "exampleEn": "Maya is worried about the exam.",
+      "examplePt": "A Maya está preocupada com a prova.",
+      "ipa": "/ˈwɜrid/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "preocupado"
+    },
+    {
+      "en": "relaxed",
+      "exampleEn": "I feel relaxed on Sundays.",
+      "examplePt": "Sinto-me relaxada aos domingos.",
+      "ipa": "/rɪˈlækst/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "relaxado"
+    },
+    {
+      "en": "relaxing",
+      "exampleEn": "Music is relaxing for me.",
+      "examplePt": "Música é relaxante para mim.",
+      "ipa": "/rɪˈlæksɪŋ/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "relaxante"
+    },
+    {
+      "en": "confident",
+      "exampleEn": "Ana is confident now.",
+      "examplePt": "A Ana está confiante agora.",
+      "ipa": "/ˈkɑnfɪdənt/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "confiante"
+    },
+    {
+      "en": "patient",
+      "exampleEn": "Please be patient with me.",
+      "examplePt": "Por favor, tenha paciência comigo.",
+      "ipa": "/ˈpeɪʃənt/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "paciente"
+    },
+    {
+      "en": "honest",
+      "exampleEn": "He is an honest man.",
+      "examplePt": "Ele é um homem honesto.",
+      "ipa": "/ˈɑnɪst/",
+      "lesson": 2,
+      "note": "o h não é pronunciado",
+      "pos": "adjetivo",
+      "pt": "honesto"
+    },
+    {
+      "en": "generous",
+      "exampleEn": "She is generous with her time.",
+      "examplePt": "Ela é generosa com o tempo dela.",
+      "ipa": "/ˈdʒenərəs/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "generoso"
+    },
+    {
+      "en": "nervous",
+      "exampleEn": "I am nervous about the test.",
+      "examplePt": "Estou nervosa com a prova.",
+      "ipa": "/ˈnɜrvəs/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "nervoso, ansioso"
+    },
+    {
+      "en": "rude",
+      "exampleEn": "Don't be rude to people.",
+      "examplePt": "Não seja grosseiro com as pessoas.",
+      "ipa": "/rud/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "grosseiro"
+    },
+    {
+      "en": "shy",
+      "exampleEn": "Tom was shy as a child.",
+      "examplePt": "O Tom era tímido quando criança.",
+      "ipa": "/ʃaɪ/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "tímido"
+    },
+    {
+      "en": "brave",
+      "exampleEn": "She was brave at the dentist.",
+      "examplePt": "Ela foi corajosa no dentista.",
+      "ipa": "/breɪv/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "corajoso"
+    },
+    {
+      "en": "hardworking",
+      "exampleEn": "Ana is hardworking and independent.",
+      "examplePt": "A Ana é esforçada e independente.",
+      "ipa": "/ˌhɑːrdˈwɜːrkɪŋ/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "trabalhador, esforçado"
+    },
+    {
+      "en": "lazy",
+      "exampleEn": "I feel lazy today.",
+      "examplePt": "Estou com preguiça hoje.",
+      "ipa": "/ˈleɪzi/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "preguiçoso"
+    },
+    {
+      "en": "hard-working",
+      "exampleEn": "They are hard-working students.",
+      "examplePt": "Eles são alunos trabalhadores.",
+      "ipa": "/ˌhɑrdˈwɜrkɪŋ/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "trabalhador"
+    },
+    {
+      "en": "independent",
+      "exampleEn": "Ana is independent and lives alone.",
+      "examplePt": "A Ana é independente e mora sozinha.",
+      "ipa": "/ˌɪndɪˈpendənt/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "independente"
+    },
+    {
+      "en": "wait for",
+      "exampleEn": "We are waiting for Tom.",
+      "examplePt": "Estamos esperando o Tom.",
+      "ipa": "/weɪt fɔr/",
+      "lesson": 3,
+      "pos": "verbo + preposição",
+      "pt": "esperar por"
+    },
+    {
+      "en": "listen to",
+      "exampleEn": "I listen to music at work.",
+      "examplePt": "Eu escuto música no trabalho.",
+      "ipa": "/ˈlɪsən tu/",
+      "lesson": 3,
+      "note": "o t de listen não é pronunciado",
+      "pos": "verbo + preposição",
+      "pt": "escutar, ouvir"
+    },
+    {
+      "en": "look at",
+      "exampleEn": "Look at this photo!",
+      "examplePt": "Olha esta foto!",
+      "ipa": "/lʊk æt/",
+      "lesson": 3,
+      "pos": "verbo + preposição",
+      "pt": "olhar para"
+    },
+    {
+      "en": "depend on",
+      "exampleEn": "It depends on the price.",
+      "examplePt": "Depende do preço.",
+      "ipa": "/dɪˈpend ɑn/",
+      "lesson": 3,
+      "pos": "verbo + preposição",
+      "pt": "depender de"
+    },
+    {
+      "en": "agree with",
+      "exampleEn": "I agree with you.",
+      "examplePt": "Eu concordo com você.",
+      "ipa": "/əˈɡri wɪð/",
+      "lesson": 3,
+      "pos": "verbo + preposição",
+      "pt": "concordar com"
+    },
+    {
+      "en": "belong to",
+      "exampleEn": "This bag belongs to Ana.",
+      "examplePt": "Esta bolsa pertence à Ana.",
+      "ipa": "/bɪˈlɔŋ tu/",
+      "lesson": 3,
+      "pos": "verbo + preposição",
+      "pt": "pertencer a"
+    },
+    {
+      "en": "be afraid of",
+      "exampleEn": "He is afraid of the dark.",
+      "examplePt": "Ele tem medo do escuro.",
+      "ipa": "/bi əˈfreɪd ʌv/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "ter medo de"
+    },
+    {
+      "en": "be proud of",
+      "exampleEn": "I am proud of my sister.",
+      "examplePt": "Tenho orgulho da minha irmã.",
+      "ipa": "/bi praʊd ʌv/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "ter orgulho de"
+    }
+  ]
+}

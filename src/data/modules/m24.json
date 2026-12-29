@@ -1,0 +1,597 @@
+{
+  "canDo": [
+    "Faço promessas e ofertas com will",
+    "Falo de planos com going to",
+    "Falo de compromissos marcados com present continuous"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Are you doing anything tonight, Ana?",
+        "pt": "Você vai fazer alguma coisa hoje à noite, Ana?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I'm meeting Tom at seven. We're going to watch a movie.",
+        "pt": "Eu vou encontrar o Tom às sete. Nós vamos assistir a um filme.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "And tomorrow I'm going to visit my parents. I planned it last week.",
+        "pt": "E amanhã eu vou visitar meus pais. Eu planejei isso na semana passada.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "The forecast says it will probably rain tomorrow.",
+        "pt": "A previsão diz que provavelmente vai chover amanhã.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Look at those clouds! It's going to rain tonight, I think.",
+        "pt": "Olhe aquelas nuvens! Vai chover hoje à noite, eu acho.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Don't worry. I'll bring an umbrella for us.",
+        "pt": "Não se preocupe. Eu trago um guarda-chuva para nós.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I'm having lunch with my sister on Sunday. It's her birthday.",
+        "pt": "Eu vou almoçar com minha irmã no domingo. É o aniversário dela.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "We're going to celebrate together next week. I promise I'll make a cake.",
+        "pt": "Nós vamos comemorar juntos na semana que vem. Eu prometo que faço um bolo.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Great! I'll help you carry everything.",
+        "pt": "Ótimo! Eu ajudo você a carregar tudo.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Perfect. See you tonight, then!",
+        "pt": "Perfeito. Então até hoje à noite!",
+        "speaker": "Maya"
+      }
+    ],
+    "setting": "Sexta-feira depois da aula. Ana, Tom e Maya combinam o fim de semana.",
+    "title": "Planos para o fim de semana"
+  },
+  "goal": "Escolher entre will, going to e present continuous para decisões, planos, previsões e compromissos.",
+  "icon": "🔮",
+  "id": "m24",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Decisão na hora pede will: I'll answer it.",
+          "options": [
+            "I'll answer it.",
+            "I'm going to answer it last week.",
+            "I answer it yesterday."
+          ],
+          "prompt": "O telefone toca e você decide atender. O que você diz?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Will é igual para todas as pessoas e vem antes do verbo base: She will help you.",
+          "options": [
+            "wills",
+            "will",
+            "is will"
+          ],
+          "prompt": "Complete: She ___ help you tomorrow. (promessa)"
+        },
+        {
+          "answer": 2,
+          "explanation": "A negativa de will é won't: I won't be late.",
+          "options": [
+            "willn't",
+            "don't will",
+            "won't"
+          ],
+          "prompt": "Qual é a negativa de will?"
+        },
+        {
+          "answer": 2,
+          "audio": "I think it will rain tomorrow.",
+          "explanation": "I think it will rain tomorrow é uma previsão com will.",
+          "options": [
+            "Eu achei que choveu ontem.",
+            "Está chovendo agora.",
+            "Eu acho que vai chover amanhã."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'll answer the phone.",
+          "pt": "Eu atendo o telefone. (decisão na hora)"
+        },
+        {
+          "en": "I promise I'll call you tonight.",
+          "pt": "Eu prometo que ligo para você hoje à noite."
+        },
+        {
+          "en": "I think it will rain tomorrow.",
+          "pt": "Eu acho que vai chover amanhã."
+        },
+        {
+          "en": "I'll carry your suitcase.",
+          "pt": "Eu carrego sua mala. (oferta)"
+        },
+        {
+          "en": "She won't be late.",
+          "pt": "Ela não vai se atrasar."
+        }
+      ],
+      "focus": "I'll help you · It will rain · I promise I'll call",
+      "theory": [
+        "Você já conhece going to para planos (M18). Agora entra o will, que tem três trabalhos principais. Primeiro: decisão tomada na hora de falar. — The phone is ringing! — I'll answer it. Segundo: promessa. I promise I'll call you tomorrow. Terceiro: previsão/opinião sobre o futuro, muitas vezes com I think: I think it will rain tomorrow.",
+        "A forma é simples: will + verbo na forma base, igual para todo mundo. I will help, she will help, they will help. Na conversa, contraímos: I'll, you'll, he'll, she'll, we'll, they'll. A negativa é won't: I won't be late. E a pergunta: Will you help me? — Yes, I will. / No, I won't.",
+        "Ofertas também usam will, e soam muito naturais: I'll carry your bag. · I'll make some coffee. Repare que a decisão nasce naquele momento — é diferente de um plano já pensado, que pede going to, como você verá na próxima lição."
+      ],
+      "tip": {
+        "text": "Will não é \"o futuro\" genérico para tudo. Se o plano já estava decidido antes da conversa, o natural é going to: I'm going to visit my family in July (plano). I'll visit my family soa como decisão tomada agora.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Will: decisão na hora, promessa e previsão"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Plano já decidido pede going to: I'm going to travel in July.",
+          "options": [
+            "'m going to",
+            "will to",
+            "go yesterday"
+          ],
+          "prompt": "Você já comprou a passagem. Complete: I ___ travel in July."
+        },
+        {
+          "answer": 1,
+          "explanation": "Evidência visível agora pede going to: It's going to rain.",
+          "options": [
+            "It will rain because I decided.",
+            "It's going to rain.",
+            "It rained tomorrow."
+          ],
+          "prompt": "Olhando nuvens escuras, o natural é:"
+        },
+        {
+          "answer": 1,
+          "explanation": "Oferta decidida na hora usa will: I'll carry it for you.",
+          "options": [
+            "I'm going yesterday",
+            "I'll",
+            "I carrying"
+          ],
+          "prompt": "Complete a oferta: Your bag is heavy. ___ carry it for you."
+        },
+        {
+          "answer": 2,
+          "audio": "We're going to study tonight.",
+          "explanation": "A frase ouvida foi We're going to study tonight (plano para hoje à noite).",
+          "options": [
+            "We studied tonight.",
+            "We'll study yesterday.",
+            "We're going to study tonight."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'm going to visit my family in July.",
+          "pt": "Eu vou visitar minha família em julho. (plano)"
+        },
+        {
+          "en": "Look at those clouds! It's going to rain.",
+          "pt": "Olhe aquelas nuvens! Vai chover. (evidência)"
+        },
+        {
+          "en": "I think our team will win.",
+          "pt": "Eu acho que nosso time vai ganhar. (opinião)"
+        },
+        {
+          "en": "We're going to study together tonight. We planned it yesterday.",
+          "pt": "Nós vamos estudar juntos hoje à noite. Planejamos ontem."
+        },
+        {
+          "en": "Don't worry, I'll help you with your homework.",
+          "pt": "Não se preocupe, eu ajudo você com a lição. (oferta/decisão)"
+        }
+      ],
+      "focus": "I'm going to travel in July × I'll help you now",
+      "theory": [
+        "Compare: I'm going to travel in July. (plano já decidido, talvez com passagem comprada) × I'll travel with you! (decisão que nasce agora, ao ouvir o convite). Essa é a diferença central entre going to e will.",
+        "Going to também serve para previsões com evidência visível agora: Look at those clouds! It's going to rain. Você vê os sinais. Já will aparece em previsões de opinião: I think Brazil will win the game. Na prática, os dois se encontram em previsões, mas a evidência visível puxa para going to.",
+        "Teste rápido antes de falar: eu já tinha decidido isso antes? → going to. Decidi agora, prometo ou ofereço? → will. Vejo sinais claros agora? → going to. É minha opinião sobre o futuro? → will (geralmente com I think)."
+      ],
+      "tip": {
+        "text": "Look at the sky! It's going to rain é a frase clássica de evidência visível. Se você está vendo o sinal agora, going to soa mais natural que will.",
+        "title": "Olhe para as nuvens"
+      },
+      "title": "Going to × will: plano × decisão"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Compromisso na agenda pede present continuous: I'm meeting Maya at five tomorrow.",
+          "options": [
+            "'m meeting",
+            "meet yesterday",
+            "will to meet"
+          ],
+          "prompt": "Compromisso marcado às cinco. Complete: I ___ Maya at five tomorrow."
+        },
+        {
+          "answer": 0,
+          "explanation": "Clima não é compromisso de pessoa: I think it will rain tomorrow.",
+          "options": [
+            "I think it will rain tomorrow.",
+            "It's raining tomorrow, I think.",
+            "I'm raining tomorrow."
+          ],
+          "prompt": "Qual frase está correta para previsão do tempo?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Viagem marcada com passagem pronta: We're flying to Canada on Friday.",
+          "options": [
+            "flies",
+            "are flying",
+            "flew tomorrow"
+          ],
+          "prompt": "Complete: We ___ to Canada on Friday. The tickets are ready."
+        },
+        {
+          "answer": 2,
+          "audio": "I'm meeting Maya at five tomorrow.",
+          "explanation": "I'm meeting Maya at five tomorrow é compromisso futuro marcado.",
+          "options": [
+            "Eu encontrei a Maya às cinco ontem.",
+            "Eu encontro a Maya às cinco todos os dias.",
+            "Eu vou encontrar a Maya às cinco amanhã."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'm meeting Maya at five tomorrow.",
+          "pt": "Eu vou encontrar a Maya às cinco amanhã. (marcado)"
+        },
+        {
+          "en": "We're flying to Canada on Friday.",
+          "pt": "Nós vamos voar para o Canadá na sexta. (passagem comprada)"
+        },
+        {
+          "en": "She's having lunch with her boss at noon.",
+          "pt": "Ela vai almoçar com o chefe ao meio-dia."
+        },
+        {
+          "en": "Are you doing anything tonight?",
+          "pt": "Você vai fazer alguma coisa hoje à noite?"
+        },
+        {
+          "en": "I'm not working tomorrow. It's my day off.",
+          "pt": "Eu não trabalho amanhã. É meu dia de folga."
+        }
+      ],
+      "focus": "I'm meeting Maya at five tomorrow",
+      "theory": [
+        "Terceira forma de futuro: o present continuous para compromissos já marcados, com hora/lugar combinados. I'm meeting Maya at five tomorrow. · We're flying to Canada on Friday. · She's having lunch with her boss at noon. Se está na agenda, present continuous.",
+        "Compare os três: I'm meeting Tom at five. (compromisso marcado) · I'm going to meet Tom this week. (plano, sem hora exata) · I'll meet you at the door! (decisão/oferta na hora). Quanto mais concreto e combinado, mais o present continuous aparece.",
+        "Atenção: nem todo verbo aceita essa forma. Para clima e coisas fora do nosso controle, nada de present continuous: It will rain tomorrow / It's going to rain — para previsão, prefira will/going to. O present continuous de futuro é para arranjos de pessoas."
+      ],
+      "tip": {
+        "text": "Se você pode apontar o compromisso no calendário (dia, hora, pessoa), use present continuous: I'm seeing the dentist on Tuesday. Sem marcação concreta, volte para going to.",
+        "title": "Está na agenda?"
+      },
+      "title": "Compromissos marcados: present continuous"
+    }
+  ],
+  "number": 24,
+  "section": "A2",
+  "subtitle": "Will, going to e present continuous",
+  "title": "Três jeitos de falar do futuro",
+  "vocab": [
+    {
+      "en": "promise",
+      "exampleEn": "I promise I'll call you.",
+      "examplePt": "Eu prometo que ligo para você.",
+      "ipa": "/ˈprɑmɪs/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "promessa / prometer"
+    },
+    {
+      "en": "predict",
+      "exampleEn": "Nobody can predict the future.",
+      "examplePt": "Ninguém pode prever o futuro.",
+      "ipa": "/prɪˈdɪkt/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "prever"
+    },
+    {
+      "en": "prediction",
+      "exampleEn": "My prediction: Brazil will win.",
+      "examplePt": "Minha previsão: o Brasil vai ganhar.",
+      "ipa": "/prɪˈdɪkʃən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "previsão"
+    },
+    {
+      "en": "forecast",
+      "exampleEn": "The forecast says rain tomorrow.",
+      "examplePt": "A previsão diz chuva amanhã.",
+      "ipa": "/ˈfɔrkæst/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "previsão do tempo"
+    },
+    {
+      "en": "decision",
+      "exampleEn": "It was a difficult decision.",
+      "examplePt": "Foi uma decisão difícil.",
+      "ipa": "/dɪˈsɪʒən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "decisão"
+    },
+    {
+      "en": "choose",
+      "exampleEn": "She chose the blue dress.",
+      "examplePt": "Ela escolheu o vestido azul.",
+      "ipa": "/tʃuz/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "escolher",
+      "note": "Passado: chose; particípio: chosen."
+    },
+    {
+      "en": "offer",
+      "exampleEn": "He offered to help me.",
+      "examplePt": "Ele se ofereceu para me ajudar.",
+      "ipa": "/ˈɔfər/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "oferta / oferecer"
+    },
+    {
+      "en": "lift",
+      "exampleEn": "I'll lift this box for you.",
+      "examplePt": "Eu levanto esta caixa para você.",
+      "ipa": "/lɪft/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "levantar"
+    },
+    {
+      "en": "probably",
+      "exampleEn": "It will probably rain.",
+      "examplePt": "Provavelmente vai chover.",
+      "ipa": "/ˈprɑbəbli/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "provavelmente"
+    },
+    {
+      "en": "maybe",
+      "exampleEn": "Maybe I'll travel in July.",
+      "examplePt": "Talvez eu viaje em julho.",
+      "ipa": "/ˈmeɪbi/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "talvez"
+    },
+    {
+      "en": "possibility",
+      "exampleEn": "There's a possibility of rain tomorrow.",
+      "examplePt": "Há possibilidade de chuva amanhã.",
+      "ipa": "/ˌpɑsəˈbɪləti/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "possibilidade"
+    },
+    {
+      "en": "expect",
+      "exampleEn": "We expect rain tomorrow.",
+      "examplePt": "Nós esperamos chuva amanhã.",
+      "ipa": "/ɪkˈspekt/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "esperar (achar que vai acontecer)"
+    },
+    {
+      "en": "guess",
+      "exampleEn": "I guess it will be sunny.",
+      "examplePt": "Eu acho que vai fazer sol.",
+      "ipa": "/ɡes/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "adivinhar / achar"
+    },
+    {
+      "en": "cloud",
+      "exampleEn": "Look at those dark clouds!",
+      "examplePt": "Olhe aquelas nuvens escuras!",
+      "ipa": "/klaʊd/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "nuvem"
+    },
+    {
+      "en": "raincoat",
+      "exampleEn": "Take a raincoat. It's going to rain.",
+      "examplePt": "Leve uma capa de chuva. Vai chover.",
+      "ipa": "/ˈreɪnkoʊt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "capa de chuva"
+    },
+    {
+      "en": "idea",
+      "exampleEn": "I have an idea for the weekend.",
+      "examplePt": "Eu tenho uma ideia para o fim de semana.",
+      "ipa": "/aɪˈdiə/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "ideia"
+    },
+    {
+      "en": "arrange",
+      "exampleEn": "She arranged a meeting.",
+      "examplePt": "Ela organizou uma reunião.",
+      "ipa": "/əˈreɪndʒ/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "organizar / combinar"
+    },
+    {
+      "en": "dinner party",
+      "exampleEn": "We're going to have a dinner party on Saturday.",
+      "examplePt": "Nós vamos dar um jantar com convidados no sábado.",
+      "ipa": "/ˈdɪnər ˈpɑrti/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "jantar com convidados"
+    },
+    {
+      "en": "host",
+      "exampleEn": "We often host dinner parties at home.",
+      "examplePt": "Nós costumamos receber convidados para jantar em casa.",
+      "ipa": "/hoʊst/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "receber convidados; anfitrião"
+    },
+    {
+      "en": "gift",
+      "exampleEn": "I'll buy a gift for Maya.",
+      "examplePt": "Eu vou comprar um presente para a Maya.",
+      "ipa": "/ɡɪft/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "presente"
+    },
+    {
+      "en": "refuse",
+      "exampleEn": "She refused the invitation politely.",
+      "examplePt": "Ela recusou o convite com educação.",
+      "ipa": "/rɪˈfjuz/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "recusar"
+    },
+    {
+      "en": "celebrate",
+      "exampleEn": "We're going to celebrate her birthday.",
+      "examplePt": "Nós vamos comemorar o aniversário dela.",
+      "ipa": "/ˈseləbreɪt/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "celebrar / comemorar"
+    },
+    {
+      "en": "wedding",
+      "exampleEn": "I'm going to a wedding on Saturday.",
+      "examplePt": "Eu vou a um casamento no sábado.",
+      "ipa": "/ˈwedɪŋ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "casamento (cerimônia)"
+    },
+    {
+      "en": "graduation",
+      "exampleEn": "Her graduation is in December.",
+      "examplePt": "A formatura dela é em dezembro.",
+      "ipa": "/ˌɡrædʒuˈeɪʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "formatura"
+    },
+    {
+      "en": "ceremony",
+      "exampleEn": "The ceremony starts at ten.",
+      "examplePt": "A cerimônia começa às dez.",
+      "ipa": "/ˈserəmoʊni/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "cerimônia"
+    },
+    {
+      "en": "cruise",
+      "exampleEn": "We're going on a cruise in July.",
+      "examplePt": "Nós vamos fazer um cruzeiro em julho.",
+      "ipa": "/kruz/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "cruzeiro (viagem de navio)"
+    },
+    {
+      "en": "day off",
+      "exampleEn": "Tomorrow is my day off.",
+      "examplePt": "Amanhã é meu dia de folga.",
+      "ipa": "/deɪ ɔf/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "dia de folga"
+    },
+    {
+      "en": "this afternoon",
+      "exampleEn": "I'm meeting Tom this afternoon.",
+      "examplePt": "Eu vou encontrar o Tom hoje à tarde.",
+      "ipa": "/ðɪs ˌæftərˈnun/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "esta tarde; hoje à tarde"
+    },
+    {
+      "en": "right away",
+      "exampleEn": "I'll call you right away.",
+      "examplePt": "Eu ligo para você agora mesmo.",
+      "ipa": "/raɪt əˈweɪ/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "agora mesmo; imediatamente"
+    },
+    {
+      "en": "afterward",
+      "exampleEn": "We'll study first and have dinner afterward.",
+      "examplePt": "Nós vamos estudar primeiro e jantar depois.",
+      "ipa": "/ˈæftərwərd/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "depois; em seguida"
+    },
+    {
+      "en": "chance",
+      "exampleEn": "There's a chance of rain.",
+      "examplePt": "Há chance de chuva.",
+      "ipa": "/tʃæns/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "chance / oportunidade"
+    },
+    {
+      "en": "luggage",
+      "exampleEn": "I'll carry your luggage.",
+      "examplePt": "Eu carrego sua bagagem.",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "bagagem"
+    }
+  ]
+}

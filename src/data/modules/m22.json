@@ -1,0 +1,600 @@
+{
+  "canDo": [
+    "Escolho entre present perfect e past simple",
+    "Uso just, already e yet",
+    "Digo há quanto tempo faço algo com for e since"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Ana, have you finished the presentation yet?",
+        "pt": "Ana, você já terminou a apresentação?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Not yet. I've just started the last part.",
+        "pt": "Ainda não. Eu acabei de começar a última parte.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I've already sent the document to Ms. Carter.",
+        "pt": "Eu já enviei o documento para a Ms. Carter.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Really? I sent my report yesterday, but I haven't replied to her email yet.",
+        "pt": "Sério? Eu enviei meu relatório ontem, mas ainda não respondi ao e-mail dela.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "How long have you worked on this project?",
+        "pt": "Há quanto tempo você trabalha neste projeto?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I've worked on it for two weeks, since the first class.",
+        "pt": "Eu trabalho nele há duas semanas, desde a primeira aula.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I've studied English since 2023, and I still make mistakes.",
+        "pt": "Eu estudo inglês desde 2023 e ainda cometo erros.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Me too. But we've learned a lot lately.",
+        "pt": "Eu também. Mas nós aprendemos muito ultimamente.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Look, Maya has just arrived. She has already prepared everything!",
+        "pt": "Olha, a Maya acabou de chegar. Ela já preparou tudo!",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Great. Now we have finished all our tasks before the deadline.",
+        "pt": "Ótimo. Agora nós terminamos todas as nossas tarefas antes do prazo.",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Ana e Tom preparam uma apresentação para a aula de Ms. Carter. O prazo é amanhã.",
+    "title": "Correndo contra o prazo"
+  },
+  "goal": "Distinguir present perfect de past simple e falar de coisas recentes e de duração.",
+  "icon": "⏰",
+  "id": "m22",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Yesterday é tempo fechado: past simple, did.",
+          "options": [
+            "did",
+            "have done",
+            "do"
+          ],
+          "prompt": "Complete: I ___ my homework yesterday."
+        },
+        {
+          "answer": 1,
+          "explanation": "I've lost my phone! = perdi e estou sem ele agora (resultado no presente).",
+          "options": [
+            "I lost my phone in 2020.",
+            "I've lost my phone!",
+            "I lose my phone every day."
+          ],
+          "prompt": "Qual frase mostra um problema agora?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Com a data (in 2022), o detalhe vai no past simple: I went there in 2022.",
+          "options": [
+            "have been",
+            "go",
+            "went"
+          ],
+          "prompt": "Complete a conversa: — Have you ever been to Paris? — Yes, I ___ there in 2022."
+        },
+        {
+          "answer": 2,
+          "audio": "She has called me twice today.",
+          "explanation": "She has called me twice today: período ainda aberto (today), present perfect.",
+          "options": [
+            "Ela me ligava duas vezes por dia.",
+            "Ela vai me ligar duas vezes hoje.",
+            "Ela me ligou duas vezes hoje."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I've lost my keys!",
+          "pt": "Eu perdi minhas chaves! (e não as tenho agora)"
+        },
+        {
+          "en": "I lost my keys yesterday, but I found them.",
+          "pt": "Eu perdi minhas chaves ontem, mas as encontrei."
+        },
+        {
+          "en": "Have you ever eaten sushi?",
+          "pt": "Você já comeu sushi alguma vez?"
+        },
+        {
+          "en": "Yes, I ate sushi last Friday.",
+          "pt": "Sim, eu comi sushi na sexta passada."
+        },
+        {
+          "en": "She has called me twice today.",
+          "pt": "Ela me ligou duas vezes hoje."
+        }
+      ],
+      "focus": "I've lost my keys × I lost them yesterday",
+      "theory": [
+        "A pergunta de ouro: você sabe/diz quando aconteceu? Se a frase tem um tempo terminado e definido (yesterday, last week, in 2020, two days ago), use past simple: I lost my keys yesterday. Se o importante é o resultado agora, sem data, use present perfect: I've lost my keys! (resultado: não consigo entrar em casa agora).",
+        "É por isso que as duas formas convivem numa conversa: — Have you ever visited Canada? (experiência, sem data) — Yes, I visited Toronto in 2023. (detalhe com data). Primeiro o present perfect abre o assunto; depois o past simple conta os detalhes.",
+        "Também usamos present perfect para um período que ainda não terminou: I've studied a lot today. · She has called me twice this week. Today e this week ainda estão acontecendo, então o present perfect cabe. Já yesterday e last week fecharam: past simple."
+      ],
+      "tip": {
+        "text": "Antes de falar, pergunte-se: \"vou dizer quando?\" Se sim (yesterday, last night, ago), past simple. Se não, e o assunto é experiência ou resultado, present perfect. Esse teste resolve 90% dos casos.",
+        "title": "O teste da data"
+      },
+      "title": "Present perfect ou past simple?"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "\"Acabei de\" é just, entre have e o particípio: I've just arrived.",
+          "options": [
+            "just",
+            "yet",
+            "already yet"
+          ],
+          "prompt": "Complete: I've ___ arrived. (acabei de chegar)"
+        },
+        {
+          "answer": 1,
+          "explanation": "Em perguntas, \"já\" é yet e vai no fim: Have you finished yet?",
+          "options": [
+            "already",
+            "yet",
+            "just"
+          ],
+          "prompt": "Complete: Have you finished ___?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Na negativa, yet fecha a frase: I haven't eaten yet (ainda não comi).",
+          "options": [
+            "I haven't yet eaten already.",
+            "I haven't eaten yet.",
+            "I yet haven't eaten."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 2,
+          "audio": "She's just called.",
+          "explanation": "A frase ouvida foi She's just called (ela acabou de ligar).",
+          "options": [
+            "She's already called twice.",
+            "Has she called yet?",
+            "She's just called."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I've just arrived home.",
+          "pt": "Eu acabei de chegar em casa."
+        },
+        {
+          "en": "She's already finished the report.",
+          "pt": "Ela já terminou o relatório."
+        },
+        {
+          "en": "Have you replied to the email yet?",
+          "pt": "Você já respondeu ao e-mail?"
+        },
+        {
+          "en": "I haven't replied yet.",
+          "pt": "Eu ainda não respondi."
+        },
+        {
+          "en": "We've just eaten lunch.",
+          "pt": "Nós acabamos de almoçar."
+        }
+      ],
+      "focus": "acabei de · já · ainda não / já…?",
+      "theory": [
+        "Três palavrinhas que vivem com o present perfect. Just = agora mesmo, acabei de: I've just arrived. · She's just called. O just fica entre have/has e o particípio.",
+        "Already = já (antes do esperado, em frases afirmativas): I've already done my homework. · Tom has already left. Também fica entre have/has e o particípio. E yet = já em perguntas e ainda em negativas, sempre no fim da frase: Have you finished yet? · I haven't finished yet.",
+        "Resumo da posição: have/has + just/already + particípio · yet no final. Exemplos: We've just eaten. · Has Maya arrived yet? — No, she hasn't arrived yet, but Tom has already arrived."
+      ],
+      "tip": {
+        "text": "Nosso \"já\" vira três palavras diferentes: acabei de = just, já fiz = already, já fez?/ainda não = yet. E nada de \"I already have done\": o already mora no meio, entre have e o particípio.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Just, already, yet"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "2023 é ponto de partida: since 2023.",
+          "options": [
+            "since",
+            "for",
+            "from"
+          ],
+          "prompt": "Complete: I've studied English ___ 2023."
+        },
+        {
+          "answer": 0,
+          "explanation": "Three months é duração: for three months.",
+          "options": [
+            "for",
+            "since",
+            "ago"
+          ],
+          "prompt": "Complete: She's lived here ___ three months."
+        },
+        {
+          "answer": 1,
+          "explanation": "Duração até hoje pede present perfect: How long have you lived here?",
+          "options": [
+            "How long do you live here?",
+            "How long have you lived here?",
+            "How long are you live here?"
+          ],
+          "prompt": "Como perguntar \"Há quanto tempo você mora aqui?\""
+        },
+        {
+          "answer": 2,
+          "audio": "I've lived here for two years.",
+          "explanation": "I've lived here for two years = moro aqui há dois anos e continuo morando.",
+          "options": [
+            "Eu morei aqui por dois anos (e saí).",
+            "Eu vou morar aqui por dois anos.",
+            "Eu moro aqui há dois anos."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I've lived here for two years.",
+          "pt": "Eu moro aqui há dois anos."
+        },
+        {
+          "en": "She's worked here since June.",
+          "pt": "Ela trabalha aqui desde junho."
+        },
+        {
+          "en": "How long have you studied English?",
+          "pt": "Há quanto tempo você estuda inglês?"
+        },
+        {
+          "en": "We've known Maya for a long time.",
+          "pt": "Nós conhecemos a Maya há muito tempo."
+        },
+        {
+          "en": "Tom hasn't called since Monday.",
+          "pt": "O Tom não liga desde segunda-feira."
+        }
+      ],
+      "focus": "for two years · since 2023 · How long have you…?",
+      "theory": [
+        "Para dizer há quanto tempo algo dura até hoje, usamos present perfect com for ou since. For + duração: for two years, for three months, for a long time. Since + ponto de partida: since 2023, since June, since Monday. I've lived here for two years. = I've lived here since 2024.",
+        "A pergunta é How long have you…? How long have you studied English? — I've studied English for two years. / Since 2024. Repare que em português dizemos \"estudo inglês há dois anos\" (presente), mas em inglês é present perfect: I've studied, não I study.",
+        "Cuidado com o par clássico: for responde \"por quanto tempo?\" (for a week), since responde \"desde quando?\" (since Friday). Se a palavra seguinte é um número de tempo (two days, five years), é for. Se é uma data ou momento (2020, June, yesterday), é since."
+      ],
+      "tip": {
+        "text": "\"Moro aqui há dois anos\" não é \"I live here for two years\". Em inglês, duração até hoje pede present perfect: I've lived here for two years. É um dos erros mais comuns de brasileiros — e dos mais fáceis de corrigir.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "For, since e how long…?"
+    }
+  ],
+  "number": 22,
+  "section": "A2",
+  "subtitle": "Present perfect × past simple, just/already/yet, for/since",
+  "title": "Acabei de fazer!",
+  "vocab": [
+    {
+      "en": "recently",
+      "exampleEn": "I've seen Maya recently.",
+      "examplePt": "Eu vi a Maya recentemente.",
+      "ipa": "/ˈrisəntli/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "recentemente"
+    },
+    {
+      "en": "lately",
+      "exampleEn": "She's worked a lot lately.",
+      "examplePt": "Ela tem trabalhado muito ultimamente.",
+      "ipa": "/ˈleɪtli/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "ultimamente"
+    },
+    {
+      "en": "result",
+      "exampleEn": "The result was amazing.",
+      "examplePt": "O resultado foi incrível.",
+      "ipa": "/rɪˈzʌlt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "resultado"
+    },
+    {
+      "en": "lock",
+      "exampleEn": "Have you locked the door?",
+      "examplePt": "Você trancou a porta?",
+      "ipa": "/lɑk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "fechadura; trancar"
+    },
+    {
+      "en": "wallet",
+      "exampleEn": "He lost his wallet yesterday.",
+      "examplePt": "Ele perdeu a carteira ontem.",
+      "ipa": "/ˈwɑlɪt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "carteira"
+    },
+    {
+      "en": "document",
+      "exampleEn": "I've sent the document.",
+      "examplePt": "Eu enviei o documento.",
+      "ipa": "/ˈdɑkjəmənt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "documento"
+    },
+    {
+      "en": "report",
+      "exampleEn": "She's finished the report.",
+      "examplePt": "Ela terminou o relatório.",
+      "ipa": "/rɪˈpɔrt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "relatório"
+    },
+    {
+      "en": "project",
+      "exampleEn": "We've started a new project.",
+      "examplePt": "Nós começamos um projeto novo.",
+      "ipa": "/ˈprɑdʒekt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "projeto"
+    },
+    {
+      "en": "task",
+      "exampleEn": "I've done all my tasks today.",
+      "examplePt": "Eu fiz todas as minhas tarefas hoje.",
+      "ipa": "/tæsk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "tarefa"
+    },
+    {
+      "en": "deadline",
+      "exampleEn": "The deadline is Friday.",
+      "examplePt": "O prazo final é sexta-feira.",
+      "ipa": "/ˈdedlaɪn/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "prazo final"
+    },
+    {
+      "en": "just",
+      "exampleEn": "I've just arrived.",
+      "examplePt": "Eu acabei de chegar.",
+      "ipa": "/dʒʌst/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "acabar de (agora mesmo)"
+    },
+    {
+      "en": "already",
+      "exampleEn": "Tom has already left.",
+      "examplePt": "O Tom já foi embora.",
+      "ipa": "/ɔlˈredi/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "já"
+    },
+    {
+      "en": "yet",
+      "exampleEn": "Have you finished yet?",
+      "examplePt": "Você já terminou?",
+      "ipa": "/jet/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "já (pergunta) / ainda (negativa)"
+    },
+    {
+      "en": "answer",
+      "exampleEn": "She has just answered my question.",
+      "examplePt": "Ela acabou de responder à minha pergunta.",
+      "ipa": "/ˈænsər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "resposta; responder",
+      "note": "O w é mudo: /ˈænsər/."
+    },
+    {
+      "en": "reach",
+      "exampleEn": "We have just reached the city.",
+      "examplePt": "Nós acabamos de chegar à cidade.",
+      "ipa": "/ritʃ/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "chegar a; alcançar"
+    },
+    {
+      "en": "complete",
+      "exampleEn": "I've completed all my tasks today.",
+      "examplePt": "Eu completei todas as minhas tarefas hoje.",
+      "ipa": "/kəmˈplit/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "completar; terminar"
+    },
+    {
+      "en": "notebook",
+      "exampleEn": "I've written it in my notebook.",
+      "examplePt": "Eu escrevi isso no meu caderno.",
+      "ipa": "/ˈnoʊtbʊk/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "caderno"
+    },
+    {
+      "en": "timetable",
+      "exampleEn": "Have you seen the new timetable?",
+      "examplePt": "Você viu a nova tabela de horários?",
+      "ipa": "/ˈtaɪmteɪbəl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "horário; tabela de horários"
+    },
+    {
+      "en": "diary",
+      "exampleEn": "She has written in her diary every day this week.",
+      "examplePt": "Ela escreveu no diário dela todos os dias esta semana.",
+      "ipa": "/ˈdaɪəri/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "diário; agenda"
+    },
+    {
+      "en": "reminder",
+      "exampleEn": "I've set a reminder.",
+      "examplePt": "Eu coloquei um lembrete.",
+      "ipa": "/rɪˈmaɪndər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "lembrete"
+    },
+    {
+      "en": "since",
+      "exampleEn": "I've lived here since 2024.",
+      "examplePt": "Eu moro aqui desde 2024.",
+      "ipa": "/sɪns/",
+      "lesson": 3,
+      "pos": "preposição",
+      "pt": "desde"
+    },
+    {
+      "en": "for",
+      "exampleEn": "She's worked here for two years.",
+      "examplePt": "Ela trabalha aqui há dois anos.",
+      "ipa": "/fɔr/",
+      "lesson": 3,
+      "note": "Com present perfect, for + duração.",
+      "pos": "preposição",
+      "pt": "por / há (duração)"
+    },
+    {
+      "en": "how long",
+      "exampleEn": "How long have you studied English?",
+      "examplePt": "Há quanto tempo você estuda inglês?",
+      "ipa": "/haʊ lɔŋ/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "há quanto tempo / quanto tempo"
+    },
+    {
+      "en": "period",
+      "exampleEn": "It was a difficult period.",
+      "examplePt": "Foi um período difícil.",
+      "ipa": "/ˈpɪriəd/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "período"
+    },
+    {
+      "en": "moment",
+      "exampleEn": "Wait a moment, please.",
+      "examplePt": "Espere um momento, por favor.",
+      "ipa": "/ˈmoʊmənt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "momento"
+    },
+    {
+      "en": "presentation",
+      "exampleEn": "She's prepared a presentation.",
+      "examplePt": "Ela preparou uma apresentação.",
+      "ipa": "/ˌprezənˈteɪʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "apresentação"
+    },
+    {
+      "en": "organize",
+      "exampleEn": "We've organized everything for tomorrow.",
+      "examplePt": "Nós organizamos tudo para amanhã.",
+      "ipa": "/ˈɔrɡənaɪz/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "organizar",
+      "note": "Grafia britânica: organise."
+    },
+    {
+      "en": "folder",
+      "exampleEn": "I've put the documents in a folder.",
+      "examplePt": "Eu coloquei os documentos numa pasta.",
+      "ipa": "/ˈfoʊldər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "pasta (de documentos)"
+    },
+    {
+      "en": "pack",
+      "exampleEn": "She packed her bag last night.",
+      "examplePt": "Ela fez a mala ontem à noite.",
+      "ipa": "/pæk/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "fazer as malas / embalar"
+    },
+    {
+      "en": "vocabulary",
+      "exampleEn": "I've learned a lot of vocabulary lately.",
+      "examplePt": "Eu aprendi muito vocabulário ultimamente.",
+      "ipa": "/voʊˈkæbjəleri/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "vocabulário"
+    },
+    {
+      "en": "recent",
+      "exampleEn": "Have you seen any recent photos?",
+      "examplePt": "Você viu alguma foto recente?",
+      "ipa": "/ˈrisənt/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "recente"
+    },
+    {
+      "en": "neighbor",
+      "exampleEn": "We've known our neighbors for years.",
+      "examplePt": "Nós conhecemos nossos vizinhos há anos.",
+      "ipa": "/ˈneɪbər/",
+      "lesson": 3,
+      "note": "Grafia britânica: neighbour.",
+      "pos": "substantivo",
+      "pt": "vizinho(a)"
+    }
+  ]
+}

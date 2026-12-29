@@ -1,0 +1,593 @@
+{
+  "canDo": [
+    "Nomeio lugares da cidade",
+    "Pergunto se há um lugar por perto com Is there…?",
+    "Entendo direções com turn left, go straight e preposições de lugar"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Excuse me, is there a library near here?",
+        "pt": "Com licença, há uma biblioteca perto daqui?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Yes, there is. Go straight and turn left at the corner.",
+        "pt": "Sim, há. Siga em frente e vire à esquerda na esquina.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Turn left at the corner. And then?",
+        "pt": "Viro à esquerda na esquina. E depois?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Cross the street. The library is opposite the park.",
+        "pt": "Atravesse a rua. A biblioteca fica em frente ao parque.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Is it far from here?",
+        "pt": "Fica longe daqui?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "No, it's near. It's five minutes from here.",
+        "pt": "Não, fica perto. São cinco minutos daqui.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Is there a café near the library?",
+        "pt": "Há um café perto da biblioteca?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Yes. There is a café between the library and the bank.",
+        "pt": "Sim. Há um café entre a biblioteca e o banco.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Perfect. Thank you very much!",
+        "pt": "Perfeito. Muito obrigada!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "You're welcome. Have a nice day!",
+        "pt": "De nada. Não vire à direita no semáforo!",
+        "speaker": "Maya"
+      }
+    ],
+    "setting": "Ana está na rua e pede direções a Maya.",
+    "title": "Ana procura a biblioteca"
+  },
+  "goal": "Perguntar onde ficam lugares na cidade e entender e dar direções simples.",
+  "icon": "🗺️",
+  "id": "m09",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Singular pede Is there: Is there a pharmacy near here?",
+          "options": [
+            "Is there",
+            "Are there",
+            "There is"
+          ],
+          "prompt": "Complete: ___ a pharmacy near here?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Library é biblioteca; livraria é bookstore.",
+          "options": [
+            "livraria",
+            "biblioteca",
+            "papelaria"
+          ],
+          "prompt": "O que significa library?"
+        },
+        {
+          "answer": 1,
+          "audio": "The museum is opposite the park.",
+          "explanation": "Opposite significa 'em frente a': The museum is opposite the park.",
+          "options": [
+            "O museu fica ao lado do parque.",
+            "O museu fica em frente ao parque.",
+            "O museu fica longe do parque."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 0,
+          "explanation": "Entre duas coisas usamos between: between the restaurant and the station.",
+          "options": [
+            "between",
+            "opposite",
+            "near"
+          ],
+          "prompt": "Complete: The hotel is ___ the restaurant and the station."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Is there a bank near here?",
+          "pt": "Há um banco perto daqui?"
+        },
+        {
+          "en": "There is a park next to the school.",
+          "pt": "Há um parque ao lado da escola."
+        },
+        {
+          "en": "The museum is opposite the library.",
+          "pt": "O museu fica em frente à biblioteca."
+        },
+        {
+          "en": "Are there restaurants near the hotel?",
+          "pt": "Há restaurantes perto do hotel?"
+        },
+        {
+          "en": "The pharmacy is between the bank and the supermarket.",
+          "pt": "A farmácia fica entre o banco e o supermercado."
+        }
+      ],
+      "focus": "vocabulário de lugares e Is there…?",
+      "theory": [
+        "Na cidade, os lugares essenciais são: bank (banco), park (parque), supermarket (supermercado), pharmacy (farmácia), restaurant, hotel, museum, library (biblioteca) e station (estação). Cuidado com library: é biblioteca, não livraria — livraria é bookstore. É um falso amigo clássico.",
+        "Para perguntar se existe algo por perto, use Is there a…? no singular e Are there…? no plural: Is there a bank near here? · Are there restaurants near the park? As respostas curtas: Yes, there is. / No, there isn't. · Yes, there are. / No, there aren't.",
+        "Para dizer onde algo fica, combine there is/are com preposições que você já conhece e as novas deste módulo: There is a pharmacy next to the bank · The museum is opposite the park · The hotel is between the restaurant and the station."
+      ],
+      "tip": {
+        "text": "Library é biblioteca. Livraria (loja que vende livros) é bookstore. E pharmacy é farmácia; hospital é hospital mesmo, mas a pronúncia é /ˈhɑːspɪtəl/, com o h aspirado.",
+        "title": "Falso amigo"
+      },
+      "title": "Places in the city: lugares"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Imperativo é o verbo na forma base, sem sujeito: Turn right.",
+          "options": [
+            "Turn right.",
+            "Turns right.",
+            "You turn right now."
+          ],
+          "prompt": "Como se diz 'Vire à direita'?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Imperativo negativo é don't + verbo: Don't cross the street here.",
+          "options": [
+            "Not",
+            "Don't",
+            "Doesn't"
+          ],
+          "prompt": "Complete a instrução negativa: ___ cross the street here."
+        },
+        {
+          "answer": 0,
+          "audio": "Turn left at the corner.",
+          "explanation": "Turn left at the corner significa 'Vire à esquerda na esquina'.",
+          "options": [
+            "Vire à esquerda na esquina.",
+            "Siga em frente até a esquina.",
+            "Pare na esquina."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Excuse me + pergunta completa + please é a forma educada.",
+          "options": [
+            "Where station?",
+            "Excuse me, where is the station, please?",
+            "Station where is?"
+          ],
+          "prompt": "Qual frase pede informação com educação?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Turn left at the corner.",
+          "pt": "Vire à esquerda na esquina."
+        },
+        {
+          "en": "Go straight and cross the bridge.",
+          "pt": "Siga em frente e atravesse a ponte."
+        },
+        {
+          "en": "Don't turn right here.",
+          "pt": "Não vire à direita aqui."
+        },
+        {
+          "en": "Excuse me, where is the station?",
+          "pt": "Com licença, onde fica a estação?"
+        },
+        {
+          "en": "The park is on your left.",
+          "pt": "O parque fica à sua esquerda."
+        }
+      ],
+      "focus": "dar direções com imperativo",
+      "theory": [
+        "Para dar instruções e direções, inglês usa o imperativo: o verbo na forma base, sem sujeito. Turn left (vire à esquerda) · Turn right (vire à direita) · Go straight (siga em frente) · Cross the street (atravesse a rua) · Stop here (pare aqui). É direto, mas em direções isso é normal e educado, principalmente com please.",
+        "A negativa do imperativo é don't + verbo: Don't turn left · Don't cross here. E para suavizar qualquer instrução, comece com Excuse me para chamar a atenção e termine com please: Excuse me, where is the station, please?",
+        "Direções reais combinam passos em sequência: Go straight, turn left at the corner, and the bank is on your right. Repare em on your right / on your left (à sua direita/esquerda) e at the corner (na esquina)."
+      ],
+      "tip": {
+        "text": "Em português, 'vire à esquerda' pode soar como ordem; em inglês, direções no imperativo são o padrão neutro. Com Excuse me e please, fica perfeitamente educado.",
+        "title": "Imperativo não é grosseria"
+      },
+      "title": "Turn left, go straight: imperativos"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Far sempre vem com from: far from the station.",
+          "options": [
+            "of",
+            "from",
+            "to"
+          ],
+          "prompt": "Complete: The museum is far ___ the station."
+        },
+        {
+          "answer": 1,
+          "explanation": "Near não pede preposição depois: near the park.",
+          "options": [
+            "The bank is near of the park.",
+            "The bank is near the park.",
+            "The bank is near from the park."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 0,
+          "audio": "The station is near the hotel.",
+          "explanation": "Near significa perto: The station is near the hotel.",
+          "options": [
+            "A estação fica perto do hotel.",
+            "A estação fica longe do hotel.",
+            "A estação fica dentro do hotel."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 0,
+          "explanation": "Para perguntar por algo por perto: near here.",
+          "options": [
+            "near",
+            "far",
+            "opposite"
+          ],
+          "prompt": "Complete: Is there a restaurant ___ here?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The station is near the hotel.",
+          "pt": "A estação fica perto do hotel."
+        },
+        {
+          "en": "The airport is far from the city.",
+          "pt": "O aeroporto fica longe da cidade."
+        },
+        {
+          "en": "Is there a supermarket near here?",
+          "pt": "Há um supermercado perto daqui?"
+        },
+        {
+          "en": "The library is at the corner of the street.",
+          "pt": "A biblioteca fica na esquina da rua."
+        },
+        {
+          "en": "It's five minutes from here.",
+          "pt": "Fica a cinco minutos daqui."
+        }
+      ],
+      "focus": "preposições de lugar ampliadas e near/far from",
+      "theory": [
+        "Você já conhece in, on, under, next to, behind e in front of. Agora amplie o mapa: between (entre), opposite (em frente a), near (perto de), far from (longe de) e at the corner of (na esquina de). The bank is near the park · The airport is far from the city.",
+        "Near e far from funcionam como opostos: Is it near? — Yes, it's near. / No, it's far from here. Para distância a pé, uma fórmula útil é It's five minutes from here (fica a cinco minutos daqui) — guarde como expressão pronta.",
+        "Juntando tudo, você já consegue montar e entender um caminho completo: Excuse me, is there a pharmacy near here? — Yes. Go straight, turn right at the corner. The pharmacy is opposite the bank, next to the supermarket."
+      ],
+      "tip": {
+        "text": "Longe de é far from, sempre com from: far from the city, far from here. Já near não pede nada depois: near the park, nunca 'near of the park'.",
+        "title": "Far pede from"
+      },
+      "title": "Near, far, opposite: onde fica?"
+    }
+  ],
+  "number": 9,
+  "section": "A1",
+  "subtitle": "Lugares, direções e imperativos",
+  "title": "Na cidade",
+  "vocab": [
+    {
+      "en": "city",
+      "exampleEn": "I live in a big city.",
+      "examplePt": "Eu moro em uma cidade grande.",
+      "ipa": "/ˈsɪti/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "cidade"
+    },
+    {
+      "en": "street",
+      "exampleEn": "Cross the street at the corner.",
+      "examplePt": "Atravesse a rua na esquina.",
+      "ipa": "/striːt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "rua"
+    },
+    {
+      "en": "road",
+      "exampleEn": "This road is long.",
+      "examplePt": "Esta estrada é longa.",
+      "ipa": "/roʊd/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "estrada; via"
+    },
+    {
+      "en": "bridge",
+      "exampleEn": "Cross the bridge and turn left.",
+      "examplePt": "Atravesse a ponte e vire à esquerda.",
+      "ipa": "/brɪdʒ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "ponte"
+    },
+    {
+      "en": "park",
+      "exampleEn": "There is a park near my house.",
+      "examplePt": "Há um parque perto da minha casa.",
+      "ipa": "/pɑːrk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "parque"
+    },
+    {
+      "en": "bank",
+      "exampleEn": "Is there a bank near here?",
+      "examplePt": "Há um banco perto daqui?",
+      "ipa": "/bæŋk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "banco"
+    },
+    {
+      "en": "hospital",
+      "exampleEn": "The hospital is opposite the park.",
+      "examplePt": "O hospital fica em frente ao parque.",
+      "ipa": "/ˈhɑːspɪtəl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "hospital"
+    },
+    {
+      "en": "supermarket",
+      "exampleEn": "The supermarket is near my house.",
+      "examplePt": "Ela compra comida no supermercado.",
+      "ipa": "/ˈsuːpərmɑːrkɪt/",
+      "lesson": 1,
+      "note": "Buy = comprar.",
+      "pos": "substantivo",
+      "pt": "supermercado"
+    },
+    {
+      "en": "pharmacy",
+      "exampleEn": "The pharmacy is next to the bank.",
+      "examplePt": "A farmácia fica ao lado do banco.",
+      "ipa": "/ˈfɑːrməsi/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "farmácia"
+    },
+    {
+      "en": "restaurant",
+      "exampleEn": "Are there restaurants near the hotel?",
+      "examplePt": "Há restaurantes perto do hotel?",
+      "ipa": "/ˈrestərɑːnt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "restaurante"
+    },
+    {
+      "en": "hotel",
+      "exampleEn": "The hotel is near the station.",
+      "examplePt": "O hotel fica perto da estação.",
+      "ipa": "/hoʊˈtel/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "hotel"
+    },
+    {
+      "en": "museum",
+      "exampleEn": "The museum is opposite the library.",
+      "examplePt": "O museu fica em frente à biblioteca.",
+      "ipa": "/mjuˈziːəm/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "museu"
+    },
+    {
+      "en": "library",
+      "exampleEn": "I study at the library.",
+      "examplePt": "Eu estudo na biblioteca.",
+      "ipa": "/ˈlaɪbreri/",
+      "lesson": 1,
+      "note": "Não é livraria: livraria é bookstore.",
+      "pos": "substantivo",
+      "pt": "biblioteca"
+    },
+    {
+      "en": "station",
+      "exampleEn": "Where is the station?",
+      "examplePt": "Onde fica a estação?",
+      "ipa": "/ˈsteɪʃən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "estação"
+    },
+    {
+      "en": "airport",
+      "exampleEn": "The airport is far from the city.",
+      "examplePt": "O aeroporto fica longe da cidade.",
+      "ipa": "/ˈerpɔːrt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "aeroporto"
+    },
+    {
+      "en": "corner",
+      "exampleEn": "Turn right at the corner.",
+      "examplePt": "Vire à direita na esquina.",
+      "ipa": "/ˈkɔːrnər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "esquina"
+    },
+    {
+      "en": "left",
+      "exampleEn": "The park is on your left.",
+      "examplePt": "O parque fica à sua esquerda.",
+      "ipa": "/left/",
+      "lesson": 2,
+      "pos": "substantivo/adjetivo",
+      "pt": "esquerda"
+    },
+    {
+      "en": "right",
+      "exampleEn": "Turn right at the bank.",
+      "examplePt": "Vire à direita no banco.",
+      "ipa": "/raɪt/",
+      "lesson": 2,
+      "pos": "substantivo/adjetivo",
+      "pt": "direita; certo(a)"
+    },
+    {
+      "en": "straight",
+      "exampleEn": "Go straight and turn left.",
+      "examplePt": "Siga em frente e vire à esquerda.",
+      "ipa": "/streɪt/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "em frente; reto"
+    },
+    {
+      "en": "near",
+      "exampleEn": "The bank is near the park.",
+      "examplePt": "O banco fica perto do parque.",
+      "ipa": "/nɪr/",
+      "lesson": 3,
+      "pos": "preposição",
+      "pt": "perto de"
+    },
+    {
+      "en": "far from",
+      "exampleEn": "My house is far from the station.",
+      "examplePt": "Minha casa fica longe da estação.",
+      "ipa": "/fɑːr frəm/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "longe de"
+    },
+    {
+      "en": "between",
+      "exampleEn": "The hotel is between the bank and the park.",
+      "examplePt": "O hotel fica entre o banco e o parque.",
+      "ipa": "/bɪˈtwiːn/",
+      "lesson": 1,
+      "pos": "preposição",
+      "pt": "entre"
+    },
+    {
+      "en": "opposite",
+      "exampleEn": "The museum is opposite the park.",
+      "examplePt": "O museu fica em frente ao parque.",
+      "ipa": "/ˈɑːpəzɪt/",
+      "lesson": 1,
+      "pos": "preposição",
+      "pt": "em frente a"
+    },
+    {
+      "en": "map",
+      "exampleEn": "Look at the map, please.",
+      "examplePt": "Olhe o mapa, por favor.",
+      "ipa": "/mæp/",
+      "lesson": 3,
+      "note": "Look at = olhar para.",
+      "pos": "substantivo",
+      "pt": "mapa"
+    },
+    {
+      "en": "turn",
+      "exampleEn": "Turn left at the corner.",
+      "examplePt": "Vire à esquerda na esquina.",
+      "ipa": "/tɜːrn/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "virar"
+    },
+    {
+      "en": "cross",
+      "exampleEn": "Cross the street here.",
+      "examplePt": "Atravesse a rua aqui.",
+      "ipa": "/krɔːs/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "atravessar"
+    },
+    {
+      "en": "walk",
+      "exampleEn": "I walk to school every day.",
+      "examplePt": "Eu vou a pé para a escola todos os dias.",
+      "ipa": "/wɔːk/",
+      "lesson": 3,
+      "note": "O l de walk é mudo.",
+      "pos": "verbo",
+      "pt": "andar; caminhar"
+    },
+    {
+      "en": "building",
+      "exampleEn": "That building is very big.",
+      "examplePt": "Aquele prédio é muito alto.",
+      "ipa": "/ˈbɪldɪŋ/",
+      "lesson": 3,
+      "note": "Tall = alto (para pessoas e prédios).",
+      "pos": "substantivo",
+      "pt": "prédio; edifício"
+    },
+    {
+      "en": "traffic light",
+      "exampleEn": "Turn left at the traffic light.",
+      "examplePt": "Vire à esquerda no semáforo.",
+      "ipa": "/ˈtræfɪk laɪt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "semáforo"
+    },
+    {
+      "en": "excuse me",
+      "exampleEn": "Excuse me, where is the bank?",
+      "examplePt": "Com licença, onde fica o banco?",
+      "ipa": "/ɪkˈskjuːz miː/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "com licença"
+    },
+    {
+      "en": "store",
+      "exampleEn": "There is a store next to the pharmacy.",
+      "examplePt": "Há uma loja ao lado da farmácia.",
+      "ipa": "/stɔːr/",
+      "lesson": 1,
+      "note": "No inglês britânico, shop também é comum.",
+      "pos": "substantivo",
+      "pt": "loja"
+    }
+  ]
+}

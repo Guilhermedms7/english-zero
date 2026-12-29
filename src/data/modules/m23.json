@@ -1,0 +1,613 @@
+{
+  "canDo": [
+    "Digo o que eu estava fazendo num momento do passado",
+    "Ligo uma ação longa a uma curta com when e while",
+    "Conto uma historinha com cenário no passado"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "What were you doing when the storm started?",
+        "pt": "O que você estava fazendo quando a tempestade começou?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I was cooking dinner. The wind was blowing and it was raining hard.",
+        "pt": "Eu estava fazendo o jantar. O vento estava soprando e estava chovendo forte.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Were you alone?",
+        "pt": "Você estava sozinha?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Yes. Suddenly, I heard thunder and the lights went out.",
+        "pt": "Sim. De repente, ouvi um trovão e as luzes apagaram.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Were you OK?",
+        "pt": "Você estava bem?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Not really. While I was looking for my phone, someone knocked on the door.",
+        "pt": "Nem um pouco. Enquanto eu estava procurando meu celular, alguém bateu na porta.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Who was it?",
+        "pt": "Quem era?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "It was Tom. He was walking home when the storm started, so he ran to my house.",
+        "pt": "Era o Tom. Ele estava andando para casa quando a tempestade começou, então correu para a minha casa.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "And then?",
+        "pt": "E depois?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "We were laughing about it when the lights came back. We ate dinner together.",
+        "pt": "Nós estávamos rindo disso quando as luzes voltaram. Jantamos juntos.",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Ana conta para Maya o que aconteceu durante a tempestade de ontem à noite.",
+    "title": "A noite da tempestade"
+  },
+  "goal": "Contar o que estava acontecendo num momento do passado e ligar ações com when/while.",
+  "icon": "🎬",
+  "id": "m23",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Com Ana (she) usamos was: Ana was sleeping.",
+          "options": [
+            "was",
+            "were",
+            "is"
+          ],
+          "prompt": "Complete: At 7 am, Ana ___ sleeping."
+        },
+        {
+          "answer": 1,
+          "explanation": "Com you usamos were: What were you doing last night?",
+          "options": [
+            "was",
+            "were",
+            "did"
+          ],
+          "prompt": "Complete: What ___ you doing last night?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Past continuous = was/were + verbo-ing: I was cooking dinner.",
+          "options": [
+            "I was cook dinner.",
+            "I were cooking dinner.",
+            "I was cooking dinner."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 2,
+          "audio": "They were studying at midnight.",
+          "explanation": "They were studying at midnight descreve a ação em andamento no passado.",
+          "options": [
+            "Eles estudam à meia-noite.",
+            "Eles vão estudar à meia-noite.",
+            "Eles estavam estudando à meia-noite."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        }
+      ],
+      "examples": [
+        {
+          "en": "At eight last night, I was cooking.",
+          "pt": "Às oito de ontem à noite, eu estava cozinhando."
+        },
+        {
+          "en": "They were studying at midnight.",
+          "pt": "Eles estavam estudando à meia-noite."
+        },
+        {
+          "en": "What were you doing at nine?",
+          "pt": "O que você estava fazendo às nove?"
+        },
+        {
+          "en": "She wasn't sleeping; she was reading.",
+          "pt": "Ela não estava dormindo; estava lendo."
+        },
+        {
+          "en": "It was raining all morning.",
+          "pt": "Estava chovendo a manhã toda."
+        }
+      ],
+      "focus": "was/were + verbo-ing",
+      "theory": [
+        "Você já conhece o present continuous (I am walking now) e o passado de be (was/were). Junte os dois e nasce o past continuous: was/were + verbo-ing. Ele mostra uma ação em andamento num momento do passado: At 8 pm yesterday, I was cooking. · They were studying at midnight.",
+        "A forma: I/he/she/it was + -ing · you/we/they were + -ing. Negativa: I wasn't sleeping. Pergunta: What were you doing at nine? — I was watching TV. As regras do -ing são as mesmas do M11: make → making, run → running, lie → lying.",
+        "Para que serve? Para pintar o cenário de uma história: o que estava acontecendo ao redor. It was raining. People were running to the bus stop. Ana was waiting under a tree. Com esse cenário pronto, na próxima lição entra a ação que interrompe a cena."
+      ],
+      "tip": {
+        "text": "\"Eu estava cozinhando\" é I was cooking — não \"I was cook\" nem \"I were cooking\". Was para I/he/she/it, were para you/we/they, e o verbo principal sempre com -ing.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "I was walking… O passado em andamento"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "A ação curta que interrompe vai no past simple: the phone rang.",
+          "options": [
+            "rang",
+            "rings",
+            "was ring"
+          ],
+          "prompt": "Complete: She was cooking when the phone ___."
+        },
+        {
+          "answer": 1,
+          "explanation": "While acompanha a ação longa: While I was sleeping, someone knocked.",
+          "options": [
+            "During",
+            "While",
+            "Until"
+          ],
+          "prompt": "Complete: ___ I was sleeping, someone knocked on the door."
+        },
+        {
+          "answer": 1,
+          "explanation": "Ação longa em andamento (was walking) + interrupção curta (started): I was walking home when it started to rain.",
+          "options": [
+            "I walked home when it was starting to rain yesterday at that moment.",
+            "I was walking home when it started to rain.",
+            "I am walking home when it started to rain."
+          ],
+          "prompt": "Qual frase conta a história corretamente?"
+        },
+        {
+          "answer": 2,
+          "audio": "While she was cooking, the phone rang.",
+          "explanation": "While she was cooking, the phone rang: a ação curta (rang) interrompeu a longa (was cooking).",
+          "options": [
+            "Ela cozinhou enquanto o telefone tocava sem parar.",
+            "Ela vai cozinhar quando o telefone tocar.",
+            "O telefone tocou enquanto ela cozinhava."
+          ],
+          "prompt": "Ouça e escolha o que aconteceu."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I was walking home when it started to rain.",
+          "pt": "Eu estava andando para casa quando começou a chover."
+        },
+        {
+          "en": "While she was cooking, the phone rang.",
+          "pt": "Enquanto ela estava cozinhando, o telefone tocou."
+        },
+        {
+          "en": "Tom fell while he was running.",
+          "pt": "O Tom caiu enquanto estava correndo."
+        },
+        {
+          "en": "While Ana was studying, Maya was listening to music.",
+          "pt": "Enquanto a Ana estava estudando, a Maya estava ouvindo música."
+        },
+        {
+          "en": "We were waiting for the bus when the accident happened.",
+          "pt": "Nós estávamos esperando o ônibus quando o acidente aconteceu."
+        }
+      ],
+      "focus": "I was walking when it started to rain",
+      "theory": [
+        "O uso mais famoso do past continuous: uma ação longa em andamento é interrompida por uma ação curta. A longa vai no past continuous; a curta, no past simple. I was walking home when it started to rain. · She was cooking when the phone rang.",
+        "While (= enquanto) acompanha a ação longa: While I was walking home, it started to rain. When pode acompanhar as duas, mas o padrão mais seguro é: ação longa (past continuous) + when + ação curta (past simple).",
+        "Duas ações longas ao mesmo tempo também funcionam, com while: While Ana was cooking, Tom was washing the dishes. É o cenário perfeito para histórias: todo mundo fazendo algo, e de repente — a ação curta muda tudo."
+      ],
+      "tip": {
+        "text": "Pense no past continuous como a câmera filmando a cena (ação longa) e no past simple como o flash de uma foto (ação curta). I was sleeping when the doorbell rang: a câmera filmava o sono; o flash foi a campainha.",
+        "title": "A câmera e o flash"
+      },
+      "title": "When e while: a ação que interrompe"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "A virada da história vai no past simple: Suddenly, we heard a loud noise.",
+          "options": [
+            "heard",
+            "hear",
+            "were hear"
+          ],
+          "prompt": "Complete a história: The sun was shining and birds were singing. Suddenly, we ___ a loud noise."
+        },
+        {
+          "answer": 0,
+          "explanation": "A ação curta usa past simple: when the lights went out.",
+          "options": [
+            "went",
+            "were go",
+            "goes"
+          ],
+          "prompt": "Complete: What were you doing when the lights ___ out?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Cenário em andamento pede past continuous: It was raining and people were running.",
+          "options": [
+            "Ana opened the door and left.",
+            "It was raining and people were running.",
+            "Ana will open the door."
+          ],
+          "prompt": "Qual frase pinta o cenário da história?"
+        },
+        {
+          "answer": 2,
+          "audio": "I was driving when you called.",
+          "explanation": "A frase ouvida foi I was driving when you called (eu estava dirigindo quando você ligou).",
+          "options": [
+            "I drove when you were calling me all day.",
+            "I drive when you call.",
+            "I was driving when you called."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        }
+      ],
+      "examples": [
+        {
+          "en": "It was getting dark and the wind was blowing.",
+          "pt": "Estava escurecendo e o vento estava soprando."
+        },
+        {
+          "en": "Suddenly, Ana heard a strange noise.",
+          "pt": "De repente, a Ana ouviu um barulho estranho."
+        },
+        {
+          "en": "What were you doing when I called?",
+          "pt": "O que você estava fazendo quando eu liguei?"
+        },
+        {
+          "en": "I was driving, so I didn't answer.",
+          "pt": "Eu estava dirigindo, então não atendi."
+        },
+        {
+          "en": "While the children were playing, their mother was cooking.",
+          "pt": "Enquanto as crianças estavam brincando, a mãe delas estava cozinhando."
+        }
+      ],
+      "focus": "past continuous + past simple em narrativas",
+      "theory": [
+        "Junte tudo e você conta histórias como um filme: primeiro o cenário no past continuous (It was getting dark. The wind was blowing. People were hurrying home.), depois os acontecimentos no past simple (Suddenly, Ana heard a noise. She stopped and looked back.)",
+        "Repare nos verbos de cenário típicos: was shining, was raining, were singing, was waiting. E nos de virada: heard, saw, fell, shouted, ran, knocked. O contraste entre os dois tempos é o que dá vida à história — sem ele, tudo vira uma lista seca de fatos.",
+        "Para perguntar sobre o cenário de alguém: What were you doing when I called? E para responder com a história completa: I was driving home when you called, so I didn't answer. Você já tem todas as peças: cenário, interrupção e explicação."
+      ],
+      "tip": {
+        "text": "Nem tudo no passado é past continuous. A sequência de acontecimentos principais vai no past simple: She got up, made coffee and left. Reserve o past continuous para o cenário e para a ação interrompida.",
+        "title": "Não abuse do -ing"
+      },
+      "title": "Contando histórias: cenário e virada"
+    }
+  ],
+  "number": 23,
+  "section": "A2",
+  "subtitle": "Past continuous com when e while",
+  "title": "Enquanto isso, no passado…",
+  "vocab": [
+    {
+      "en": "noise",
+      "exampleEn": "We heard a strange noise.",
+      "examplePt": "Nós ouvimos um barulho estranho.",
+      "ipa": "/nɔɪz/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "barulho / ruído"
+    },
+    {
+      "en": "suddenly",
+      "exampleEn": "Suddenly, the lights went out.",
+      "examplePt": "De repente, as luzes apagaram.",
+      "ipa": "/ˈsʌdənli/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "de repente"
+    },
+    {
+      "en": "storm",
+      "exampleEn": "A storm was coming.",
+      "examplePt": "Uma tempestade estava vindo.",
+      "ipa": "/stɔrm/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "tempestade"
+    },
+    {
+      "en": "thunder",
+      "exampleEn": "We heard thunder all night.",
+      "examplePt": "Nós ouvimos trovões a noite toda.",
+      "ipa": "/ˈθʌndər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "trovão"
+    },
+    {
+      "en": "lightning",
+      "exampleEn": "Lightning lit the sky.",
+      "examplePt": "Um relâmpago iluminou o céu.",
+      "ipa": "/ˈlaɪtnɪŋ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "relâmpago"
+    },
+    {
+      "en": "wind",
+      "exampleEn": "The wind was blowing hard.",
+      "examplePt": "O vento estava soprando forte.",
+      "ipa": "/wɪnd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "vento"
+    },
+    {
+      "en": "blow",
+      "exampleEn": "The wind blew my hat away.",
+      "examplePt": "O vento levou meu chapéu.",
+      "ipa": "/bloʊ/",
+      "lesson": 1,
+      "note": "Passado: blew; particípio: blown.",
+      "pos": "verbo",
+      "pt": "soprar"
+    },
+    {
+      "en": "dark",
+      "exampleEn": "It was getting dark.",
+      "examplePt": "Estava escurecendo.",
+      "ipa": "/dɑrk/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "escuro"
+    },
+    {
+      "en": "shine",
+      "exampleEn": "The sun was shining.",
+      "examplePt": "O sol estava brilhando.",
+      "ipa": "/ʃaɪn/",
+      "lesson": 1,
+      "note": "Passado/particípio: shone.",
+      "pos": "verbo",
+      "pt": "brilhar"
+    },
+    {
+      "en": "crowd",
+      "exampleEn": "A crowd was waiting outside.",
+      "examplePt": "Uma multidão estava esperando do lado de fora.",
+      "ipa": "/kraʊd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "multidão"
+    },
+    {
+      "en": "traffic",
+      "exampleEn": "The traffic was terrible.",
+      "examplePt": "O trânsito estava terrível.",
+      "ipa": "/ˈtræfɪk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "trânsito"
+    },
+    {
+      "en": "accident",
+      "exampleEn": "The accident happened at noon.",
+      "examplePt": "O acidente aconteceu ao meio-dia.",
+      "ipa": "/ˈæksɪdənt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "acidente"
+    },
+    {
+      "en": "appear",
+      "exampleEn": "A strange man appeared at the door.",
+      "examplePt": "Um homem estranho apareceu na porta.",
+      "ipa": "/əˈpɪr/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "aparecer"
+    },
+    {
+      "en": "drop",
+      "exampleEn": "She dropped her phone while she was running.",
+      "examplePt": "Ela derrubou o celular enquanto estava correndo.",
+      "ipa": "/drɑp/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "derrubar; cair"
+    },
+    {
+      "en": "slip",
+      "exampleEn": "She slipped on the wet floor.",
+      "examplePt": "Ela escorregou no chão molhado.",
+      "ipa": "/slɪp/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "escorregar"
+    },
+    {
+      "en": "shout",
+      "exampleEn": "Someone shouted my name.",
+      "examplePt": "Alguém gritou meu nome.",
+      "ipa": "/ʃaʊt/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "gritar"
+    },
+    {
+      "en": "scream",
+      "exampleEn": "The children screamed with joy.",
+      "examplePt": "As crianças gritaram de alegria.",
+      "ipa": "/skrim/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "gritar (de medo/dor)"
+    },
+    {
+      "en": "knock",
+      "exampleEn": "Someone knocked on the door.",
+      "examplePt": "Alguém bateu na porta.",
+      "ipa": "/nɑk/",
+      "lesson": 2,
+      "note": "O k inicial é mudo.",
+      "pos": "verbo",
+      "pt": "bater (na porta)"
+    },
+    {
+      "en": "doorbell",
+      "exampleEn": "The doorbell rang twice.",
+      "examplePt": "A campainha tocou duas vezes.",
+      "ipa": "/ˈdɔrbɛl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "campainha"
+    },
+    {
+      "en": "ring",
+      "exampleEn": "The phone rang while I was cooking.",
+      "examplePt": "O telefone tocou enquanto eu estava cozinhando.",
+      "ipa": "/rɪŋ/",
+      "lesson": 2,
+      "note": "Passado: rang; particípio: rung.",
+      "pos": "verbo",
+      "pt": "tocar (telefone/campainha)"
+    },
+    {
+      "en": "bark",
+      "exampleEn": "The dog was barking all night.",
+      "examplePt": "O cachorro estava latindo a noite toda.",
+      "ipa": "/bɑrk/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "latir"
+    },
+    {
+      "en": "hide",
+      "exampleEn": "The children were hiding under the table.",
+      "examplePt": "As crianças estavam se escondendo embaixo da mesa.",
+      "ipa": "/haɪd/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "esconder(-se)",
+      "note": "Passado: hid; particípio: hidden."
+    },
+    {
+      "en": "scene",
+      "exampleEn": "It was a funny scene in the movie.",
+      "examplePt": "Foi uma cena engraçada no filme.",
+      "ipa": "/sin/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "cena"
+    },
+    {
+      "en": "joke",
+      "exampleEn": "Tom told a funny joke.",
+      "examplePt": "O Tom contou uma piada engraçada.",
+      "ipa": "/dʒoʊk/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "piada"
+    },
+    {
+      "en": "sidewalk",
+      "exampleEn": "People were walking on the sidewalk.",
+      "examplePt": "As pessoas estavam andando na calçada.",
+      "ipa": "/ˈsaɪdwɔk/",
+      "lesson": 3,
+      "note": "No Reino Unido: pavement.",
+      "pos": "substantivo",
+      "pt": "calçada"
+    },
+    {
+      "en": "path",
+      "exampleEn": "We were walking on a path in the park.",
+      "examplePt": "Nós estávamos andando num caminho no parque.",
+      "ipa": "/pæθ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "caminho; trilha"
+    },
+    {
+      "en": "ambulance",
+      "exampleEn": "An ambulance arrived quickly.",
+      "examplePt": "Uma ambulância chegou rapidamente.",
+      "ipa": "/ˈæmbjələns/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "ambulância"
+    },
+    {
+      "en": "witness",
+      "exampleEn": "A witness saw the accident.",
+      "examplePt": "Uma testemunha viu o acidente.",
+      "ipa": "/ˈwɪtnəs/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "testemunha"
+    },
+    {
+      "en": "during",
+      "exampleEn": "I slept during the movie.",
+      "examplePt": "Eu dormi durante o filme.",
+      "ipa": "/ˈdʊrɪŋ/",
+      "lesson": 3,
+      "note": "During + substantivo; while + frase.",
+      "pos": "preposição",
+      "pt": "durante"
+    },
+    {
+      "en": "while",
+      "exampleEn": "While I was cooking, he was studying.",
+      "examplePt": "Enquanto eu estava cozinhando, ele estava estudando.",
+      "ipa": "/waɪl/",
+      "lesson": 3,
+      "pos": "conjunção",
+      "pt": "enquanto"
+    },
+    {
+      "en": "strange",
+      "exampleEn": "We heard a strange noise.",
+      "examplePt": "Nós ouvimos um barulho estranho.",
+      "ipa": "/streɪndʒ/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "estranho"
+    },
+    {
+      "en": "loud",
+      "exampleEn": "The music was very loud.",
+      "examplePt": "A música estava muito alta.",
+      "ipa": "/laʊd/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "alto (som) / barulhento"
+    },
+    {
+      "en": "calm",
+      "exampleEn": "The street was calm at night.",
+      "examplePt": "A rua estava tranquila à noite.",
+      "ipa": "/kɑm/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "calmo; tranquilo",
+      "note": "O l é mudo: /kɑm/."
+    }
+  ]
+}

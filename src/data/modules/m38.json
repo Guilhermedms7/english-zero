@@ -1,0 +1,600 @@
+{
+  "canDo": [
+    "Conto uma história curta no passado com conectores",
+    "Descrevo um evento: festival, show, competição",
+    "Entendo as informações principais de uma notícia simples"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Ana, how was your weekend?",
+        "pt": "Ana, como foi seu fim de semana?",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "It was amazing! On Saturday, we went to a street festival.",
+        "pt": "Foi incrível! No sábado, fomos a um festival de rua.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Tell me everything. What happened first?",
+        "pt": "Conte-me tudo. O que aconteceu primeiro?",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "First, we ate food from many countries. Then we watched a band on the stage.",
+        "pt": "Primeiro, comemos comida de muitos países. Depois, assistimos a uma banda no palco.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Was the crowd big?",
+        "pt": "A multidão era grande?",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "Very big! People were dancing and singing. Suddenly, it started to rain.",
+        "pt": "Muito grande! As pessoas estavam dançando e cantando. De repente, começou a chover.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Oh no! What did you do?",
+        "pt": "Ah, não! O que vocês fizeram?",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "Luckily, Maya had a big umbrella. After that, the sun came back.",
+        "pt": "Por sorte, a Maya tinha um guarda-chuva grande. Depois disso, o sol voltou.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "And in the end?",
+        "pt": "E no fim?",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "In the end, our friend won a prize in the dance competition. It was the best day!",
+        "pt": "No fim, nosso amigo ganhou um prêmio na competição de dança. Foi o melhor dia!",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Na segunda-feira, Ana conta para Ms. Carter como foi o festival de rua do fim de semana.",
+    "title": "O festival de rua"
+  },
+  "goal": "Contar o que aconteceu em um evento ou notícia, com começo, meio e fim, usando conectores e o passado contínuo como cenário.",
+  "icon": "📰",
+  "id": "m38",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "A ação em andamento (cenário) fica no past continuous: was walking. A chuva é o acontecimento curto: started.",
+          "options": [
+            "was walking",
+            "walk",
+            "walked"
+          ],
+          "prompt": "Complete: 'I ___ home when it started to rain.'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Com while, as duas ações longas ficam no past continuous: was cooking / was washing.",
+          "options": [
+            "While I was cook, he was washing.",
+            "While I was cooking, he was washing the dishes.",
+            "While I cooked, he washes the dishes."
+          ],
+          "prompt": "Qual frase usa while corretamente?"
+        },
+        {
+          "answer": 2,
+          "audio": "We were dancing when the lights went out.",
+          "explanation": "Cenário no contínuo (were dancing) e acontecimento no simples (went out).",
+          "options": [
+            "We danced when the lights were going out.",
+            "We are dancing when the lights go out.",
+            "We were dancing when the lights went out."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 0,
+          "explanation": "O sol brilhando é o cenário em andamento; nossa chegada é o acontecimento.",
+          "options": [
+            "the sun was shining",
+            "nenhum dos dois",
+            "we arrived"
+          ],
+          "prompt": "Na frase 'The sun was shining when we arrived', o cenário é…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We were dancing when the music stopped.",
+          "pt": "Estávamos dançando quando a música parou."
+        },
+        {
+          "en": "It was raining, so we stayed home.",
+          "pt": "Estava chovendo, então ficamos em casa."
+        },
+        {
+          "en": "While Ana was cooking, Tom was cleaning.",
+          "pt": "Enquanto a Ana cozinhava, o Tom limpava."
+        },
+        {
+          "en": "I was sleeping when you called.",
+          "pt": "Eu estava dormindo quando você ligou."
+        },
+        {
+          "en": "The band was playing and the dancers were smiling.",
+          "pt": "A banda estava tocando e os dançarinos estavam sorrindo."
+        },
+        {
+          "en": "She was crossing the street when she saw the bus.",
+          "pt": "Ela estava atravessando a rua quando viu o ônibus."
+        }
+      ],
+      "focus": "past continuous de fundo + past simple",
+      "theory": [
+        "Histórias no passado combinam duas camadas. O past continuous pinta o cenário, o que estava acontecendo: The sun was shining. A band was playing and people were dancing in the street. O past simple traz os acontecimentos que fazem a história andar: Suddenly, the music stopped.",
+        "A ligação clássica é when: I was walking home when I saw Ana (eu estava indo para casa quando vi a Ana). A ação longa em andamento fica no contínuo; a ação curta que interrompe fica no simples. Com while, as duas ações longas acontecem juntas: While Maya was cooking, Tom was setting the table.",
+        "Para notícias, o mesmo padrão aparece: A man was crossing the street when the accident happened. Você não precisa escrever como jornalista — basta reconhecer cenário × acontecimento para entender o texto."
+      ],
+      "tip": {
+        "text": "Pense em um filme: o past continuous é a câmera mostrando a cena (estava chovendo, as pessoas estavam rindo); o past simple é o que acontece na cena (a luz apagou, todos gritaram).",
+        "title": "Macete visual"
+      },
+      "title": "O cenário e o acontecimento"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Suddenly = de repente, para o inesperado. First abre a sequência e finally fecha.",
+          "options": [
+            "Finally",
+            "Suddenly",
+            "First"
+          ],
+          "prompt": "Qual conector mostra um acontecimento inesperado?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Then marca o passo seguinte na sequência: primeiro comemos, depois dançamos, por fim fomos para casa.",
+          "options": [
+            "Luckily",
+            "Unfortunately",
+            "Then"
+          ],
+          "prompt": "Complete a ordem da história: 'First we ate. ___ we danced. Finally, we went home.'"
+        },
+        {
+          "answer": 0,
+          "audio": "Luckily, nobody was hurt.",
+          "explanation": "Luckily = por sorte. Unfortunately seria o contrário: infelizmente.",
+          "options": [
+            "Por sorte, ninguém se machucou.",
+            "De repente, ninguém se machucou.",
+            "Infelizmente, ninguém se machucou."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Eventually é falso amigo: significa 'finalmente, no fim das contas', não 'eventualmente'.",
+          "options": [
+            "Eventualmente, talvez achemos o hotel.",
+            "No fim das contas, achamos o hotel.",
+            "Às vezes achamos o hotel."
+          ],
+          "prompt": "'Eventually, we found the hotel' significa…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "First, we bought the tickets. Then we found our seats.",
+          "pt": "Primeiro, compramos os ingressos. Depois, encontramos nossos lugares."
+        },
+        {
+          "en": "Suddenly, the singer stopped and smiled at us.",
+          "pt": "De repente, o cantor parou e sorriu para nós."
+        },
+        {
+          "en": "Unfortunately, it rained all day.",
+          "pt": "Infelizmente, choveu o dia todo."
+        },
+        {
+          "en": "Luckily, nobody was hurt.",
+          "pt": "Por sorte, ninguém se machucou."
+        },
+        {
+          "en": "After that, we walked home together.",
+          "pt": "Depois disso, fomos para casa a pé juntos."
+        },
+        {
+          "en": "In the end, everyone had a great time.",
+          "pt": "No fim, todo mundo se divertiu muito."
+        }
+      ],
+      "focus": "at first, then, after that, finally, suddenly",
+      "theory": [
+        "Uma história só com frases soltas fica difícil de seguir. Os conectores mostram a ordem: At first / First (no começo, primeiro) · Then (depois) · After that (depois disso) · Afterwards / Later (depois, mais tarde) · In the end / Finally (no fim) · Suddenly (de repente) · Luckily (por sorte) · Unfortunately (infelizmente).",
+        "Veja a diferença: 'We arrived. We ate. We danced. We went home.' vira história com conectores: First, we arrived at the festival. Then we ate some local food. After that, we danced with the crowd. Finally, we went home, tired but happy.",
+        "Suddenly pede um acontecimento inesperado no past simple: Suddenly, it started to rain. E luckily/unfortunately comentam a sorte do momento: Unfortunately, the tickets were sold out. Luckily, Maya had two extra tickets."
+      ],
+      "tip": {
+        "text": "'Actually' não é 'atualmente' e 'eventually' não é 'eventualmente': eventually significa 'no fim das contas, finalmente'. Para 'eventualmente' (talvez), use maybe ou possibly.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Conectores que fazem a história andar"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Audience é a plateia de um show ou peça. Crowd é multidão em geral e stage é o palco.",
+          "options": [
+            "stage",
+            "crowd",
+            "audience"
+          ],
+          "prompt": "As pessoas que assistem a um show formam a…"
+        },
+        {
+          "answer": 0,
+          "explanation": "Race é corrida. Headline é manchete e invitation é convite.",
+          "options": [
+            "race",
+            "headline",
+            "invitation"
+          ],
+          "prompt": "Complete: 'He ran fast and won the ___.'"
+        },
+        {
+          "answer": 1,
+          "audio": "Local team wins the race.",
+          "explanation": "Wins = vence. A manchete anuncia a vitória do time local.",
+          "options": [
+            "Time local perde a corrida.",
+            "Time local vence a corrida.",
+            "Corrida local é cancelada."
+          ],
+          "prompt": "Ouça a manchete e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Who, what, where e when dão o essencial da notícia; os detalhes vêm depois.",
+          "options": [
+            "só os adjetivos do texto",
+            "todas as palavras no dicionário",
+            "quem, o que, onde e quando"
+          ],
+          "prompt": "Para entender uma notícia simples, o mais importante é achar…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The audience loved the concert.",
+          "pt": "A plateia adorou o show."
+        },
+        {
+          "en": "A big crowd was waiting outside the theater.",
+          "pt": "Uma grande multidão esperava do lado de fora do teatro."
+        },
+        {
+          "en": "She won first prize in the competition.",
+          "pt": "Ela ganhou o primeiro prêmio na competição."
+        },
+        {
+          "en": "The headline said: 'Local team wins the race.'",
+          "pt": "A manchete dizia: 'Time local vence a corrida.'"
+        },
+        {
+          "en": "There was an accident near the school.",
+          "pt": "Houve um acidente perto da escola."
+        },
+        {
+          "en": "We celebrated Ana's birthday at a restaurant.",
+          "pt": "Comemoramos o aniversário da Ana em um restaurante."
+        }
+      ],
+      "focus": "performance, audience, headline, journalist, traffic jam",
+      "theory": [
+        "Eventos têm vocabulário próprio: performance (apresentação, espetáculo) · applause (aplausos) · speech (discurso) · audience (plateia) · race (corrida) · winner (vencedor) · medal (medalha) · trophy (troféu) · athlete (atleta) · coach (treinador) · stadium (estádio). Festival, concert, stage, competition e prize você já conhece de módulos anteriores.",
+        "Notícias simples usam: headline (manchete) · news (notícias) · journalist (jornalista) · rescue (resgatar; resgate) · traffic jam (engarrafamento). Accident e emergency você também já conhece. Para entender uma notícia, procure as respostas de Who? What? Where? When? — geralmente estão nas duas primeiras frases.",
+        "Para contar um evento seu, use a estrutura: onde e quando (Last Saturday, we went to a street festival) + cenário (People were dancing and eating) + acontecimentos com conectores + opinião no fim (It was the best day of my year). Essa estrutura serve para prova oral, e-mail e conversa."
+      ],
+      "tip": {
+        "text": "Em notícias, não tente traduzir palavra por palavra. Ache quem (who), o que aconteceu (what), onde (where) e quando (when). O resto é detalhe.",
+        "title": "Dica de leitura"
+      },
+      "title": "Eventos e notícias: palavras para entender"
+    }
+  ],
+  "number": 38,
+  "section": "A2",
+  "subtitle": "Eventos, notícias e narrativa no passado",
+  "title": "Contando uma história",
+  "vocab": [
+    {
+      "en": "parade",
+      "exampleEn": "We watched the parade in the street.",
+      "examplePt": "Assistimos ao desfile na rua.",
+      "ipa": "/pəˈreɪd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "desfile"
+    },
+    {
+      "en": "band",
+      "exampleEn": "The band was playing my favorite song.",
+      "examplePt": "A banda estava tocando minha música favorita.",
+      "ipa": "/bænd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "banda, grupo musical"
+    },
+    {
+      "en": "fireworks",
+      "exampleEn": "The fireworks were beautiful.",
+      "examplePt": "Os fogos de artifício foram lindos.",
+      "ipa": "/ˈfaɪərwɜrks/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "fogos de artifício"
+    },
+    {
+      "en": "performer",
+      "exampleEn": "The performer sang and danced.",
+      "examplePt": "A artista cantou e dançou.",
+      "ipa": "/pərˈfɔrmər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "artista, quem se apresenta"
+    },
+    {
+      "en": "dancer",
+      "exampleEn": "She is a great dancer.",
+      "examplePt": "Ela é uma ótima dançarina.",
+      "ipa": "/ˈdænsər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "dançarino(a)"
+    },
+    {
+      "en": "musician",
+      "exampleEn": "He is a musician in a band.",
+      "examplePt": "Ele é músico em uma banda.",
+      "ipa": "/mjuˈzɪʃən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "músico(a)"
+    },
+    {
+      "en": "at first",
+      "exampleEn": "At first, I was nervous, but then I relaxed.",
+      "examplePt": "No começo, eu estava nervosa, mas depois relaxei.",
+      "ipa": "/æt fɜrst/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "no começo, a princípio"
+    },
+    {
+      "en": "then",
+      "exampleEn": "We ate, then we danced.",
+      "examplePt": "Comemos, depois dançamos.",
+      "ipa": "/ðen/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "depois, então"
+    },
+    {
+      "en": "after that",
+      "exampleEn": "After that, we went home.",
+      "examplePt": "Depois disso, fomos para casa.",
+      "ipa": "/ˈæftər ðæt/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "depois disso"
+    },
+    {
+      "en": "finally",
+      "exampleEn": "Finally, the bus arrived.",
+      "examplePt": "Finalmente, o ônibus chegou.",
+      "ipa": "/ˈfaɪnəli/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "finalmente, por fim"
+    },
+    {
+      "en": "in the end",
+      "exampleEn": "In the end, we had fun.",
+      "examplePt": "No fim, nos divertimos.",
+      "ipa": "/ɪn ði end/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "no fim"
+    },
+    {
+      "en": "luckily",
+      "exampleEn": "Luckily, I had an umbrella.",
+      "examplePt": "Por sorte, eu tinha um guarda-chuva.",
+      "ipa": "/ˈlʌkɪli/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "por sorte"
+    },
+    {
+      "en": "unfortunately",
+      "exampleEn": "Unfortunately, the shop was closed.",
+      "examplePt": "Infelizmente, a loja estava fechada.",
+      "ipa": "/ʌnˈfɔrtʃənətli/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "infelizmente"
+    },
+    {
+      "en": "afterwards",
+      "exampleEn": "We ate dinner and went home afterwards.",
+      "examplePt": "Jantamos e fomos para casa depois.",
+      "ipa": "/ˈæftərwərdz/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "depois, em seguida"
+    },
+    {
+      "en": "eventually",
+      "exampleEn": "Eventually, we found a taxi.",
+      "examplePt": "No fim das contas, achamos um táxi.",
+      "ipa": "/ɪˈventʃuəli/",
+      "lesson": 2,
+      "note": "falso amigo: não é 'eventualmente'",
+      "pos": "advérbio",
+      "pt": "no fim das contas"
+    },
+    {
+      "en": "performance",
+      "exampleEn": "The performance was amazing.",
+      "examplePt": "A apresentação foi incrível.",
+      "ipa": "/pərˈfɔrməns/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "apresentação, espetáculo"
+    },
+    {
+      "en": "applause",
+      "exampleEn": "There was loud applause at the end.",
+      "examplePt": "Houve aplausos altos no fim.",
+      "ipa": "/əˈplɔz/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "aplausos"
+    },
+    {
+      "en": "speech",
+      "exampleEn": "She gave a short speech.",
+      "examplePt": "Ela fez um discurso curto.",
+      "ipa": "/spitʃ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "discurso"
+    },
+    {
+      "en": "audience",
+      "exampleEn": "The audience clapped and cheered.",
+      "examplePt": "A plateia aplaudiu e comemorou.",
+      "ipa": "/ˈɔdiəns/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "plateia"
+    },
+    {
+      "en": "medal",
+      "exampleEn": "He won a gold medal.",
+      "examplePt": "Ele ganhou uma medalha de ouro.",
+      "ipa": "/ˈmedəl/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "medalha"
+    },
+    {
+      "en": "trophy",
+      "exampleEn": "The team lifted the trophy.",
+      "examplePt": "O time levantou o troféu.",
+      "ipa": "/ˈtroʊfi/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "troféu"
+    },
+    {
+      "en": "athlete",
+      "exampleEn": "She is a professional athlete.",
+      "examplePt": "Ela é uma atleta profissional.",
+      "ipa": "/ˈæθlit/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "atleta"
+    },
+    {
+      "en": "coach",
+      "exampleEn": "Our coach helps us every day.",
+      "examplePt": "Nosso treinador nos ajuda todo dia.",
+      "ipa": "/koʊtʃ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "treinador(a), técnico(a)"
+    },
+    {
+      "en": "race",
+      "exampleEn": "The race starts at nine.",
+      "examplePt": "A corrida começa às nove.",
+      "ipa": "/reɪs/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "corrida"
+    },
+    {
+      "en": "stadium",
+      "exampleEn": "The stadium was full of people.",
+      "examplePt": "O estádio estava cheio de gente.",
+      "ipa": "/ˈsteɪdiəm/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "estádio"
+    },
+    {
+      "en": "winner",
+      "exampleEn": "And the winner is… Maya!",
+      "examplePt": "E a vencedora é… Maya!",
+      "ipa": "/ˈwɪnər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "vencedor"
+    },
+    {
+      "en": "journalist",
+      "exampleEn": "The journalist asked many questions.",
+      "examplePt": "A jornalista fez muitas perguntas.",
+      "ipa": "/ˈdʒɜrnəlɪst/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "jornalista"
+    },
+    {
+      "en": "headline",
+      "exampleEn": "I only read the headlines.",
+      "examplePt": "Eu só leio as manchetes.",
+      "ipa": "/ˈhedlaɪn/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "manchete"
+    },
+    {
+      "en": "news",
+      "exampleEn": "I read the news every morning.",
+      "examplePt": "Eu leio as notícias toda manhã.",
+      "ipa": "/nuz/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "notícias"
+    },
+    {
+      "en": "rescue",
+      "exampleEn": "Firefighters rescued the cat.",
+      "examplePt": "Os bombeiros resgataram o gato.",
+      "ipa": "/ˈreskju/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "resgatar; resgate"
+    },
+    {
+      "en": "traffic jam",
+      "exampleEn": "We were late because of a traffic jam.",
+      "examplePt": "Chegamos atrasados por causa de um engarrafamento.",
+      "ipa": "/ˈtræfɪk dʒæm/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "engarrafamento"
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "canDo": [
+    "Nomeio as principais partes do corpo",
+    "Digo como me sinto e o que está doendo",
+    "Peço remédio, água e descanso quando estou doente"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Hi, Ana. You're not in class today. How do you feel?",
+        "pt": "Oi, Ana. Você não está na aula hoje. Como você se sente?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I feel sick. I have a headache and a fever.",
+        "pt": "Estou me sentindo mal. Estou com dor de cabeça e febre.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Oh no! Do you have a cough too?",
+        "pt": "Ah, não! Você está com tosse também?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Yes, I have a cold. I feel sick. My head hurts.",
+        "pt": "Sim, estou resfriada. Meu corpo dói.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "You should rest today. Drink water and sleep.",
+        "pt": "Você deveria descansar hoje. Beba água e durma.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I need medicine, but I'm very tired.",
+        "pt": "Preciso de remédio, mas estou muito cansada.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I can buy medicine for you. Do you want some tea too?",
+        "pt": "Posso comprar remédio para você. Você quer um pouco de chá também?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Yes, please. You're very kind, Maya.",
+        "pt": "Sim, por favor. Você é muito gentil, Maya.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Rest now. I'm coming to your house.",
+        "pt": "Descanse agora. Estou indo para sua casa.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Thank you. See you soon!",
+        "pt": "Obrigada. Até logo!",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Ana não aparece na aula. Maya liga para ela e descobre o motivo.",
+    "title": "Ana está doente"
+  },
+  "goal": "Nomear partes do corpo, dizer como me sinto e pedir o que preciso quando estou doente.",
+  "icon": "🩺",
+  "id": "m12",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Tooth tem plural irregular: teeth. O outro irregular famoso do corpo é foot → feet (pés).",
+          "options": [
+            "teeth",
+            "toothes",
+            "tooths"
+          ],
+          "prompt": "Qual é o plural de \"tooth\" (dente)?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Hair é incontável e tratado como singular: My hair is long. Nada de \"hairs are\".",
+          "options": [
+            "are",
+            "is",
+            "has"
+          ],
+          "prompt": "Complete: \"My hair ___ long.\""
+        },
+        {
+          "answer": 2,
+          "audio": "knee",
+          "explanation": "Você ouviu knee (joelho). O k inicial é mudo: soa \"ni\". Neck é pescoço e nose é nariz.",
+          "options": [
+            "neck",
+            "nose",
+            "knee"
+          ],
+          "prompt": "Ouça e escolha a parte do corpo que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Shoulder é ombro. Stomach é barriga/estômago e finger é dedo (da mão).",
+          "options": [
+            "stomach",
+            "shoulder",
+            "finger"
+          ],
+          "prompt": "Como se diz \"ombro\" em inglês?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My hair is long.",
+          "pt": "Meu cabelo é comprido."
+        },
+        {
+          "en": "She has blue eyes.",
+          "note": "has = tem (módulo 3); blue = azul (cores, módulo 8).",
+          "pt": "Ela tem olhos azuis."
+        },
+        {
+          "en": "Touch your head, please.",
+          "pt": "Toque sua cabeça, por favor."
+        },
+        {
+          "en": "My feet are cold.",
+          "pt": "Meus pés estão frios."
+        },
+        {
+          "en": "He has big hands.",
+          "pt": "Ele tem mãos grandes."
+        }
+      ],
+      "focus": "head, eyes, hands, feet…",
+      "theory": [
+        "Vamos começar pelo corpo inteiro: body. De cima para baixo: head (cabeça), hair (cabelo), face (rosto), eye (olho), ear (orelha), nose (nariz), mouth (boca), tooth (dente) e neck (pescoço). Depois vêm shoulder (ombro), arm (braço), hand (mão) e finger (dedo). E na parte de baixo: back (costas), stomach (barriga/estômago), leg (perna), knee (joelho) e foot (pé).",
+        "Quase tudo faz plural com -s, como você já viu: eyes, ears, hands, legs. Mas dois plurais são irregulares e muito usados: tooth → teeth (dentes) e foot → feet (pés). Guarde esses dois como exceções famosas. E atenção: hair (cabelo) é incontável em inglês, então dizemos My hair is long. (Meu cabelo é comprido.), com is no singular — nada de \"my hairs are\".",
+        "Para falar do seu corpo, use os possessivos que você já conhece: my head, your hand, her eyes, his leg. Uma frase útil de treino: Touch your nose! Touch your knees! (Toque seu nariz! Toque seus joelhos!) — imperativos como os do módulo 9, ótimos para praticar com crianças ou com você mesmo no espelho."
+      ],
+      "tip": {
+        "text": "Eye (olho) se pronuncia exatamente como I (eu): \"ai\". E ear (orelha) soa \"ir\", bem diferente de year (ano), que soa \"iir\" com um i inicial. Ouça os cartões e repita: eye, ear, nose, mouth.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "My body: partes do corpo"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Dores e doenças usam have: I have a headache. O \"estou com\" do português não vai para o inglês.",
+          "options": [
+            "I feel headache.",
+            "I am with headache.",
+            "I have a headache."
+          ],
+          "prompt": "Como se diz \"Estou com dor de cabeça\"?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Hungry é \"com fome\". Thirsty é com sede e tired é cansado.",
+          "options": [
+            "hungry",
+            "thirsty",
+            "tired"
+          ],
+          "prompt": "Complete: \"I'm ___. I'd like a sandwich.\" (Estou com fome.)"
+        },
+        {
+          "answer": 1,
+          "audio": "My stomach hurts.",
+          "explanation": "Você ouviu \"My stomach hurts\" — stomach é barriga/estômago. Back é costas e head é cabeça.",
+          "options": [
+            "Minhas costas doem.",
+            "Minha barriga dói.",
+            "Minha cabeça dói."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "How do you feel? é a pergunta pronta. A resposta: I feel fine / tired / sick…",
+          "options": [
+            "How are you feeling the body?",
+            "What do you feel like?",
+            "How do you feel?"
+          ],
+          "prompt": "Qual pergunta significa \"Como você se sente?\""
+        }
+      ],
+      "examples": [
+        {
+          "en": "How do you feel today?",
+          "pt": "Como você se sente hoje?"
+        },
+        {
+          "en": "I feel tired and hungry.",
+          "pt": "Estou cansado e com fome."
+        },
+        {
+          "en": "Ana has a cold.",
+          "pt": "A Ana está resfriada."
+        },
+        {
+          "en": "My knee hurts.",
+          "pt": "Meu joelho dói."
+        },
+        {
+          "en": "I'm thirsty. I'd like some water, please.",
+          "pt": "Estou com sede. Quero um pouco de água, por favor."
+        }
+      ],
+      "focus": "feel + adjetivo · have a headache",
+      "theory": [
+        "Para perguntar como alguém se sente, usamos: How do you feel? (Como você se sente?). A resposta usa feel + adjetivo, ou simplesmente be + adjetivo: I feel sick. / I'm sick. (Estou doente / enjoado.) · I feel tired. (Estou cansado.) · I'm hungry. (Estou com fome.) · I'm thirsty. (Estou com sede.) Repare: hungry e thirsty são adjetivos, como tired. Em inglês não se \"tem fome\": você \"está faminto\" — I'm hungry.",
+        "Para doenças e dores específicas, usamos have: I have a headache. (Estou com dor de cabeça.) · I have a cold. (Estou resfriado.) · I have a fever. (Estou com febre.) · I have a cough. (Estou com tosse.) · I have a stomachache. (Estou com dor de barriga.) · I have a toothache. (Estou com dor de dente.) Repare no final -ache, que significa dor: headache, stomachache, toothache. E para dizer onde dói: My stomach hurts. (Minha barriga dói.) · My back hurts. (Minhas costas doem.) O verbo hurt é \"doer\": a parte do corpo é o sujeito.",
+        "Juntando tudo, você já consegue se explicar numa farmácia ou para um amigo: I'm sick today. I have a headache and a fever. My stomach hurts. (Estou doente hoje. Estou com dor de cabeça e febre. Minha barriga dói.) Frases curtas e claras salvam o dia."
+      ],
+      "tip": {
+        "text": "Nada de traduzir \"estou com dor de cabeça\" palavra por palavra (\"I am with headache\" não existe). O inglês usa have: I have a headache. E \"estou com fome\" vira I'm hungry, com be + adjetivo. Dois padrões, sem \"com\" no meio.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "How do you feel? Como você se sente?"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Com I, o verbo fica na forma base: I need water. Needs é para he/she/it, e need não usa am antes.",
+          "options": [
+            "am need",
+            "need",
+            "needs"
+          ],
+          "prompt": "Complete: \"I ___ water. I'm thirsty.\" (Preciso de água.)"
+        },
+        {
+          "answer": 2,
+          "explanation": "I'd like… please é o pedido educado que você aprendeu no módulo 7. Want sozinho soa seco com estranhos.",
+          "options": [
+            "Give water.",
+            "I want water.",
+            "I'd like some water, please."
+          ],
+          "prompt": "Qual é o jeito mais educado de pedir água num restaurante?"
+        },
+        {
+          "answer": 0,
+          "audio": "You should rest today.",
+          "explanation": "Você ouviu \"You should rest today\" — should é o \"deveria\" dos conselhos, e rest é descansar.",
+          "options": [
+            "Você deveria descansar hoje.",
+            "Você deveria beber café hoje.",
+            "Você deveria trabalhar hoje."
+          ],
+          "prompt": "Ouça e escolha o conselho que você ouviu."
+        },
+        {
+          "answer": 0,
+          "explanation": "Medicine é remédio. Doctor é médico/médica e fever é febre.",
+          "options": [
+            "medicine",
+            "doctor",
+            "fever"
+          ],
+          "prompt": "Como se diz \"remédio\" em inglês?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I need medicine.",
+          "pt": "Preciso de remédio."
+        },
+        {
+          "en": "Do you want some tea?",
+          "pt": "Você quer um pouco de chá?"
+        },
+        {
+          "en": "You should rest today.",
+          "pt": "Você deveria descansar hoje."
+        },
+        {
+          "en": "Drink water and rest.",
+          "pt": "Beba água e descanse."
+        },
+        {
+          "en": "The doctor is here.",
+          "pt": "O médico / A médica está aqui."
+        }
+      ],
+      "focus": "need / want + substantivo · cuidados",
+      "theory": [
+        "Dois verbos essenciais para pedir coisas: need (precisar) e want (querer). Neste módulo, eles vêm seguidos de um substantivo: I need water. (Preciso de água.) · I need medicine. (Preciso de remédio.) · I want an apple. (Quero uma maçã.) · Do you want some tea? (Você quer um pouco de chá?) Para descansar, a palavra é rest, que serve como substantivo e verbo: I need rest. (Preciso de descanso.) · Rest today. (Descanse hoje.)",
+        "Quando alguém está doente, os cuidados vêm em imperativos curtos, como os do módulo 9: Drink water. (Beba água.) · Rest. (Descanse.) · Don't work today. (Não trabalhe hoje.) E existe uma frase-conselho muito comum que você pode guardar pronta, como fórmula: You should rest. (Você deveria descansar.) O should é o \"deveria\" dos conselhos — por enquanto, use só nessa fórmula; ele ganha uma lição inteira mais adiante, no A2.",
+        "Quem cuida da gente: doctor (médico/médica). Numa consulta simples, você já consegue dizer: Doctor, I feel sick. I have a fever and my head hurts. I need medicine. (Doutor, estou me sentindo mal. Estou com febre e minha cabeça dói. Preciso de remédio.) Simples, direto e suficiente para ser entendido."
+      ],
+      "tip": {
+        "text": "Want é direto e pode soar seco com estranhos. Para pedir com educação, prefira o I'd like que você já conhece: I'd like some water, please. Guarde want para amigos e família, ou acrescente please sempre.",
+        "title": "Macete de educação"
+      },
+      "title": "I need rest: o que você precisa"
+    }
+  ],
+  "number": 12,
+  "section": "A1",
+  "subtitle": "Corpo, saúde e cuidados básicos",
+  "title": "Como você se sente?",
+  "vocab": [
+    {
+      "en": "body",
+      "exampleEn": "My body is tired.",
+      "examplePt": "Meu corpo está cansado.",
+      "ipa": "/ˈbɑdi/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "corpo"
+    },
+    {
+      "en": "head",
+      "exampleEn": "Touch your head.",
+      "examplePt": "Toque sua cabeça.",
+      "ipa": "/hɛd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "cabeça"
+    },
+    {
+      "en": "hair",
+      "exampleEn": "Her hair is long.",
+      "examplePt": "O cabelo dela é comprido.",
+      "ipa": "/hɛr/",
+      "lesson": 1,
+      "note": "Incontável: My hair is…, nunca \"my hairs are\".",
+      "pos": "substantivo",
+      "pt": "cabelo"
+    },
+    {
+      "en": "face",
+      "exampleEn": "Wash your face.",
+      "examplePt": "Lave seu rosto.",
+      "ipa": "/feɪs/",
+      "lesson": 1,
+      "note": "wash = lavar.",
+      "pos": "substantivo",
+      "pt": "rosto"
+    },
+    {
+      "en": "eye",
+      "exampleEn": "She has green eyes.",
+      "examplePt": "Ela tem olhos verdes.",
+      "ipa": "/aɪ/",
+      "lesson": 1,
+      "note": "Eye se pronuncia igual a I (eu): \"ai\".",
+      "pos": "substantivo",
+      "pt": "olho"
+    },
+    {
+      "en": "ear",
+      "exampleEn": "My ears are cold.",
+      "examplePt": "Minhas orelhas estão frias.",
+      "ipa": "/ɪr/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "orelha"
+    },
+    {
+      "en": "nose",
+      "exampleEn": "Touch your nose!",
+      "examplePt": "Toque seu nariz!",
+      "ipa": "/noʊz/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "nariz"
+    },
+    {
+      "en": "mouth",
+      "exampleEn": "Open your mouth, please.",
+      "examplePt": "Abra a boca, por favor.",
+      "ipa": "/maʊθ/",
+      "lesson": 1,
+      "note": "O th final é surdo, como em think: língua entre os dentes, só ar.",
+      "pos": "substantivo",
+      "pt": "boca"
+    },
+    {
+      "en": "tooth",
+      "exampleEn": "My tooth hurts.",
+      "examplePt": "Meu dente dói.",
+      "ipa": "/tuθ/",
+      "lesson": 1,
+      "note": "Plural irregular: teeth (dentes).",
+      "pos": "substantivo",
+      "pt": "dente"
+    },
+    {
+      "en": "neck",
+      "exampleEn": "My neck hurts.",
+      "examplePt": "Meu pescoço dói.",
+      "ipa": "/nɛk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "pescoço"
+    },
+    {
+      "en": "shoulder",
+      "exampleEn": "Touch your shoulders.",
+      "examplePt": "Toque seus ombros.",
+      "ipa": "/ˈʃoʊldər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "ombro"
+    },
+    {
+      "en": "arm",
+      "exampleEn": "His arms are strong.",
+      "examplePt": "Os braços dele são fortes.",
+      "ipa": "/ɑrm/",
+      "lesson": 1,
+      "note": "strong = forte.",
+      "pos": "substantivo",
+      "pt": "braço"
+    },
+    {
+      "en": "hand",
+      "exampleEn": "Wash your hands.",
+      "examplePt": "Lave as mãos.",
+      "ipa": "/hænd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "mão"
+    },
+    {
+      "en": "finger",
+      "exampleEn": "I have ten fingers.",
+      "examplePt": "Tenho dez dedos.",
+      "ipa": "/ˈfɪŋɡər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "dedo (da mão)"
+    },
+    {
+      "en": "back",
+      "exampleEn": "My back hurts.",
+      "examplePt": "Minhas costas doem.",
+      "ipa": "/bæk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "costas"
+    },
+    {
+      "en": "stomach",
+      "exampleEn": "My stomach hurts.",
+      "examplePt": "Minha barriga dói.",
+      "ipa": "/ˈstʌmək/",
+      "lesson": 1,
+      "note": "O ch aqui soa como k: \"STÂ-mâk\".",
+      "pos": "substantivo",
+      "pt": "barriga, estômago"
+    },
+    {
+      "en": "leg",
+      "exampleEn": "Her legs are long.",
+      "examplePt": "As pernas dela são compridas.",
+      "ipa": "/lɛɡ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "perna"
+    },
+    {
+      "en": "knee",
+      "exampleEn": "My knee hurts.",
+      "examplePt": "Meu joelho dói.",
+      "ipa": "/ni/",
+      "lesson": 1,
+      "note": "O k é mudo: knee soa \"ni\".",
+      "pos": "substantivo",
+      "pt": "joelho"
+    },
+    {
+      "en": "foot",
+      "exampleEn": "My foot is cold.",
+      "examplePt": "Meu pé está frio.",
+      "ipa": "/fʊt/",
+      "lesson": 1,
+      "note": "Plural irregular: feet (pés).",
+      "pos": "substantivo",
+      "pt": "pé"
+    },
+    {
+      "en": "feel",
+      "exampleEn": "I feel fine today.",
+      "examplePt": "Estou me sentindo bem hoje.",
+      "ipa": "/fil/",
+      "lesson": 2,
+      "note": "feel + adjetivo: I feel tired/sick/happy.",
+      "pos": "verbo",
+      "pt": "sentir(-se)"
+    },
+    {
+      "en": "sick",
+      "exampleEn": "Ana is sick today.",
+      "examplePt": "A Ana está doente hoje.",
+      "ipa": "/sɪk/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "doente; enjoado"
+    },
+    {
+      "en": "tired",
+      "exampleEn": "I'm very tired.",
+      "examplePt": "Estou muito cansado.",
+      "ipa": "/ˈtaɪərd/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "cansado"
+    },
+    {
+      "en": "stomachache",
+      "pt": "dor de barriga/estômago",
+      "ipa": "/ˈstʌməkˌeɪk/",
+      "pos": "substantivo",
+      "exampleEn": "I have a stomachache.",
+      "examplePt": "Estou com dor de barriga.",
+      "lesson": 2
+    },
+    {
+      "en": "toothache",
+      "pt": "dor de dente",
+      "ipa": "/ˈtuθˌeɪk/",
+      "pos": "substantivo",
+      "exampleEn": "She has a toothache.",
+      "examplePt": "Ela está com dor de dente.",
+      "lesson": 2
+    },
+    {
+      "en": "headache",
+      "exampleEn": "I have a headache.",
+      "examplePt": "Estou com dor de cabeça.",
+      "ipa": "/ˈhɛdeɪk/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "dor de cabeça"
+    },
+    {
+      "en": "a cold",
+      "exampleEn": "Tom has a cold.",
+      "examplePt": "O Tom está resfriado.",
+      "ipa": "/ə koʊld/",
+      "lesson": 3,
+      "note": "Não confunda: cold sozinho é \"frio\"; a cold é o resfriado.",
+      "pos": "substantivo",
+      "pt": "um resfriado"
+    },
+    {
+      "en": "fever",
+      "exampleEn": "She has a fever.",
+      "examplePt": "Ela está com febre.",
+      "ipa": "/ˈfivər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "febre"
+    },
+    {
+      "en": "cough",
+      "exampleEn": "I have a cough.",
+      "examplePt": "Estou com tosse.",
+      "ipa": "/kɔf/",
+      "lesson": 2,
+      "note": "O gh final soa como f: \"kóf\".",
+      "pos": "substantivo",
+      "pt": "tosse"
+    },
+    {
+      "en": "doctor",
+      "exampleEn": "The doctor is kind.",
+      "examplePt": "A médica é gentil.",
+      "ipa": "/ˈdɑktər/",
+      "lesson": 3,
+      "note": "kind = gentil. Doctor serve para médico e médica.",
+      "pos": "substantivo",
+      "pt": "médico, médica"
+    },
+    {
+      "en": "medicine",
+      "exampleEn": "I need medicine.",
+      "examplePt": "Preciso de remédio.",
+      "ipa": "/ˈmɛdɪsɪn/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "remédio"
+    },
+    {
+      "en": "rest",
+      "exampleEn": "You need rest.",
+      "examplePt": "Você precisa de descanso.",
+      "ipa": "/rɛst/",
+      "lesson": 3,
+      "pos": "substantivo/verbo",
+      "pt": "descanso; descansar"
+    },
+    {
+      "en": "hurt",
+      "exampleEn": "My arm hurts.",
+      "examplePt": "Meu braço dói.",
+      "ipa": "/hɜrt/",
+      "lesson": 3,
+      "note": "A parte do corpo é o sujeito: My arm hurts (não \"I hurt my arm\" para dor).",
+      "pos": "verbo",
+      "pt": "doer"
+    },
+    {
+      "en": "need",
+      "exampleEn": "I need water.",
+      "examplePt": "Preciso de água.",
+      "ipa": "/nid/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "precisar (de)"
+    },
+    {
+      "en": "want",
+      "exampleEn": "Do you want some tea?",
+      "examplePt": "Você quer um pouco de chá?",
+      "ipa": "/wɑnt/",
+      "lesson": 3,
+      "note": "Direto; com estranhos, prefira I'd like…, please.",
+      "pos": "verbo",
+      "pt": "querer"
+    }
+  ]
+}

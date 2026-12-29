@@ -1,0 +1,600 @@
+{
+  "canDo": [
+    "Digo onde eu e outras pessoas estávamos ontem",
+    "Pergunto e respondo sobre ontem",
+    "Digo minha data de aniversário e quando nasci"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Ana, you were absent yesterday. Where were you?",
+        "pt": "Ana, você faltou ontem. Onde você estava?",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "I was at home. I was sick last night.",
+        "pt": "Eu estava em casa. Eu estava doente ontem à noite.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Oh, I'm sorry. How do you feel today?",
+        "pt": "Ah, sinto muito. Como você se sente hoje?",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "I feel fine today, thank you.",
+        "pt": "Estou me sentindo bem hoje, obrigada.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Yesterday was Maya's birthday. There was a party at her house.",
+        "pt": "Ontem foi o aniversário da Maya. Houve uma festa na casa dela.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Really? How was the party?",
+        "pt": "Sério? Como foi a festa?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "It was fun! There were ten friends there.",
+        "pt": "Foi divertida! Havia dez amigos lá.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I was sad at home. Happy birthday, Maya!",
+        "pt": "Eu estava triste em casa. Feliz aniversário, Maya!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Thank you! When is your birthday, Ana?",
+        "pt": "Obrigada! Quando é seu aniversário, Ana?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "It's on June third. I was born in 2001.",
+        "pt": "É em 3 de junho. Nasci em 2002.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "June third? That's in summer here. Perfect for a party!",
+        "pt": "3 de junho? Isso é no verão aqui. Perfeito para uma festa!",
+        "speaker": "Tom"
+      }
+    ],
+    "setting": "Ana faltou à aula ontem. Hoje, Ms. Carter e os amigos querem saber o que aconteceu.",
+    "title": "Onde você estava ontem?"
+  },
+  "goal": "Falar de ontem com was/were e dizer datas e aniversários.",
+  "icon": "🎂",
+  "id": "m15",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Yesterday pede passado, e com I usamos was: I was at home yesterday.",
+          "options": [
+            "was",
+            "were",
+            "am"
+          ],
+          "prompt": "Complete: \"I ___ at home yesterday.\""
+        },
+        {
+          "answer": 1,
+          "explanation": "Com they, o passado de be é were: They were at the party. Was é para I/he/she/it.",
+          "options": [
+            "was",
+            "were",
+            "are"
+          ],
+          "prompt": "Complete: \"They ___ at the party last night.\""
+        },
+        {
+          "answer": 2,
+          "audio": "She was sick yesterday.",
+          "explanation": "Você ouviu \"She was sick yesterday\" — was + yesterday é passado: ela estava doente ontem.",
+          "options": [
+            "Ela não estava doente ontem.",
+            "Ela está doente hoje.",
+            "Ela estava doente ontem."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Com you, o passado é were, mesmo falando de uma pessoa só: You were late yesterday.",
+          "options": [
+            "You was late yesterday.",
+            "You were late yesterday.",
+            "You are late yesterday."
+          ],
+          "prompt": "Qual frase está correta?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I was at home yesterday.",
+          "pt": "Eu estava em casa ontem."
+        },
+        {
+          "en": "Ana was sick last night.",
+          "pt": "A Ana estava doente ontem à noite."
+        },
+        {
+          "en": "They were at the park.",
+          "pt": "Eles estavam no parque."
+        },
+        {
+          "en": "It was cold and rainy yesterday.",
+          "pt": "Estava frio e chuvoso ontem."
+        },
+        {
+          "en": "Tom wasn't in class yesterday. He was absent.",
+          "pt": "O Tom não estava na aula ontem. Ele faltou."
+        }
+      ],
+      "focus": "I was · you were · yesterday, last night",
+      "theory": [
+        "Chegou a hora de falar do passado — começando pelo verbo be. No passado, am/is viram was, e are vira were: I was (eu estava/era) · he/she/it was · you were (você estava/era) · we were · they were. Exemplos: I was at home yesterday. (Eu estava em casa ontem.) · Ana was sick last night. (A Ana estava doente ontem à noite.) · They were at the park. (Eles estavam no parque.) · It was cold yesterday. (Estava frio ontem.)",
+        "As palavras que chamam o passado são yesterday (ontem) e last night (ontem à noite). A negativa é was not / were not, geralmente contraída: wasn't e weren't. I wasn't in class yesterday. (Não estava na aula ontem.) · They weren't at home. (Eles não estavam em casa.) E para a sala de aula, duas palavras úteis: present (presente) e absent (ausente/faltou): Ana was absent yesterday. (A Ana faltou ontem.)",
+        "Repare que was/were servem para \"estar\" e para \"ser\" no passado, igual ao be no presente: She was happy. (Ela estava feliz.) · The party was fun. (A festa foi divertida.) · He was a student. (Ele era estudante.) O contexto diz qual tradução cabe. Por enquanto, só o be tem passado neste curso: os outros verbos ganham o passado nos próximos dois módulos."
+      ],
+      "tip": {
+        "text": "Não misture presente e passado na mesma frase: \"Yesterday I am sick\" está errado. Viu yesterday ou last night, o be vira was/were: Yesterday I was sick. E atenção à concordância: I/he/she/it was, mas you/we/they were — inclusive você sozinho: You were late. (Você estava atrasado.)",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Yesterday: was e were"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Com you, o passado é were, também na pergunta: Were you at home last night?",
+          "options": [
+            "Are",
+            "Was",
+            "Were"
+          ],
+          "prompt": "Complete a pergunta: \"___ you at home last night?\""
+        },
+        {
+          "answer": 0,
+          "explanation": "A resposta curta repete o verbo da pergunta com o sujeito certo: Yes, she was.",
+          "options": [
+            "Yes, she was.",
+            "Yes, she is.",
+            "Yes, she were."
+          ],
+          "prompt": "Qual é a resposta curta correta para \"Was Ana in class yesterday?\""
+        },
+        {
+          "answer": 1,
+          "audio": "There were ten students in class.",
+          "explanation": "Você ouviu \"There were ten students in class\" — there were é o passado de there are: havia.",
+          "options": [
+            "Havia dez professores na aula.",
+            "Havia dez alunos na aula.",
+            "Há dez alunos na aula."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "Uma festa (singular) no passado pede there was. There were é para plural.",
+          "options": [
+            "are",
+            "were",
+            "was"
+          ],
+          "prompt": "Complete: \"There ___ a party at my house yesterday.\""
+        }
+      ],
+      "examples": [
+        {
+          "en": "Where were you yesterday?",
+          "pt": "Onde você estava ontem?"
+        },
+        {
+          "en": "Were you at the party? — Yes, I was.",
+          "pt": "Você estava na festa? — Sim, estava."
+        },
+        {
+          "en": "How was the party?",
+          "pt": "Como foi a festa?"
+        },
+        {
+          "en": "There were twenty students in class.",
+          "pt": "Havia vinte alunos na aula."
+        },
+        {
+          "en": "Was there an exam yesterday? — No, there wasn't.",
+          "pt": "Teve prova ontem? — Não, não teve."
+        }
+      ],
+      "focus": "was/were em perguntas · there was/were",
+      "theory": [
+        "Para perguntar sobre ontem, inverta was/were com o sujeito, como você fazia com am/is/are: Were you at home yesterday? (Você estava em casa ontem?) · Was Ana in class? (A Ana estava na aula?) · Where were you last night? (Onde você estava ontem à noite?) · How was the party? (Como foi a festa?) As respostas curtas seguem o padrão: Yes, I was. / No, I wasn't. · Yes, she was. / No, she wasn't.",
+        "O there is/are que você conhece (módulo 4) também ganha passado: there was (havia/tinha, singular) e there were (havia/tinha, plural). There was a party at Maya's house. (Houve uma festa na casa da Maya.) · There were ten students in class. (Havia dez alunos na aula.) · Was there a test yesterday? (Teve prova ontem?) — No, there wasn't. (Não, não teve.)",
+        "Com isso, você já conta um pedacinho de ontem: Yesterday was my birthday. There was a party at my house. Tom and Maya were there. The cake was delicious and I was very happy. (Ontem foi meu aniversário. Houve uma festa na minha casa. O Tom e a Maya estavam lá. O bolo estava delicioso e eu estava muito feliz.) Só com was/were você já narra o cenário inteiro."
+      ],
+      "tip": {
+        "text": "Resposta curta repete o verbo da pergunta: Were you…? → Yes, I was. Was she…? → No, she wasn't. Nunca responda só \"Yes\" seco para um estranho — a resposta curta completa soa educada e é fácil: Yes, I was. / No, I wasn't.",
+        "title": "Macete das respostas curtas"
+      },
+      "title": "Where were you? Perguntas sobre ontem"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Datas usam ordinais: May fifth (5 de maio). Na escrita, May 5th.",
+          "options": [
+            "May five",
+            "May fifth",
+            "Five May"
+          ],
+          "prompt": "Como se fala a data \"May 5th\"?"
+        },
+        {
+          "answer": 2,
+          "explanation": "A ordem americana é mês/dia/ano: 03/05 é March 5th, 5 de março. No Brasil e no inglês britânico seria 3 de maio.",
+          "options": [
+            "3 de junho de 2026",
+            "3 de maio de 2026",
+            "5 de março de 2026"
+          ],
+          "prompt": "Nos Estados Unidos, a data escrita 03/05/2026 significa:"
+        },
+        {
+          "answer": 0,
+          "audio": "My birthday is on June third.",
+          "explanation": "Você ouviu \"My birthday is on June third\" — third é o ordinal de 3: 3 de junho.",
+          "options": [
+            "Aniversário em 3 de junho",
+            "Aniversário em 13 de junho",
+            "Aniversário em 3 de julho"
+          ],
+          "prompt": "Ouça e escolha a data que você ouviu."
+        },
+        {
+          "answer": 0,
+          "explanation": "A estrutura pronta é I was born in + ano. Birthday é aniversário, não nascimento.",
+          "options": [
+            "born",
+            "birthday",
+            "birth"
+          ],
+          "prompt": "Complete: \"I was ___ in 2000.\" (Nasci em 2000.)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My birthday is on May fifth.",
+          "pt": "Meu aniversário é em 5 de maio."
+        },
+        {
+          "en": "When were you born?",
+          "pt": "Quando você nasceu?"
+        },
+        {
+          "en": "I was born in 2000.",
+          "pt": "Nasci em 2000."
+        },
+        {
+          "en": "The party is on December twenty-fifth.",
+          "pt": "A festa é em 25 de dezembro."
+        },
+        {
+          "en": "January is the first month of the year.",
+          "pt": "Janeiro é o primeiro mês do ano."
+        }
+      ],
+      "focus": "ordinais 1st–31st · on May 5th · I was born in…",
+      "theory": [
+        "Para datas, o inglês usa os números ordinais (primeiro, segundo, terceiro…). Os dez primeiros são: first (1st) · second (2nd) · third (3rd) · fourth (4th) · fifth (5th) · sixth (6th) · seventh (7th) · eighth (8th) · ninth (9th) · tenth (10th). Depois vêm eleventh (11th) e twelfth (12th), e de 13 a 19 é o número + -th: thirteenth, fourteenth… até nineteenth. As dezenas redondas mudam o final: twentieth (20th), thirtieth (30th) — e 21, 22, 23 voltam ao padrão: twenty-first (21st), twenty-second, twenty-third. O último dia do mês é o thirty-first (31st).",
+        "A data se fala com on + mês + ordinal: My birthday is on May fifth. (Meu aniversário é em 5 de maio.) Escrevemos May 5th. Atenção à ordem americana: nos Estados Unidos, escreve-se mês/dia/ano — 05/03/2026 é March 5th (5 de março), e não 3 de maio! No inglês britânico, a ordem é dia/mês, como no Brasil. Para o mês sozinho e para o ano, usamos in: in May (em maio), in 2026 (em 2026).",
+        "E a frase pronta para o seu nascimento: When were you born? (Quando você nasceu?) · I was born in 2000. (Nasci em 2000.) · I was born on June third, 2000. (Nasci em 3 de junho de 2000.) Born só aparece nessa estrutura com was/were: guarde I was born como um bloco. Anos se leem em duas partes: 2000 é \"two thousand\", 2026 é \"twenty twenty-six\"."
+      ],
+      "tip": {
+        "text": "A data americana inverte dia e mês: 12/25 é December 25th (Natal), porque não existe mês 25. Em formulários nos EUA, 03/05 é 5 de março. Confira sempre a ordem antes de preencher — aniversário trocado é erro clássico de brasileiro.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Datas e aniversários"
+    }
+  ],
+  "number": 15,
+  "section": "A1",
+  "subtitle": "O passado de be (was/were), datas e ordinais",
+  "title": "Ontem e aniversários",
+  "vocab": [
+    {
+      "en": "yesterday",
+      "exampleEn": "I was at home yesterday.",
+      "examplePt": "Eu estava em casa ontem.",
+      "ipa": "/ˈjɛstərˌdeɪ/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "ontem"
+    },
+    {
+      "en": "last night",
+      "exampleEn": "Ana was sick last night.",
+      "examplePt": "A Ana estava doente ontem à noite.",
+      "ipa": "/læst naɪt/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "ontem à noite"
+    },
+    {
+      "en": "birthday",
+      "exampleEn": "Yesterday was my birthday.",
+      "examplePt": "Ontem foi meu aniversário.",
+      "ipa": "/ˈbɜrθˌdeɪ/",
+      "lesson": 1,
+      "note": "O th é surdo: língua entre os dentes, só ar.",
+      "pos": "substantivo",
+      "pt": "aniversário"
+    },
+    {
+      "en": "party",
+      "exampleEn": "There was a party at my house.",
+      "examplePt": "Houve uma festa na minha casa.",
+      "ipa": "/ˈpɑrti/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "festa"
+    },
+    {
+      "en": "holiday",
+      "exampleEn": "Yesterday was a holiday.",
+      "examplePt": "Ontem foi feriado.",
+      "ipa": "/ˈhɑlɪˌdeɪ/",
+      "lesson": 1,
+      "note": "Nos EUA, holiday é feriado; férias é vacation. No britânico, holiday também é férias.",
+      "pos": "substantivo",
+      "pt": "feriado"
+    },
+    {
+      "en": "at home",
+      "exampleEn": "They were at home last night.",
+      "examplePt": "Eles estavam em casa ontem à noite.",
+      "ipa": "/æt hoʊm/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "em casa"
+    },
+    {
+      "en": "absent",
+      "exampleEn": "Tom was absent yesterday.",
+      "examplePt": "O Tom faltou ontem.",
+      "ipa": "/ˈæbsənt/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "ausente; faltou"
+    },
+    {
+      "en": "present",
+      "exampleEn": "All the students were present.",
+      "examplePt": "Todos os alunos estavam presentes.",
+      "ipa": "/ˈprɛzənt/",
+      "lesson": 1,
+      "note": "Present também é \"presente\" de dar de presente: a birthday present.",
+      "pos": "adjetivo",
+      "pt": "presente (em sala)"
+    },
+    {
+      "en": "angry",
+      "pt": "bravo, com raiva",
+      "ipa": "/ˈæŋɡri/",
+      "pos": "adjetivo",
+      "exampleEn": "He was angry yesterday.",
+      "examplePt": "Ele estava bravo ontem.",
+      "lesson": 1
+    },
+    {
+      "en": "sad",
+      "exampleEn": "She was sad yesterday.",
+      "examplePt": "Ela estava triste ontem.",
+      "ipa": "/sæd/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "triste"
+    },
+    {
+      "en": "first",
+      "exampleEn": "January is the first month.",
+      "examplePt": "Janeiro é o primeiro mês.",
+      "ipa": "/fɜrst/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "primeiro"
+    },
+    {
+      "en": "second",
+      "exampleEn": "February is the second month.",
+      "examplePt": "Fevereiro é o segundo mês.",
+      "ipa": "/ˈsɛkənd/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "segundo"
+    },
+    {
+      "en": "third",
+      "exampleEn": "March is the third month.",
+      "examplePt": "Março é o terceiro mês.",
+      "ipa": "/θɜrd/",
+      "lesson": 2,
+      "note": "th surdo no começo, como em think.",
+      "pos": "adjetivo",
+      "pt": "terceiro"
+    },
+    {
+      "en": "fourth",
+      "exampleEn": "April is the fourth month.",
+      "examplePt": "Abril é o quarto mês.",
+      "ipa": "/fɔrθ/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "quarto (ordinal)"
+    },
+    {
+      "en": "fifth",
+      "exampleEn": "My birthday is on May fifth.",
+      "examplePt": "Meu aniversário é em 5 de maio.",
+      "ipa": "/fɪfθ/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "quinto"
+    },
+    {
+      "en": "sixth",
+      "exampleEn": "June is the sixth month.",
+      "examplePt": "Junho é o sexto mês.",
+      "ipa": "/sɪksθ/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "sexto"
+    },
+    {
+      "en": "seventh",
+      "exampleEn": "July is the seventh month.",
+      "examplePt": "Julho é o sétimo mês.",
+      "ipa": "/ˈsɛvənθ/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "sétimo"
+    },
+    {
+      "en": "eighth",
+      "exampleEn": "August is the eighth month.",
+      "examplePt": "Agosto é o oitavo mês.",
+      "ipa": "/eɪtθ/",
+      "lesson": 2,
+      "note": "Um t só na escrita: eighth, não \"eightth\".",
+      "pos": "adjetivo",
+      "pt": "oitavo"
+    },
+    {
+      "en": "ninth",
+      "exampleEn": "September is the ninth month.",
+      "examplePt": "Setembro é o nono mês.",
+      "ipa": "/naɪnθ/",
+      "lesson": 2,
+      "note": "O e de nine sai: ninth.",
+      "pos": "adjetivo",
+      "pt": "nono"
+    },
+    {
+      "en": "tenth",
+      "exampleEn": "October is the tenth month.",
+      "examplePt": "Outubro é o décimo mês.",
+      "ipa": "/tɛnθ/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "décimo"
+    },
+    {
+      "en": "eleventh",
+      "exampleEn": "November is the eleventh month.",
+      "examplePt": "Novembro é o décimo primeiro mês.",
+      "ipa": "/ɪˈlɛvənθ/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "décimo primeiro"
+    },
+    {
+      "en": "twelfth",
+      "exampleEn": "December is the twelfth month.",
+      "examplePt": "Dezembro é o décimo segundo mês.",
+      "ipa": "/twɛlfθ/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "décimo segundo"
+    },
+    {
+      "en": "twentieth",
+      "exampleEn": "The exam is on May twentieth.",
+      "examplePt": "A prova é em 20 de maio.",
+      "ipa": "/ˈtwɛntiəθ/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "vigésimo"
+    },
+    {
+      "en": "twenty-first",
+      "exampleEn": "Her birthday is on June twenty-first.",
+      "examplePt": "O aniversário dela é em 21 de junho.",
+      "ipa": "/ˌtwɛntiˈfɜrst/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "vigésimo primeiro"
+    },
+    {
+      "en": "thirtieth",
+      "exampleEn": "The party is on April thirtieth.",
+      "examplePt": "A festa é em 30 de abril.",
+      "ipa": "/ˈθɜrtiəθ/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "trigésimo"
+    },
+    {
+      "en": "thirty-first",
+      "exampleEn": "There is a party on December thirty-first.",
+      "examplePt": "31 de dezembro é dia de festa.",
+      "ipa": "/ˌθɜrtiˈfɜrst/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "trigésimo primeiro"
+    },
+    {
+      "en": "date",
+      "exampleEn": "What's the date today?",
+      "examplePt": "Qual é a data de hoje?",
+      "ipa": "/deɪt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "data"
+    },
+    {
+      "en": "born",
+      "exampleEn": "I was born in Brazil.",
+      "examplePt": "Nasci no Brasil.",
+      "ipa": "/bɔrn/",
+      "lesson": 3,
+      "note": "Só aparece com was/were: I was born, she was born.",
+      "pos": "expressão",
+      "pt": "nascido (em was born)"
+    },
+    {
+      "en": "calendar",
+      "exampleEn": "The party is on my calendar.",
+      "examplePt": "A festa está no meu calendário.",
+      "ipa": "/ˈkælɪndər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "calendário"
+    },
+    {
+      "en": "year",
+      "exampleEn": "There are twelve months in a year.",
+      "examplePt": "Há doze meses num ano.",
+      "ipa": "/jɪr/",
+      "lesson": 3,
+      "note": "Começa com som de i: year soa \"iir\", diferente de ear (orelha).",
+      "pos": "substantivo",
+      "pt": "ano"
+    },
+    {
+      "en": "invitation",
+      "exampleEn": "I have an invitation to the party.",
+      "examplePt": "Tenho um convite para a festa.",
+      "ipa": "/ˌɪnvɪˈteɪʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "convite"
+    }
+  ]
+}

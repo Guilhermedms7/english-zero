@@ -1,0 +1,602 @@
+{
+  "canDo": [
+    "Descrevo paisagens e animais simples",
+    "Falo de reciclagem, poluição e cuidado com o planeta",
+    "Uso if + present para verdades e rotinas",
+    "Faço previsões do tempo com will"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "I love this park. The lake is so clean!",
+        "pt": "Eu amo este parque. O lago é tão limpo!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Yes, and you can see ducks and fish in the water.",
+        "pt": "Sim, e você pode ver patos e peixes na água.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Look, someone threw a plastic bottle on the grass.",
+        "pt": "Olha, alguém jogou uma garrafa de plástico na grama.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "People shouldn't throw trash in the park. Pollution is bad for animals.",
+        "pt": "As pessoas não deveriam jogar lixo no parque. A poluição é ruim para os animais.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Let's recycle it. If we recycle, we protect nature.",
+        "pt": "Vamos reciclá-la. Se reciclamos, protegemos a natureza.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Good idea. When I recycle, I feel good.",
+        "pt": "Boa ideia. Quando eu reciclo, eu me sinto bem.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "The grass is very green today.",
+        "pt": "A grama está muito verde hoje.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "If it rains, the grass grows. It rained all week.",
+        "pt": "Se chove, a grama cresce. Choveu a semana toda.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Will it rain tomorrow?",
+        "pt": "Vai chover amanhã?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "No, it will be sunny. We can walk near the lake.",
+        "pt": "Não, vai fazer sol. Podemos caminhar perto do lago.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Perfect! And we won't throw anything away.",
+        "pt": "Perfeito! E não vamos jogar nada fora.",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Ana e Tom passeiam por um parque com lago e conversam sobre natureza e reciclagem.",
+    "title": "Um sábado no parque"
+  },
+  "goal": "Falar da natureza e do meio ambiente, fazer previsões simples e dizer o que sempre acontece com o zero conditional.",
+  "icon": "🌿",
+  "id": "m34",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Fish tem plural igual ao singular e pede there are: There are two fish.",
+          "options": [
+            "There are two fishs in the river.",
+            "There are two fish in the river.",
+            "There is two fish in the river."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Forest é floresta; campo é field e ilha é island.",
+          "options": [
+            "Campo",
+            "Ilha",
+            "Floresta"
+          ],
+          "prompt": "O que significa \"forest\"?"
+        },
+        {
+          "answer": 0,
+          "audio": "There is a lake near the mountain.",
+          "explanation": "A frase ouvida foi There is a lake near the mountain.",
+          "options": [
+            "There is a lake near the mountain.",
+            "There is a river near the city.",
+            "There are birds in the forest."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "Nature como ideia geral vai sem artigo: I love nature.",
+          "options": [
+            "I love the nature.",
+            "I love a nature.",
+            "I love nature."
+          ],
+          "prompt": "Como se diz \"Eu amo a natureza\"?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "There is a lake near the mountain.",
+          "pt": "Há um lago perto da montanha."
+        },
+        {
+          "en": "You can see birds in the forest.",
+          "pt": "Você pode ver pássaros na floresta."
+        },
+        {
+          "en": "The river is clean and beautiful.",
+          "pt": "O rio é limpo e bonito."
+        },
+        {
+          "en": "She lives on a small island.",
+          "pt": "Ela mora em uma ilha pequena."
+        },
+        {
+          "en": "There are two fish in the lake.",
+          "pt": "Há dois peixes no lago."
+        },
+        {
+          "en": "I love nature and green fields.",
+          "pt": "Eu amo a natureza e campos verdes."
+        }
+      ],
+      "focus": "forest / river / lake / mountain · paisagens e animais",
+      "theory": [
+        "Para descrever a natureza, você precisa de palavras de paisagem: forest (floresta), river (rio), lake (lago), mountain (montanha), island (ilha), field (campo) e a praia (beach). Junte adjetivos que você já sabe: a big forest, a clean river, a beautiful lake. E para localizar: There is a lake near the mountain.",
+        "Animais comuns neste nível: bird (pássaro), fish (peixe), horse (cavalo), cow (vaca), pig (porco), duck (pato) e bee (abelha), além de dog (cachorro) e cat (gato). Cuidado com fish: o plural geralmente é igual ao singular — one fish, two fish.",
+        "Para falar do que existe na natureza, recicle there is/are e can: You can see birds in the forest. There are fish in the river. Descrever um lugar bonito fica fácil: It's a small island with clean beaches and green mountains."
+      ],
+      "tip": {
+        "text": "Fish não ganha -s no plural comum: two fish. E \"natureza\" é nature, sem artigo quando é ideia geral: I love nature, não I love the nature.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "A natureza ao redor"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Depois de should, o verbo fica na forma base: should recycle.",
+          "options": [
+            "recycle",
+            "recycles",
+            "to recycle"
+          ],
+          "prompt": "Complete: \"We should ___ plastic bottles.\""
+        },
+        {
+          "answer": 1,
+          "explanation": "Throw away é jogar fora, descartar.",
+          "options": [
+            "Guardar com cuidado",
+            "Jogar fora",
+            "Comprar de novo"
+          ],
+          "prompt": "O que significa \"throw away\"?"
+        },
+        {
+          "answer": 2,
+          "audio": "Pollution is bad for animals and people.",
+          "explanation": "A frase ouvida foi Pollution is bad for animals and people.",
+          "options": [
+            "A poluição é boa para os animais.",
+            "Os animais não gostam de pessoas.",
+            "A poluição é ruim para os animais e para as pessoas."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Shouldn't + verbo na forma base: shouldn't throw.",
+          "options": [
+            "You shouldn't to throw trash here.",
+            "You shouldn't throw trash here.",
+            "You shouldn't throws trash here."
+          ],
+          "prompt": "Qual conselho está correto?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We should recycle plastic bottles.",
+          "pt": "Nós deveríamos reciclar garrafas de plástico."
+        },
+        {
+          "en": "People shouldn't throw trash in the river.",
+          "pt": "As pessoas não deveriam jogar lixo no rio."
+        },
+        {
+          "en": "Pollution is bad for animals and people.",
+          "pt": "A poluição é ruim para os animais e para as pessoas."
+        },
+        {
+          "en": "Turn off the lights to save energy.",
+          "pt": "Apague as luzes para economizar energia."
+        },
+        {
+          "en": "We have to protect the forest.",
+          "pt": "Nós temos que proteger a floresta."
+        },
+        {
+          "en": "Don't throw away that bottle. Reuse it!",
+          "pt": "Não jogue fora essa garrafa. Reutilize-a!"
+        }
+      ],
+      "focus": "recycle / pollution / plastic · should para o meio ambiente",
+      "theory": [
+        "As palavras centrais do meio ambiente são: environment (meio ambiente), pollution (poluição), plastic (plástico), trash ou garbage (lixo), recycle (reciclar), reuse (reutilizar), reduce (reduzir) e protect (proteger). Com elas, você monta frases simples e fortes: Plastic is bad for animals. We should recycle bottles.",
+        "Para dar conselhos sobre o planeta, recicle o should do M25: We should protect the forest. People shouldn't throw trash in the river. E para obrigações, have to: Factories have to clean the water. O verbo throw (jogar, atirar) aparece muito aqui: Don't throw plastic on the beach!",
+        "Também vale falar de energia e clima: save energy (economizar energia), turn off the lights (apagar as luzes — phrasal verb que você aprendeu no M32) e climate (clima, no sentido de padrão do tempo de um lugar). The climate is changing é uma frase que você vai ouvir muito."
+      ],
+      "tip": {
+        "text": "\"Lixo\" é trash (americano) ou garbage/rubbish (britânico). E \"jogar fora\" é throw away: Don't throw away that bottle — recycle it!",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Cuidar do planeta"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Zero conditional: os dois verbos no presente — If it rains, the grass grows.",
+          "options": [
+            "grows",
+            "will grows",
+            "grow yesterday"
+          ],
+          "prompt": "Complete: \"If it rains, the grass ___.\""
+        },
+        {
+          "answer": 1,
+          "explanation": "Regra geral usa zero conditional: If you heat ice, it melts.",
+          "options": [
+            "It will rain tonight.",
+            "If you heat ice, it melts.",
+            "I will travel tomorrow."
+          ],
+          "prompt": "Qual frase é uma regra geral da natureza?"
+        },
+        {
+          "answer": 0,
+          "audio": "It will be sunny tomorrow.",
+          "explanation": "A frase ouvida foi It will be sunny tomorrow, uma previsão com will.",
+          "options": [
+            "It will be sunny tomorrow.",
+            "It is sunny every day.",
+            "If it is sunny, we swim."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "Zero conditional com present simple dos dois lados: Plants die if they don't get water.",
+          "options": [
+            "Plants will die if they don't get water yesterday.",
+            "Plants dies if they doesn't get water.",
+            "Plants die if they don't get water."
+          ],
+          "prompt": "Como se diz \"As plantas morrem se não recebem água\"?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "If it rains, the grass grows.",
+          "pt": "Se chove, a grama cresce."
+        },
+        {
+          "en": "If you heat ice, it melts.",
+          "pt": "Se você aquece gelo, ele derrete."
+        },
+        {
+          "en": "Plants die if they don't get water.",
+          "pt": "As plantas morrem se não recebem água."
+        },
+        {
+          "en": "When I recycle, I feel good.",
+          "pt": "Quando eu reciclo, eu me sinto bem."
+        },
+        {
+          "en": "It will be sunny tomorrow.",
+          "pt": "Vai fazer sol amanhã."
+        },
+        {
+          "en": "It will rain tonight, I think.",
+          "pt": "Vai chover hoje à noite, eu acho."
+        }
+      ],
+      "focus": "if + present, present · previsões com will",
+      "theory": [
+        "Para falar do que sempre acontece — verdades da natureza e rotinas — use o zero conditional: if + present simple, present simple. If it rains, the grass grows (se chove, a grama cresce). If you heat ice, it melts (se você aquece gelo, ele derrete). As duas partes ficam no presente, porque é uma regra geral, não um plano.",
+        "A ordem pode inverter sem mudar o sentido, e aí a vírgula some: The grass grows if it rains. Você também pode usar when no lugar de if para rotinas: When I recycle, I feel good. Repare: nada de will na regra em si — o zero conditional usa presente dos dois lados, para planos e condições reais do futuro.",
+        "Para previsões do tempo, recicle o will do M24: It will rain tomorrow. It will be sunny and hot on the weekend. Previsão é opinião sobre o futuro, por isso will; regra da natureza é zero conditional. Comparar os dois ajuda a não confundir: If it rains, the streets get wet (sempre) × It will rain tonight (previsão)."
+      ],
+      "tip": {
+        "text": "Pergunte: \"isso sempre acontece?\" Se sim, zero conditional com os dois verbos no presente. Se é previsão ou plano futuro, aí sim entra o will, que você já viu no M24 e combina com if no próximo módulo.",
+        "title": "Macete do sempre"
+      },
+      "title": "Se chove, a grama cresce: zero conditional"
+    }
+  ],
+  "number": 34,
+  "section": "A2",
+  "subtitle": "O planeta, o clima e o zero conditional",
+  "title": "Natureza e meio ambiente",
+  "vocab": [
+    {
+      "en": "nature",
+      "exampleEn": "I love nature and green fields.",
+      "examplePt": "Eu amo a natureza e campos verdes.",
+      "ipa": "/ˈneɪtʃər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "natureza"
+    },
+    {
+      "en": "forest",
+      "exampleEn": "You can see birds in the forest.",
+      "examplePt": "Você pode ver pássaros na floresta.",
+      "ipa": "/ˈfɔːrəst/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "floresta"
+    },
+    {
+      "en": "river",
+      "exampleEn": "The river is clean and beautiful.",
+      "examplePt": "O rio é limpo e bonito.",
+      "ipa": "/ˈrɪvər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "rio"
+    },
+    {
+      "en": "lake",
+      "exampleEn": "There is a lake near the mountain.",
+      "examplePt": "Há um lago perto da montanha.",
+      "ipa": "/leɪk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "lago"
+    },
+    {
+      "en": "valley",
+      "exampleEn": "There is a river in the valley.",
+      "examplePt": "Há um rio no vale.",
+      "ipa": "/ˈvæli/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "vale"
+    },
+    {
+      "en": "coast",
+      "exampleEn": "We walked along the coast yesterday.",
+      "examplePt": "Nós caminhamos pela costa ontem.",
+      "ipa": "/koʊst/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "costa; litoral"
+    },
+    {
+      "en": "field",
+      "exampleEn": "The cows are in the field.",
+      "examplePt": "As vacas estão no campo.",
+      "ipa": "/fiːld/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "campo"
+    },
+    {
+      "en": "bird",
+      "exampleEn": "The bird sings in the morning.",
+      "examplePt": "O pássaro canta de manhã.",
+      "ipa": "/bɜːrd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "pássaro"
+    },
+    {
+      "en": "sea",
+      "exampleEn": "The sea is clean and blue here.",
+      "examplePt": "O mar é limpo e azul aqui.",
+      "ipa": "/siː/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "mar"
+    },
+    {
+      "en": "horse",
+      "exampleEn": "She can ride a horse.",
+      "examplePt": "Ela sabe andar a cavalo.",
+      "ipa": "/hɔːrs/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "cavalo"
+    },
+    {
+      "en": "cow",
+      "exampleEn": "The cows are in the field.",
+      "examplePt": "As vacas estão no campo.",
+      "ipa": "/kaʊ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "vaca"
+    },
+    {
+      "en": "duck",
+      "exampleEn": "The ducks swim in the lake.",
+      "examplePt": "Os patos nadam no lago.",
+      "ipa": "/dʌk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "pato"
+    },
+    {
+      "en": "bee",
+      "exampleEn": "Bees help the flowers.",
+      "examplePt": "As abelhas ajudam as flores.",
+      "ipa": "/biː/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "abelha"
+    },
+    {
+      "en": "plant",
+      "exampleEn": "Plants die if they don't get water.",
+      "examplePt": "As plantas morrem se não recebem água.",
+      "ipa": "/plænt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "planta; plantar"
+    },
+    {
+      "en": "grass",
+      "exampleEn": "If it rains, the grass grows.",
+      "examplePt": "Se chove, a grama cresce.",
+      "ipa": "/ɡræs/",
+      "lesson": 3,
+      "note": "Incontável.",
+      "pos": "substantivo",
+      "pt": "grama; capim"
+    },
+    {
+      "en": "ice",
+      "exampleEn": "If you heat ice, it melts.",
+      "examplePt": "Se você aquece gelo, ele derrete.",
+      "ipa": "/aɪs/",
+      "lesson": 3,
+      "note": "Incontável.",
+      "pos": "substantivo",
+      "pt": "gelo"
+    },
+    {
+      "en": "environment",
+      "exampleEn": "We should protect the environment.",
+      "examplePt": "Nós deveríamos proteger o meio ambiente.",
+      "ipa": "/ɪnˈvaɪrənmənt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "meio ambiente"
+    },
+    {
+      "en": "pollution",
+      "exampleEn": "Pollution is bad for animals and people.",
+      "examplePt": "A poluição é ruim para os animais e para as pessoas.",
+      "ipa": "/pəˈluːʃən/",
+      "lesson": 2,
+      "note": "Incontável.",
+      "pos": "substantivo",
+      "pt": "poluição"
+    },
+    {
+      "en": "plastic",
+      "exampleEn": "Plastic is bad for animals.",
+      "examplePt": "O plástico é ruim para os animais.",
+      "ipa": "/ˈplæstɪk/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "plástico"
+    },
+    {
+      "en": "trash",
+      "exampleEn": "Don't throw trash in the river.",
+      "examplePt": "Não jogue lixo no rio.",
+      "ipa": "/træʃ/",
+      "lesson": 2,
+      "note": "Britânico: rubbish.",
+      "pos": "substantivo",
+      "pt": "lixo"
+    },
+    {
+      "en": "recycle",
+      "exampleEn": "We should recycle plastic bottles.",
+      "examplePt": "Nós deveríamos reciclar garrafas de plástico.",
+      "ipa": "/ˌriːˈsaɪkəl/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "reciclar"
+    },
+    {
+      "en": "reuse",
+      "exampleEn": "Don't throw away that bottle. Reuse it!",
+      "examplePt": "Não jogue fora essa garrafa. Reutilize-a!",
+      "ipa": "/ˌriːˈjuːz/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "reutilizar"
+    },
+    {
+      "en": "reduce",
+      "exampleEn": "We should reduce plastic at home.",
+      "examplePt": "Nós deveríamos reduzir o plástico em casa.",
+      "ipa": "/rɪˈduːs/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "reduzir"
+    },
+    {
+      "en": "protect",
+      "exampleEn": "We have to protect the forest.",
+      "examplePt": "Nós temos que proteger a floresta.",
+      "ipa": "/prəˈtekt/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "proteger"
+    },
+    {
+      "en": "throw",
+      "exampleEn": "Don't throw plastic on the beach!",
+      "examplePt": "Não jogue plástico na praia!",
+      "ipa": "/θroʊ/",
+      "lesson": 2,
+      "note": "Passado: threw.",
+      "pos": "verbo",
+      "pt": "jogar; atirar"
+    },
+    {
+      "en": "throw away",
+      "exampleEn": "Don't throw away that bottle.",
+      "examplePt": "Não jogue fora essa garrafa.",
+      "ipa": "/θroʊ əˈweɪ/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "jogar fora"
+    },
+    {
+      "en": "energy",
+      "exampleEn": "Turn off the lights to save energy.",
+      "examplePt": "Apague as luzes para economizar energia.",
+      "ipa": "/ˈenərdʒi/",
+      "lesson": 2,
+      "note": "Incontável.",
+      "pos": "substantivo",
+      "pt": "energia"
+    },
+    {
+      "en": "climate",
+      "exampleEn": "The climate is changing.",
+      "examplePt": "O clima está mudando.",
+      "ipa": "/ˈklaɪmət/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "clima (padrão do tempo)"
+    },
+    {
+      "en": "planet",
+      "exampleEn": "Earth is our planet.",
+      "examplePt": "A Terra é o nosso planeta.",
+      "ipa": "/ˈplænət/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "planeta"
+    },
+    {
+      "en": "melt",
+      "exampleEn": "If you heat ice, it melts.",
+      "examplePt": "Se você aquece gelo, ele derrete.",
+      "ipa": "/melt/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "derreter"
+    }
+  ]
+}
