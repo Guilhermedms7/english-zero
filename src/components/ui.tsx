@@ -19,7 +19,7 @@ export function AudioBtn({ text, sequence, slow = false, label }: { text?: strin
         if (sequence) speakSequence(sequence, opts);
         else if (text) speak(text, opts);
       }}
-      className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-grape-500 text-white shadow-[0_3px_0_0_#5b21b6] transition hover:bg-grape-400 active:translate-y-0.5 active:shadow-none"
+      className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-grape-500 text-white shadow-[0_3px_0_0_#3730a3] transition hover:bg-grape-400 active:translate-y-0.5 active:shadow-none"
     >
       {slow ? <Turtle size={17} /> : <Volume2 size={17} />}
     </button>
@@ -258,7 +258,7 @@ export function SpeakPractice({ target, compact = false }: { target: string; com
   return (
     <div className={compact ? 'mt-2' : 'mt-6'}>
       <button type="button" onClick={start} disabled={state === 'listening'}
-        className={compact ? 'chip bg-grape-600 px-3 py-1.5 shadow-[0_3px_0_0_#4c1d95] text-xs text-white disabled:opacity-60' : 'btn-primary disabled:opacity-60'}>
+        className={compact ? 'chip bg-grape-600 px-3 py-1.5 shadow-[0_3px_0_0_#312e81] text-xs text-white disabled:opacity-60' : 'btn-primary disabled:opacity-60'}>
         <Mic size={compact ? 13 : 17} /> {state === 'listening' ? 'Ouvindo… fale agora' : 'Falar e conferir'}
       </button>
       {state === 'done' && result && (

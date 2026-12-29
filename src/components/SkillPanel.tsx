@@ -4,8 +4,8 @@ import { useProgress } from '../context/ProgressContext';
 import { skillMetrics } from '../lib/skills';
 import { ProgressBar } from './ui';
 
-const COLORS = ['text-grape-500', 'text-indigo-500', 'text-violet-500', 'text-purple-500', 'text-grape-400', 'text-indigo-400'];
-const BARS = ['bg-grape-400', 'bg-indigo-400', 'bg-violet-400', 'bg-purple-400', 'bg-grape-300', 'bg-indigo-300'];
+const COLORS = ['text-grape-500', 'text-indigo-500', 'text-blue-600', 'text-indigo-700', 'text-grape-400', 'text-blue-500'];
+const BARS = ['bg-grape-400', 'bg-indigo-400', 'bg-blue-500', 'bg-indigo-600', 'bg-grape-300', 'bg-blue-400'];
 const ICONS: Record<string, typeof BookOpen> = {
   leitura: BookOpen, escuta: Headphones, escrita: PenLine,
   fala: Mic, vocabulario: Layers, gramatica: SpellCheck,
