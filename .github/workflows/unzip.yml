@@ -1,8 +1,6 @@
 name: extract-project
 on:
-  push:
-    branches: [feat/curso-a1-a2]
-    paths: [english-zero.zip]
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
@@ -13,7 +11,7 @@ jobs:
       - name: Extract project
         run: |
           unzip -o english-zero.zip
-          rm english-zero.zip .github/workflows/unzip.yml
+          rm english-zero.zip .github/workflows/unzip.yml .github/workflows/ci.yml
           git config user.name "Guilherme Damasceno Oliveira"
           git config user.email "168147841+Guilhermedms7@users.noreply.github.com"
           git add -A
