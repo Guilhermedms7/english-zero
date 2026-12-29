@@ -2,12 +2,13 @@ import { lazy, Suspense, useEffect, useState } from 'react';
 import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import {
   BookOpen, BookMarked, Compass, Flame, GraduationCap, Layers, LibraryBig,
-  MoreHorizontal, Settings, Trophy, Type, Volume2, X, Zap, Target,
+  MoreHorizontal, Settings, Trophy, Type, Volume2, X, Zap ,
 } from 'lucide-react';
 import TrailPage from './pages/TrailPage';
 import SectionPage from './pages/SectionPage';
 import { useProgress } from './context/ProgressContext';
-import { streakDays, todayISO } from './lib/core';
+import { buildQueue, streakDays, todayISO } from './lib/core';
+import { MODULE_META, lessonKey } from './data/curriculum';
 
 // Páginas fora da abertura carregam sob demanda (com o conteúdo da seção).
 const LessonPage = lazy(() => import('./pages/LessonPage'));
@@ -28,18 +29,29 @@ const ProjectPage = lazy(() => import('./pages/ProjectPage'));
  * sem duplicar atalhos na página) e barra inferior no celular.
  * Tema escuro neutro editorial — accent índigo só no estado ativo.
  */
-const NAV = [
+const NAV_ESTUDO = [
   { to: '/', label: 'Trilha', icon: BookOpen, end: true },
   { to: '/alfabeto', label: 'Alfabeto', icon: Type },
   { to: '/flashcards', label: 'Flashcards', icon: Layers },
   { to: '/vocabulario', label: 'Vocabulário', icon: LibraryBig },
   { to: '/gramatica', label: 'Gramática', icon: BookMarked },
   { to: '/sons', label: 'Sons', icon: Volume2 },
-  { to: '/leitura', label: 'Leitura', icon: GraduationCap },
   { to: '/simulado', label: 'Simulados', icon: Trophy },
-  { to: '/diagnostico', label: 'Diagnóstico', icon: Compass },
-  { to: '/configuracoes', label: 'Config.', icon: Settings },
 ] as const;
+const NAV_PRATICA = [
+  { to: '/leitura', label: 'Leitura', icon: GraduationCap },
+  { to: '/diagnostico', label: 'Diagnóstico', icon: Compass },
+] as const;
+const NAV_CONFIG = { to: '/configuracoes', label: 'Configurações', icon: Settings } as const;
+const NAV = [...NAV_ESTUDO, ...NAV_PRATICA, NAV_CONFIG];
+
+const PAGE_TITLES: [string, string][] = [
+  ['/alfabeto', 'Alfabeto'], ['/flashcards', 'Flashcards'], ['/vocabulario', 'Vocabulário'],
+  ['/gramatica', 'Gramática'], ['/sons', 'Sons'], ['/leitura', 'Leitura e escuta'],
+  ['/simulado', 'Simulados'], ['/diagnostico', 'Diagnóstico'],
+  ['/desbloquear', 'Prova de desbloqueio'], ['/configuracoes', 'Configurações'],
+  ['/projeto', 'Projeto da seção'],
+];
 
 // No celular cabem 4 destinos + "Mais" com o restante.
 const MOBILE_MAIN = ['/', '/flashcards', '/leitura', '/vocabulario'];
@@ -60,6 +72,16 @@ export default function App() {
 
   const streak = streakDays(progress.studyDays);
   const todayXp = progress.xpByDay[todayISO()] ?? 0;
+  const pageTitle = PAGE_TITLES.find(([prefix]) => pathname.startsWith(prefix))?.[1] ?? 'Trilha de Estudos';
+  // Badge dos flashcards: cartões na fila de hoje (vencidos + novos do teto).
+  const dueCount = buildQueue(
+    MODULE_META.flatMap((mod) => mod.vocabRefs
+      .filter(([, lesson]) => progress.completedLessons.includes(lessonKey(mod.id, lesson - 1)))
+      .map(([en]) => `${mod.id}:${en.toLowerCase()}`)),
+    progress.srs,
+    { newLimit: progress.settings.newCardsPerDay,
+      introducedToday: progress.newCardsDay === todayISO() ? progress.newCardsCount : 0 },
+  ).length;
   const isActive = (to: string, end?: boolean) =>
     end ? pathname === '/' || pathname.startsWith('/trilha/') || pathname.startsWith('/projeto/')
       : pathname.startsWith(to);
@@ -70,6 +92,9 @@ export default function App() {
       <NavLink key={to} to={to} end={to === '/'} aria-current={active ? 'page' : undefined}
         className={`ez-nav-item ${active ? 'ez-nav-active' : ''}`}>
         <Icon size={19} aria-hidden /> {label}
+        {to === '/flashcards' && dueCount > 0 && (
+          <span className="ez-nav-badge" aria-label={`${dueCount} cartões para revisar`}>{dueCount}</span>
+        )}
       </NavLink>
     );
   };
@@ -79,38 +104,43 @@ export default function App() {
       {!focused && (
         <>
           {/* Sidebar desktop */}
-          <aside className="ez-sidebar fixed inset-y-0 left-0 z-40 hidden w-60 flex-col md:flex">
+          <aside className="ez-sidebar fixed inset-y-0 left-0 z-40 hidden w-[260px] flex-col md:flex">
             <Link to="/" className="flex items-center gap-3 px-5 pb-2 pt-6" aria-label="english-zero — início">
               <span className="ez-logo" aria-hidden>e0</span>
-              <span className="text-lg font-semibold tracking-tight text-[var(--ez-text)]">english-zero</span>
+              <span className="text-lg font-semibold tracking-tight text-[var(--ez-text)]">
+                english-<span className="text-[var(--ez-accent)]">zero</span>
+              </span>
             </Link>
-            <nav aria-label="Menu principal" className="mt-4 flex flex-col gap-1 px-3">
-              {NAV.map(sideLink)}
+            <nav aria-label="Menu principal" className="mt-5 flex flex-col gap-1 overflow-y-auto px-3">
+              <p className="ez-nav-group">Estudo</p>
+              {NAV_ESTUDO.map(sideLink)}
+              <p className="ez-nav-group mt-5">Prática</p>
+              {NAV_PRATICA.map(sideLink)}
             </nav>
-            <p className="mt-auto px-5 pb-6 text-xs leading-relaxed text-[var(--ez-muted)]">
-              Do zero ao B2 · teoria em português
-            </p>
+            <div className="mt-auto border-t border-[var(--ez-border)] px-3 py-3">
+              {sideLink(NAV_CONFIG)}
+            </div>
           </aside>
 
           {/* Top bar minimalista */}
-          <header className="ez-topbar sticky top-0 z-40 md:ml-60">
+          <header className="ez-topbar sticky top-0 z-40 md:ml-[260px]">
             <div className="mx-auto flex h-14 max-w-[1200px] items-center gap-4 px-4 sm:px-6">
               <Link to="/" className="flex items-center gap-2.5 md:hidden" aria-label="english-zero — início">
                 <span className="ez-logo" aria-hidden>e0</span>
                 <span className="font-semibold tracking-tight text-[var(--ez-text)]">english-zero</span>
               </Link>
-              <span className="hidden text-sm text-[var(--ez-muted)] md:block">Inglês do zero ao B2</span>
-              <div className="ml-auto flex items-center gap-4 text-sm tabular-nums text-[var(--ez-muted)]"
+              <p className="hidden text-[15px] font-semibold text-[var(--ez-text)] md:block">{pageTitle}</p>
+              <div className="ml-auto flex items-center gap-2 text-sm tabular-nums text-[var(--ez-muted)]"
                 aria-label={`Ofensiva de ${streak} dias, ${progress.xp} XP, meta de hoje ${todayXp} de ${progress.settings.dailyGoalXp} XP`}>
-                <span className="inline-flex items-center gap-1.5" title="Ofensiva (dias seguidos)">
-                  <Flame size={16} className="text-orange-400" aria-hidden /> {streak}
+                <span className="ez-pill ez-pill-streak" title="Ofensiva (dias seguidos)">
+                  <Flame size={15} className="text-orange-400" aria-hidden /> {streak} {streak === 1 ? 'dia' : 'dias'}
                 </span>
-                <span className="inline-flex items-center gap-1.5" title="XP total">
-                  <Zap size={16} className="text-amber-400" aria-hidden /> {progress.xp} XP
+                <span className="ez-pill" title="XP total">
+                  <Zap size={15} className="text-amber-400" aria-hidden /> {progress.xp} XP
                 </span>
-                <span className="inline-flex items-center gap-1.5" title="Meta diária">
-                  <Target size={16} className="text-[var(--ez-accent)]" aria-hidden />
-                  {todayXp}/{progress.settings.dailyGoalXp}
+                <span className="ez-pill" title="Meta diária">
+                  <span className="h-2 w-2 rounded-full bg-[var(--ez-accent)]" aria-hidden />
+                  {todayXp}/{progress.settings.dailyGoalXp} XP
                 </span>
               </div>
             </div>
@@ -118,7 +148,7 @@ export default function App() {
         </>
       )}
 
-      <main className={focused ? '' : 'md:ml-60'}>
+      <main className={focused ? '' : 'md:ml-[260px]'}>
         <Suspense fallback={<div className="mx-auto max-w-2xl px-4 py-16 text-center"><p>Carregando…</p></div>}>
         <Routes>
           <Route path="/" element={<TrailPage />} />

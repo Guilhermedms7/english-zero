@@ -9,7 +9,7 @@ beforeEach(() => localStorage.clear());
 afterEach(() => cleanup());
 
 describe('sidebar e navegação', () => {
-  it('sidebar lista todas as ferramentas e Config. abre as configurações', async () => {
+  it('sidebar lista todas as ferramentas e Configurações abre as configurações', async () => {
     render(
       <MemoryRouter>
         <ProgressProvider>
@@ -17,10 +17,10 @@ describe('sidebar e navegação', () => {
         </ProgressProvider>
       </MemoryRouter>,
     );
-    for (const label of ['Trilha', 'Alfabeto', 'Flashcards', 'Vocabulário', 'Gramática', 'Sons', 'Leitura', 'Simulados', 'Diagnóstico', 'Config.']) {
+    for (const label of ['Trilha', 'Alfabeto', 'Flashcards', 'Vocabulário', 'Gramática', 'Sons', 'Leitura', 'Simulados', 'Diagnóstico', 'Configurações']) {
       expect(screen.getAllByRole('link', { name: new RegExp(label.replace('.', '\\.')) }).length).toBeGreaterThan(0);
     }
-    fireEvent.click(screen.getAllByRole('link', { name: /Config\./ })[0]);
+    fireEvent.click(screen.getAllByRole('link', { name: /Configurações/ })[0]);
     expect(await screen.findByRole('heading', { name: 'Configurações' })).toBeInTheDocument();
   });
 });
