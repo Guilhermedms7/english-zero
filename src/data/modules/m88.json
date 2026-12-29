@@ -1,0 +1,623 @@
+{
+  "canDo": [
+    "Uso verbos de ação como look, try, jump e pull",
+    "Digo o que amo, odeio e de quem sinto falta",
+    "Descrevo com young/old, short/long, same, favorite e outros adjetivos"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Good morning, Ana. I wake up at six, but I am tired.",
+        "pt": "Bom dia, Ana. Acordo às seis, mas estou cansada.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "Don't worry. Drink your coffee, please.",
+        "pt": "Não se preocupe. Beba seu café, por favor.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Thank you. I miss my family in Brazil.",
+        "pt": "Obrigada. Sinto falta da minha família no Brasil.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "I believe you. But today is a great day for school.",
+        "pt": "Eu acredito em você. Mas hoje é um ótimo dia para a escola.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Look at my books! I have five books today.",
+        "pt": "Olha meus livros! Tenho cinco livros hoje.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "We study at the same school, so we go to school at eight.",
+        "pt": "Estudamos na mesma escola, então vamos para a escola às oito.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I love music, so I listen to music on the bus.",
+        "pt": "Adoro música, então ouço música no ônibus.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "The young students love music too. You have new friends there.",
+        "pt": "Os alunos jovens adoram música também. Você tem novos amigos lá.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Is this the right key for the door?",
+        "pt": "Esta é a chave certa para a porta?",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "No, that key is wrong. Pull the door, please.",
+        "pt": "Não, essa chave está errada. Puxe a porta, por favor.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "You are an excellent friend, Ana. I try to use English every day.",
+        "pt": "Você é uma amiga excelente, Ana. Tento usar inglês todo dia.",
+        "speaker": "Beatriz"
+      }
+    ],
+    "setting": "Manhã de segunda-feira, na casa de Ana. Beatriz, recém-chegada do Brasil, se prepara para a escola com a ajuda de Ana.",
+    "title": "Os primeiros dias de Beatriz"
+  },
+  "goal": "Usar verbos básicos de ação e sentimento e adjetivos comuns para descrever pessoas e coisas.",
+  "icon": "🏃",
+  "id": "m88",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Look at é olhar para: Look at the picture.",
+          "options": [
+            "Look",
+            "Use",
+            "Jump"
+          ],
+          "prompt": "Complete: \"___ at the picture, please.\""
+        },
+        {
+          "answer": 1,
+          "explanation": "Pull é puxar. Empurrar é push, o contrário.",
+          "options": [
+            "Empurra a porta.",
+            "Puxa a porta.",
+            "Fecha a porta."
+          ],
+          "prompt": "Na porta está escrito PULL. O que você faz?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Try vem com to + verbo: try to speak.",
+          "options": [
+            "to",
+            "speak",
+            "speaking"
+          ],
+          "prompt": "Complete: \"Try ___ speak English every day.\""
+        },
+        {
+          "answer": 1,
+          "audio": "The children jump and play.",
+          "explanation": "Você ouviu \"The children jump and play\" — jump é pular.",
+          "options": [
+            "As crianças chutam a bola.",
+            "As crianças pulam e brincam.",
+            "As crianças desenham um gato."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Look at the sky, Beatriz!",
+          "pt": "Olha para o céu, Beatriz!"
+        },
+        {
+          "en": "I use my phone every day.",
+          "pt": "Uso meu celular todo dia."
+        },
+        {
+          "en": "Try to speak English every day.",
+          "pt": "Tente falar inglês todo dia."
+        },
+        {
+          "en": "Pull the door, please.",
+          "pt": "Puxe a porta, por favor."
+        },
+        {
+          "en": "I wake up at seven every morning.",
+          "pt": "Acordo às sete toda manhã."
+        }
+      ],
+      "focus": "look · use · try · jump · pull · touch · wake · draw",
+      "theory": [
+        "Beatriz está nos primeiros dias na cidade nova, e Ana ajuda com o inglês das pequenas coisas. Look é olhar: look at the picture (olhe para a foto) — repare no at depois de look. Use é usar: I use my phone every day. E try é tentar, quase sempre com to: Try to speak English every day. · I try to help Beatriz.",
+        "Para o corpo em movimento: jump (pular), kick (chutar), pull (puxar) e touch (tocar, encostar em). The children jump and play. · The horse kicks. · Pull the door, please. · Don't touch the spider! Pull é o contrário de push (empurrar), que você já conhece — nas portas americanas, pull e push aparecem escritos o tempo todo.",
+        "Dois verbos da rotina fecham a lição: wake (acordar), quase sempre wake up — I wake up at seven — e draw (desenhar): Beatriz draws a cat. No passado, wake vira woke e draw vira drew; os outros são regulares: looked, used, tried, jumped, kicked, pulled, touched."
+      ],
+      "tip": {
+        "text": "Na porta: pull = puxe, push = empurre. E look pede at para o alvo: look at me (olhe para mim). See é ver e watch é assistir — look at é dirigir o olhar.",
+        "title": "Pull puxa, push empurra"
+      },
+      "title": "Verbos de ação: olhar, tentar, pular, puxar"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Miss é sentir falta de: I miss my family.",
+          "options": [
+            "I lose my family.",
+            "I miss my family.",
+            "I hate my family."
+          ],
+          "prompt": "Como se diz \"Sinto falta da minha família\"?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Don't worry é \"não se preocupe\". Point é apontar e believe é acreditar.",
+          "options": [
+            "worry",
+            "point",
+            "believe"
+          ],
+          "prompt": "Complete: \"Don't ___, I can help you.\""
+        },
+        {
+          "answer": 2,
+          "explanation": "Depois de love, a atividade vem com -ing: I love swimming.",
+          "options": [
+            "swim",
+            "to swim in yesterday",
+            "swimming"
+          ],
+          "prompt": "Complete: \"I love ___.\" (adoro nadar)"
+        },
+        {
+          "answer": 0,
+          "audio": "Thank you for your help.",
+          "explanation": "Você ouviu \"Thank you for your help\" — thank é agradecer.",
+          "options": [
+            "Obrigada pela sua ajuda.",
+            "Sinto falta da sua ajuda.",
+            "Acredito na sua ajuda."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I love swimming in the sea.",
+          "pt": "Adoro nadar no mar."
+        },
+        {
+          "en": "Beatriz misses her family in Brazil.",
+          "pt": "A Beatriz sente falta da família no Brasil."
+        },
+        {
+          "en": "Don't worry, Beatriz. I can help you.",
+          "pt": "Não se preocupe, Beatriz. Posso ajudar você."
+        },
+        {
+          "en": "Thank you for your help, Ana.",
+          "pt": "Obrigada pela sua ajuda, Ana."
+        },
+        {
+          "en": "Point to the door, please.",
+          "pt": "Aponte para a porta, por favor."
+        }
+      ],
+      "focus": "love · hate · miss · worry · believe · point",
+      "theory": [
+        "Você já usa like (gostar). Agora vêm os vizinhos mais fortes: love (amar, adorar) e hate (odiar). Eles funcionam igual ao like: com substantivo ou com -ing. I love music. · I love swimming. · I hate rain. · Beatriz loves her family. Love é bem mais forte que like — para comida e hobbies, é o \"adoro\" do português.",
+        "Quem muda de país conhece bem o miss: sentir falta de. I miss my family. · Beatriz misses Brazil. Miss também é perder algo marcado, como um ônibus ou um voo, mas no dia a dia de quem está longe, é quase sempre saudade. E quando a saudade aperta, Ana diz: Don't worry (não se preocupe). Worry é preocupar-se.",
+        "Para fechar: thank (agradecer) — thank you, e thank you for your help; believe (acreditar) — I believe you (eu acredito em você); receive (receber) — Beatriz receives a letter from her mother; shut (fechar), o contrário de open — Shut the door, please; e point (apontar) — Point to the door. No passado: loved, hated, missed, worried, believed, received, thanked, pointed — e shut fica shut, igual à forma base."
+      ],
+      "tip": {
+        "text": "I miss my family = sinto falta da minha família. Não confunda com lose (perder um objeto): miss é a falta de uma pessoa, de um lugar — ou de um horário, como miss the bus.",
+        "title": "Miss é saudade (e também perder o ônibus)"
+      },
+      "title": "Sentimentos: amar, odiar, sentir falta"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Young é jovem; o contrário é old (velho). Short é baixo/curto.",
+          "options": [
+            "short",
+            "little",
+            "old"
+          ],
+          "prompt": "Qual é o contrário de young (jovem)?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Same vem com the: the same teacher.",
+          "options": [
+            "a",
+            "the",
+            "same is"
+          ],
+          "prompt": "Complete: \"We have ___ same teacher.\""
+        },
+        {
+          "answer": 0,
+          "explanation": "Adjetivo sem plural e antes do substantivo: the lovely flowers.",
+          "options": [
+            "The lovely flowers are in the park.",
+            "The flowers are lovelys.",
+            "The flowers lovely are in the park."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 0,
+          "audio": "This is my favorite song.",
+          "explanation": "Você ouviu \"This is my favorite song\" — favorite é favorito e song é canção.",
+          "options": [
+            "Esta é minha canção favorita.",
+            "Esta é uma canção errada.",
+            "Esta canção é muito longa."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Beatriz is young and happy.",
+          "pt": "A Beatriz é jovem e feliz."
+        },
+        {
+          "en": "We study at the same school.",
+          "pt": "Estudamos na mesma escola."
+        },
+        {
+          "en": "This is my favorite song.",
+          "pt": "Esta é minha canção favorita."
+        },
+        {
+          "en": "The flowers in the park are lovely.",
+          "pt": "As flores do parque são lindas."
+        },
+        {
+          "en": "This is an excellent school.",
+          "pt": "Esta é uma escola excelente."
+        }
+      ],
+      "focus": "young · old · short · long · same · lovely · great · favorite",
+      "theory": [
+        "Alguns adjetivos básicos ainda faltavam no seu inglês. Para idade e tamanho: young (jovem) e old (velho, antigo), short (baixo para pessoas, curto para coisas) e long (longo, comprido), little (pequeno) e huge (enorme). A young woman, an old house, short hair, a long street, a little dog, a huge room. E lembre: How old are you? pergunta a idade — old aí não significa \"velho\".",
+        "Para comparar e avaliar: same (mesmo, igual) quase sempre com the — We have the same teacher — e o contrário é different, que você já conhece. Lovely é lindo/adorável, ugly é feio, great é ótimo, excellent é excelente (an excellent school), wrong é errado (o contrário de right) e true é verdadeiro. Favorite é favorito: This is my favorite song.",
+        "O adjetivo em inglês não muda no plural e vem antes do substantivo: lovely flowers, young children, the same books. E depois do verbo be, ele descreve o sujeito: The street is long. · The school is excellent. · The answer is wrong. Com esses adjetivos e os que você já tinha, dá para descrever quase tudo do dia a dia."
+      ],
+      "tip": {
+        "text": "Lovely flowers, young children: o adjetivo fica igual, sem -s. E same quase sempre vem com the: the same school, the same day.",
+        "title": "Adjetivo não tem plural em inglês"
+      },
+      "title": "Adjetivos que faltavam: jovem, favorito, mesmo, ótimo"
+    }
+  ],
+  "number": 88,
+  "section": "A1",
+  "subtitle": "Ações, sentimentos e descrições que faltavam",
+  "title": "Verbos e adjetivos do dia a dia",
+  "vocab": [
+    {
+      "en": "look",
+      "exampleEn": "Look at the sky, Beatriz!",
+      "examplePt": "Olha para o céu, Beatriz!",
+      "ipa": "/lʊk/",
+      "lesson": 1,
+      "note": "Look at + alvo: look at me. Passado: looked.",
+      "pos": "verbo",
+      "pt": "olhar"
+    },
+    {
+      "en": "use",
+      "exampleEn": "I use my phone every day.",
+      "examplePt": "Uso meu celular todo dia.",
+      "ipa": "/juz/",
+      "lesson": 1,
+      "note": "Passado: used.",
+      "pos": "verbo",
+      "pt": "usar"
+    },
+    {
+      "en": "try",
+      "exampleEn": "Try to speak English every day.",
+      "examplePt": "Tente falar inglês todo dia.",
+      "ipa": "/traɪ/",
+      "lesson": 1,
+      "note": "Try to + verbo. Passado: tried.",
+      "pos": "verbo",
+      "pt": "tentar"
+    },
+    {
+      "en": "jump",
+      "exampleEn": "The children jump and play.",
+      "examplePt": "As crianças pulam e brincam.",
+      "ipa": "/dʒʌmp/",
+      "lesson": 1,
+      "note": "Passado: jumped.",
+      "pos": "verbo",
+      "pt": "pular"
+    },
+    {
+      "en": "kick",
+      "exampleEn": "The horse kicks.",
+      "examplePt": "O cavalo chuta.",
+      "ipa": "/kɪk/",
+      "lesson": 1,
+      "note": "Passado: kicked.",
+      "pos": "verbo",
+      "pt": "chutar"
+    },
+    {
+      "en": "pull",
+      "exampleEn": "Pull the door, please.",
+      "examplePt": "Puxe a porta, por favor.",
+      "ipa": "/pʊl/",
+      "lesson": 1,
+      "note": "Contrário de push (empurrar). Passado: pulled.",
+      "pos": "verbo",
+      "pt": "puxar"
+    },
+    {
+      "en": "touch",
+      "exampleEn": "Don't touch the spider!",
+      "examplePt": "Não toque na aranha!",
+      "ipa": "/tʌtʃ/",
+      "lesson": 1,
+      "note": "Passado: touched.",
+      "pos": "verbo",
+      "pt": "tocar, encostar em"
+    },
+    {
+      "en": "wake",
+      "exampleEn": "I wake up at seven every morning.",
+      "examplePt": "Acordo às sete toda manhã.",
+      "ipa": "/weɪk/",
+      "lesson": 1,
+      "note": "Quase sempre wake up. Passado: woke.",
+      "pos": "verbo",
+      "pt": "acordar"
+    },
+    {
+      "en": "draw",
+      "exampleEn": "Beatriz draws a cat.",
+      "examplePt": "A Beatriz desenha um gato.",
+      "ipa": "/drɔ/",
+      "lesson": 1,
+      "note": "Passado: drew.",
+      "pos": "verbo",
+      "pt": "desenhar"
+    },
+    {
+      "en": "love",
+      "exampleEn": "I love swimming in the sea.",
+      "examplePt": "Adoro nadar no mar.",
+      "ipa": "/lʌv/",
+      "lesson": 2,
+      "note": "Mais forte que like. Love + substantivo ou -ing. Passado: loved.",
+      "pos": "verbo",
+      "pt": "amar, adorar"
+    },
+    {
+      "en": "hate",
+      "exampleEn": "I hate rain.",
+      "examplePt": "Odeio chuva.",
+      "ipa": "/heɪt/",
+      "lesson": 2,
+      "note": "Hate + substantivo ou -ing. Passado: hated.",
+      "pos": "verbo",
+      "pt": "odiar"
+    },
+    {
+      "en": "thank",
+      "exampleEn": "Thank you for your help, Ana.",
+      "examplePt": "Obrigada pela sua ajuda, Ana.",
+      "ipa": "/θæŋk/",
+      "lesson": 2,
+      "note": "Thank you for + coisa. Passado: thanked.",
+      "pos": "verbo",
+      "pt": "agradecer"
+    },
+    {
+      "en": "miss",
+      "exampleEn": "Beatriz misses her family in Brazil.",
+      "examplePt": "A Beatriz sente falta da família no Brasil.",
+      "ipa": "/mɪs/",
+      "lesson": 2,
+      "note": "Passado: missed.",
+      "pos": "verbo",
+      "pt": "sentir falta de; perder (ônibus, voo)"
+    },
+    {
+      "en": "worry",
+      "exampleEn": "Don't worry, Beatriz.",
+      "examplePt": "Não se preocupe, Beatriz.",
+      "ipa": "/ˈwɜri/",
+      "lesson": 2,
+      "note": "Passado: worried.",
+      "pos": "verbo",
+      "pt": "preocupar-se"
+    },
+    {
+      "en": "shut",
+      "exampleEn": "Shut the door, please.",
+      "examplePt": "Feche a porta, por favor.",
+      "ipa": "/ʃʌt/",
+      "lesson": 2,
+      "note": "Contrário de open (abrir). Passado: shut, igual à forma base.",
+      "pos": "verbo",
+      "pt": "fechar"
+    },
+    {
+      "en": "believe",
+      "exampleEn": "I believe you.",
+      "examplePt": "Eu acredito em você.",
+      "ipa": "/bɪˈliv/",
+      "lesson": 2,
+      "note": "Passado: believed.",
+      "pos": "verbo",
+      "pt": "acreditar"
+    },
+    {
+      "en": "receive",
+      "exampleEn": "Beatriz receives a letter from her mother.",
+      "examplePt": "A Beatriz recebe uma carta da mãe dela.",
+      "ipa": "/rɪˈsiv/",
+      "lesson": 2,
+      "note": "Passado: received.",
+      "pos": "verbo",
+      "pt": "receber"
+    },
+    {
+      "en": "point",
+      "exampleEn": "Point to the door, please.",
+      "examplePt": "Aponte para a porta, por favor.",
+      "ipa": "/pɔɪnt/",
+      "lesson": 2,
+      "note": "Point to/at + alvo. Passado: pointed.",
+      "pos": "verbo",
+      "pt": "apontar"
+    },
+    {
+      "en": "young",
+      "exampleEn": "Beatriz is young and happy.",
+      "examplePt": "A Beatriz é jovem e feliz.",
+      "ipa": "/jʌŋ/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "jovem"
+    },
+    {
+      "en": "old",
+      "exampleEn": "That is an old house.",
+      "examplePt": "Aquela é uma casa antiga.",
+      "ipa": "/oʊld/",
+      "lesson": 3,
+      "note": "How old are you? = Quantos anos você tem?",
+      "pos": "adjetivo",
+      "pt": "velho; antigo"
+    },
+    {
+      "en": "short",
+      "exampleEn": "She has short hair.",
+      "examplePt": "Ela tem cabelo curto.",
+      "ipa": "/ʃɔrt/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "baixo (pessoa); curto"
+    },
+    {
+      "en": "long",
+      "exampleEn": "This is a long street.",
+      "examplePt": "Esta é uma rua longa.",
+      "ipa": "/lɔŋ/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "longo, comprido"
+    },
+    {
+      "en": "favorite",
+      "exampleEn": "This is my favorite song.",
+      "examplePt": "Esta é minha canção favorita.",
+      "ipa": "/ˈfeɪvərɪt/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "favorito, favorita"
+    },
+    {
+      "en": "same",
+      "exampleEn": "We study at the same school.",
+      "examplePt": "Estudamos na mesma escola.",
+      "ipa": "/seɪm/",
+      "lesson": 3,
+      "note": "Quase sempre the same. Contrário: different.",
+      "pos": "adjetivo",
+      "pt": "mesmo, igual"
+    },
+    {
+      "en": "lovely",
+      "exampleEn": "The flowers in the park are lovely.",
+      "examplePt": "As flores do parque são lindas.",
+      "ipa": "/ˈlʌvli/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "lindo, adorável"
+    },
+    {
+      "en": "ugly",
+      "exampleEn": "That spider is ugly!",
+      "examplePt": "Aquela aranha é feia!",
+      "ipa": "/ˈʌɡli/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "feio"
+    },
+    {
+      "en": "excellent",
+      "exampleEn": "This is an excellent school.",
+      "examplePt": "Esta é uma escola excelente.",
+      "ipa": "/ˈɛksələnt/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "excelente"
+    },
+    {
+      "en": "great",
+      "exampleEn": "This is a great park.",
+      "examplePt": "Este é um parque ótimo.",
+      "ipa": "/ɡreɪt/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "ótimo; grande"
+    },
+    {
+      "en": "wrong",
+      "exampleEn": "The answer is wrong.",
+      "examplePt": "A resposta está errada.",
+      "ipa": "/rɔŋ/",
+      "lesson": 3,
+      "note": "Contrário: right (certo).",
+      "pos": "adjetivo",
+      "pt": "errado"
+    },
+    {
+      "en": "true",
+      "exampleEn": "That story is true.",
+      "examplePt": "Aquela história é verdadeira.",
+      "ipa": "/tru/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "verdadeiro"
+    },
+    {
+      "en": "little",
+      "exampleEn": "A little dog plays in the park.",
+      "examplePt": "Um cachorrinho brinca no parque.",
+      "ipa": "/ˈlɪtəl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "pequeno; pouquinho"
+    },
+    {
+      "en": "huge",
+      "exampleEn": "The school has a huge room.",
+      "examplePt": "A escola tem uma sala enorme.",
+      "ipa": "/hjudʒ/",
+      "lesson": 3,
+      "note": "Mais forte que big: muito, muito grande.",
+      "pos": "adjetivo",
+      "pt": "enorme, imenso"
+    }
+  ]
+}

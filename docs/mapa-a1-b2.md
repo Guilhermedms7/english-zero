@@ -4,10 +4,10 @@ Gerado por `scripts/gerar-mapa.py` a partir do conteúdo real do curso.
 
 ## Números
 
-- **80 módulos** (20 em cada seção: A1, A2, B1 e B2)
-- **240 lições** + **80 diálogos** (868 falas no total)
-- **2554 palavras e expressões** ensinadas como itens novos (669 no A1, 636 no A2, 624 no B1, 625 no B2), sem duplicações entre módulos
-- **960 checagens** autoradas + prática gerada por lição (múltipla escolha embaralhada, escuta, digitação, lacuna e montar frase)
+- **97 módulos** (20 em cada seção: A1, A2, B1 e B2)
+- **291 lições** + **97 diálogos** (1043 falas no total)
+- **3098 palavras e expressões** ensinadas como itens novos (925 no A1, 828 no A2, 720 no B1, 625 no B2), sem duplicações entre módulos
+- **1164 checagens** autoradas + prática gerada por lição (múltipla escolha embaralhada, escuta, digitação, lacuna e montar frase)
 - **26 letras** com nome e som + **9 grupos de sons** para brasileiros
 
 ## Referências usadas (sem aval oficial)
@@ -49,6 +49,14 @@ Gerado por `scripts/gerar-mapa.py` a partir do conteúdo real do curso.
 | 18 | 🎯 Planos para amanhã | I'm going to travel · She's going to study · I want to learn · I'd like to travel · goals · dreams · next year | 34 |
 | 19 | ⚖️ Maior, melhor, o melhor | bigger than · more interesting than · the biggest · the most interesting · comfortable · exciting · dangerous | 30 |
 | 20 | 🏁 Revisão A1: você já consegue | and · but · because · so · or · open · closed · entrance · exit · leitura · escuta · escrita · fala | 34 |
+| 81 | 🏠 Vida prática em casa e na rua | refrigerator · stove · oven · couch · closet · soap · broom · bucket · leak · plumber · bakery · post office · bus stop · laundromat · barber | 32 |
+| 82 | 🙂 Pessoas, corpo e rotina | tongue · cheek · chin · beard · curly · blond · pretty · handsome · cute · slim · stressed · glad · brush teeth · get dressed · make the bed · take a nap · relax | 32 |
+| 83 | 🌤️ Cidade, natureza e tempo | cafe · museum · bookstore · suburb · farm · hill · leaf · seed · soil · rose · rabbit · butterfly · season · autumn · foggy · temperature · gloves · rainbow | 32 |
+| 84 | 🍳 Comida, mercado e cozinha | cereal · oatmeal · pancake · yogurt · bacon · cucumber · mushroom · lemon · grapes · broccoli · spoon · pan · pot · toaster · dozen · pound | 32 |
+| 85 | 👕 Roupas, compras e objetos pessoais | blouse · hoodie · suit · belt · sneakers · medium · large · striped · plaid · wool · denim · purse · earrings · hairbrush · deodorant · mall | 32 |
+| 86 | 💻 Escola, trabalho e tecnologia básica | classroom · desk · whiteboard · textbook · dictionary · scissors · stapler · calculator · printer · monitor · wifi · internet · username · print · search | 32 |
+| 87 | 🦁 Natureza, animais e o mundo lá fora | pet · wolf · elephant · lion · giraffe · crab · dragonfly · owl · shark · whale · dolphin · tulip · feather · rock · sand · shore · earth · star | 32 |
+| 88 | 🏃 Verbos e adjetivos do dia a dia | look · use · try · jump · pull · touch · wake · draw · love · hate · miss · worry · believe · point · young · old · short · long · same · lovely · great · favorite | 32 |
 
 ## Seção 2 · A2
 
@@ -74,6 +82,12 @@ Gerado por `scripts/gerar-mapa.py` a partir do conteúdo real do curso.
 | 38 | 📰 Contando uma história | past continuous de fundo + past simple · at first, then, after that, finally, suddenly · performance, audience, headline, journalist, traffic jam | 31 |
 | 39 | 📝 Simulado A2: treino de prova | estratégia de leitura + questões estilo prova · listening com perguntas de detalhe · produção guiada estilo A2 | 33 |
 | 40 | 🎓 Projeto final e formatura | destination, itinerary, budget, booking · introduction, main idea, conclusion, video · progress, achievement, confidence, continue | 31 |
+| 89 | 🗣️ Phrasal verbs e expressões do dia a dia | put on / get back / come out / go ahead / bring back / hurry up · keep up with / cope with / insist on / go through / talk about · by the way / at the same time / on purpose / by accident / instead of | 32 |
+| 90 | 🧩 Collocations úteis: combinações que nativos usam | make money / make an appointment; do exercise / do the dishes · take a walk / take action; have trouble / have an opportunity · solve a problem / face a challenge / lose weight / break the law | 32 |
+| 91 | 📱 Advérbios de precisão + tecnologia e vida digital | mainly / mostly / completely / exactly / nearly / hardly · browser / digital / wireless / signal / security / artificial intelligence · online class / link / settings / notification / profile / group chat | 32 |
+| 92 | 💼 Trabalho e dinheiro no dia a dia | worker · wage · earn · contract · tax · loan · insurance · bank account · shopping · sale · checkout · in stock | 32 |
+| 93 | 🧳 Viagem, cidade e serviços | ship · ferry · round trip · depart · lobby · suite · hallway · room key · embassy · directions · police · first aid | 32 |
+| 94 | 🥗 Saúde, comida e bem-estar | ill · allergy · treatment · vaccine · bean · sauce · cooked · sweet · meditate · hunger · homemade · flour | 32 |
 
 ## Seção 3 · B1
 
@@ -91,7 +105,7 @@ Gerado por `scripts/gerar-mapa.py` a partir do conteúdo real do curso.
 | 50 | ⚖️ Parar de fazer × parar para fazer | stop + -ing (parar de) · stop + to (parar para) · remember/forget + -ing · remember/forget + to · try doing × try to do · regret doing | 31 |
 | 51 | ⚖️ Comparando com precisão | the + comparativo…, the + comparativo… · much / far / a bit + comparativo; by far + superlativo · as…as, not as…as, the same as, nowhere near | 31 |
 | 52 | 🔭 O futuro em andamento | will be + verbo-ing; this time tomorrow · will have + particípio; by + prazo · in five years, over time, in the long run | 32 |
-| 53 | 🤝 Reuniões que funcionam | Why don't we…? / How about -ing? / I suggest… · That's a good point / I see your point, but… · by Friday, ahead of/behind schedule, in charge of | 32 |
+| 53 | 🤝 Reuniões que funcionam | Why don't we…? / How about -ing? / I suggest… · I see your point, but… / a problem came up · by Friday, ahead of/behind schedule, in charge of | 32 |
 | 54 | 🥗 Saúde e estilo de vida | symptom, swollen, itchy, stiff, exhausted · nutrition, balanced, portion, stretch, posture · avoid, limit, reduce, regularly, fit | 32 |
 | 55 | 🧳 Viagem com problemas | Do you know where…? / Could you tell me…? / I wonder if… · I'm afraid there's a problem… / Would it be possible to…? · miss a flight, rebook, damaged luggage, stranded | 31 |
 | 56 | 🏠 Dinheiro e moradia | deposit / withdraw / balance / fee / statement · landlord / tenant / lease / utilities / due date · income / expense / afford / owe / cut down / pay off | 31 |
@@ -99,6 +113,9 @@ Gerado por `scripts/gerar-mapa.py` a partir do conteúdo real do curso.
 | 58 | 🌍 Meio ambiente e clima | global warming / emission / fossil fuel / carbon footprint · drought / flood / wildfire / endangered / cause and effect · renewable / solar power / waste / litter / sustainable | 32 |
 | 59 | 💛 Relacionamentos e sentimentos | delighted / anxious / lonely / touched / overwhelmed · so + adjetivo/advérbio · such a + adjetivo + substantivo · so much/many · trust / support / apologize / forgive / get along | 31 |
 | 60 | 🎤 Simulado B1 e apresentação | presenter / slide / outline / main point / to sum up · chart / graph / data / finding / percentage / feedback · mock test / section / listening / writing / study plan | 31 |
+| 95 | 💼 Trabalho, empresas e comércio global | competitor / demand / supply / revenue / industry · brand / payroll / employment / capital / investor · deal / supplier / import / export / global | 32 |
+| 96 | 🏛️ Sociedade e ideias | common / major / social / political / economic · legal / justice / belief / principle / debate · power / authority / population / democracy | 32 |
+| 97 | 🧩 Verbos que faltavam | affect / determine / establish / realize / consist of · solve / gain / enable / be aware of / intend to · estimate / suppose / compare / seek / differ from | 32 |
 
 ## Seção 4 · B2
 
@@ -111,12 +128,12 @@ Gerado por `scripts/gerar-mapa.py` a partir do conteúdo real do curso.
 | 65 | 🔎 Deve ter sido… | must have done · can't have done · might have done · could have done · should have done · shouldn't have done | 31 |
 | 66 | 🔀 Nunca vi isso! Inversão para ênfase | Never / Rarely / Seldom / Hardly ever + auxiliar + sujeito · Only when / Only then / Only after… + auxiliar; Not only… but also · No sooner / At no point / Under no circumstances / In no way | 31 |
 | 67 | 🔦 O que eu preciso é…: frases de destaque | What + sujeito + verbo + is/was + destaque · It + be + destaque + who/that + resto da frase · All… is; The thing is…; The reason why… is | 31 |
-| 68 | 🔗 Argumentar com estilo: conectores formais | however / nevertheless / whereas / although / despite · furthermore / moreover / in addition / for instance / in other words · consequently / therefore / as a consequence / in conclusion / according to | 32 |
-| 69 | 🧩 Combinações certas: collocations | make a decision / make progress; take a break / take part · do research / do your best; have a chat / have difficulty · strong / heavy / deep / bitter; fully aware, highly likely | 32 |
+| 68 | 🔗 Argumentar com estilo: conectores formais | however / nevertheless / whereas / although / despite · moreover / in addition / for example / such as / as soon as · consequently / therefore / in conclusion / according to / though | 32 |
+| 69 | 🧩 Combinações certas: collocations | make a decision / make progress; take a break / take part · do research / do your best; have a chat / have difficulty · heavy / deep; fully aware, highly likely; make sense, keep in mind | 32 |
 | 70 | 🚀 Phrasal verbs nível B2 | come up with / put forward / sort out / work out / think through · put up with / look forward to / get away with / let down / stand by · break down / come across / set off / call off / get through | 32 |
-| 71 | ✉️ Formal ou informal? O registro certo | Dear Ms. Carter, · concerning · Sincerely, · tend to · somewhat · seem · apparently · I was wondering if… · apologize for · follow up | 31 |
-| 72 | 🤝 Liderar, apresentar e negociar | leadership · overview · objective · underscore · negotiate · proposal · compromise · persuade · constructive feedback · strength · shortcoming · praise | 31 |
-| 73 | 🔬 Ciência, tecnologia e dados | correlation · impact · lead to · contribute to · experiment · sample · measure · evidence · dataset · diagram · trend · on average | 32 |
+| 71 | ✉️ Formal ou informal? O registro certo | Dear Ms. Carter, · concerning · Best regards, · tend to · somewhat · seem · apparently · I was wondering if… · apologize for · follow up | 31 |
+| 72 | 🤝 Liderar, apresentar e negociar | leadership · overview · objective · underscore · negotiate · proposal · compromise · persuade · constructive feedback · strength · weakness · praise | 31 |
+| 73 | 🔬 Ciência, tecnologia e dados | correlation · impact · lead to · contribute to · experiment · sample · measure · evidence · technology · diagram · trend · on average | 32 |
 | 74 | 🌐 Sociedade, cultura e opinião | society · culture · generation · freedom · viewpoint · in favor of · pros and cons · essay · thesis · counterargument · in brief | 32 |
 | 75 | ⚖️ Crime, lei e notícias | crime · suspect · theft × robbery × burglary · court · jury · guilty × innocent · charged with · is said to · allegedly · according to | 31 |
 | 76 | 🎬 Arte que fica: filmes, livros e música | plot · director · cast · soundtrack · novel · lyrics · album · exhibition · gripping · stunning · must-see · worth watching | 31 |

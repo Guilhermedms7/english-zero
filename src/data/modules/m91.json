@@ -1,0 +1,611 @@
+{
+  "id": "m91",
+  "section": "A2",
+  "number": 91,
+  "title": "Advérbios de precisão + tecnologia e vida digital",
+  "subtitle": "Mainly, exactly, hardly — e o inglês do seu celular",
+  "goal": "Dizer com precisão quanto, como e com que frequência algo acontece, e falar de internet, mensagens, chamadas de vídeo e segurança digital.",
+  "canDo": [
+    "Uso mainly, mostly, exactly, nearly e hardly sem confundir",
+    "Falo de internet, sinal, mensagens e chamadas de vídeo",
+    "Entendo notificações, links, configurações e perfis em inglês"
+  ],
+  "icon": "📱",
+  "lessons": [
+    {
+      "title": "Precisão: mainly, mostly, exactly, hardly",
+      "focus": "mainly / mostly / completely / exactly / nearly / hardly",
+      "theory": [
+        "Mainly e mostly são quase sinônimos: principalmente, na maior parte. \"Beatriz works mainly in the morning.\" · \"The students are mostly from Brazil.\" Completely e totally reforçam: completamente, totalmente. \"I'm completely ready.\" · \"That's totally true.\"",
+        "Exactly é exatamente — perfeito para confirmar horários e informações: \"The meeting starts at exactly nine.\" Nearly é quase: \"It's nearly midnight.\" Hardly é o contrário do que parece: mal, quase não. \"I can hardly hear you\" quer dizer \"mal consigo te ouvir\", não \"ouço com força\".",
+        "Para o modo de fazer algo: carefully (com cuidado), quickly (rapidamente) e easily (facilmente). E slowly é devagar: \"Please speak slowly.\" Ana usa essas palavras para ajudar Beatriz a ser precisa sem frases longas."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Hardly não é \"fortemente\": hardly = quase não. \"I hardly know him\" = mal o conheço. E nearly é quase (quase lá), enquanto exactly é o ponto exato. Guarde o trio: nearly (quase) × exactly (exatamente) × hardly (quase não)."
+      },
+      "examples": [
+        {
+          "en": "Beatriz studies mainly at night.",
+          "pt": "A Beatriz estuda principalmente à noite."
+        },
+        {
+          "en": "The class is mostly women.",
+          "pt": "A turma é, na maior parte, de mulheres."
+        },
+        {
+          "en": "I'm completely sure about the address.",
+          "pt": "Tenho certeza completa do endereço."
+        },
+        {
+          "en": "The bus leaves at exactly seven.",
+          "pt": "O ônibus sai exatamente às sete."
+        },
+        {
+          "en": "It's nearly time for lunch.",
+          "pt": "É quase hora do almoço."
+        },
+        {
+          "en": "Sorry, I can hardly hear you.",
+          "pt": "Desculpa, mal consigo te ouvir."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"She works ___ on weekends.\"",
+          "options": [
+            "mainly",
+            "exactly",
+            "hardly"
+          ],
+          "answer": 0,
+          "explanation": "Mainly = principalmente."
+        },
+        {
+          "prompt": "\"I can hardly see the street\" significa:",
+          "options": [
+            "Vejo a rua muito bem.",
+            "Mal consigo ver a rua.",
+            "Vejo a rua exatamente."
+          ],
+          "answer": 1,
+          "explanation": "Hardly = quase não, mal."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "A reunião começa exatamente às nove.",
+            "A reunião quase começa às nove.",
+            "A reunião começa principalmente às nove."
+          ],
+          "answer": 0,
+          "explanation": "Exactly = exatamente.",
+          "audio": "The meeting starts at exactly nine."
+        },
+        {
+          "prompt": "Complete: \"It's ___ midnight. Let's go home.\"",
+          "options": [
+            "completely",
+            "nearly",
+            "carefully"
+          ],
+          "answer": 1,
+          "explanation": "Nearly midnight = quase meia-noite."
+        }
+      ]
+    },
+    {
+      "title": "Internet e aparelhos",
+      "focus": "browser / digital / wireless / signal / security / artificial intelligence",
+      "theory": [
+        "A vida digital tem vocabulário próprio: browser (navegador), digital (digital), electronic (eletrônico), automatic (automático), wireless (sem fio) e signal (sinal). \"The wireless signal is weak in my bedroom.\" Você já conhece internet, smartphone, laptop, password e download; agora o repertório cresce.",
+        "Security é segurança, especialmente on-line: \"Use a strong password for security.\" Artificial intelligence é inteligência artificial, e robot é robô. Frases simples bastam: \"Artificial intelligence helps me practice English.\"",
+        "Para se comunicar: text message é mensagem de texto e video call é chamada de vídeo. \"Send me a text message when you arrive.\" · \"We have a video call with my family on Sundays.\" Ana e Beatriz usam os dois para falar com a família no Brasil."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Browser é o navegador — Chrome, Safari. E internet, que você já conhece, leva the: on the internet, não in the internet. E \"mensagem\" no celular é text message (ou só text); message sozinho é mais geral. Chamada de vídeo é video call, não video calling."
+      },
+      "examples": [
+        {
+          "en": "I open the news in my browser every morning.",
+          "pt": "Abro as notícias no meu navegador toda manhã."
+        },
+        {
+          "en": "This is a digital photo of my family.",
+          "pt": "Esta é uma foto digital da minha família."
+        },
+        {
+          "en": "The signal is weak here. Let's go outside.",
+          "pt": "O sinal está fraco aqui. Vamos lá para fora."
+        },
+        {
+          "en": "For security, don't share your password.",
+          "pt": "Por segurança, não compartilhe sua senha."
+        },
+        {
+          "en": "Send me a text message when you get home.",
+          "pt": "Manda uma mensagem de texto quando chegar em casa."
+        },
+        {
+          "en": "We had a video call with my mother yesterday.",
+          "pt": "Fizemos uma chamada de vídeo com minha mãe ontem."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"I open the news in my ___.\"",
+          "options": [
+            "browser",
+            "signal",
+            "robot"
+          ],
+          "answer": 0,
+          "explanation": "Browser = navegador."
+        },
+        {
+          "prompt": "Complete: \"Send me a ___ message when you arrive.\"",
+          "options": [
+            "video",
+            "text",
+            "digital"
+          ],
+          "answer": 1,
+          "explanation": "Text message = mensagem de texto."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "O sinal está fraco aqui.",
+            "O sinal está forte aqui.",
+            "Não há sinal nenhum aqui."
+          ],
+          "answer": 0,
+          "explanation": "Weak signal = sinal fraco.",
+          "audio": "The signal is weak here."
+        },
+        {
+          "prompt": "Complete: \"Don't share your password. It's important for ___.\"",
+          "options": [
+            "streaming",
+            "security",
+            "signal"
+          ],
+          "answer": 1,
+          "explanation": "Security = segurança digital."
+        }
+      ]
+    },
+    {
+      "title": "Vida digital no dia a dia",
+      "focus": "online class / link / settings / notification / profile / group chat",
+      "theory": [
+        "Na tela do celular: link é o endereço clicável, settings são as configurações, notification é notificação e profile é o perfil. \"Click the link and open the settings.\" · \"I got a notification from the bank.\"",
+        "Para estudar e conversar: online class é aula on-line, group chat é conversa em grupo e voice message é mensagem de voz. \"Beatriz has an online class on Tuesdays.\" · \"Send a voice message to the group chat.\"",
+        "Para lazer e casa: streaming é assistir/ouvir on-line, podcast é programa de áudio e solar panel é painel solar. \"We watch movies by streaming.\" · \"Their house has solar panels on the roof.\""
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "Online class, group chat, voice message: o inglês junta duas palavras e cria o termo. Se você conhece as partes, entende o todo — e pode criar frases novas com o mesmo padrão."
+      },
+      "examples": [
+        {
+          "en": "Beatriz takes an online class on Tuesday nights.",
+          "pt": "A Beatriz faz uma aula on-line nas noites de terça."
+        },
+        {
+          "en": "Click the link in the email.",
+          "pt": "Clique no link do e-mail."
+        },
+        {
+          "en": "Open the settings to change the language.",
+          "pt": "Abra as configurações para mudar o idioma."
+        },
+        {
+          "en": "I got a notification about the meeting.",
+          "pt": "Recebi uma notificação sobre a reunião."
+        },
+        {
+          "en": "Her profile is public on this app.",
+          "pt": "O perfil dela é público neste aplicativo."
+        },
+        {
+          "en": "Ana sent a voice message to the group chat.",
+          "pt": "A Ana mandou uma mensagem de voz para a conversa em grupo."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"Click the ___ in the email.\"",
+          "options": [
+            "settings",
+            "link",
+            "profile"
+          ],
+          "answer": 1,
+          "explanation": "Link = endereço clicável."
+        },
+        {
+          "prompt": "Complete: \"I got a ___ from the bank app.\"",
+          "options": [
+            "notification",
+            "podcast",
+            "panel"
+          ],
+          "answer": 0,
+          "explanation": "Notification = notificação."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela tem uma aula on-line às terças.",
+            "Ela dá aulas às terças.",
+            "Ela não tem aula às terças."
+          ],
+          "answer": 0,
+          "explanation": "Online class = aula on-line.",
+          "audio": "She has an online class on Tuesdays."
+        },
+        {
+          "prompt": "Complete: \"Send a voice ___ to the group chat.\"",
+          "options": [
+            "call",
+            "message",
+            "settings"
+          ],
+          "answer": 1,
+          "explanation": "Voice message = mensagem de voz."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "mainly",
+      "pt": "principalmente",
+      "ipa": "/ˈmeɪnli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "We work mainly from home.",
+      "examplePt": "Trabalhamos principalmente de casa."
+    },
+    {
+      "en": "mostly",
+      "pt": "na maior parte",
+      "ipa": "/ˈmoʊstli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "It was mostly sunny.",
+      "examplePt": "Estava ensolarado na maior parte do tempo."
+    },
+    {
+      "en": "completely",
+      "pt": "completamente",
+      "ipa": "/kəmˈplitli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "I'm completely ready.",
+      "examplePt": "Estou completamente pronta."
+    },
+    {
+      "en": "exactly",
+      "pt": "exatamente",
+      "ipa": "/ɪɡˈzæktli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "That's exactly right.",
+      "examplePt": "Isso está exatamente certo."
+    },
+    {
+      "en": "nearly",
+      "pt": "quase",
+      "ipa": "/ˈnɪrli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "It's nearly dinner time.",
+      "examplePt": "É quase hora do jantar."
+    },
+    {
+      "en": "hardly",
+      "pt": "mal, quase não",
+      "ipa": "/ˈhɑrdli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "I hardly know him.",
+      "examplePt": "Mal o conheço."
+    },
+    {
+      "en": "totally",
+      "pt": "totalmente",
+      "ipa": "/ˈtoʊtəli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "I totally agree.",
+      "examplePt": "Concordo totalmente."
+    },
+    {
+      "en": "slowly",
+      "pt": "devagar; lentamente",
+      "ipa": "/ˈsloʊli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "Please speak slowly.",
+      "examplePt": "Por favor, fale devagar.",
+      "note": "slow = lento; slowly = devagar (o modo)"
+    },
+    {
+      "en": "carefully",
+      "pt": "com cuidado",
+      "ipa": "/ˈkerfəli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "Drive carefully.",
+      "examplePt": "Dirija com cuidado."
+    },
+    {
+      "en": "quickly",
+      "pt": "rapidamente",
+      "ipa": "/ˈkwɪkli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "She answered quickly.",
+      "examplePt": "Ela respondeu rapidamente."
+    },
+    {
+      "en": "easily",
+      "pt": "facilmente",
+      "ipa": "/ˈizəli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "You can easily find it online.",
+      "examplePt": "Você encontra isso facilmente on-line."
+    },
+    {
+      "en": "browser",
+      "pt": "navegador (de internet)",
+      "ipa": "/ˈbraʊzər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "I open the news in my browser.",
+      "examplePt": "Abro as notícias no meu navegador.",
+      "note": "Chrome e Safari são browsers"
+    },
+    {
+      "en": "digital",
+      "pt": "digital",
+      "ipa": "/ˈdɪdʒɪtəl/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "I have a digital copy.",
+      "examplePt": "Tenho uma cópia digital."
+    },
+    {
+      "en": "electronic",
+      "pt": "eletrônico",
+      "ipa": "/ɪˌlekˈtrɑnɪk/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "It's an electronic ticket.",
+      "examplePt": "É um ingresso eletrônico."
+    },
+    {
+      "en": "automatic",
+      "pt": "automático",
+      "ipa": "/ˌɔtəˈmætɪk/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "The door is automatic.",
+      "examplePt": "A porta é automática."
+    },
+    {
+      "en": "robot",
+      "pt": "robô",
+      "ipa": "/ˈroʊbɑt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The robot cleans the floor.",
+      "examplePt": "O robô limpa o chão."
+    },
+    {
+      "en": "wireless",
+      "pt": "sem fio",
+      "ipa": "/ˈwaɪərləs/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "I bought wireless headphones.",
+      "examplePt": "Comprei fones sem fio."
+    },
+    {
+      "en": "signal",
+      "pt": "sinal",
+      "ipa": "/ˈsɪɡnəl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The signal is strong here.",
+      "examplePt": "O sinal está forte aqui."
+    },
+    {
+      "en": "security",
+      "pt": "segurança (digital)",
+      "ipa": "/sɪˈkjʊrəti/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Security is important online.",
+      "examplePt": "Segurança é importante on-line."
+    },
+    {
+      "en": "artificial intelligence",
+      "pt": "inteligência artificial",
+      "ipa": "/ˌɑrtəˈfɪʃəl ɪnˈtelɪdʒəns/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Artificial intelligence helps students.",
+      "examplePt": "A inteligência artificial ajuda os alunos."
+    },
+    {
+      "en": "text message",
+      "pt": "mensagem de texto",
+      "ipa": "/tekst ˈmesɪdʒ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Send me a text message.",
+      "examplePt": "Manda uma mensagem de texto para mim."
+    },
+    {
+      "en": "video call",
+      "pt": "chamada de vídeo",
+      "ipa": "/ˈvɪdioʊ kɔl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Let's have a video call tonight.",
+      "examplePt": "Vamos fazer uma chamada de vídeo hoje à noite."
+    },
+    {
+      "en": "online class",
+      "pt": "aula on-line",
+      "ipa": "/ˈɑnlaɪn klæs/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "My online class starts at seven.",
+      "examplePt": "Minha aula on-line começa às sete."
+    },
+    {
+      "en": "link",
+      "pt": "link",
+      "ipa": "/lɪŋk/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Click the link, please.",
+      "examplePt": "Clique no link, por favor."
+    },
+    {
+      "en": "settings",
+      "pt": "configurações (do celular ou do app)",
+      "ipa": "/ˈsɛtɪŋz/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Open the settings on your phone.",
+      "examplePt": "Abra as configurações no seu celular.",
+      "note": "quase sempre no plural: settings"
+    },
+    {
+      "en": "notification",
+      "pt": "notificação",
+      "ipa": "/ˌnoʊtəfəˈkeɪʃən/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Turn off notifications at night.",
+      "examplePt": "Desligue as notificações à noite."
+    },
+    {
+      "en": "profile",
+      "pt": "perfil (on-line)",
+      "ipa": "/ˈproʊˌfaɪl/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Her profile photo is new.",
+      "examplePt": "A foto de perfil dela é nova."
+    },
+    {
+      "en": "group chat",
+      "pt": "conversa em grupo",
+      "ipa": "/ɡrup tʃæt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Our group chat is very active.",
+      "examplePt": "Nossa conversa em grupo é bem ativa."
+    },
+    {
+      "en": "voice message",
+      "pt": "mensagem de voz",
+      "ipa": "/vɔɪs ˈmesɪdʒ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I sent a voice message.",
+      "examplePt": "Mandei uma mensagem de voz."
+    },
+    {
+      "en": "streaming",
+      "pt": "streaming, transmissão on-line",
+      "ipa": "/ˈstrimɪŋ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Streaming is cheap and easy.",
+      "examplePt": "Streaming é barato e fácil."
+    },
+    {
+      "en": "podcast",
+      "pt": "podcast",
+      "ipa": "/ˈpɑdkæst/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I listen to a podcast on the bus.",
+      "examplePt": "Ouço um podcast no ônibus."
+    },
+    {
+      "en": "solar panel",
+      "pt": "painel solar",
+      "ipa": "/ˈsoʊlər ˈpænəl/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The house has solar panels.",
+      "examplePt": "A casa tem painéis solares."
+    }
+  ],
+  "dialogue": {
+    "title": "Chamada para o Brasil",
+    "setting": "Ana ajuda Beatriz a configurar o celular no apartamento, antes de uma chamada de vídeo com a família.",
+    "lines": [
+      {
+        "speaker": "Beatriz",
+        "en": "Ana, the signal in my apartment is very weak. I can hardly hear my mother.",
+        "pt": "Ana, o sinal no meu apartamento está bem fraco. Mal consigo ouvir minha mãe."
+      },
+      {
+        "speaker": "Ana",
+        "en": "The wireless signal is mainly weak in the bedroom. Try the kitchen, near the window.",
+        "pt": "O sinal sem fio é fraco principalmente no quarto. Tente a cozinha, perto da janela."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Good. By the way, I got a notification from the bank. Is it safe?",
+        "pt": "Boa. Aliás, recebi uma notificação do banco. É seguro?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Don't click the link in a text message. For security, open the app on your phone.",
+        "pt": "Não clique no link de uma mensagem de texto. Por segurança, abra o aplicativo no seu celular."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "You're totally right. My online class is at exactly seven, and I need my username.",
+        "pt": "Você está totalmente certa. Minha aula on-line é exatamente às sete, e preciso do meu nome de usuário."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Write it in your notebook. And send a voice message to our group chat after class.",
+        "pt": "Anote no seu caderno. E mande uma mensagem de voz para nossa conversa em grupo depois da aula."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "I will. On Sundays, I have a video call with my family. It's nearly time.",
+        "pt": "Vou mandar. Aos domingos, faço uma chamada de vídeo com minha família. É quase a hora."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Perfect. If the signal gets better, you'll easily talk for an hour.",
+        "pt": "Perfeito. Se o sinal melhorar, você vai conversar facilmente por uma hora."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Thank you! Coffee first, then technology.",
+        "pt": "Obrigada! Café primeiro, depois tecnologia."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Deal. I'll make coffee while you press the green button.",
+        "pt": "Combinado. Faço o café enquanto você aperta o botão verde."
+      }
+    ]
+  }
+}

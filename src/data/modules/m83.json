@@ -1,0 +1,617 @@
+{
+  "id": "m83",
+  "section": "A1",
+  "number": 83,
+  "title": "Cidade, natureza e tempo",
+  "subtitle": "Lugares, animais, plantas, clima e estações",
+  "goal": "Falar de lugares da cidade e do campo, nomear animais e plantas comuns e descrever o clima e as estações com mais precisão.",
+  "canDo": [
+    "Encontro café, museu, livraria, mercado e posto de gasolina",
+    "Nomeio animais e plantas comuns e falo da natureza",
+    "Descrevo o tempo: neblina, temperatura, graus e as estações"
+  ],
+  "icon": "🌤️",
+  "lessons": [
+    {
+      "title": "Lugares: da cidade ao campo",
+      "focus": "cafe · museum · bookstore · suburb · farm · hill",
+      "theory": [
+        "Ana mostra a cidade para Beatriz no fim de semana. Lugares para o dia a dia: cafe (café, o lugar — pronuncia-se /kæˈfeɪ/), museum (museu), bookstore (livraria), grocery store (mercado de alimentos, o 'mercadinho' completo) e gas station (posto de gasolina). We drink coffee at a cafe. (Nós tomamos café em um café.) · The museum is big and beautiful. (O museu é grande e bonito.) · I buy books at the bookstore. (Eu compro livros na livraria.)",
+        "Saindo do centro: suburb (bairro residencial afastado do centro, muito comum nos EUA), farm (fazenda/sítio) e hill (colina/morro baixo). Ana's parents live in a suburb. (Os pais da Ana moram em um bairro residencial.) · There are cows and chickens on the farm. (Há vacas e galinhas na fazenda.) · The house is on a hill. (A casa fica em uma colina.)",
+        "E olhando para cima: sky (céu) e moon (lua). The sky is blue today. (O céu está azul hoje.) · The moon is big tonight. (A lua está grande esta noite.) Repare: sky é o céu que a gente vê (nuvens, azul); heaven é o céu religioso. Para o dia a dia, é sempre sky."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Bookstore é livraria; library, que você já conhece, é biblioteca (onde você empresta). E grocery store é o mercado de comida — grocery é a compra de alimentos. Gas nos EUA é gasolina (gas station); gás de cozinha é outra história."
+      },
+      "examples": [
+        {
+          "en": "We drink coffee and eat cake at the cafe.",
+          "pt": "Nós tomamos café e comemos bolo no café."
+        },
+        {
+          "en": "The museum is near the park.",
+          "pt": "O museu fica perto do parque."
+        },
+        {
+          "en": "I buy a book at the bookstore every month.",
+          "pt": "Eu compro um livro na livraria todo mês."
+        },
+        {
+          "en": "Beatriz buys milk and bread at the grocery store.",
+          "pt": "A Beatriz compra leite e pão no mercado."
+        },
+        {
+          "en": "The gas station is on this street.",
+          "pt": "O posto de gasolina fica nesta rua."
+        },
+        {
+          "en": "My friend lives on a farm near a hill.",
+          "pt": "Meu amigo mora em uma fazenda perto de uma colina."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Onde você compra um livro para levar para casa?",
+          "options": [
+            "at the library",
+            "at the bookstore",
+            "at the museum"
+          ],
+          "answer": 1,
+          "explanation": "Bookstore é a livraria (compra); library é biblioteca (empréstimo)."
+        },
+        {
+          "prompt": "Complete: We stop at the ___ because the car needs gas.",
+          "options": [
+            "gas station",
+            "cafe",
+            "farm"
+          ],
+          "answer": 0,
+          "explanation": "Gas station é o posto de gasolina."
+        },
+        {
+          "prompt": "Ouça e escolha a frase que você ouviu.",
+          "options": [
+            "The sky is blue today.",
+            "The sky is blue tonight.",
+            "The moon is blue today."
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu sky (céu) e today (hoje).",
+          "audio": "The sky is blue today."
+        },
+        {
+          "prompt": "O que é um suburb?",
+          "options": [
+            "uma fazenda",
+            "uma colina",
+            "um bairro residencial afastado do centro"
+          ],
+          "answer": 2,
+          "explanation": "Suburb é o bairro residencial fora do centro. Fazenda é farm e colina é hill."
+        }
+      ]
+    },
+    {
+      "title": "Natureza viva: plantas e animais",
+      "focus": "leaf · seed · soil · rose · rabbit · butterfly",
+      "theory": [
+        "No parque, Ana ensina a natureza palavra por palavra. Das plantas: leaf (folha — plural irregular: leaves), seed (semente), soil (terra/solo), rose (rosa) e sunflower (girassol; sun + flower). The leaves are green in spring. (As folhas são verdes na primavera.) · I plant seeds in the soil. (Eu planto sementes na terra.) · She loves roses and sunflowers. (Ela adora rosas e girassóis.)",
+        "Dos animais pequenos e do campo: rabbit (coelho), mouse (camundongo/rato pequeno — plural irregular: mice), frog (sapo/rã) e butterfly (borboleta). The rabbit eats carrots. (O coelho come cenouras.) · There is a mouse in the kitchen! (Há um camundongo na cozinha!) · Frogs live near the lake. (Sapos vivem perto do lago.) · The butterfly is yellow. (A borboleta é amarela.)",
+        "E dois animais grandes que todo mundo conhece de histórias e do zoológico: bear (urso) e monkey (macaco). Bears live in the forest. (Ursos vivem na floresta.) · The monkey eats bananas. (O macaco come bananas.) Cuidado com a pronúncia: bear soa igual a bare e quase igual a beer para ouvido brasileiro — o contexto salva: bear é o animal."
+      ],
+      "tip": {
+        "title": "Macete de plural",
+        "text": "Leaf vira leaves e mouse vira mice — dois plurais irregulares muito comuns. Guarde o par junto: one leaf, two leaves; one mouse, two mice. O resto desta lição é regular: rabbits, frogs, butterflies."
+      },
+      "examples": [
+        {
+          "en": "The leaves are yellow in fall.",
+          "pt": "As folhas são amarelas no outono."
+        },
+        {
+          "en": "I plant tomato seeds in the soil.",
+          "pt": "Eu planto sementes de tomate na terra."
+        },
+        {
+          "en": "She has roses and sunflowers in her garden.",
+          "pt": "Ela tem rosas e girassóis no jardim dela."
+        },
+        {
+          "en": "The rabbit is small and white.",
+          "pt": "O coelho é pequeno e branco."
+        },
+        {
+          "en": "A frog jumps into the lake.",
+          "pt": "Um sapo pula no lago."
+        },
+        {
+          "en": "The monkey and the bear live in the forest.",
+          "pt": "O macaco e o urso vivem na floresta."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual é o plural de leaf (folha)?",
+          "options": [
+            "leafs",
+            "leaves",
+            "leafes"
+          ],
+          "answer": 1,
+          "explanation": "Leaf vira leaves no plural."
+        },
+        {
+          "prompt": "Complete: The ___ eats carrots and jumps.",
+          "options": [
+            "rabbit",
+            "rose",
+            "seed"
+          ],
+          "answer": 0,
+          "explanation": "Rabbit é coelho. Rose é rosa e seed é semente."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "The frog is yellow.",
+            "The butterfly is in the soil.",
+            "The butterfly is yellow."
+          ],
+          "answer": 2,
+          "explanation": "Você ouviu butterfly (borboleta) is yellow.",
+          "audio": "The butterfly is yellow."
+        },
+        {
+          "prompt": "O que significa 'soil'?",
+          "options": [
+            "semente",
+            "terra; solo",
+            "folha"
+          ],
+          "answer": 1,
+          "explanation": "Soil é a terra onde a planta cresce. Semente é seed e folha é leaf."
+        }
+      ]
+    },
+    {
+      "title": "Tempo e estações: frio, neblina e arco-íris",
+      "focus": "season · autumn · foggy · temperature · gloves · rainbow",
+      "theory": [
+        "Você já sabe spring, summer, fall e winter. Agora o nome do conjunto: season (estação do ano) — My favorite season is spring. (Minha estação favorita é a primavera.) E autumn é o outro nome do outono, mais formal; no dia a dia americano, fall é o mais comum. In autumn, the leaves are red and yellow. (No outono, as folhas são vermelhas e amarelas.)",
+        "Para descrever o dia com precisão: foggy (com neblina), wet (molhado/úmido — o oposto de dry), temperature (temperatura) e degree (grau). It is foggy this morning. (Está com neblina esta manhã.) · The streets are wet because it rained. (As ruas estão molhadas porque choveu.) · The temperature is ten degrees today. (A temperatura está dez graus hoje.) Nos EUA, graus são Fahrenheit: 70 degrees é um dia agradável, não um forno!",
+        "Roupa e recompensa do clima: gloves (luvas), scarf (cachecol), boots (botas), sunglasses (óculos de sol) e rainbow (arco-íris; rain + bow). In winter, I wear gloves, a scarf and boots. (No inverno, eu uso luvas, cachecol e botas.) · In summer, I wear sunglasses. (No verão, eu uso óculos de sol.) · Look! A rainbow after the rain! (Olha! Um arco-íris depois da chuva!)"
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Nos EUA a temperatura é em Fahrenheit: 32 degrees é zero em Celsius (congela), 70 é agradável e 90 é bem quente. E gloves, boots e sunglasses são plurais — diga my gloves are new, com are."
+      },
+      "examples": [
+        {
+          "en": "Spring is my favorite season.",
+          "pt": "A primavera é minha estação favorita."
+        },
+        {
+          "en": "It is foggy and wet this morning.",
+          "pt": "Está com neblina e úmido esta manhã."
+        },
+        {
+          "en": "The temperature is eighty degrees today.",
+          "pt": "A temperatura está oitenta graus hoje."
+        },
+        {
+          "en": "In winter, Beatriz wears gloves and a scarf.",
+          "pt": "No inverno, a Beatriz usa luvas e cachecol."
+        },
+        {
+          "en": "My boots are wet because of the rain.",
+          "pt": "Minhas botas estão molhadas por causa da chuva."
+        },
+        {
+          "en": "We see a rainbow after the rain.",
+          "pt": "Nós vemos um arco-íris depois da chuva."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: I can't see the street. It is very ___.",
+          "options": [
+            "hot",
+            "sunny",
+            "foggy"
+          ],
+          "answer": 2,
+          "explanation": "Foggy é com neblina, quando não se vê longe."
+        },
+        {
+          "prompt": "Nos EUA, 70 degrees (Fahrenheit) é um dia…",
+          "options": [
+            "muito frio",
+            "agradável",
+            "de neve"
+          ],
+          "answer": 1,
+          "explanation": "70°F é cerca de 21°C: um dia agradável."
+        },
+        {
+          "prompt": "Ouça e escolha a frase que você ouviu.",
+          "options": [
+            "In winter, I wear gloves and boots.",
+            "In summer, I wear gloves and boots.",
+            "In winter, I wear sunglasses and boots."
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu winter, gloves e boots: inverno, luvas e botas.",
+          "audio": "In winter, I wear gloves and boots."
+        },
+        {
+          "prompt": "Qual palavra é 'arco-íris'?",
+          "options": [
+            "season",
+            "scarf",
+            "rainbow"
+          ],
+          "answer": 2,
+          "explanation": "Rainbow é arco-íris. Scarf é cachecol e season é estação."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "cafe",
+      "pt": "café (lugar)",
+      "ipa": "/kæˈfeɪ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "We drink coffee at the cafe.",
+      "examplePt": "Nós tomamos café no café."
+    },
+    {
+      "en": "museum",
+      "pt": "museu",
+      "ipa": "/mjuˈziəm/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The museum is near the park.",
+      "examplePt": "O museu fica perto do parque."
+    },
+    {
+      "en": "bookstore",
+      "pt": "livraria",
+      "ipa": "/ˈbʊkˌstɔr/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I buy books at the bookstore.",
+      "examplePt": "Eu compro livros na livraria."
+    },
+    {
+      "en": "grocery store",
+      "pt": "mercado (de alimentos)",
+      "ipa": "/ˈɡroʊsəri stɔr/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "She buys milk at the grocery store.",
+      "examplePt": "Ela compra leite no mercado."
+    },
+    {
+      "en": "gas station",
+      "pt": "posto de gasolina",
+      "ipa": "/ɡæs ˈsteɪʃən/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The gas station is on this street.",
+      "examplePt": "O posto de gasolina fica nesta rua."
+    },
+    {
+      "en": "suburb",
+      "pt": "bairro residencial afastado do centro",
+      "ipa": "/ˈsʌbɜrb/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Her parents live in a suburb.",
+      "examplePt": "Os pais dela moram em um bairro residencial."
+    },
+    {
+      "en": "farm",
+      "pt": "fazenda; sítio",
+      "ipa": "/fɑrm/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "There are cows on the farm.",
+      "examplePt": "Há vacas na fazenda."
+    },
+    {
+      "en": "hill",
+      "pt": "colina; morro",
+      "ipa": "/hɪl/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The house is on a hill.",
+      "examplePt": "A casa fica em uma colina."
+    },
+    {
+      "en": "sky",
+      "pt": "céu",
+      "ipa": "/skaɪ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The sky is blue today.",
+      "examplePt": "O céu está azul hoje."
+    },
+    {
+      "en": "moon",
+      "pt": "lua",
+      "ipa": "/mun/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The moon is big tonight.",
+      "examplePt": "A lua está grande esta noite."
+    },
+    {
+      "en": "leaf",
+      "pt": "folha",
+      "ipa": "/lif/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The leaves are green in spring.",
+      "examplePt": "As folhas são verdes na primavera.",
+      "note": "plural: leaves"
+    },
+    {
+      "en": "seed",
+      "pt": "semente",
+      "ipa": "/sid/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "I plant seeds in the soil.",
+      "examplePt": "Eu planto sementes na terra."
+    },
+    {
+      "en": "soil",
+      "pt": "terra; solo",
+      "ipa": "/sɔɪl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The soil is wet today.",
+      "examplePt": "A terra está úmida hoje."
+    },
+    {
+      "en": "rose",
+      "pt": "rosa",
+      "ipa": "/roʊz/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "She loves roses.",
+      "examplePt": "Ela adora rosas."
+    },
+    {
+      "en": "sunflower",
+      "pt": "girassol",
+      "ipa": "/ˈsʌnˌflaʊər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Sunflowers are tall and yellow.",
+      "examplePt": "Girassóis são altos e amarelos."
+    },
+    {
+      "en": "rabbit",
+      "pt": "coelho",
+      "ipa": "/ˈræbɪt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The rabbit eats carrots.",
+      "examplePt": "O coelho come cenouras."
+    },
+    {
+      "en": "mouse",
+      "pt": "camundongo; rato pequeno",
+      "ipa": "/maʊs/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "There is a mouse in the kitchen!",
+      "examplePt": "Há um camundongo na cozinha!",
+      "note": "plural: mice"
+    },
+    {
+      "en": "bear",
+      "pt": "urso",
+      "ipa": "/ber/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Bears live in the forest.",
+      "examplePt": "Ursos vivem na floresta."
+    },
+    {
+      "en": "monkey",
+      "pt": "macaco",
+      "ipa": "/ˈmʌŋki/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The monkey eats bananas.",
+      "examplePt": "O macaco come bananas."
+    },
+    {
+      "en": "frog",
+      "pt": "sapo; rã",
+      "ipa": "/frɑɡ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Frogs live near the lake.",
+      "examplePt": "Sapos vivem perto do lago."
+    },
+    {
+      "en": "butterfly",
+      "pt": "borboleta",
+      "ipa": "/ˈbʌtərˌflaɪ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The butterfly is yellow.",
+      "examplePt": "A borboleta é amarela."
+    },
+    {
+      "en": "season",
+      "pt": "estação (do ano)",
+      "ipa": "/ˈsizən/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Spring is my favorite season.",
+      "examplePt": "A primavera é minha estação favorita."
+    },
+    {
+      "en": "autumn",
+      "pt": "outono",
+      "ipa": "/ˈɔtəm/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "In autumn, the leaves are red.",
+      "examplePt": "No outono, as folhas são vermelhas.",
+      "note": "fall é mais comum no dia a dia"
+    },
+    {
+      "en": "foggy",
+      "pt": "com neblina",
+      "ipa": "/ˈfɔɡi/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "It is foggy this morning.",
+      "examplePt": "Está com neblina esta manhã."
+    },
+    {
+      "en": "wet",
+      "pt": "molhado; úmido",
+      "ipa": "/wɛt/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "The streets are wet today.",
+      "examplePt": "As ruas estão molhadas hoje."
+    },
+    {
+      "en": "degree",
+      "pt": "grau",
+      "ipa": "/dɪˈɡri/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "It is seventy degrees today.",
+      "examplePt": "Está setenta graus hoje.",
+      "note": "nos EUA, Fahrenheit"
+    },
+    {
+      "en": "temperature",
+      "pt": "temperatura",
+      "ipa": "/ˈtɛmprətʃər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The temperature is low in winter.",
+      "examplePt": "A temperatura é baixa no inverno."
+    },
+    {
+      "en": "gloves",
+      "pt": "luvas",
+      "ipa": "/ɡlʌvz/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I wear gloves in winter.",
+      "examplePt": "Eu uso luvas no inverno."
+    },
+    {
+      "en": "scarf",
+      "pt": "cachecol",
+      "ipa": "/skɑrf/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Her scarf is red.",
+      "examplePt": "O cachecol dela é vermelho."
+    },
+    {
+      "en": "boots",
+      "pt": "botas",
+      "ipa": "/buts/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "My boots are wet.",
+      "examplePt": "Minhas botas estão molhadas."
+    },
+    {
+      "en": "sunglasses",
+      "pt": "óculos de sol",
+      "ipa": "/ˈsʌnˌɡlæsɪz/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I wear sunglasses in summer.",
+      "examplePt": "Eu uso óculos de sol no verão."
+    },
+    {
+      "en": "rainbow",
+      "pt": "arco-íris",
+      "ipa": "/ˈreɪnˌboʊ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Look at the rainbow!",
+      "examplePt": "Olha o arco-íris!"
+    }
+  ],
+  "dialogue": {
+    "title": "Um sábado na cidade com a Beatriz",
+    "setting": "Ana mostra a cidade e o parque para Beatriz em um dia de tempo variável.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Today we visit the city, Beatriz. First, coffee at the cafe near the park.",
+        "pt": "Hoje nós visitamos a cidade, Beatriz. Primeiro, café no café perto do parque."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Great! The sky is blue and the sun is warm. I wear my sunglasses.",
+        "pt": "Ótimo! O céu está azul e o sol está agradável. Eu uso meus óculos de sol."
+      },
+      {
+        "speaker": "Ana",
+        "en": "The museum is next to the park, and the bookstore is on this street.",
+        "pt": "O museu fica ao lado do parque, e a livraria fica nesta rua."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Look at the flowers and the trees! The leaves are green and beautiful.",
+        "pt": "Olha as flores e as árvores! As folhas estão verdes e bonitas."
+      },
+      {
+        "speaker": "Ana",
+        "en": "In autumn, the leaves are red and yellow. Autumn is my favorite season.",
+        "pt": "No outono, as folhas são vermelhas e amarelas. O outono é minha estação favorita."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "There is a rabbit near the tree, and a butterfly on the rose!",
+        "pt": "Há um coelho perto da árvore, e uma borboleta na rosa!"
+      },
+      {
+        "speaker": "Ana",
+        "en": "And a frog near the lake. My dog loves this park, but he is at home today.",
+        "pt": "E um sapo perto do lago. Meu cachorro adora este parque, mas ele está em casa hoje."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "It is cold now. The temperature is fifty degrees.",
+        "pt": "Está frio agora. A temperatura está cinquenta graus."
+      },
+      {
+        "speaker": "Ana",
+        "en": "In winter, I wear gloves, a scarf, boots and a coat here.",
+        "pt": "No inverno, eu uso luvas, cachecol, botas e casaco aqui."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Look! Rain, and then a rainbow! The weather is crazy here.",
+        "pt": "Olha! Chuva, e depois um arco-íris! O tempo é louco aqui."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Welcome to my city, Beatriz. Tomorrow we take the bus to the farm on the hill.",
+        "pt": "Bem-vinda à minha cidade, Beatriz. Amanhã nós pegamos o ônibus para a fazenda na colina."
+      }
+    ]
+  }
+}

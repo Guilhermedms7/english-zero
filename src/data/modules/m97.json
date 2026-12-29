@@ -1,0 +1,617 @@
+{
+  "canDo": [
+    "Explico causas e efeitos com affect e determine",
+    "Falo de problemas, soluções e realizações",
+    "Comparo, estimo e descrevo diferenças"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Ana, I have a problem with the report. The numbers vary a lot.",
+        "pt": "Ana, tenho um problema com o relatório. Os números variam muito.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "Let's examine the data together. First, define your goal clearly.",
+        "pt": "Vamos examinar os dados juntas. Primeiro, defina seu objetivo com clareza.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I realized that one mistake affected all the results.",
+        "pt": "Percebi que um erro afetou todos os resultados.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "That happens to everyone. Compare this report with the last one.",
+        "pt": "Isso acontece com todo mundo. Compare este relatório com o último.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Good advice, Tom. Beatriz, are you aware of the deadline on Friday?",
+        "pt": "Bom conselho, Tom. Beatriz, você está ciente do prazo na sexta-feira?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Yes. I intend to solve this today and gain more experience.",
+        "pt": "Sim. Pretendo resolver isso hoje e ganhar mais experiência.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "Your progress is great. This feedback will enable you to decide better.",
+        "pt": "Seu progresso é ótimo. Este feedback vai permitir que você decida melhor.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I suppose the solution is simple: remove the wrong numbers.",
+        "pt": "Acho que a solução é simples: remover os números errados.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "You are right! The report consists of three parts, and part two was wrong.",
+        "pt": "Você tem razão! O relatório consiste em três partes, e a parte dois estava errada.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "Perfect. You sought help, solved the problem and treated the team well. Great career skills!",
+        "pt": "Perfeito. Você buscou ajuda, resolveu o problema e tratou a equipe bem. Ótimas habilidades para a carreira!",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Escritório no fim do dia: Ana ajuda Beatriz com um problema do projeto; Tom passa para ajudar.",
+    "title": "Ana mentora Beatriz no projeto"
+  },
+  "goal": "Usar verbos essenciais como affect, realize, solve e enable com os padrões certos.",
+  "icon": "🧩",
+  "id": "m97",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Affect é o verbo afetar; effect é o substantivo efeito.",
+          "options": [
+            "effected",
+            "affected",
+            "realized"
+          ],
+          "prompt": "Complete: “The weather ___ our plans yesterday.” (afetou)"
+        },
+        {
+          "answer": 1,
+          "explanation": "Realize é perceber, dar-se conta de algo.",
+          "options": [
+            "Realizei que eu estava errado (cumpri)",
+            "Percebi que eu estava errado",
+            "Decidi estar errado"
+          ],
+          "prompt": "“I realized that I was wrong” significa…"
+        },
+        {
+          "answer": 0,
+          "audio": "The team consists of five people.",
+          "explanation": "Você ouviu The team consists of five people, sem passiva.",
+          "options": [
+            "The team consists of five people.",
+            "The team is consisted of five people.",
+            "The team consists five people."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "A expressão é it occurred to me: me ocorreu/percebi de repente.",
+          "options": [
+            "It occurred me that I forgot my keys.",
+            "It was occurred to me my keys.",
+            "It occurred to me that I forgot my keys."
+          ],
+          "prompt": "Qual frase está correta?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Stress can affect your health and your sleep.",
+          "pt": "O estresse pode afetar sua saúde e seu sono."
+        },
+        {
+          "en": "We need to determine the cause of the problem.",
+          "pt": "Precisamos determinar a causa do problema."
+        },
+        {
+          "en": "Ana realized that she had left her phone at the office.",
+          "pt": "Ana percebeu que tinha deixado o celular no escritório."
+        },
+        {
+          "en": "The course consists of ten lessons and a final project.",
+          "pt": "O curso consiste em dez lições e um projeto final."
+        },
+        {
+          "en": "Please remain calm and obtain permission first.",
+          "pt": "Por favor, permaneça calmo e obtenha permissão primeiro."
+        }
+      ],
+      "focus": "affect / determine / establish / realize / consist of",
+      "theory": [
+        "Affect é afetar/influenciar: The weather affects my mood. Determine é determinar/decidir com base em fatos: We need to determine the cause. Establish é estabelecer/fundar: establish a company, establish rules. Obtain é obter, mais formal que get: obtain permission, obtain information. Em textos formais e no trabalho, obtain e establish aparecem muito.",
+        "Exist é existir: Does life exist on other planets? Remain é permanecer/continuar: remain calm, remain silent, only two days remain. Occur é ocorrer/acontecer, formal: The accident occurred at night; e a expressão it occurred to me (me ocorreu / percebi de repente). Realize é perceber/dar-se conta: I realized that I was wrong. Represent é representar: She represents the company. Contain é conter: The box contains books. Consist of é consistir em/ser formado por: The team consists of five people.",
+        "Repare nos padrões: affect + substantivo; determine + whether/how/what; realize + that; consist of + substantivo. Consist of não vai para a passiva nem para o contínuo: diga The course consists of ten lessons, nunca “is consisted of”."
+      ],
+      "tip": {
+        "text": "Affect é verbo (afetar); effect é substantivo (efeito), que você já conhece: The rain affected the game. The effect was clear. E realize não é “realizar um sonho”: é perceber. Realizar um sonho é make a dream come true.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Afetar, existir e perceber"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Enable + pessoa + to: enables us to work.",
+          "options": [
+            "work",
+            "to work",
+            "working"
+          ],
+          "prompt": "Complete: “The internet enables us ___ from home.”"
+        },
+        {
+          "answer": 0,
+          "explanation": "Gain é ganhar/obter: gain experience, gain confidence.",
+          "options": [
+            "ganhar experiência",
+            "perder experiência",
+            "ensinar experiência"
+          ],
+          "prompt": "“Gain experience” significa…"
+        },
+        {
+          "answer": 0,
+          "audio": "She intends to remove the name from the list.",
+          "explanation": "Intend to remove: pretende remover/retirar.",
+          "options": [
+            "Ela pretende remover o nome da lista.",
+            "Ela pretende estender a lista.",
+            "Ela pretende definir a lista."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "A colocação é be aware of: estar ciente de.",
+          "options": [
+            "about",
+            "for",
+            "of"
+          ],
+          "prompt": "Complete: “Be aware ___ the deadline.”"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Beatriz gained confidence and solved the problem alone.",
+          "pt": "Beatriz ganhou confiança e resolveu o problema sozinha."
+        },
+        {
+          "en": "This app enables students to practice every day.",
+          "pt": "Este aplicativo permite que alunos pratiquem todos os dias."
+        },
+        {
+          "en": "Are you aware of the risks of this decision?",
+          "pt": "Você está ciente dos riscos desta decisão?"
+        },
+        {
+          "en": "Ana intends to extend the deadline by two days.",
+          "pt": "Ana pretende prorrogar o prazo por dois dias."
+        },
+        {
+          "en": "He suffers from headaches when he works late.",
+          "pt": "Ele sofre de dores de cabeça quando trabalha até tarde."
+        }
+      ],
+      "focus": "solve / gain / enable / be aware of / intend to",
+      "theory": [
+        "Relate é relacionar/ter relação: relate to a topic, be related to (estar relacionado a). Suffer é sofrer: suffer from headaches (sofrer de dores de cabeça). Solve é resolver: solve a problem, solve a mystery. Gain é ganhar/obter aos poucos: gain experience, gain confidence, gain weight. Repare: gain experience e gain confidence são colocações clássicas de currículo e entrevista.",
+        "Enable é permitir/possibilitar: enable someone to do something. Technology enables us to work from home. Aware é ciente/consciente: be aware of the risks, be aware that… Particular é específico/determinado: a particular reason, in particular (em particular). Define é definir: define a word, define your goals. Intend é pretender: intend to do something. Remove é remover/retirar: remove your shoes, remove a name from the list. Extend é estender/prorrogar: extend the deadline, extend your stay.",
+        "Padrões para guardar: enable + pessoa + to; intend + to; be aware of + substantivo; suffer from + doença/problema; be related to + substantivo."
+      ],
+      "tip": {
+        "text": "Particular não é “particular = privado” na maioria dos casos: a particular reason é uma razão específica. E aware pede of: be aware of the problem, nunca “aware about/of that” misturado.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Resolver, ganhar e permitir"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Seek é irregular: seek – sought – sought.",
+          "options": [
+            "seeked",
+            "sought",
+            "seeked advice"
+          ],
+          "prompt": "O passado de seek é…"
+        },
+        {
+          "answer": 0,
+          "explanation": "Differ from: diferir de; aqui, de pessoa para pessoa.",
+          "options": [
+            "from",
+            "with",
+            "of"
+          ],
+          "prompt": "Complete: “Opinions differ ___ person to person.”"
+        },
+        {
+          "answer": 0,
+          "audio": "We estimate the cost at five hundred dollars.",
+          "explanation": "Você ouviu We estimate the cost at five hundred dollars.",
+          "options": [
+            "We estimate the cost at five hundred dollars.",
+            "We estimate the coast at five hundred dollars.",
+            "We estimate the cost at five hundred doctors."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "I suppose so é acho que sim, com pouca certeza.",
+          "options": [
+            "Tenho certeza absoluta",
+            "Suponho que não",
+            "Acho que sim"
+          ],
+          "prompt": "“I suppose so” significa…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We estimate that the project will cost ten thousand dollars.",
+          "pt": "Estimamos que o projeto custará dez mil dólares."
+        },
+        {
+          "en": "Compare this report with last year's report.",
+          "pt": "Compare este relatório com o relatório do ano passado."
+        },
+        {
+          "en": "Prices vary from city to city, and opinions differ too.",
+          "pt": "Os preços variam de cidade para cidade, e as opiniões também diferem."
+        },
+        {
+          "en": "Beatriz sought advice from Ana before the presentation.",
+          "pt": "Beatriz buscou conselho de Ana antes da apresentação."
+        },
+        {
+          "en": "The doctor examined the patient and treated her well.",
+          "pt": "O médico examinou a paciente e a tratou bem."
+        }
+      ],
+      "focus": "estimate / suppose / compare / seek / differ from",
+      "theory": [
+        "Estimate é estimar: estimate the cost, estimate that… Suppose é supor/imaginar: I suppose so (acho que sim), suppose that we leave early. Compare é comparar: compare A with B, compared with last year. Seek é buscar/procurar, formal: seek advice, seek help; passado irregular sought. Examine é examinar: examine the evidence, examine a patient.",
+        "State é afirmar/declarar, formal: state that the report is ready. Vary é variar: Prices vary from city to city. Differ é diferir/ser diferente: differ from. Operate é operar/funcionar: operate a machine, the company operates in ten countries. Treat é tratar: treat someone well, treat a patient, treat a problem seriously.",
+        "Padrões finais: compare A with B; vary from… to…; differ from + substantivo; seek + substantivo (advice/help); state + that. Com esses verbos, Ana escreve relatórios, apresenta resultados e mentora Beatriz com precisão."
+      ],
+      "tip": {
+        "text": "Seek é o primo formal de look for: em textos e notícias, seek advice/help. O passado é sought: She sought advice from her mentor. Não existe “seeked”.",
+        "title": "Macete"
+      },
+      "title": "Estimar, comparar e diferir"
+    }
+  ],
+  "number": 97,
+  "section": "B1",
+  "subtitle": "Os verbos de alta frequência para explicar, decidir e resolver",
+  "title": "Verbos que faltavam",
+  "vocab": [
+    {
+      "en": "affect",
+      "exampleEn": "Rain can affect traffic in the city.",
+      "examplePt": "A chuva pode afetar o trânsito na cidade.",
+      "ipa": "/əˈfekt/",
+      "lesson": 1,
+      "note": "verbo; effect (substantivo) = efeito",
+      "pos": "verbo",
+      "pt": "afetar; influenciar"
+    },
+    {
+      "en": "determine",
+      "exampleEn": "We must determine the cause of the problem.",
+      "examplePt": "Devemos determinar a causa do problema.",
+      "ipa": "/dɪˈtɜːrmɪn/",
+      "lesson": 1,
+      "note": "determine whether/how = determinar se/como",
+      "pos": "verbo",
+      "pt": "determinar; decidir"
+    },
+    {
+      "en": "establish",
+      "exampleEn": "They established the company in 2010.",
+      "examplePt": "Eles fundaram a empresa em 2010.",
+      "ipa": "/ɪˈstæblɪʃ/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "estabelecer; fundar"
+    },
+    {
+      "en": "obtain",
+      "exampleEn": "You need to obtain permission first.",
+      "examplePt": "Você precisa obter permissão primeiro.",
+      "ipa": "/əbˈteɪn/",
+      "lesson": 1,
+      "note": "formal; no dia a dia, get",
+      "pos": "verbo",
+      "pt": "obter"
+    },
+    {
+      "en": "exist",
+      "exampleEn": "Does this word exist in Portuguese?",
+      "examplePt": "Esta palavra existe em português?",
+      "ipa": "/ɪɡˈzɪst/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "existir"
+    },
+    {
+      "en": "remain",
+      "exampleEn": "Please remain calm during the test.",
+      "examplePt": "Por favor, permaneça calmo durante a prova.",
+      "ipa": "/rɪˈmeɪn/",
+      "lesson": 1,
+      "note": "remain + adjetivo: remain calm/silent",
+      "pos": "verbo",
+      "pt": "permanecer; continuar"
+    },
+    {
+      "en": "occur",
+      "exampleEn": "The accident occurred at night.",
+      "examplePt": "O acidente ocorreu à noite.",
+      "ipa": "/əˈkɜːr/",
+      "lesson": 1,
+      "note": "passado: occurred; it occurred to me = me ocorreu",
+      "pos": "verbo",
+      "pt": "ocorrer; acontecer"
+    },
+    {
+      "en": "realize",
+      "exampleEn": "I realized that I was late.",
+      "examplePt": "Percebi que estava atrasado.",
+      "ipa": "/ˈriːəlaɪz/",
+      "lesson": 1,
+      "note": "grafia americana com z; não é realizar um sonho",
+      "pos": "verbo",
+      "pt": "perceber; dar-se conta"
+    },
+    {
+      "en": "represent",
+      "exampleEn": "She represents the company at meetings.",
+      "examplePt": "Ela representa a empresa em reuniões.",
+      "ipa": "/ˌreprɪˈzent/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "representar"
+    },
+    {
+      "en": "contain",
+      "exampleEn": "This box contains old books.",
+      "examplePt": "Esta caixa contém livros antigos.",
+      "ipa": "/kənˈteɪn/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "conter"
+    },
+    {
+      "en": "consist of",
+      "exampleEn": "The team consists of five people.",
+      "examplePt": "A equipe é formada por cinco pessoas.",
+      "ipa": "/kənˈsɪst əv/",
+      "lesson": 1,
+      "note": "sem passiva: nunca is consisted of",
+      "pos": "verbo",
+      "pt": "consistir em; ser formado por"
+    },
+    {
+      "en": "relate",
+      "exampleEn": "This question relates to the last lesson.",
+      "examplePt": "Esta pergunta tem relação com a última lição.",
+      "ipa": "/rɪˈleɪt/",
+      "lesson": 2,
+      "note": "be related to = estar relacionado a",
+      "pos": "verbo",
+      "pt": "relacionar; ter relação"
+    },
+    {
+      "en": "suffer",
+      "exampleEn": "He suffers from headaches.",
+      "examplePt": "Ele sofre de dores de cabeça.",
+      "ipa": "/ˈsʌfər/",
+      "lesson": 2,
+      "note": "suffer from + doença/problema",
+      "pos": "verbo",
+      "pt": "sofrer"
+    },
+    {
+      "en": "solve",
+      "exampleEn": "We solved the problem together.",
+      "examplePt": "Resolvemos o problema juntos.",
+      "ipa": "/sɑːlv/",
+      "lesson": 2,
+      "note": "solve a problem/mystery",
+      "pos": "verbo",
+      "pt": "resolver"
+    },
+    {
+      "en": "gain",
+      "exampleEn": "She gained experience in her first job.",
+      "examplePt": "Ela ganhou experiência no primeiro emprego.",
+      "ipa": "/ɡeɪn/",
+      "lesson": 2,
+      "note": "gain experience/confidence/weight",
+      "pos": "verbo",
+      "pt": "ganhar; obter"
+    },
+    {
+      "en": "enable",
+      "exampleEn": "Technology enables us to work from home.",
+      "examplePt": "A tecnologia nos permite trabalhar de casa.",
+      "ipa": "/ɪˈneɪbl/",
+      "lesson": 2,
+      "note": "enable + pessoa + to",
+      "pos": "verbo",
+      "pt": "permitir; possibilitar"
+    },
+    {
+      "en": "aware",
+      "exampleEn": "Are you aware of the risks?",
+      "examplePt": "Você está ciente dos riscos?",
+      "ipa": "/əˈwer/",
+      "lesson": 2,
+      "note": "be aware of = estar ciente de",
+      "pos": "adjetivo",
+      "pt": "ciente; consciente"
+    },
+    {
+      "en": "particular",
+      "exampleEn": "Is there a particular reason for this?",
+      "examplePt": "Há uma razão específica para isso?",
+      "ipa": "/pərˈtɪkjələr/",
+      "lesson": 2,
+      "note": "in particular = em particular",
+      "pos": "adjetivo",
+      "pt": "específico; determinado"
+    },
+    {
+      "en": "define",
+      "exampleEn": "Can you define this word?",
+      "examplePt": "Você consegue definir esta palavra?",
+      "ipa": "/dɪˈfaɪn/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "definir"
+    },
+    {
+      "en": "intend",
+      "exampleEn": "I intend to study tonight.",
+      "examplePt": "Pretendo estudar hoje à noite.",
+      "ipa": "/ɪnˈtend/",
+      "lesson": 2,
+      "note": "intend to + verbo",
+      "pos": "verbo",
+      "pt": "pretender"
+    },
+    {
+      "en": "remove",
+      "exampleEn": "Please remove your shoes.",
+      "examplePt": "Por favor, retire os sapatos.",
+      "ipa": "/rɪˈmuːv/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "remover; retirar"
+    },
+    {
+      "en": "extend",
+      "exampleEn": "Can we extend the deadline?",
+      "examplePt": "Podemos prorrogar o prazo?",
+      "ipa": "/ɪkˈstend/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "estender; prorrogar"
+    },
+    {
+      "en": "estimate",
+      "exampleEn": "We estimate the cost at five hundred dollars.",
+      "examplePt": "Estimamos o custo em quinhentos dólares.",
+      "ipa": "/ˈestɪmeɪt/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "estimar"
+    },
+    {
+      "en": "suppose",
+      "exampleEn": "I suppose the meeting is at nine.",
+      "examplePt": "Acho que a reunião é às nove.",
+      "ipa": "/səˈpoʊz/",
+      "lesson": 3,
+      "note": "I suppose so = acho que sim",
+      "pos": "verbo",
+      "pt": "supor; imaginar"
+    },
+    {
+      "en": "compare",
+      "exampleEn": "Compare the two reports carefully.",
+      "examplePt": "Compare os dois relatórios com cuidado.",
+      "ipa": "/kəmˈper/",
+      "lesson": 3,
+      "note": "compare A with B",
+      "pos": "verbo",
+      "pt": "comparar"
+    },
+    {
+      "en": "seek",
+      "exampleEn": "Seek advice from your mentor.",
+      "examplePt": "Busque conselho do seu mentor.",
+      "ipa": "/siːk/",
+      "lesson": 3,
+      "note": "irregular: passado/particípio sought",
+      "pos": "verbo",
+      "pt": "buscar; procurar"
+    },
+    {
+      "en": "examine",
+      "exampleEn": "The doctor examined the patient.",
+      "examplePt": "O médico examinou a paciente.",
+      "ipa": "/ɪɡˈzæmɪn/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "examinar"
+    },
+    {
+      "en": "state",
+      "exampleEn": "The report states that sales increased.",
+      "examplePt": "O relatório afirma que as vendas aumentaram.",
+      "ipa": "/steɪt/",
+      "lesson": 3,
+      "note": "formal; state that…",
+      "pos": "verbo",
+      "pt": "afirmar; declarar"
+    },
+    {
+      "en": "vary",
+      "exampleEn": "Prices vary from city to city.",
+      "examplePt": "Os preços variam de cidade para cidade.",
+      "ipa": "/ˈveri/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "variar"
+    },
+    {
+      "en": "differ",
+      "exampleEn": "Opinions differ from person to person.",
+      "examplePt": "As opiniões diferem de pessoa para pessoa.",
+      "ipa": "/ˈdɪfər/",
+      "lesson": 3,
+      "note": "differ from = diferir de",
+      "pos": "verbo",
+      "pt": "diferir; ser diferente"
+    },
+    {
+      "en": "operate",
+      "exampleEn": "Do you know how to operate this machine?",
+      "examplePt": "Você sabe como operar esta máquina?",
+      "ipa": "/ˈɑːpəreɪt/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "operar; funcionar"
+    },
+    {
+      "en": "treat",
+      "exampleEn": "Treat everyone with respect.",
+      "examplePt": "Trate todo mundo com respeito.",
+      "ipa": "/triːt/",
+      "lesson": 3,
+      "note": "treat someone well; treat a patient",
+      "pos": "verbo",
+      "pt": "tratar"
+    }
+  ]
+}

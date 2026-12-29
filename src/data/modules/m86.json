@@ -1,0 +1,597 @@
+{
+  "id": "m86",
+  "section": "A1",
+  "number": 86,
+  "title": "Escola, trabalho e tecnologia básica",
+  "subtitle": "Objetos e verbos do dia a dia",
+  "goal": "Nomear objetos da escola e do escritório, falar de tecnologia básica e pedir ajuda com frases simples.",
+  "canDo": [
+    "Nomeio objetos da sala de aula e da mesa de trabalho",
+    "Falo de internet, e-mail e arquivos com frases curtas",
+    "Peço ajuda e explico um problema simples de tecnologia"
+  ],
+  "icon": "💻",
+  "lessons": [
+    {
+      "title": "Na sala de aula",
+      "focus": "classroom · desk · whiteboard · textbook · dictionary",
+      "theory": [
+        "Beatriz visita a escola de inglês de Ana. A sala é classroom, a mesa do aluno é desk e o quadro branco é whiteboard. O marcador do quadro é marker, a borracha é eraser e a régua é ruler.",
+        "O livro do curso é textbook e o dicionário é dictionary — o melhor amigo de quem está começando. Binder é a pasta com argolas onde Beatriz guarda as folhas. Principal é o diretor ou a diretora da escola, e cafeteria é o refeitório.",
+        "Frases simples resolvem: The dictionary is on my desk. Can I use your eraser, please? Ms. Carter writes on the whiteboard."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Desk é a mesa de estudo/trabalho; table é mesa em geral, como a da cozinha. E principal aqui é diretor(a), não 'principal'."
+      },
+      "examples": [
+        {
+          "en": "The classroom is big and bright.",
+          "pt": "A sala de aula é grande e clara."
+        },
+        {
+          "en": "My textbook and dictionary are on the desk.",
+          "pt": "Meu livro do curso e meu dicionário estão na mesa."
+        },
+        {
+          "en": "Ms. Carter writes new words on the whiteboard.",
+          "pt": "A Ms. Carter escreve palavras novas no quadro branco."
+        },
+        {
+          "en": "Can I use your eraser and ruler, please?",
+          "pt": "Posso usar sua borracha e sua régua, por favor?"
+        },
+        {
+          "en": "Students eat lunch in the cafeteria.",
+          "pt": "Os alunos almoçam no refeitório."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Onde os alunos almoçam na escola?",
+          "options": [
+            "in the classroom",
+            "in the library",
+            "in the cafeteria"
+          ],
+          "answer": 2,
+          "explanation": "Cafeteria é o refeitório da escola."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "The marker is on the desk.",
+            "The marker is in the bag.",
+            "The ruler is on the desk."
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu 'The marker is on the desk'.",
+          "audio": "The marker is on the desk."
+        },
+        {
+          "prompt": "Para procurar uma palavra nova, Beatriz usa:",
+          "options": [
+            "a binder",
+            "a dictionary",
+            "an eraser"
+          ],
+          "answer": 1,
+          "explanation": "Dictionary é o dicionário; binder é pasta e eraser é borracha."
+        },
+        {
+          "prompt": "Quem é a principal?",
+          "options": [
+            "a aluna nova",
+            "a diretora da escola",
+            "a professora de arte"
+          ],
+          "answer": 1,
+          "explanation": "Principal é o diretor ou a diretora da escola."
+        }
+      ]
+    },
+    {
+      "title": "Na mesa de trabalho",
+      "focus": "scissors · stapler · calculator · printer · monitor",
+      "theory": [
+        "No escritório e em casa, a mesa tem: scissors (tesoura), glue (cola), tape (fita adesiva), stapler (grampeador) e calculator (calculadora). São objetos pequenos, mas aparecem todo dia.",
+        "Na tecnologia: webcam é a câmera do computador, monitor é a tela grande da mesa, printer é impressora, projector é projetor, microphone é microfone e cable é cabo — o do carregador, por exemplo.",
+        "Com can e present simple, você descreve a rotina: I use a calculator at work. She prints documents every day. Can you help me with the printer?"
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Scissors é plural, como glasses: The scissors are on the desk. E webcam junta web + camera: é a câmera para chamadas de vídeo."
+      },
+      "examples": [
+        {
+          "en": "The scissors and the glue are in the drawer.",
+          "pt": "A tesoura e a cola estão na gaveta."
+        },
+        {
+          "en": "Ana uses a calculator and a stapler at work.",
+          "pt": "Ana usa calculadora e grampeador no trabalho."
+        },
+        {
+          "en": "The monitor is bigger than my laptop screen.",
+          "pt": "O monitor é maior que a tela do meu laptop."
+        },
+        {
+          "en": "We need a cable for the projector.",
+          "pt": "Precisamos de um cabo para o projetor."
+        },
+        {
+          "en": "Can you help me with the printer, please?",
+          "pt": "Você pode me ajudar com a impressora, por favor?"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual objeto corta papel?",
+          "options": [
+            "stapler",
+            "scissors",
+            "tape"
+          ],
+          "answer": 1,
+          "explanation": "Scissors é tesoura; stapler grampeia e tape é fita adesiva."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Preciso de um microfone.",
+            "Preciso de um monitor.",
+            "Preciso de um cabo."
+          ],
+          "answer": 2,
+          "explanation": "Você ouviu 'I need a cable' — cable é cabo.",
+          "audio": "I need a cable."
+        },
+        {
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "The scissors is new.",
+            "The scissors are new.",
+            "The scissor are new."
+          ],
+          "answer": 1,
+          "explanation": "Scissors é plural: are."
+        },
+        {
+          "prompt": "Para contas rápidas no trabalho, Ana usa:",
+          "options": [
+            "a calculator",
+            "a microphone",
+            "a projector"
+          ],
+          "answer": 0,
+          "explanation": "Calculator é a calculadora."
+        }
+      ]
+    },
+    {
+      "title": "Internet e verbos do dia a dia",
+      "focus": "wifi · internet · username · print · search",
+      "theory": [
+        "Beatriz quer se conectar: wifi é a rede sem fio e internet é a internet. Para entrar em um site, ela digita username (nome de usuário) e a senha. Na pausa do almoço, o lunch break, ela ouve música com earbuds, os fones sem fio pequenos.",
+        "Dois verbos novos: print, imprimir, e search, pesquisar/buscar. I print my homework at school. Search for the word in the dictionary. Na escola, quiz é um teste rápido e curto; art é arte e sports são esportes.",
+        "Ontem, Beatriz já usou tudo isso: Yesterday, she printed her homework and searched for new words. Past simple básico, só para contar o que já aconteceu."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Username é o nome de usuário; password, que você já conhece, é a senha. E quiz é um teste curto e rápido, menor que um test."
+      },
+      "examples": [
+        {
+          "en": "The wifi is fast in the classroom.",
+          "pt": "O wifi é rápido na sala de aula."
+        },
+        {
+          "en": "I search for new words on the internet.",
+          "pt": "Pesquiso palavras novas na internet."
+        },
+        {
+          "en": "Beatriz prints her homework at school.",
+          "pt": "Beatriz imprime a lição de casa na escola."
+        },
+        {
+          "en": "We have a short quiz about art today.",
+          "pt": "Temos um teste rápido sobre arte hoje."
+        },
+        {
+          "en": "Yesterday, Ana helped Beatriz with her username.",
+          "pt": "Ontem, Ana ajudou Beatriz com o nome de usuário dela."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "O que Beatriz digita para entrar no site?",
+          "options": [
+            "her username and password",
+            "her lunch break",
+            "her earbuds"
+          ],
+          "answer": 0,
+          "explanation": "Username e password são o login: usuário e senha."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "Search for the word, please.",
+            "Print the word, please.",
+            "Write the word, please."
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu 'Search for the word' — pesquise a palavra.",
+          "audio": "Search for the word, please."
+        },
+        {
+          "prompt": "Um quiz é:",
+          "options": [
+            "um teste longo e difícil",
+            "um teste curto e rápido",
+            "uma aula de esportes"
+          ],
+          "answer": 1,
+          "explanation": "Quiz é o teste curto e rápido do dia a dia."
+        },
+        {
+          "prompt": "No lunch break, Beatriz:",
+          "options": [
+            "dorme na sala de aula",
+            "faz uma prova longa",
+            "almoça e descansa um pouco"
+          ],
+          "answer": 2,
+          "explanation": "Lunch break é a pausa do almoço."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "classroom",
+      "pt": "sala de aula",
+      "ipa": "/ˈklæsˌrum/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Our classroom is bright.",
+      "examplePt": "Nossa sala de aula é clara."
+    },
+    {
+      "en": "principal",
+      "pt": "diretor(a) da escola",
+      "ipa": "/ˈprɪnsəpəl/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The principal is friendly.",
+      "examplePt": "A diretora é simpática."
+    },
+    {
+      "en": "cafeteria",
+      "pt": "refeitório",
+      "ipa": "/ˌkæfəˈtɪriə/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "We eat in the cafeteria.",
+      "examplePt": "Comemos no refeitório."
+    },
+    {
+      "en": "desk",
+      "pt": "mesa (de estudo/trabalho)",
+      "ipa": "/dɛsk/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "My books are on the desk.",
+      "examplePt": "Meus livros estão na mesa."
+    },
+    {
+      "en": "whiteboard",
+      "pt": "quadro branco",
+      "ipa": "/ˈwaɪtˌbɔrd/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Write the word on the whiteboard.",
+      "examplePt": "Escreva a palavra no quadro branco."
+    },
+    {
+      "en": "marker",
+      "pt": "marcador (de quadro); caneta marcadora",
+      "ipa": "/ˈmɑrkər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The marker is blue.",
+      "examplePt": "O marcador é azul."
+    },
+    {
+      "en": "eraser",
+      "pt": "borracha",
+      "ipa": "/ɪˈreɪsər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Can I use your eraser?",
+      "examplePt": "Posso usar sua borracha?"
+    },
+    {
+      "en": "ruler",
+      "pt": "régua",
+      "ipa": "/ˈrulər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The ruler is in my backpack.",
+      "examplePt": "A régua está na minha mochila."
+    },
+    {
+      "en": "textbook",
+      "pt": "livro didático; livro do curso",
+      "ipa": "/ˈtɛkstˌbʊk/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Open your textbook, please.",
+      "examplePt": "Abra seu livro do curso, por favor."
+    },
+    {
+      "en": "dictionary",
+      "pt": "dicionário",
+      "ipa": "/ˈdɪkʃəˌnɛri/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Search for the word in the dictionary.",
+      "examplePt": "Procure a palavra no dicionário."
+    },
+    {
+      "en": "binder",
+      "pt": "pasta com argolas; fichário",
+      "ipa": "/ˈbaɪndər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Her notes are in a binder.",
+      "examplePt": "As anotações dela estão em um fichário."
+    },
+    {
+      "en": "scissors",
+      "pt": "tesoura",
+      "ipa": "/ˈsɪzərz/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The scissors are on the desk.",
+      "examplePt": "A tesoura está na mesa."
+    },
+    {
+      "en": "glue",
+      "pt": "cola",
+      "ipa": "/ɡlu/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We need glue for the poster.",
+      "examplePt": "Precisamos de cola para o cartaz."
+    },
+    {
+      "en": "tape",
+      "pt": "fita adesiva",
+      "ipa": "/teɪp/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Put tape on the box.",
+      "examplePt": "Coloque fita adesiva na caixa."
+    },
+    {
+      "en": "stapler",
+      "pt": "grampeador",
+      "ipa": "/ˈsteɪplər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The stapler is in the drawer.",
+      "examplePt": "O grampeador está na gaveta."
+    },
+    {
+      "en": "calculator",
+      "pt": "calculadora",
+      "ipa": "/ˈkælkjəˌleɪtər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Use a calculator for big numbers.",
+      "examplePt": "Use uma calculadora para números grandes."
+    },
+    {
+      "en": "webcam",
+      "pt": "webcam (câmera do computador)",
+      "ipa": "/ˈwɛbˌkæm/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "My webcam is new.",
+      "examplePt": "Minha webcam é nova.",
+      "note": "web + camera"
+    },
+    {
+      "en": "monitor",
+      "pt": "monitor (tela)",
+      "ipa": "/ˈmɑnɪtər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The monitor is new.",
+      "examplePt": "O monitor é novo."
+    },
+    {
+      "en": "printer",
+      "pt": "impressora",
+      "ipa": "/ˈprɪntər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The printer is slow today.",
+      "examplePt": "A impressora está lenta hoje."
+    },
+    {
+      "en": "projector",
+      "pt": "projetor",
+      "ipa": "/prəˈdʒɛktər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The teacher uses a projector in class.",
+      "examplePt": "A professora usa um projetor na aula."
+    },
+    {
+      "en": "microphone",
+      "pt": "microfone",
+      "ipa": "/ˈmaɪkrəˌfoʊn/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Speak into the microphone, please.",
+      "examplePt": "Fale no microfone, por favor."
+    },
+    {
+      "en": "cable",
+      "pt": "cabo",
+      "ipa": "/ˈkeɪbəl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "I need a cable for my phone.",
+      "examplePt": "Preciso de um cabo para meu celular."
+    },
+    {
+      "en": "wifi",
+      "pt": "wifi; rede sem fio",
+      "ipa": "/ˈwaɪfaɪ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Is there wifi in the cafeteria?",
+      "examplePt": "Tem wifi no refeitório?"
+    },
+    {
+      "en": "internet",
+      "pt": "internet",
+      "ipa": "/ˈɪntərˌnɛt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I study English on the internet.",
+      "examplePt": "Estudo inglês na internet."
+    },
+    {
+      "en": "username",
+      "pt": "nome de usuário",
+      "ipa": "/ˈjuzərˌneɪm/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Type your username here.",
+      "examplePt": "Digite seu nome de usuário aqui."
+    },
+    {
+      "en": "lunch break",
+      "pt": "pausa do almoço",
+      "ipa": "/lʌntʃ breɪk/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "We rest during the lunch break.",
+      "examplePt": "Descansamos durante a pausa do almoço."
+    },
+    {
+      "en": "quiz",
+      "pt": "teste curto e rápido",
+      "ipa": "/kwɪz/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "We have a quiz on Friday.",
+      "examplePt": "Temos um teste rápido na sexta-feira."
+    },
+    {
+      "en": "art",
+      "pt": "arte",
+      "ipa": "/ɑrt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Beatriz loves art and music.",
+      "examplePt": "Beatriz ama arte e música."
+    },
+    {
+      "en": "sports",
+      "pt": "esportes",
+      "ipa": "/spɔrts/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "He plays sports on Saturday.",
+      "examplePt": "Ele pratica esportes no sábado."
+    },
+    {
+      "en": "print",
+      "pt": "imprimir",
+      "ipa": "/prɪnt/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Print the document, please.",
+      "examplePt": "Imprima o documento, por favor."
+    },
+    {
+      "en": "search",
+      "pt": "pesquisar; buscar",
+      "ipa": "/sɜrtʃ/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Search for the address on the internet.",
+      "examplePt": "Pesquise o endereço na internet."
+    },
+    {
+      "en": "earbuds",
+      "pt": "fones de ouvido sem fio (pequenos)",
+      "ipa": "/ˈɪrˌbʌdz/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "My earbuds are in my pocket.",
+      "examplePt": "Meus fones sem fio estão no meu bolso."
+    }
+  ],
+  "dialogue": {
+    "title": "O primeiro dia na escola",
+    "setting": "Ana mostra a escola de inglês para Beatriz.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "This is your classroom, Beatriz. Your desk is near the whiteboard.",
+        "pt": "Esta é sua sala de aula, Beatriz. Sua mesa fica perto do quadro branco."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "I have a notebook, a pencil, and my textbook. I need a dictionary too.",
+        "pt": "Tenho um caderno, um lápis e meu livro do curso. Preciso de um dicionário também."
+      },
+      {
+        "speaker": "Ana",
+        "en": "The teacher, Ms. Carter, is friendly. She helps every student.",
+        "pt": "A professora, Ms. Carter, é simpática. Ela ajuda todo aluno."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Can I use the internet here? I study with videos on my phone.",
+        "pt": "Posso usar a internet aqui? Estudo com vídeos no meu celular."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Yes, the wifi is free. Your username is on this paper.",
+        "pt": "Sim, o wifi é grátis. Seu nome de usuário está neste papel."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "And my password? I always forget my password!",
+        "pt": "E minha senha? Eu sempre esqueço minha senha!"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Write it in your notebook. Now, we eat lunch in the cafeteria.",
+        "pt": "Escreva no seu caderno. Agora, almoçamos no refeitório."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "After lunch, I have a quiz. I am a little nervous.",
+        "pt": "Depois do almoço, tenho um teste rápido. Estou um pouco nervosa."
+      },
+      {
+        "speaker": "Ana",
+        "en": "You study every day, and you learn fast. You can do it!",
+        "pt": "Você estuda todo dia e aprende rápido. Você consegue!"
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Yesterday I was nervous at home. Today I am happy at school. Thank you, Ana!",
+        "pt": "Ontem eu estava nervosa em casa. Hoje estou feliz na escola. Obrigada, Ana!"
+      }
+    ]
+  }
+}

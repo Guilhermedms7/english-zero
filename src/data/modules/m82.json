@@ -1,0 +1,617 @@
+{
+  "id": "m82",
+  "section": "A1",
+  "number": 82,
+  "title": "Pessoas, corpo e rotina",
+  "subtitle": "Aparência, sentimentos e hábitos do dia a dia",
+  "goal": "Descrever pessoas e o rosto, dizer como você se sente e contar sua rotina com verbos de hábito.",
+  "canDo": [
+    "Nomeio partes do rosto e descrevo cabelo e aparência",
+    "Digo se estou estressado, confuso ou contente e falo de pessoas",
+    "Conto minha rotina: escovar os dentes, arrumar a cama, lavar a louça"
+  ],
+  "icon": "🙂",
+  "lessons": [
+    {
+      "title": "O rosto e o cabelo",
+      "focus": "tongue · cheek · chin · beard · curly · blond",
+      "theory": [
+        "Para descrever uma pessoa — ou explicar onde dói — você precisa do rosto inteiro. As partes que faltavam: tongue (língua), cheek (bochecha), chin (queixo), lip (lábio) e eyebrow (sobrancelha; eye + brow). E na mão, o dedo que faltava: thumb (polegar — b mudo, como em plumber). My lips are dry in winter. (Meus lábios ficam secos no inverno.) · She has red cheeks. (Ela tem as bochechas vermelhas.)",
+        "Cabelo e barba: beard (barba), mustache (bigode), bald (careca), curly (cacheado) e blond (loiro). He has a beard and a mustache. (Ele tem barba e bigode.) · Maya has curly hair. (A Maya tem cabelo cacheado.) · Tom is bald. (O Tom é careca.) Repare: para cabelo e barba usamos have/has (ter); para bald e blond, o verbo be (ser/estar).",
+        "Um macete: tongue se pronuncia /tʌŋ/, bem diferente da escrita — não diga 'tongue' como em português. E blond é a forma geral; blonde, com e, aparece muito para mulheres, mas a pronúncia é a mesma. Com essas palavras, Beatriz já descreve qualquer pessoa para um amigo: She is tall, with curly blond hair. (Ela é alta, com cabelo loiro cacheado.)"
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Mustache é bigode, não 'mostarda' — mostarda é mustard. E eyebrow (sobrancelha) não é eyelash (cílios). Para o polegar, thumb, lembre do b mudo: /θʌm/."
+      },
+      "examples": [
+        {
+          "en": "My tongue hurts because the coffee is hot.",
+          "pt": "Minha língua dói porque o café está quente."
+        },
+        {
+          "en": "The baby has red cheeks and a small chin.",
+          "pt": "O bebê tem bochechas vermelhas e um queixo pequeno."
+        },
+        {
+          "en": "He has a beard, but he has no mustache.",
+          "pt": "Ele tem barba, mas não tem bigode."
+        },
+        {
+          "en": "Maya has curly hair and dark eyebrows.",
+          "pt": "A Maya tem cabelo cacheado e sobrancelhas escuras."
+        },
+        {
+          "en": "My father is bald and blond.",
+          "pt": "Meu pai é careca e loiro."
+        },
+        {
+          "en": "I hurt my thumb yesterday.",
+          "pt": "Eu machuquei meu polegar ontem."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual palavra é 'queixo'?",
+          "options": [
+            "cheek",
+            "chin",
+            "lip"
+          ],
+          "answer": 1,
+          "explanation": "Chin é queixo; cheek é bochecha e lip é lábio."
+        },
+        {
+          "prompt": "Complete: Maya has ___ hair. It is not straight.",
+          "options": [
+            "curly",
+            "bald",
+            "hungry"
+          ],
+          "answer": 0,
+          "explanation": "Curly é cacheado, o oposto de straight (liso). Bald é careca."
+        },
+        {
+          "prompt": "Ouça e escolha a frase que você ouviu.",
+          "options": [
+            "He is a beard.",
+            "He has a bird.",
+            "He has a beard."
+          ],
+          "answer": 2,
+          "explanation": "Você ouviu beard (barba): ele tem barba.",
+          "audio": "He has a beard."
+        },
+        {
+          "prompt": "O que significa 'Tom is bald'?",
+          "options": [
+            "O Tom é loiro.",
+            "O Tom é careca.",
+            "O Tom tem bigode."
+          ],
+          "answer": 1,
+          "explanation": "Bald é careca. Loiro é blond e bigode é mustache."
+        }
+      ]
+    },
+    {
+      "title": "Como as pessoas são e como se sentem",
+      "focus": "pretty · handsome · cute · slim · stressed · glad",
+      "theory": [
+        "Descrever aparência com elogio: pretty (bonita, usado mais para mulheres, crianças e coisas), handsome (bonito, para homens), cute (fofo/gracinha, para bebês, animais e pessoas jovens) e slim (magro/esbelto, de um jeito positivo). She is pretty. (Ela é bonita.) · He is handsome. (Ele é bonito.) · The baby is cute. (O bebê é fofo.) Para a cabeça: smart (esperto/inteligente — nos EUA, smart é inteligência, não 'elegante'). Beatriz is smart and learns fast. (A Beatriz é esperta e aprende rápido.)",
+        "Sentimentos do dia a dia que faltavam: stressed (estressado), confused (confuso) e glad (contente/aliviado, parecido com happy, muito usado em I'm glad...). I am stressed today because I have a lot of work. (Estou estressado hoje porque tenho muito trabalho.) · I am confused. Can you repeat, please? (Estou confuso. Você pode repetir, por favor?) · I'm glad you are here. (Estou contente porque você está aqui.)",
+        "E três palavras para pessoas: teenager (adolescente), stranger (estranho/desconhecido — pessoa que você não conhece) e parent (pai ou mãe; parents são os pais). My parents live in Brazil. (Meus pais moram no Brasil.) · Don't talk to strangers. (Não fale com estranhos.) · The teenager is my neighbor's son. (O adolescente é filho da minha vizinha.)"
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Pretty também significa 'bem/bastante' antes de adjetivo: pretty good (bem bom). E smart nos EUA é inteligente; para 'bem vestido', diga well dressed. Stranger é a pessoa desconhecida — 'estranho' no sentido de esquisito é strange ou weird."
+      },
+      "examples": [
+        {
+          "en": "Beatriz is pretty and smart.",
+          "pt": "A Beatriz é bonita e esperta."
+        },
+        {
+          "en": "Tom is handsome and slim.",
+          "pt": "O Tom é bonito e esbelto."
+        },
+        {
+          "en": "The cat is small and cute.",
+          "pt": "O gato é pequeno e fofo."
+        },
+        {
+          "en": "I am stressed because I work a lot.",
+          "pt": "Eu estou estressado porque trabalho muito."
+        },
+        {
+          "en": "She is confused, so Ana helps her.",
+          "pt": "Ela está confusa, então a Ana ajuda ela."
+        },
+        {
+          "en": "I'm glad my parents are well.",
+          "pt": "Estou contente porque meus pais estão bem."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Para elogiar um homem bonito, o mais comum é:",
+          "options": [
+            "pretty",
+            "cute",
+            "handsome"
+          ],
+          "answer": 2,
+          "explanation": "Handsome é o elogio comum para homens; pretty é mais para mulheres e coisas."
+        },
+        {
+          "prompt": "Complete: I don't understand. I am ___.",
+          "options": [
+            "glad",
+            "confused",
+            "slim"
+          ],
+          "answer": 1,
+          "explanation": "Confused é confuso. Glad é contente e slim é esbelto."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "I'm glad you are here.",
+            "I'm sad you are here.",
+            "I'm stressed you are here."
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu glad (contente): estou contente porque você está aqui.",
+          "audio": "I'm glad you are here."
+        },
+        {
+          "prompt": "O que é um teenager?",
+          "options": [
+            "um bebê",
+            "um adolescente",
+            "um desconhecido"
+          ],
+          "answer": 1,
+          "explanation": "Teenager é adolescente. Bebê é baby e desconhecido é stranger."
+        }
+      ]
+    },
+    {
+      "title": "Hábitos: a rotina com verbos novos",
+      "focus": "brush teeth · get dressed · make the bed · take a nap · relax",
+      "theory": [
+        "Rotina se conta com expressões fixas — aprenda o bloco inteiro. De manhã: brush teeth (escovar os dentes), get dressed (vestir-se), make the bed (arrumar/fazer a cama) e shave (fazer a barba). I brush my teeth and get dressed. (Eu escovo os dentes e me visto.) · He makes the bed every morning. (Ele arruma a cama toda manhã.) · Tom shaves in the bathroom. (O Tom faz a barba no banheiro.)",
+        "Em casa: wash dishes (lavar a louça) e do laundry (lavar a roupa). Repare no verbo de cada um: wash dishes, mas do laundry — não diga 'wash laundry' para a tarefa. Beatriz washes the dishes after dinner. (A Beatriz lava a louça depois do jantar.) · I do laundry on Sundays. (Eu lavo a roupa aos domingos.) Para descansar: take a nap (tirar um cochilo) e relax (relaxar). I take a nap after lunch. (Eu tiro um cochilo depois do almoço.)",
+        "Para sair e comer um pouquinho: go for a walk (dar uma volta a pé / fazer uma caminhada), snack (lanche rápido; também o verbo beliscar) e sing (cantar; passado: sang). We go for a walk in the park. (Nós damos uma volta no parque.) · I eat a snack at four. (Eu como um lanche às quatro.) · Maya sings very well. (A Maya canta muito bem.) Com esses blocos, sua rotina inteira cabe em inglês simples."
+      ],
+      "tip": {
+        "title": "Macete de brasileiro",
+        "text": "Make the bed é arrumar a cama (make, não do). Do laundry é lavar a roupa (do, não wash). E take a nap é tirar um cochilo — nap é o cochilo curto, sleep é dormir de verdade."
+      },
+      "examples": [
+        {
+          "en": "I brush my teeth after breakfast.",
+          "pt": "Eu escovo os dentes depois do café da manhã."
+        },
+        {
+          "en": "She gets dressed and goes to work.",
+          "pt": "Ela se veste e vai para o trabalho."
+        },
+        {
+          "en": "Ana makes the bed every morning.",
+          "pt": "A Ana arruma a cama toda manhã."
+        },
+        {
+          "en": "We wash the dishes after dinner.",
+          "pt": "Nós lavamos a louça depois do jantar."
+        },
+        {
+          "en": "I do laundry on Saturday and take a nap after lunch.",
+          "pt": "Eu lavo a roupa no sábado e tiro um cochilo depois do almoço."
+        },
+        {
+          "en": "In the evening, we go for a walk and relax at home.",
+          "pt": "À noite, nós damos uma volta e relaxamos em casa."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: After dinner, I ___ the dishes.",
+          "options": [
+            "wash",
+            "make",
+            "sing"
+          ],
+          "answer": 0,
+          "explanation": "Wash dishes é lavar a louça."
+        },
+        {
+          "prompt": "O que significa 'take a nap'?",
+          "options": [
+            "arrumar a cama",
+            "fazer a barba",
+            "tirar um cochilo"
+          ],
+          "answer": 2,
+          "explanation": "Nap é cochilo. Fazer a barba é shave e arrumar a cama é make the bed."
+        },
+        {
+          "prompt": "Ouça e escolha a frase que você ouviu.",
+          "options": [
+            "We go for a walk in the park.",
+            "We go for a work in the park.",
+            "We go for a wash in the park."
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu go for a walk: dar uma volta a pé.",
+          "audio": "We go for a walk in the park."
+        },
+        {
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "I sing laundry on Sundays.",
+            "I make laundry on Sundays.",
+            "I do laundry on Sundays."
+          ],
+          "answer": 2,
+          "explanation": "A tarefa de lavar a roupa é do laundry."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "tongue",
+      "pt": "língua",
+      "ipa": "/tʌŋ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "My tongue hurts.",
+      "examplePt": "Minha língua dói."
+    },
+    {
+      "en": "cheek",
+      "pt": "bochecha",
+      "ipa": "/tʃik/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The baby has red cheeks.",
+      "examplePt": "O bebê tem bochechas vermelhas."
+    },
+    {
+      "en": "chin",
+      "pt": "queixo",
+      "ipa": "/tʃɪn/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "He has a small chin.",
+      "examplePt": "Ele tem um queixo pequeno."
+    },
+    {
+      "en": "lip",
+      "pt": "lábio",
+      "ipa": "/lɪp/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "My lips are dry.",
+      "examplePt": "Meus lábios estão secos."
+    },
+    {
+      "en": "eyebrow",
+      "pt": "sobrancelha",
+      "ipa": "/ˈaɪˌbraʊ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "She has dark eyebrows.",
+      "examplePt": "Ela tem sobrancelhas escuras."
+    },
+    {
+      "en": "thumb",
+      "pt": "polegar",
+      "ipa": "/θʌm/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I hurt my thumb.",
+      "examplePt": "Eu machuquei meu polegar.",
+      "note": "o b é mudo"
+    },
+    {
+      "en": "beard",
+      "pt": "barba",
+      "ipa": "/bɪrd/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "He has a beard.",
+      "examplePt": "Ele tem barba."
+    },
+    {
+      "en": "mustache",
+      "pt": "bigode",
+      "ipa": "/ˈmʌsˌtæʃ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "My father has a mustache.",
+      "examplePt": "Meu pai tem bigode."
+    },
+    {
+      "en": "bald",
+      "pt": "careca",
+      "ipa": "/bɔld/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "Tom is bald.",
+      "examplePt": "O Tom é careca."
+    },
+    {
+      "en": "curly",
+      "pt": "cacheado",
+      "ipa": "/ˈkɜrli/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "Maya has curly hair.",
+      "examplePt": "A Maya tem cabelo cacheado."
+    },
+    {
+      "en": "blond",
+      "pt": "loiro",
+      "ipa": "/blɑnd/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "She has blond hair.",
+      "examplePt": "Ela tem cabelo loiro.",
+      "note": "blonde, com e, é comum para mulheres"
+    },
+    {
+      "en": "pretty",
+      "pt": "bonita",
+      "ipa": "/ˈprɪti/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "Beatriz is pretty.",
+      "examplePt": "A Beatriz é bonita.",
+      "note": "pretty good = bem bom"
+    },
+    {
+      "en": "handsome",
+      "pt": "bonito (homem)",
+      "ipa": "/ˈhænsəm/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "He is handsome.",
+      "examplePt": "Ele é bonito."
+    },
+    {
+      "en": "cute",
+      "pt": "fofo; gracinha",
+      "ipa": "/kjut/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "The baby is cute.",
+      "examplePt": "O bebê é fofo."
+    },
+    {
+      "en": "slim",
+      "pt": "esbelto; magro (positivo)",
+      "ipa": "/slɪm/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "She is tall and slim.",
+      "examplePt": "Ela é alta e esbelta."
+    },
+    {
+      "en": "smart",
+      "pt": "esperto; inteligente",
+      "ipa": "/smɑrt/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "Beatriz is smart.",
+      "examplePt": "A Beatriz é esperta."
+    },
+    {
+      "en": "stressed",
+      "pt": "estressado",
+      "ipa": "/strɛst/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "I am stressed today.",
+      "examplePt": "Estou estressado hoje."
+    },
+    {
+      "en": "confused",
+      "pt": "confuso",
+      "ipa": "/kənˈfjuzd/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "I am confused. Please repeat.",
+      "examplePt": "Estou confuso. Repita, por favor."
+    },
+    {
+      "en": "glad",
+      "pt": "contente; aliviado",
+      "ipa": "/ɡlæd/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "I'm glad you are here.",
+      "examplePt": "Estou contente porque você está aqui."
+    },
+    {
+      "en": "teenager",
+      "pt": "adolescente",
+      "ipa": "/ˈtinˌeɪdʒər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The teenager is my neighbor's son.",
+      "examplePt": "O adolescente é filho da minha vizinha."
+    },
+    {
+      "en": "stranger",
+      "pt": "desconhecido; estranho (pessoa)",
+      "ipa": "/ˈstreɪndʒər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Don't talk to strangers.",
+      "examplePt": "Não fale com estranhos."
+    },
+    {
+      "en": "brush teeth",
+      "pt": "escovar os dentes",
+      "ipa": "/brʌʃ tiθ/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "I brush my teeth after breakfast.",
+      "examplePt": "Eu escovo os dentes depois do café da manhã."
+    },
+    {
+      "en": "get dressed",
+      "pt": "vestir-se",
+      "ipa": "/ɡɛt drɛst/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "She gets dressed and goes to work.",
+      "examplePt": "Ela se veste e vai para o trabalho."
+    },
+    {
+      "en": "make the bed",
+      "pt": "arrumar a cama",
+      "ipa": "/meɪk ðə bɛd/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Ana makes the bed every morning.",
+      "examplePt": "A Ana arruma a cama toda manhã."
+    },
+    {
+      "en": "wash dishes",
+      "pt": "lavar a louça",
+      "ipa": "/wɑʃ ˈdɪʃɪz/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "We wash the dishes after dinner.",
+      "examplePt": "Nós lavamos a louça depois do jantar."
+    },
+    {
+      "en": "do laundry",
+      "pt": "lavar a roupa",
+      "ipa": "/du ˈlɔndri/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "I do laundry on Sundays.",
+      "examplePt": "Eu lavo a roupa aos domingos."
+    },
+    {
+      "en": "take a nap",
+      "pt": "tirar um cochilo",
+      "ipa": "/teɪk ə næp/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "I take a nap after lunch.",
+      "examplePt": "Eu tiro um cochilo depois do almoço."
+    },
+    {
+      "en": "go for a walk",
+      "pt": "dar uma volta a pé; caminhar",
+      "ipa": "/ɡoʊ fər ə wɔk/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "We go for a walk in the park.",
+      "examplePt": "Nós damos uma volta no parque."
+    },
+    {
+      "en": "snack",
+      "pt": "lanche rápido",
+      "ipa": "/snæk/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I eat a snack at four.",
+      "examplePt": "Eu como um lanche às quatro."
+    },
+    {
+      "en": "shave",
+      "pt": "fazer a barba",
+      "ipa": "/ʃeɪv/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Tom shaves in the bathroom.",
+      "examplePt": "O Tom faz a barba no banheiro."
+    },
+    {
+      "en": "sing",
+      "pt": "cantar",
+      "ipa": "/sɪŋ/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Maya sings very well.",
+      "examplePt": "A Maya canta muito bem.",
+      "note": "passado: sang"
+    },
+    {
+      "en": "relax",
+      "pt": "relaxar",
+      "ipa": "/rɪˈlæks/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "I relax at home in the evening.",
+      "examplePt": "Eu relaxo em casa à noite."
+    }
+  ],
+  "dialogue": {
+    "title": "Uma manhã com a Beatriz",
+    "setting": "Ana toma café na casa de Beatriz e as duas falam de família, aparência e rotina.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Good morning, Beatriz! You look tired. Did you sleep well?",
+        "pt": "Bom dia, Beatriz! Você parece cansada. Você dormiu bem?"
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Not very well. I am stressed because I have a lot of work today.",
+        "pt": "Não muito bem. Estou estressada porque tenho muito trabalho hoje."
+      },
+      {
+        "speaker": "Ana",
+        "en": "I understand. I brush my teeth, make the bed and drink coffee. Then I feel better.",
+        "pt": "Eu entendo. Eu escovo os dentes, arrumo a cama e tomo café. Depois me sinto melhor."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "My mother always says that. She is pretty, with curly hair, like my sister.",
+        "pt": "Minha mãe sempre diz isso. Ela é bonita, com cabelo cacheado, como minha irmã."
+      },
+      {
+        "speaker": "Ana",
+        "en": "And your brother? Is he handsome?",
+        "pt": "E seu irmão? Ele é bonito?"
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Yes, he is tall and slim, with a beard. My parents live with him in Brazil.",
+        "pt": "Sim, ele é alto e esbelto, com barba. Meus pais moram com ele no Brasil."
+      },
+      {
+        "speaker": "Ana",
+        "en": "I'm glad your family is well. What do you do after work?",
+        "pt": "Estou contente porque sua família está bem. O que você faz depois do trabalho?"
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "I wash the dishes, do laundry and take a nap. Then I go for a walk.",
+        "pt": "Eu lavo a louça, lavo a roupa e tiro um cochilo. Depois dou uma volta a pé."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Perfect. On Sunday, we go for a walk in the park with Maya and Tom.",
+        "pt": "Perfeito. No domingo, nós damos uma volta no parque com a Maya e o Tom."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Great! I sing in the shower and relax at night. I am happy here.",
+        "pt": "Ótimo! Eu canto no chuveiro e relaxo à noite. Estou feliz aqui."
+      },
+      {
+        "speaker": "Ana",
+        "en": "And you are smart, Beatriz. Your English is better every week.",
+        "pt": "E você é esperta, Beatriz. Seu inglês está melhor toda semana."
+      }
+    ]
+  }
+}

@@ -1,0 +1,606 @@
+{
+  "id": "m93",
+  "section": "A2",
+  "number": 93,
+  "title": "Viagem, cidade e serviços",
+  "subtitle": "Transporte, hotel, cidade, banco e emergências",
+  "goal": "Viajar e se virar na cidade: transporte, hotel, serviços da cidade, banco básico e pedidos de ajuda.",
+  "canDo": [
+    "Compro passagens e entendo horários de saída e chegada",
+    "Faço check-in no hotel e peço coisas para o quarto",
+    "Peço informações, uso serviços da cidade e peço ajuda numa emergência"
+  ],
+  "icon": "🧳",
+  "lessons": [
+    {
+      "title": "Transporte: ir e voltar",
+      "focus": "ship · ferry · round trip · depart",
+      "theory": [
+        "Ana vai viajar com Beatriz e ensina as palavras da viagem. Além de plane, train e bus, há o ship (navio grande) e a ferry (balsa, barco que leva pessoas e carros por distâncias curtas). Para entrar em outro país, você precisa de passport e, às vezes, de um visa (visto). O verbo depart é sair/partir — aparece nos painéis do aeroporto: The flight departs at nine.",
+        "Ao comprar a passagem, escolha round trip (ida e volta) ou one way (só ida). No avião, Beatriz prefere aisle seat (assento do corredor); Ana gosta de window seat, que você já conhece. No carro, todos usam seatbelt (cinto de segurança) — é lei. Se forem dirigir, um rental car (carro alugado) ajuda, e a highway (rodovia) leva direto ao aeroporto.",
+        "Na cidade, parking (estacionamento) pode ser caro no centro: Parking is cheaper near the station. Com going to e will, que você já domina, dá para planejar: We are going to take the ferry tomorrow. · I will buy the tickets tonight."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Highway é rodovia — estrada grande e rápida, como as interestaduais americanas. E 'ida e volta' é round trip — não 'go and back'."
+      },
+      "examples": [
+        {
+          "en": "The ferry departs at eight and arrives at nine.",
+          "pt": "A balsa sai às oito e chega às nove."
+        },
+        {
+          "en": "A round trip ticket is cheaper than two one way tickets.",
+          "pt": "Uma passagem de ida e volta é mais barata que duas só de ida."
+        },
+        {
+          "en": "Please wear your seatbelt in the rental car.",
+          "pt": "Por favor, use o cinto de segurança no carro alugado."
+        },
+        {
+          "en": "Do you need a visa to visit that country?",
+          "pt": "Você precisa de visto para visitar aquele país?"
+        },
+        {
+          "en": "The highway is near the hotel, and parking is free there.",
+          "pt": "A rodovia fica perto do hotel, e o estacionamento é gratuito lá."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'Round trip' significa…",
+          "options": [
+            "só ida",
+            "ida e volta",
+            "viagem de navio"
+          ],
+          "answer": 1,
+          "explanation": "Round trip é ida e volta; one way é só ida."
+        },
+        {
+          "prompt": "Complete: 'The train ___ at seven in the morning.'",
+          "options": [
+            "departs",
+            "parks",
+            "sleeps"
+          ],
+          "answer": 0,
+          "explanation": "Depart é partir/sair, usado em painéis de horários."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "A balsa sai às oito.",
+            "A balsa chega às oito.",
+            "O navio sai às nove."
+          ],
+          "answer": 0,
+          "explanation": "The ferry departs at eight. = A balsa sai às oito.",
+          "audio": "The ferry departs at eight."
+        },
+        {
+          "prompt": "Um 'aisle seat' é o assento…",
+          "options": [
+            "da janela",
+            "do meio",
+            "do corredor"
+          ],
+          "answer": 2,
+          "explanation": "Aisle é corredor; aisle seat é o assento do corredor."
+        }
+      ]
+    },
+    {
+      "title": "No hotel: quarto e pedidos",
+      "focus": "lobby · suite · hallway · room key",
+      "theory": [
+        "No hotel, Beatriz faz check-in no lobby (saguão, recepção) e recebe a room key (chave do quarto). Se ela chegar tarde, pode pedir um wake-up call (ligação para acordar) na recepção: Can I have a wake-up call at six, please?",
+        "O quarto dela é uma suite (suíte), no fim do hallway (corredor), com heating (aquecimento) para o inverno. No banheiro: shampoo (xampu), bathtub (banheira), uma faucet (torneira) nova e tissue (lenço de papel) ao lado da pia. Se a roupa sujar, o hotel oferece dry cleaning (lavanderia a seco) — caro, mas rápido.",
+        "Para pedir, could you e can I resolvem: Could you fix the faucet, please? · Can I have more tissues? Frases curtas, com please e thank you, funcionam em qualquer hotel."
+      ],
+      "tip": {
+        "title": "Dica de hotel",
+        "text": "Shampoo em inglês é igualzinho ao português na escrita, mas a pronúncia é /ʃæmˈpu/, com a força no final. E suite se pronuncia /swit/, igual a sweet (doce) — não 'suíte' com i."
+      },
+      "examples": [
+        {
+          "en": "We met Ana in the hotel lobby at seven.",
+          "pt": "Encontramos Ana no saguão do hotel às sete."
+        },
+        {
+          "en": "The suite is at the end of the hallway.",
+          "pt": "A suíte fica no fim do corredor."
+        },
+        {
+          "en": "The room key is in my bag, next to my passport.",
+          "pt": "A chave do quarto está na minha bolsa, ao lado do passaporte."
+        },
+        {
+          "en": "There are tissues next to the faucet in the bathroom.",
+          "pt": "Há lenços de papel ao lado da torneira no banheiro."
+        },
+        {
+          "en": "Can I have a wake-up call at six tomorrow?",
+          "pt": "Posso receber uma ligação para acordar às seis amanhã?"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'Suite' e 'hallway' são, respectivamente…",
+          "options": [
+            "corredor e suíte",
+            "suíte e corredor",
+            "quarto e banheiro"
+          ],
+          "answer": 1,
+          "explanation": "Suite é suíte; hallway é corredor."
+        },
+        {
+          "prompt": "Você perdeu a chave do quarto. Você pede na recepção…",
+          "options": [
+            "a room key",
+            "a wake-up call",
+            "dry cleaning"
+          ],
+          "answer": 0,
+          "explanation": "Room key é a chave do quarto."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Você poderia consertar a torneira, por favor?",
+            "Você poderia trazer outra toalha, por favor?",
+            "A torneira está no corredor."
+          ],
+          "answer": 0,
+          "explanation": "Could you fix the faucet, please? = Você poderia consertar a torneira, por favor?",
+          "audio": "Could you fix the faucet, please?"
+        },
+        {
+          "prompt": "O 'lobby' do hotel é…",
+          "options": [
+            "o banheiro",
+            "o saguão, a recepção",
+            "o estacionamento"
+          ],
+          "answer": 1,
+          "explanation": "Lobby é o saguão onde fica a recepção."
+        }
+      ]
+    },
+    {
+      "title": "Cidade, serviços e emergências",
+      "focus": "embassy · directions · police · first aid",
+      "theory": [
+        "Na cidade, Beatriz visita um monument (monumento) na square (praça principal), compra um souvenir (lembrança) e aprende a pedir directions (informações de caminho): Excuse me, how do I get to the square? A resposta usa o que você já sabe: Turn left, go straight, it is next to the park. A loja de souvenirs fica na esquina.",
+        "Ela manda mail (cartas, correspondência) e um package (pacote, encomenda) para o Brasil. Se perder o passaporte, a embassy (embaixada) ajuda viajantes do Brasil. No banco, ela troca currency (moeda de outro país): I need to change dollars. A exchange rate você já viu no módulo anterior.",
+        "Numa emergência, ligue 911 nos Estados Unidos. Police (polícia) ajuda na rua, e first aid (primeiros socorros) é a ajuda imediata para quem se machuca: Is there a first aid kit here? Saber pedir ajuda com calma — Help! · Call an ambulance! · I am lost. — já resolve muita coisa."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Police é sempre plural na frase: The police are here (a polícia está aqui). Para uma pessoa, diga police officer. E square é praça (main square) e também quadrado — o contexto diz qual é."
+      },
+      "examples": [
+        {
+          "en": "Excuse me, can you give me directions to the main square?",
+          "pt": "Com licença, você pode me dar informações para chegar à praça principal?"
+        },
+        {
+          "en": "I sent a package to my family, and I bought a souvenir for my mother.",
+          "pt": "Enviei um pacote para minha família e comprei uma lembrança para minha mãe."
+        },
+        {
+          "en": "The embassy is in front of the main square.",
+          "pt": "A embaixada fica em frente à praça principal."
+        },
+        {
+          "en": "She changed her currency at the bank near the station.",
+          "pt": "Ela trocou a moeda dela no banco perto da estação."
+        },
+        {
+          "en": "The police are here, and first aid is on the way.",
+          "pt": "A polícia está aqui, e os primeiros socorros estão a caminho."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Na 'embassy', um viajante brasileiro…",
+          "options": [
+            "troca moeda",
+            "pede ajuda se perder o passaporte",
+            "compra passagens"
+          ],
+          "answer": 1,
+          "explanation": "Embassy é embaixada: ajuda viajantes do país, por exemplo com o passaporte perdido."
+        },
+        {
+          "prompt": "Complete: 'Excuse me, how do I get to the ___? I want to see the monument.'",
+          "options": [
+            "square",
+            "highway",
+            "parking"
+          ],
+          "answer": 0,
+          "explanation": "Square é praça; o monument (monumento) fica nela."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "A embaixada fica em frente à praça principal.",
+            "A praça principal fica atrás da embaixada.",
+            "A embaixada fica longe da praça."
+          ],
+          "answer": 0,
+          "explanation": "The embassy is in front of the main square. = A embaixada fica em frente à praça principal.",
+          "audio": "The embassy is in front of the main square."
+        },
+        {
+          "prompt": "'First aid' significa…",
+          "options": [
+            "primeira viagem",
+            "ajuda da polícia",
+            "primeiros socorros"
+          ],
+          "answer": 2,
+          "explanation": "First aid é primeiros socorros, a ajuda imediata."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "ship",
+      "pt": "navio",
+      "ipa": "/ʃɪp/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The ship is very big.",
+      "examplePt": "O navio é muito grande."
+    },
+    {
+      "en": "ferry",
+      "pt": "balsa",
+      "ipa": "/ˈfɛri/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "We took the ferry to the island.",
+      "examplePt": "Pegamos a balsa para a ilha."
+    },
+    {
+      "en": "visa",
+      "pt": "visto",
+      "ipa": "/ˈvizə/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "She needs a visa for the trip.",
+      "examplePt": "Ela precisa de visto para a viagem."
+    },
+    {
+      "en": "depart",
+      "pt": "partir, sair",
+      "ipa": "/dɪˈpɑrt/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "The flight departs at nine.",
+      "examplePt": "O voo sai às nove."
+    },
+    {
+      "en": "round trip",
+      "pt": "ida e volta",
+      "ipa": "/raʊnd trɪp/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I bought a round trip ticket.",
+      "examplePt": "Comprei uma passagem de ida e volta."
+    },
+    {
+      "en": "one way",
+      "pt": "só ida",
+      "ipa": "/wʌn weɪ/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "This is a one way ticket.",
+      "examplePt": "Esta é uma passagem só de ida."
+    },
+    {
+      "en": "aisle seat",
+      "pt": "assento do corredor",
+      "ipa": "/aɪl sit/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I prefer an aisle seat.",
+      "examplePt": "Prefiro um assento do corredor."
+    },
+    {
+      "en": "seatbelt",
+      "pt": "cinto de segurança",
+      "ipa": "/ˈsitbɛlt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Wear your seatbelt, please.",
+      "examplePt": "Use o cinto de segurança, por favor."
+    },
+    {
+      "en": "rental car",
+      "pt": "carro alugado",
+      "ipa": "/ˈrɛntəl kɑr/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Our rental car is small and cheap.",
+      "examplePt": "Nosso carro alugado é pequeno e barato."
+    },
+    {
+      "en": "highway",
+      "pt": "rodovia",
+      "ipa": "/ˈhaɪweɪ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The highway to the airport is very busy.",
+      "examplePt": "A rodovia para o aeroporto é muito movimentada.",
+      "note": "highway exit = saída da rodovia"
+    },
+    {
+      "en": "parking",
+      "pt": "estacionamento",
+      "ipa": "/ˈpɑrkɪŋ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Parking is expensive downtown.",
+      "examplePt": "Estacionamento é caro no centro."
+    },
+    {
+      "en": "lobby",
+      "pt": "saguão, recepção",
+      "ipa": "/ˈlɑbi/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Meet me in the lobby at seven.",
+      "examplePt": "Encontre-me no saguão às sete."
+    },
+    {
+      "en": "tissue",
+      "pt": "lenço de papel",
+      "ipa": "/ˈtɪʃu/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Can I have a tissue, please?",
+      "examplePt": "Posso pegar um lenço de papel, por favor?",
+      "note": "a box of tissues = caixa de lenços de papel"
+    },
+    {
+      "en": "shampoo",
+      "pt": "xampu",
+      "ipa": "/ʃæmˈpu/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "I need shampoo for my hair.",
+      "examplePt": "Preciso de xampu para meu cabelo."
+    },
+    {
+      "en": "hallway",
+      "pt": "corredor",
+      "ipa": "/ˈhɔlweɪ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Our room is at the end of the hallway.",
+      "examplePt": "Nosso quarto fica no fim do corredor.",
+      "note": "hotel hallway = corredor do hotel"
+    },
+    {
+      "en": "suite",
+      "pt": "suíte",
+      "ipa": "/swit/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The suite has a big bed and a view of the sea.",
+      "examplePt": "A suíte tem uma cama grande e vista para o mar.",
+      "note": "pronúncia /swit/, igual a sweet (doce)"
+    },
+    {
+      "en": "faucet",
+      "pt": "torneira",
+      "ipa": "/ˈfɔsɪt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The faucet in the bathroom is not working.",
+      "examplePt": "A torneira do banheiro não está funcionando.",
+      "note": "turn on/off the faucet = abrir/fechar a torneira"
+    },
+    {
+      "en": "bathtub",
+      "pt": "banheira",
+      "ipa": "/ˈbæθtʌb/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The bathtub is in the bathroom.",
+      "examplePt": "A banheira fica no banheiro."
+    },
+    {
+      "en": "heating",
+      "pt": "aquecimento",
+      "ipa": "/ˈhitɪŋ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The heating is on because it is cold.",
+      "examplePt": "O aquecimento está ligado porque está frio."
+    },
+    {
+      "en": "room key",
+      "pt": "chave do quarto",
+      "ipa": "/rum ki/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "I lost my room key.",
+      "examplePt": "Perdi a chave do meu quarto."
+    },
+    {
+      "en": "wake-up call",
+      "pt": "ligação para acordar",
+      "ipa": "/ˈweɪkʌp kɔl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Can I have a wake-up call at six?",
+      "examplePt": "Posso receber uma ligação para acordar às seis?"
+    },
+    {
+      "en": "dry cleaning",
+      "pt": "lavanderia a seco",
+      "ipa": "/draɪ ˈklinɪŋ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Dry cleaning is expensive here.",
+      "examplePt": "Lavanderia a seco é cara aqui."
+    },
+    {
+      "en": "monument",
+      "pt": "monumento",
+      "ipa": "/ˈmɑnjəmənt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "That monument is famous in the city.",
+      "examplePt": "Aquele monumento é famoso na cidade.",
+      "note": "historic monument = monumento histórico"
+    },
+    {
+      "en": "square",
+      "pt": "praça",
+      "ipa": "/skwɛr/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "People meet in the main square at night.",
+      "examplePt": "As pessoas se encontram na praça principal à noite.",
+      "note": "também quadrado; main square = praça principal"
+    },
+    {
+      "en": "embassy",
+      "pt": "embaixada",
+      "ipa": "/ˈɛmbəsi/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The embassy helps travelers from Brazil.",
+      "examplePt": "A embaixada ajuda viajantes do Brasil.",
+      "note": "Brazilian embassy = embaixada brasileira"
+    },
+    {
+      "en": "mail",
+      "pt": "cartas, correspondência",
+      "ipa": "/meɪl/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I got mail from my mother.",
+      "examplePt": "Recebi correspondência da minha mãe."
+    },
+    {
+      "en": "package",
+      "pt": "pacote, encomenda",
+      "ipa": "/ˈpækɪdʒ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "This package is for Beatriz.",
+      "examplePt": "Este pacote é para Beatriz."
+    },
+    {
+      "en": "directions",
+      "pt": "informações de caminho",
+      "ipa": "/dɪˈrɛkʃənz/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Can you give me directions?",
+      "examplePt": "Você pode me dar informações de caminho?"
+    },
+    {
+      "en": "souvenir",
+      "pt": "lembrança, souvenir",
+      "ipa": "/ˌsuvəˈnɪr/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I bought a souvenir for my mother.",
+      "examplePt": "Comprei uma lembrança para minha mãe.",
+      "note": "souvenir shop = loja de lembranças"
+    },
+    {
+      "en": "police",
+      "pt": "polícia",
+      "ipa": "/pəˈlis/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The police are here.",
+      "examplePt": "A polícia está aqui.",
+      "note": "sempre com verbo no plural: the police are"
+    },
+    {
+      "en": "currency",
+      "pt": "moeda (de um país)",
+      "ipa": "/ˈkɝənsi/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The currency of Brazil is the real.",
+      "examplePt": "A moeda do Brasil é o real."
+    },
+    {
+      "en": "first aid",
+      "pt": "primeiros socorros",
+      "ipa": "/fɝst eɪd/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "First aid can save a life.",
+      "examplePt": "Primeiros socorros podem salvar uma vida."
+    }
+  ],
+  "dialogue": {
+    "title": "Beatriz viaja com Ana",
+    "setting": "Ana e Beatriz chegam a uma cidade nova, fazem check-in no hotel e planejam o dia seguinte.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "We are here! The train was fast, and the hotel is near the station.",
+        "pt": "Chegamos! O trem foi rápido, e o hotel fica perto da estação."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Great. I will check in at the lobby. Can I have a wake-up call at seven?",
+        "pt": "Ótimo. Vou fazer check-in no saguão. Posso receber uma ligação para acordar às sete?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Good idea. Tomorrow we are going to take the ferry to the island.",
+        "pt": "Boa ideia. Amanhã vamos pegar a balsa para a ilha."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "I bought round trip tickets online. The ferry departs at eight.",
+        "pt": "Comprei passagens de ida e volta online. A balsa sai às oito."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Perfect. Today, let's visit the monument in the main square and buy souvenirs.",
+        "pt": "Perfeito. Hoje, vamos visitar o monumento na praça principal e comprar lembranças."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "I also need to send a package to my mother. Is there a place near here?",
+        "pt": "Também preciso enviar um pacote para minha mãe. Há algum lugar perto daqui?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "It is next to the bank. Excuse me, sir, can you give us directions?",
+        "pt": "Fica ao lado do banco. Com licença, senhor, você pode nos dar informações de caminho?"
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "He said: turn left at the square and go straight.",
+        "pt": "Ele disse: vire à esquerda na praça e siga em frente."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Easy. And tonight, if the room is cold, ask at the lobby for help with the heating.",
+        "pt": "Fácil. E hoje à noite, se o quarto estiver frio, peça ajuda com o aquecimento no saguão."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Thank you, Ana. Traveling is much easier with a friend and a plan.",
+        "pt": "Obrigada, Ana. Viajar é muito mais fácil com uma amiga e um plano."
+      }
+    ]
+  }
+}

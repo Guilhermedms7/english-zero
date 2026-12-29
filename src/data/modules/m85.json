@@ -1,0 +1,599 @@
+{
+  "id": "m85",
+  "section": "A1",
+  "number": 85,
+  "title": "Roupas, compras e objetos pessoais",
+  "subtitle": "Vestir-se, descrever peças e comprar sem medo",
+  "goal": "Nomear roupas e objetos pessoais, descrever tamanho, cor e material, e fazer compras simples.",
+  "canDo": [
+    "Descrevo roupas por cor, tamanho e material",
+    "Peço para experimentar uma peça e pergunto o preço",
+    "Nomeio objetos pessoais da bolsa e do banheiro"
+  ],
+  "icon": "👕",
+  "lessons": [
+    {
+      "title": "Roupas do dia a dia",
+      "focus": "blouse · hoodie · suit · belt · sneakers",
+      "theory": [
+        "Beatriz precisa de roupas para o frio e para o trabalho. Blouse é blusa (feminina), hoodie é o moletom com capuz, suit é terno ou conjunto social, tie é gravata e belt é cinto. Cap é boné, cardigan é o casaco de lã abotoado e mittens são luvas de inverno sem dedos separados.",
+        "Nos pés: sneakers são tênis, slippers são pantufas (para usar em casa) e sandals são sandálias. Para falar do que você usa, o verbo é wear: I wear sneakers every day. She wears a blouse at work. No momento, present continuous: Beatriz is wearing a hoodie now.",
+        "Comparativos simples ajudam na loja: The slippers are warmer than the sandals. This cardigan is longer than that one."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Mittens, slippers, sandals e sneakers quase sempre aparecem no plural, com are: My mittens are black. E cap é boné; hat é chapéu em geral."
+      },
+      "examples": [
+        {
+          "en": "Beatriz wears a blouse and black pants at work.",
+          "pt": "Beatriz usa blusa e calça preta no trabalho."
+        },
+        {
+          "en": "I wear a hoodie and sneakers on the weekend.",
+          "pt": "Uso moletom com capuz e tênis no fim de semana."
+        },
+        {
+          "en": "Tom wears a suit and a tie on Monday.",
+          "pt": "Tom usa terno e gravata na segunda-feira."
+        },
+        {
+          "en": "The cardigan and the mittens are in my bag.",
+          "pt": "O cardigã e as luvas de inverno estão na minha bolsa."
+        },
+        {
+          "en": "These slippers are warmer than my sandals.",
+          "pt": "Estas pantufas são mais quentes que minhas sandálias."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "O que é um hoodie?",
+          "options": [
+            "moletom com capuz",
+            "gravata",
+            "cinto"
+          ],
+          "answer": 0,
+          "explanation": "Hoodie é o moletom com capuz, muito comum nos EUA."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "She wears slippers today.",
+            "She wears sandals today.",
+            "She wears sneakers today."
+          ],
+          "answer": 2,
+          "explanation": "Você ouviu sneakers — tênis.",
+          "audio": "She wears sneakers today."
+        },
+        {
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "My mittens is black.",
+            "My mittens are black.",
+            "My glove are black."
+          ],
+          "answer": 1,
+          "explanation": "Mittens é plural, então o verbo é are."
+        },
+        {
+          "prompt": "Para o frio nas mãos, Beatriz compra:",
+          "options": [
+            "a cap",
+            "mittens",
+            "a belt"
+          ],
+          "answer": 1,
+          "explanation": "Mittens são luvas de inverno; cap é boné e belt é cinto."
+        }
+      ]
+    },
+    {
+      "title": "Tamanho, cor e material",
+      "focus": "medium · large · striped · plaid · wool · denim",
+      "theory": [
+        "Na loja, tamanhos são small, medium e large — P, M e G. Beatriz procura uma blusa medium. Pajamas são pijamas e swimsuit é roupa de banho (maiô/biquíni).",
+        "Estampas e cores: striped é listrado, plaid é xadrez e plain é liso, sem estampa. Gold é dourado e silver é prateado — cores de bijuteria e de detalhes. Materiais: wool é lã e denim é o tecido jeans.",
+        "Junte tudo na ordem cor + material + peça: a striped cotton shirt, a plain wool cardigan, a denim jacket. E compare: The large hoodie is bigger than the medium one."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Cuidado com large: é grande (G), não 'largo'. Largo em inglês é wide. E medium é o tamanho M, entre small e large."
+      },
+      "examples": [
+        {
+          "en": "I need a medium blouse, please.",
+          "pt": "Preciso de uma blusa tamanho M, por favor."
+        },
+        {
+          "en": "The large pajamas are very comfortable.",
+          "pt": "O pijama tamanho G é muito confortável."
+        },
+        {
+          "en": "She wears a striped shirt and a denim jacket.",
+          "pt": "Ela usa uma camisa listrada e uma jaqueta jeans."
+        },
+        {
+          "en": "The wool cardigan is warmer than the cotton one.",
+          "pt": "O cardigã de lã é mais quente que o de algodão."
+        },
+        {
+          "en": "My swimsuit is plain and blue.",
+          "pt": "Minha roupa de banho é lisa e azul."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Beatriz veste M. Ela pede o tamanho:",
+          "options": [
+            "small",
+            "medium",
+            "large"
+          ],
+          "answer": 1,
+          "explanation": "Medium é o M, entre small (P) e large (G)."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "A camisa é xadrez.",
+            "A camisa é listrada.",
+            "A camisa é lisa."
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu 'The shirt is plaid' — plaid é xadrez.",
+          "audio": "The shirt is plaid."
+        },
+        {
+          "prompt": "'Cardigã de lã' em inglês é:",
+          "options": [
+            "a denim cardigan",
+            "a wool cardigan",
+            "a gold cardigan"
+          ],
+          "answer": 1,
+          "explanation": "Wool é lã; denim é tecido jeans e gold é dourado."
+        },
+        {
+          "prompt": "Qual peça é para a praia ou piscina?",
+          "options": [
+            "pajamas",
+            "suit",
+            "swimsuit"
+          ],
+          "answer": 2,
+          "explanation": "Swimsuit é roupa de banho; pajamas é pijama e suit é terno."
+        }
+      ]
+    },
+    {
+      "title": "Objetos pessoais e a loja",
+      "focus": "purse · earrings · hairbrush · deodorant · mall",
+      "theory": [
+        "Na bolsa de Beatriz: purse (bolsa feminina), earrings (brincos) e um necklace (colar) dourado. Nas roupas, detalhes úteis: pocket é bolso, button é botão e zipper é zíper.",
+        "No banheiro: hairbrush é escova de cabelo, conditioner é condicionador e deodorant é desodorante. Tudo isso se compra no mall, o shopping, ou em lojas de rua.",
+        "Para comprar, as frases de sempre: How much is this purse? Can I try on these boots? Is the mall open on Sunday? Com can, você pede e pergunta sem travar."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Earrings é plural, como glasses: My earrings are in my purse. E purse nos EUA é bolsa feminina; carteira de bolso é wallet."
+      },
+      "examples": [
+        {
+          "en": "My earrings and my wallet are in my purse.",
+          "pt": "Meus brincos e minha carteira estão na minha bolsa."
+        },
+        {
+          "en": "The jacket has two pockets and a zipper.",
+          "pt": "A jaqueta tem dois bolsos e um zíper."
+        },
+        {
+          "en": "I need a new hairbrush and conditioner.",
+          "pt": "Preciso de uma escova de cabelo nova e condicionador."
+        },
+        {
+          "en": "The deodorant is next to the sink.",
+          "pt": "O desodorante está ao lado da pia."
+        },
+        {
+          "en": "How much is this necklace at the mall?",
+          "pt": "Quanto custa este colar no shopping?"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Onde Beatriz guarda os óculos de sol?",
+          "options": [
+            "in her purse",
+            "in her pocket only",
+            "in the mall"
+          ],
+          "answer": 0,
+          "explanation": "Purse é a bolsa feminina onde ela guarda as coisas."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "I need deodorant, please.",
+            "I need a spoon, please.",
+            "I need a cardigan, please."
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu deodorant — desodorante.",
+          "audio": "I need deodorant, please."
+        },
+        {
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "My earrings is new.",
+            "My earrings are new.",
+            "My sunglass are new."
+          ],
+          "answer": 1,
+          "explanation": "Earrings é plural: are."
+        },
+        {
+          "prompt": "'Zíper' em inglês é:",
+          "options": [
+            "button",
+            "pocket",
+            "zipper"
+          ],
+          "answer": 2,
+          "explanation": "Zipper é zíper; button é botão e pocket é bolso."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "blouse",
+      "pt": "blusa (feminina)",
+      "ipa": "/blaʊs/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Her blouse is white.",
+      "examplePt": "A blusa dela é branca."
+    },
+    {
+      "en": "hoodie",
+      "pt": "moletom com capuz",
+      "ipa": "/ˈhʊdi/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I wear a hoodie at home.",
+      "examplePt": "Uso moletom com capuz em casa."
+    },
+    {
+      "en": "suit",
+      "pt": "terno; conjunto social",
+      "ipa": "/sut/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "He wears a suit at work.",
+      "examplePt": "Ele usa terno no trabalho."
+    },
+    {
+      "en": "tie",
+      "pt": "gravata",
+      "ipa": "/taɪ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The tie is blue.",
+      "examplePt": "A gravata é azul."
+    },
+    {
+      "en": "belt",
+      "pt": "cinto",
+      "ipa": "/bɛlt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "My belt is brown.",
+      "examplePt": "Meu cinto é marrom."
+    },
+    {
+      "en": "cap",
+      "pt": "boné",
+      "ipa": "/kæp/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Tom wears a cap on Saturday.",
+      "examplePt": "Tom usa boné no sábado."
+    },
+    {
+      "en": "cardigan",
+      "pt": "cardigã (casaco de lã abotoado)",
+      "ipa": "/ˈkɑrdɪɡən/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Her cardigan is warm and soft.",
+      "examplePt": "O cardigã dela é quente e macio."
+    },
+    {
+      "en": "mittens",
+      "pt": "luvas de inverno (sem dedos separados)",
+      "ipa": "/ˈmɪtənz/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "My mittens are black.",
+      "examplePt": "Minhas luvas de inverno são pretas.",
+      "note": "gloves, que você já conhece, têm dedos separados"
+    },
+    {
+      "en": "sneakers",
+      "pt": "tênis",
+      "ipa": "/ˈsnikərz/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "These sneakers are comfortable.",
+      "examplePt": "Estes tênis são confortáveis."
+    },
+    {
+      "en": "slippers",
+      "pt": "pantufas; chinelos de casa",
+      "ipa": "/ˈslɪpərz/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "She wears slippers at home.",
+      "examplePt": "Ela usa pantufas em casa."
+    },
+    {
+      "en": "sandals",
+      "pt": "sandálias",
+      "ipa": "/ˈsændəlz/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Sandals are good for summer.",
+      "examplePt": "Sandálias são boas para o verão."
+    },
+    {
+      "en": "pajamas",
+      "pt": "pijama",
+      "ipa": "/pəˈdʒɑməz/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "My pajamas are soft.",
+      "examplePt": "Meu pijama é macio."
+    },
+    {
+      "en": "swimsuit",
+      "pt": "roupa de banho",
+      "ipa": "/ˈswɪmˌsut/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Her swimsuit is red.",
+      "examplePt": "A roupa de banho dela é vermelha."
+    },
+    {
+      "en": "medium",
+      "pt": "médio (tamanho M)",
+      "ipa": "/ˈmidiəm/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "I wear a medium shirt.",
+      "examplePt": "Uso camisa tamanho M."
+    },
+    {
+      "en": "large",
+      "pt": "grande (tamanho G)",
+      "ipa": "/lɑrdʒ/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "The large hoodie is big.",
+      "examplePt": "O moletom tamanho G é grande.",
+      "note": "Não é 'largo': largo é wide."
+    },
+    {
+      "en": "gold",
+      "pt": "dourado; ouro",
+      "ipa": "/ɡoʊld/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "The necklace is gold.",
+      "examplePt": "O colar é dourado."
+    },
+    {
+      "en": "silver",
+      "pt": "prateado; prata",
+      "ipa": "/ˈsɪlvər/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "Her ring is silver.",
+      "examplePt": "O anel dela é prateado."
+    },
+    {
+      "en": "striped",
+      "pt": "listrado",
+      "ipa": "/straɪpt/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "He wears a striped shirt.",
+      "examplePt": "Ele usa uma camisa listrada."
+    },
+    {
+      "en": "plaid",
+      "pt": "xadrez (estampa)",
+      "ipa": "/plæd/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "The plaid shirt is warm.",
+      "examplePt": "A camisa xadrez é quente."
+    },
+    {
+      "en": "plain",
+      "pt": "liso (sem estampa)",
+      "ipa": "/pleɪn/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "I like plain t-shirts.",
+      "examplePt": "Gosto de camisetas lisas."
+    },
+    {
+      "en": "wool",
+      "pt": "lã",
+      "ipa": "/wʊl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "This cardigan is wool.",
+      "examplePt": "Este cardigã é de lã."
+    },
+    {
+      "en": "denim",
+      "pt": "tecido jeans",
+      "ipa": "/ˈdɛnəm/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Denim jackets are popular.",
+      "examplePt": "Jaquetas jeans são populares."
+    },
+    {
+      "en": "pocket",
+      "pt": "bolso",
+      "ipa": "/ˈpɑkɪt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "My phone is in my pocket.",
+      "examplePt": "Meu celular está no meu bolso."
+    },
+    {
+      "en": "button",
+      "pt": "botão",
+      "ipa": "/ˈbʌtən/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The shirt has white buttons.",
+      "examplePt": "A camisa tem botões brancos."
+    },
+    {
+      "en": "zipper",
+      "pt": "zíper",
+      "ipa": "/ˈzɪpər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The zipper is broken.",
+      "examplePt": "O zíper está quebrado."
+    },
+    {
+      "en": "purse",
+      "pt": "bolsa (feminina)",
+      "ipa": "/pɜrs/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Her purse is on the chair.",
+      "examplePt": "A bolsa dela está na cadeira."
+    },
+    {
+      "en": "earrings",
+      "pt": "brincos",
+      "ipa": "/ˈɪrˌrɪŋz/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "My earrings are new.",
+      "examplePt": "Meus brincos são novos."
+    },
+    {
+      "en": "necklace",
+      "pt": "colar",
+      "ipa": "/ˈnɛkləs/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The gold necklace is beautiful.",
+      "examplePt": "O colar dourado é lindo."
+    },
+    {
+      "en": "hairbrush",
+      "pt": "escova de cabelo",
+      "ipa": "/ˈhɛrˌbrʌʃ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I need a new hairbrush.",
+      "examplePt": "Preciso de uma escova de cabelo nova.",
+      "note": "hair = cabelo; brush = escova"
+    },
+    {
+      "en": "conditioner",
+      "pt": "condicionador (de cabelo)",
+      "ipa": "/kənˈdɪʃənər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The conditioner is in the bathroom.",
+      "examplePt": "O condicionador está no banheiro."
+    },
+    {
+      "en": "deodorant",
+      "pt": "desodorante",
+      "ipa": "/diˈoʊdərənt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I use deodorant every morning.",
+      "examplePt": "Uso desodorante toda manhã."
+    },
+    {
+      "en": "mall",
+      "pt": "shopping (center)",
+      "ipa": "/mɔl/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The mall is open on Sunday.",
+      "examplePt": "O shopping abre no domingo."
+    }
+  ],
+  "dialogue": {
+    "title": "Comprando roupas para o frio",
+    "setting": "Ana e Beatriz estão em uma loja no shopping.",
+    "lines": [
+      {
+        "speaker": "Beatriz",
+        "en": "Ana, it is cold here. I need a hoodie, mittens, and boots.",
+        "pt": "Ana, faz frio aqui. Preciso de um moletom com capuz, luvas de inverno e botas."
+      },
+      {
+        "speaker": "Ana",
+        "en": "This striped hoodie is nice. What size do you wear?",
+        "pt": "Este moletom listrado é bonito. Que tamanho você usa?"
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Medium. The large one is too big for me.",
+        "pt": "Médio. O grande é grande demais para mim."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Try on these boots. They are warmer than your shoes.",
+        "pt": "Experimente estas botas. Elas são mais quentes que seus sapatos."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "They fit well! How much are they?",
+        "pt": "Servem bem! Quanto custam?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Eighty dollars. The black boots are cheaper than the brown ones.",
+        "pt": "Oitenta dólares. As botas pretas são mais baratas que as marrons."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "I also need a blouse for work and a plain cardigan.",
+        "pt": "Também preciso de uma blusa para o trabalho e um cardigã liso."
+      },
+      {
+        "speaker": "Ana",
+        "en": "The wool cardigan is on sale today. Put your wallet in your purse, please.",
+        "pt": "O cardigã de lã está em promoção hoje. Coloque sua carteira na bolsa, por favor."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "And sunglasses for sunny days. I love this gold necklace too!",
+        "pt": "E óculos de sol para dias ensolarados. Amei este colar dourado também!"
+      },
+      {
+        "speaker": "Ana",
+        "en": "One thing at a time, Beatriz. The mall is open tomorrow too.",
+        "pt": "Uma coisa de cada vez, Beatriz. O shopping abre amanhã também."
+      }
+    ]
+  }
+}

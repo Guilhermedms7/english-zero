@@ -1,0 +1,623 @@
+{
+  "id": "m89",
+  "section": "A2",
+  "number": 89,
+  "title": "Phrasal verbs e expressões do dia a dia",
+  "subtitle": "Put on, get back, by the way e outras frases que você vai ouvir toda hora",
+  "goal": "Usar phrasal verbs comuns da rotina e expressões como by the way, on purpose e at the same time em conversas simples nos Estados Unidos.",
+  "canDo": [
+    "Falo da minha rotina com put on, get back, go out e clean up",
+    "Uso cope with, keep up with e insist on com frases simples",
+    "Uso by the way, on purpose, by accident e instead of naturalmente"
+  ],
+  "icon": "🗣️",
+  "lessons": [
+    {
+      "title": "Rotina: put on, get back, go out",
+      "focus": "put on / get back / come out / go ahead / bring back / hurry up",
+      "theory": [
+        "Phrasal verb é um verbo + uma palavrinha (on, back, out, up, in). Juntas, elas formam um significado novo, então aprenda o bloco inteiro: put on (vestir; colocar roupa), get back (voltar), go back (voltar para um lugar), go out (sair de casa) e come in (entrar). \"Put on your coat. It's cold today.\" · \"We got back home at nine.\"",
+        "Come out pode ser \"sair\" e também \"ser lançado\": \"The new movie comes out on Friday.\" Go ahead tem dois usos muito comuns: \"ir em frente\" e dar permissão — \"Can I sit here?\" \"Sure, go ahead.\" Bring back é trazer de volta, get in é entrar em um carro (ou chegar), hurry up é apressar-se e clean up é limpar e arrumar tudo.",
+        "Ana ajuda Beatriz, recém-chegada, a se virar na rotina americana. Repare que esses verbos aparecem no presente, no passado e com will/going to, como você já sabe: \"She put on a jacket\" (passado de put é put) e \"We're going to clean up tonight.\""
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "\"Put your coat\" sozinho soa incompleto para \"vista o casaco\": o natural é put on your coat. E para entrar em um carro, use get in, não enter the car, que soa formal demais no dia a dia."
+      },
+      "examples": [
+        {
+          "en": "Put on your jacket. It's cold outside.",
+          "pt": "Vista sua jaqueta. Está frio lá fora."
+        },
+        {
+          "en": "Beatriz got back from work at six.",
+          "pt": "A Beatriz voltou do trabalho às seis."
+        },
+        {
+          "en": "The new phone comes out next month.",
+          "pt": "O celular novo é lançado no mês que vem."
+        },
+        {
+          "en": "Can I open the window? — Sure, go ahead.",
+          "pt": "Posso abrir a janela? — Claro, pode abrir."
+        },
+        {
+          "en": "Please bring back my book tomorrow.",
+          "pt": "Por favor, traga meu livro de volta amanhã."
+        },
+        {
+          "en": "Hurry up! The bus is here, and we need to get in.",
+          "pt": "Anda logo! O ônibus chegou, e precisamos entrar."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"It's cold. ___ your coat.\"",
+          "options": [
+            "Put on",
+            "Get back",
+            "Come out"
+          ],
+          "answer": 0,
+          "explanation": "Put on your coat = vista o casaco."
+        },
+        {
+          "prompt": "\"Can I use your phone?\" — \"Sure, ___.\"",
+          "options": [
+            "clean up",
+            "go ahead",
+            "hurry up"
+          ],
+          "answer": 1,
+          "explanation": "Go ahead aqui dá permissão: pode usar."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela voltou para casa às oito.",
+            "Ela saiu de casa às oito.",
+            "Ela limpou a casa às oito."
+          ],
+          "answer": 0,
+          "explanation": "Get back home = voltar para casa.",
+          "audio": "She got back home at eight."
+        },
+        {
+          "prompt": "Complete: \"We need to ___ the kitchen after dinner.\"",
+          "options": [
+            "come in",
+            "go back",
+            "clean up"
+          ],
+          "answer": 2,
+          "explanation": "Clean up = limpar e arrumar tudo."
+        }
+      ]
+    },
+    {
+      "title": "Verbo + preposição fixa: cope with, insist on",
+      "focus": "keep up with / cope with / insist on / go through / talk about",
+      "theory": [
+        "Alguns verbos sempre vêm com a mesma preposição, e ela não se traduz palavra por palavra. Aprenda o par: talk about (falar sobre), ask for (pedir), worry about (preocupar-se com), believe in (acreditar em), complain about (reclamar de) e apologize for (pedir desculpas por). \"Don't worry about the test.\" · \"She apologized for the mistake.\"",
+        "Três pares são especialmente úteis na vida real: cope with (lidar com algo difícil), keep up with (acompanhar o ritmo de alguém ou de algo) e insist on (insistir em). Frases simples bastam: \"It's hard to cope with the traffic here.\" · \"I can't keep up with you. Please walk slowly.\" · \"Ana insists on paying for coffee.\"",
+        "Go through é passar por uma situação, boa ou difícil: \"Beatriz went through a hard week, but she's better now.\" Concentrate on é concentrar-se em: \"I need to concentrate on my homework tonight.\" Depois da preposição, se vier um verbo, ele vai com -ing: insist on paying, apologize for being late."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não traduza a preposição do português: é depend on (não depend of), insist on, cope with e keep up with. E atenção: \"pedir ajuda\" é ask for help, sem o to — ask to é outra estrutura (ask to leave = pedir para sair)."
+      },
+      "examples": [
+        {
+          "en": "It's not easy to cope with a new job and a new city.",
+          "pt": "Não é fácil lidar com um emprego novo e uma cidade nova."
+        },
+        {
+          "en": "Slow down, please. I can't keep up with you.",
+          "pt": "Vá mais devagar, por favor. Não consigo acompanhar seu ritmo."
+        },
+        {
+          "en": "My manager insists on starting the meeting at nine.",
+          "pt": "Minha gerente insiste em começar a reunião às nove."
+        },
+        {
+          "en": "We talked about the apartment and the rent.",
+          "pt": "Conversamos sobre o apartamento e o aluguel."
+        },
+        {
+          "en": "Don't worry about it. You can ask for help.",
+          "pt": "Não se preocupe com isso. Você pode pedir ajuda."
+        },
+        {
+          "en": "He apologized for being late.",
+          "pt": "Ele pediu desculpas por estar atrasado."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"It's hard to ___ with so much work.\"",
+          "options": [
+            "cope",
+            "insist",
+            "believe"
+          ],
+          "answer": 0,
+          "explanation": "Cope with = lidar com algo difícil."
+        },
+        {
+          "prompt": "Complete: \"She insists ___ paying for lunch.\"",
+          "options": [
+            "about",
+            "on",
+            "for"
+          ],
+          "answer": 1,
+          "explanation": "A preposição fixa de insist é on, e depois vem verbo com -ing."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Não consigo acompanhar você.",
+            "Não quero falar com você.",
+            "Não vou esperar por você."
+          ],
+          "answer": 0,
+          "explanation": "Keep up with = acompanhar o ritmo de alguém.",
+          "audio": "I can't keep up with you."
+        },
+        {
+          "prompt": "Complete: \"Please don't complain ___ the weather.\"",
+          "options": [
+            "in",
+            "for",
+            "about"
+          ],
+          "answer": 2,
+          "explanation": "Complain about = reclamar de."
+        }
+      ]
+    },
+    {
+      "title": "Expressões que ligam a conversa",
+      "focus": "by the way / at the same time / on purpose / by accident / instead of",
+      "theory": [
+        "By the way (aliás, a propósito) muda ou acrescenta um assunto: \"By the way, did you call your mother?\" At the same time é ao mesmo tempo: \"Beatriz works and studies at the same time.\" Instead of é em vez de, e depois dele o verbo vai com -ing: \"Instead of driving, she takes the bus.\"",
+        "On purpose é de propósito e by accident é sem querer, por acidente — um par que você vai usar muito: \"Sorry, I did it by accident.\" · \"He didn't do it on purpose.\" After all é afinal: \"After all, it was a good day.\"",
+        "Para a correria do dia a dia: in a hurry (com pressa), get ready (preparar-se, aprontar-se), sit down (sentar-se) e come on (vamos!, anda logo! — tom informal entre amigos). \"Come on, we're in a hurry. Get ready quickly!\""
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "By the way não é \"pelo caminho\": é o nosso \"aliás / a propósito\". E guarde o par on purpose × by accident juntos; eles aparecem em qualquer pedido de desculpas."
+      },
+      "examples": [
+        {
+          "en": "By the way, your neighbor called this morning.",
+          "pt": "Aliás, seu vizinho ligou esta manhã."
+        },
+        {
+          "en": "I can't cook and talk on the phone at the same time.",
+          "pt": "Não consigo cozinhar e falar ao telefone ao mesmo tempo."
+        },
+        {
+          "en": "Sorry! I opened your email by accident.",
+          "pt": "Desculpa! Abri seu e-mail sem querer."
+        },
+        {
+          "en": "He didn't break the glass on purpose.",
+          "pt": "Ele não quebrou o copo de propósito."
+        },
+        {
+          "en": "Instead of coffee, I'll have tea tonight.",
+          "pt": "Em vez de café, vou tomar chá hoje à noite."
+        },
+        {
+          "en": "Come on, get ready. We're in a hurry!",
+          "pt": "Vamos, se apronte. Estamos com pressa!"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"___, did you see Maya yesterday?\"",
+          "options": [
+            "On purpose",
+            "By the way",
+            "In a hurry"
+          ],
+          "answer": 1,
+          "explanation": "By the way acrescenta um assunto: aliás, a propósito."
+        },
+        {
+          "prompt": "Complete: \"Sorry, I took your bag ___.\"",
+          "options": [
+            "by accident",
+            "on purpose",
+            "at the same time"
+          ],
+          "answer": 0,
+          "explanation": "By accident = sem querer, por acidente."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela trabalha e estuda ao mesmo tempo.",
+            "Ela trabalha depois de estudar.",
+            "Ela não trabalha nem estuda."
+          ],
+          "answer": 0,
+          "explanation": "At the same time = ao mesmo tempo.",
+          "audio": "She works and studies at the same time."
+        },
+        {
+          "prompt": "Complete: \"Instead of ___, let's walk to the park.\"",
+          "options": [
+            "drive",
+            "driving",
+            "drove"
+          ],
+          "answer": 1,
+          "explanation": "Depois de instead of, o verbo vai com -ing: instead of driving."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "put on",
+      "pt": "vestir; colocar (roupa)",
+      "ipa": "/pʊt ɑn/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Put on your shoes.",
+      "examplePt": "Calce seus sapatos.",
+      "note": "passado: put on"
+    },
+    {
+      "en": "get back",
+      "pt": "voltar",
+      "ipa": "/ɡet bæk/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "We got back at ten.",
+      "examplePt": "Voltamos às dez.",
+      "note": "passado: got back"
+    },
+    {
+      "en": "come out",
+      "pt": "sair; ser lançado",
+      "ipa": "/kʌm aʊt/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "The movie comes out on Friday.",
+      "examplePt": "O filme é lançado na sexta-feira.",
+      "note": "passado: came out"
+    },
+    {
+      "en": "go ahead",
+      "pt": "ir em frente; pode fazer (permissão)",
+      "ipa": "/ɡoʊ əˈhed/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Go ahead, sit down.",
+      "examplePt": "Pode sentar, por favor."
+    },
+    {
+      "en": "bring back",
+      "pt": "trazer de volta",
+      "ipa": "/brɪŋ bæk/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Bring back the keys, please.",
+      "examplePt": "Traga as chaves de volta, por favor.",
+      "note": "passado: brought back"
+    },
+    {
+      "en": "get in",
+      "pt": "entrar (em carro); chegar",
+      "ipa": "/ɡet ɪn/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Get in the car.",
+      "examplePt": "Entre no carro.",
+      "note": "passado: got in"
+    },
+    {
+      "en": "go out",
+      "pt": "sair (de casa)",
+      "ipa": "/ɡoʊ aʊt/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "We went out on Saturday.",
+      "examplePt": "Saímos no sábado.",
+      "note": "passado: went out"
+    },
+    {
+      "en": "come in",
+      "pt": "entrar",
+      "ipa": "/kʌm ɪn/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Please come in.",
+      "examplePt": "Entre, por favor.",
+      "note": "passado: came in"
+    },
+    {
+      "en": "hurry up",
+      "pt": "apressar-se, andar logo",
+      "ipa": "/ˈhɜri ʌp/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Hurry up, we're late!",
+      "examplePt": "Anda logo, estamos atrasados!"
+    },
+    {
+      "en": "clean up",
+      "pt": "limpar tudo, arrumar",
+      "ipa": "/klin ʌp/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Clean up your room.",
+      "examplePt": "Arrume seu quarto."
+    },
+    {
+      "en": "go back",
+      "pt": "voltar (para um lugar)",
+      "ipa": "/ɡoʊ bæk/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "She went back to Brazil in June.",
+      "examplePt": "Ela voltou para o Brasil em junho.",
+      "note": "passado: went back"
+    },
+    {
+      "en": "keep up with",
+      "pt": "acompanhar o ritmo de",
+      "ipa": "/kip ʌp wɪð/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "I can't keep up with the class.",
+      "examplePt": "Não consigo acompanhar a turma.",
+      "note": "passado: kept up with"
+    },
+    {
+      "en": "cope with",
+      "pt": "lidar com",
+      "ipa": "/koʊp wɪð/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "How do you cope with stress?",
+      "examplePt": "Como você lida com o estresse?"
+    },
+    {
+      "en": "insist on",
+      "pt": "insistir em",
+      "ipa": "/ɪnˈsɪst ɑn/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "He insists on helping.",
+      "examplePt": "Ele insiste em ajudar.",
+      "note": "insist on + verbo com -ing"
+    },
+    {
+      "en": "go through",
+      "pt": "passar por (uma situação)",
+      "ipa": "/ɡoʊ θru/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "She went through a hard time.",
+      "examplePt": "Ela passou por um momento difícil.",
+      "note": "passado: went through"
+    },
+    {
+      "en": "concentrate on",
+      "pt": "concentrar-se em",
+      "ipa": "/ˈkɑnsəntreɪt ɑn/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Concentrate on the lesson.",
+      "examplePt": "Concentre-se na lição."
+    },
+    {
+      "en": "complain about",
+      "pt": "reclamar de",
+      "ipa": "/kəmˈpleɪn əˈbaʊt/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "He complains about the noise.",
+      "examplePt": "Ele reclama do barulho."
+    },
+    {
+      "en": "apologize for",
+      "pt": "pedir desculpas por",
+      "ipa": "/əˈpɑlədʒaɪz fɔr/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "I apologize for the mistake.",
+      "examplePt": "Peço desculpas pelo erro.",
+      "note": "grafia americana com z"
+    },
+    {
+      "en": "believe in",
+      "pt": "acreditar em",
+      "ipa": "/bɪˈliv ɪn/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "I believe in you.",
+      "examplePt": "Eu acredito em você."
+    },
+    {
+      "en": "talk about",
+      "pt": "falar sobre",
+      "ipa": "/tɔk əˈbaʊt/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Let's talk about your plans.",
+      "examplePt": "Vamos falar sobre seus planos."
+    },
+    {
+      "en": "ask for",
+      "pt": "pedir (algo)",
+      "ipa": "/æsk fɔr/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Ask for help if you need it.",
+      "examplePt": "Peça ajuda se precisar."
+    },
+    {
+      "en": "worry about",
+      "pt": "preocupar-se com",
+      "ipa": "/ˈwɜri əˈbaʊt/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Don't worry about money.",
+      "examplePt": "Não se preocupe com dinheiro."
+    },
+    {
+      "en": "by the way",
+      "pt": "aliás, a propósito",
+      "ipa": "/baɪ ðə weɪ/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "By the way, I liked your apartment.",
+      "examplePt": "Aliás, gostei do seu apartamento."
+    },
+    {
+      "en": "at the same time",
+      "pt": "ao mesmo tempo",
+      "ipa": "/æt ðə seɪm taɪm/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "They arrived at the same time.",
+      "examplePt": "Eles chegaram ao mesmo tempo."
+    },
+    {
+      "en": "on purpose",
+      "pt": "de propósito",
+      "ipa": "/ɑn ˈpɜrpəs/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "I didn't do it on purpose.",
+      "examplePt": "Não fiz isso de propósito."
+    },
+    {
+      "en": "by accident",
+      "pt": "sem querer, por acidente",
+      "ipa": "/baɪ ˈæksədənt/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "We met by accident.",
+      "examplePt": "Nos encontramos por acaso, sem querer."
+    },
+    {
+      "en": "after all",
+      "pt": "afinal",
+      "ipa": "/ˈæftər ɔl/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "After all, it was fun.",
+      "examplePt": "Afinal, foi divertido."
+    },
+    {
+      "en": "instead of",
+      "pt": "em vez de",
+      "ipa": "/ɪnˈsted əv/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Instead of driving, take the bus.",
+      "examplePt": "Em vez de dirigir, pegue o ônibus.",
+      "note": "instead of + verbo com -ing"
+    },
+    {
+      "en": "in a hurry",
+      "pt": "com pressa",
+      "ipa": "/ɪn ə ˈhɜri/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "I'm in a hurry today.",
+      "examplePt": "Estou com pressa hoje."
+    },
+    {
+      "en": "come on",
+      "pt": "vamos!; anda logo!",
+      "ipa": "/kʌm ɑn/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Come on, let's go!",
+      "examplePt": "Vamos, a gente vai!"
+    },
+    {
+      "en": "get ready",
+      "pt": "preparar-se, aprontar-se",
+      "ipa": "/ɡet ˈredi/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Get ready for school.",
+      "examplePt": "Apronte-se para a escola.",
+      "note": "passado: got ready"
+    },
+    {
+      "en": "sit down",
+      "pt": "sentar-se",
+      "ipa": "/sɪt daʊn/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Sit down and relax.",
+      "examplePt": "Sente-se e relaxe.",
+      "note": "passado: sat down"
+    }
+  ],
+  "dialogue": {
+    "title": "Primeira semana de Beatriz",
+    "setting": "Ana visita Beatriz no apartamento novo, numa manhã de sábado, antes de um café com a vizinha.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Good morning! Put on a jacket. It's cold, and the coffee shop is near your apartment.",
+        "pt": "Bom dia! Vista uma jaqueta. Está frio, e a cafeteria fica perto do seu apartamento."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Come in, Ana. I'm getting ready, but I'm in a hurry. My neighbor is waiting.",
+        "pt": "Entre, Ana. Estou me aprontando, mas estou com pressa. Minha vizinha está esperando."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Don't worry about it. By the way, how is your new job?",
+        "pt": "Não se preocupe com isso. Aliás, como está seu emprego novo?"
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Good, but it's hard to cope with the traffic and keep up with my manager at the same time.",
+        "pt": "Bom, mas é difícil lidar com o trânsito e acompanhar o ritmo da minha gerente ao mesmo tempo."
+      },
+      {
+        "speaker": "Ana",
+        "en": "You went through a big change. Instead of driving every day, you can take the bus.",
+        "pt": "Você passou por uma grande mudança. Em vez de dirigir todo dia, você pode pegar o ônibus."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Good idea. Yesterday I got back home late and I didn't clean up the kitchen.",
+        "pt": "Boa ideia. Ontem voltei para casa tarde e não limpei a cozinha."
+      },
+      {
+        "speaker": "Ana",
+        "en": "After all, it was your first week. Come on, let's go out for breakfast.",
+        "pt": "Afinal, foi sua primeira semana. Vamos, vamos sair para tomar café da manhã."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Wait, I took your keys by accident. Sorry!",
+        "pt": "Espera, peguei suas chaves sem querer. Desculpa!"
+      },
+      {
+        "speaker": "Ana",
+        "en": "No problem. You didn't do it on purpose. Hurry up, the weekend is short!",
+        "pt": "Sem problema. Você não fez de propósito. Anda logo, o fim de semana é curto!"
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "I'm ready. If we leave now, we'll get back before lunch.",
+        "pt": "Estou pronta. Se sairmos agora, voltaremos antes do almoço."
+      }
+    ]
+  }
+}

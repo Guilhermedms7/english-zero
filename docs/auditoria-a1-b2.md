@@ -157,3 +157,21 @@ As correções mudaram 159 textos em inglês (60 exemplos de vocabulário novo +
 exemplos de lição, áudio de check e falas de diálogo), além dos 60 headwords
 novos. **Regenerar o áudio** (`npm run audio`, incremental) depois que a
 geração atual terminar, para os MP3 cobrirem os textos novos.
+
+## Adendo 2026-12-29 — expansão lexical aplicada
+
+A fila de essenciais e o item 1 de "O que ainda falta" foram executados:
+17 módulos de expansão (81–97) ao fim da seção de cada nível, +544 itens.
+Vocabulário cumulativo por nível, antes → depois (meta Oxford 3000):
+A1 669 → **925** (900) · A2 1.305 → **1.753** (1.700) ·
+B1 1.929 → **2.473** (2.400) · B2 2.554 → **3.098** (3.000).
+Todos os níveis empatam ou passam a meta, sem enchimento: entraram a fila
+da auditoria (common, major, contract, market, affect, determine, cope
+with, by the way, make money, effort/risk/difficulty etc.) e palavras
+concretas de alta frequência que faltavam nos níveis iniciais (refrigerator,
+sneakers, grocery store, toothbrush, love/hate/young/old como itens etc.).
+Ressalvas que continuam: contagem de itens ≠ famílias de palavras; horas de
+estudo e produção com correção seguem abaixo do benchmark; a reciclagem
+estrita dos itens de expansão é menor (entram no fim da seção), com os
+flashcards SRS como rede de retenção. Áudio dos textos novos a regenerar
+(`npm run audio`, incremental).

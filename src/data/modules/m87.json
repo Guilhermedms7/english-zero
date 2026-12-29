@@ -1,0 +1,606 @@
+{
+  "canDo": [
+    "Nomeio animais comuns e digo o que eles fazem",
+    "Falo de plantas, do céu e da beira do mar",
+    "Descrevo uma paisagem simples com there is/are"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Good morning, Beatriz! This is a beautiful park.",
+        "pt": "Bom dia, Beatriz! Este é um parque bonito.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "It is beautiful! The trees are green and the flowers are beautiful.",
+        "pt": "É lindo! As árvores estão verdes e as flores estão bonitas.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "Look! There is a bee near the flowers.",
+        "pt": "Olha! Há uma abelha perto das flores.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "And a dog is playing near the tree.",
+        "pt": "E um cachorro está brincando perto da árvore.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "That dog is my friend's pet. He is friendly.",
+        "pt": "Aquele cachorro é o animal de estimação do meu amigo. Ele é amigável.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "There are tulips and a small bush near the river.",
+        "pt": "Há tulipas e um arbusto pequeno perto do rio.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "Yes, and sometimes a turtle is on the rocks on the shore.",
+        "pt": "Sim, e às vezes uma tartaruga fica nas pedras na margem.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "In Brazil, my family has a house near the beach. I love the sea.",
+        "pt": "No Brasil, minha família tem uma casa perto da praia. Amo o mar.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "We can go to the beach next weekend. The sand is white there.",
+        "pt": "Podemos ir à praia no próximo fim de semana. A areia lá é branca.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Perfect! Today I am happy. The sun is warm and the birds are in the trees.",
+        "pt": "Perfeito! Hoje estou feliz. O sol está quente e os pássaros estão nas árvores.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "Welcome to your new city, Beatriz!",
+        "pt": "Bem-vinda à sua nova cidade, Beatriz!",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Sábado de manhã. Beatriz, brasileira recém-chegada, passeia com Ana pelo parque perto da casa dela.",
+    "title": "Ana mostra o parque para Beatriz"
+  },
+  "goal": "Nomear animais comuns, plantas e partes da paisagem, e dizer onde eles estão.",
+  "icon": "🦁",
+  "id": "m87",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Elephant começa com som de vogal, então o artigo é an: an elephant.",
+          "options": [
+            "a",
+            "an",
+            "the elephant is"
+          ],
+          "prompt": "Complete: \"There is ___ elephant at the zoo.\""
+        },
+        {
+          "answer": 0,
+          "explanation": "Wolf é lobo. O plural é wolves.",
+          "options": [
+            "lobo",
+            "urso",
+            "raposa"
+          ],
+          "prompt": "O que significa wolf?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Sheep não muda no plural: one sheep, two sheep.",
+          "options": [
+            "two sheep",
+            "two sheeps",
+            "two sheepes"
+          ],
+          "prompt": "Como se diz \"duas ovelhas\"?"
+        },
+        {
+          "answer": 1,
+          "audio": "The squirrel is small.",
+          "explanation": "Você ouviu \"The squirrel is small\" — squirrel é esquilo e small é pequeno.",
+          "options": [
+            "O esquilo é grande.",
+            "O esquilo é pequeno.",
+            "O gato é pequeno."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Beatriz has a pet dog.",
+          "pt": "A Beatriz tem um cachorro de estimação."
+        },
+        {
+          "en": "There is an elephant at the zoo.",
+          "pt": "Há um elefante no zoológico."
+        },
+        {
+          "en": "The squirrel is in the tree.",
+          "pt": "O esquilo está na árvore."
+        },
+        {
+          "en": "I see two sheep near the river.",
+          "pt": "Vejo duas ovelhas perto do rio."
+        },
+        {
+          "en": "A tiger is big and strong.",
+          "pt": "Um tigre é grande e forte."
+        }
+      ],
+      "focus": "pet · wolf · elephant · lion · giraffe",
+      "theory": [
+        "Beatriz acabou de chegar do Brasil e Ana quer mostrar a cidade para ela — começando pelos animais. Um animal de estimação é a pet: a dog e a cat podem ser pets. Repare no artigo: a pet, a lion, a tiger, mas an elephant, porque elephant começa com som de vogal. O plural segue a regra que você já conhece: lions, tigers, giraffes, squirrels, wolves.",
+        "Alguns animais vivem com as pessoas no campo: pig (porco), sheep (ovelha), goat (cabra) e donkey (burro). Outros a gente vê no zoológico ou na natureza: wolf (lobo), elephant (elefante), lion (leão), tiger (tigre), giraffe (girafa) e squirrel (esquilo). Para dizer onde eles estão, use there is/are e as preposições de lugar: There is a squirrel in the tree. · There are two goats near the river.",
+        "Um plural é especial e vale a atenção: sheep não muda — one sheep, two sheep. Os outros animais desta lição fazem o plural com -s normalmente: lions, tigers, giraffes, squirrels, pigs, goats, donkeys. E wolf vira wolves: o f vira v e entra -es."
+      ],
+      "tip": {
+        "text": "One sheep, two sheep: nada de \"sheeps\". E wolf vira wolves, com f virando v. O resto dos animais desta lição é plural regular com -s.",
+        "title": "Sheep não muda; wolf vira wolves"
+      },
+      "title": "Animais de estimação e animais grandes"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Pinguim não voa: can't fly. Mas nada: can swim.",
+          "options": [
+            "can",
+            "can't",
+            "is"
+          ],
+          "prompt": "Complete: \"A penguin ___ fly, but it can swim.\""
+        },
+        {
+          "answer": 1,
+          "explanation": "Sharks live in the sea — tubarões vivem no mar.",
+          "options": [
+            "In the tree.",
+            "In the sea.",
+            "In the house."
+          ],
+          "prompt": "Onde vive um shark (tubarão)?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Dragonfly é libélula. Spider é aranha e ant é formiga.",
+          "options": [
+            "aranha",
+            "formiga",
+            "libélula"
+          ],
+          "prompt": "O que significa dragonfly?"
+        },
+        {
+          "answer": 0,
+          "audio": "Dolphins are friendly.",
+          "explanation": "Você ouviu \"Dolphins are friendly\" — dolphin é golfinho e friendly é amigável.",
+          "options": [
+            "Os golfinhos são amigáveis.",
+            "Os tubarões são amigáveis.",
+            "As baleias são pequenas."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A dragonfly can fly.",
+          "pt": "Uma libélula sabe voar."
+        },
+        {
+          "en": "There is a crab near the water.",
+          "pt": "Há um caranguejo perto da água."
+        },
+        {
+          "en": "A penguin can't fly, but it can swim.",
+          "pt": "Um pinguim não sabe voar, mas sabe nadar."
+        },
+        {
+          "en": "Sharks live in the sea.",
+          "pt": "Tubarões vivem no mar."
+        },
+        {
+          "en": "The owl is in the tree at night.",
+          "pt": "A coruja está na árvore à noite."
+        }
+      ],
+      "focus": "crab · dragonfly · owl · shark · whale · dolphin",
+      "theory": [
+        "Nem todo animal é grande. Perto da água e no jardim aparecem crab (caranguejo), snake (cobra), turtle (tartaruga), dragonfly (libélula), ant (formiga) e spider (aranha). À noite, quem aparece é a owl (coruja): an owl, com an, porque owl começa com som de vogal. Para falar do que eles fazem, use can: A dragonfly can fly. · A crab can walk on the sand.",
+        "No mar moram shark (tubarão), whale (baleia) e dolphin (golfinho). Eles vivem na água: Sharks live in the sea. Já o penguin (pinguim) é uma ave que não voa, mas nada muito bem: A penguin can't fly, but it can swim. Repare: can e can't servem perfeitamente para descrever animais.",
+        "Juntando com o que você já sabe, dá para descrever qualquer animal em frases curtas: o nome, o tamanho, onde ele vive e o que ele sabe fazer. The turtle is slow. · Ants are very small. · Dolphins are friendly. Frases simples assim já são inglês de verdade."
+      ],
+      "tip": {
+        "text": "A penguin can't fly, but it can swim. Use can/can't para as habilidades dos animais: A shark can swim. · A spider can't fly. E lembre: an owl, porque owl começa com som de vogal.",
+        "title": "Penguin não voa — mas nada!"
+      },
+      "title": "Animais pequenos, do ar e do mar"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Feather é pena de ave. Root é raiz.",
+          "options": [
+            "raiz",
+            "pena",
+            "folha"
+          ],
+          "prompt": "O que significa feather?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Com a Terra usamos the: the earth.",
+          "options": [
+            "A",
+            "An",
+            "The"
+          ],
+          "prompt": "Complete: \"___ earth is our home.\""
+        },
+        {
+          "answer": 0,
+          "explanation": "Sand é areia: There is sand on the beach.",
+          "options": [
+            "On the beach.",
+            "In the sky.",
+            "On the tree."
+          ],
+          "prompt": "Onde você encontra sand (areia)?"
+        },
+        {
+          "answer": 0,
+          "audio": "There are stars in the sky.",
+          "explanation": "Você ouviu \"There are stars in the sky\" — star é estrela.",
+          "options": [
+            "Há estrelas no céu.",
+            "Há pedras no céu.",
+            "O pôr do sol está no mar."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The tulips are red in spring.",
+          "pt": "As tulipas são vermelhas na primavera."
+        },
+        {
+          "en": "There is a feather under the tree.",
+          "pt": "Há uma pena debaixo da árvore."
+        },
+        {
+          "en": "We walk on the shore in the morning.",
+          "pt": "Caminhamos na beira do mar de manhã."
+        },
+        {
+          "en": "The sunset is beautiful at the beach.",
+          "pt": "O pôr do sol é lindo na praia."
+        },
+        {
+          "en": "There are stars in the sky.",
+          "pt": "Há estrelas no céu."
+        }
+      ],
+      "focus": "tulip · feather · rock · sand · shore · earth · star",
+      "theory": [
+        "Saindo dos animais, olhe ao redor: uma tulip (tulipa) entre as flores, a bush (arbusto) perto da árvore, uma feather (pena) de pássaro no chão e as roots (raízes) debaixo da árvore. Já sand (areia) é incontável, como water: não dizemos \"two sands\" — dizemos some sand, ou só sand.",
+        "Na paisagem aparecem rock (pedra, rocha) e shore (margem, beira do mar ou do rio): We walk on the shore. · There are rocks near the river. E olhando para cima no fim do dia: o sunset (pôr do sol) e, à noite, as stars (estrelas). Earth é a terra, o nosso planeta: The earth is our home.",
+        "Com there is/are você descreve a cena inteira: There are tulips and there are trees. · There are stars in the sky tonight. É o mesmo inglês dos módulos anteriores, agora com o vocabulário para falar do mundo lá fora — do parque da esquina à beira do mar."
+      ],
+      "tip": {
+        "text": "Sand (areia) é incontável: nada de \"a sand\" — diga the sand, some sand. E earth quase sempre vem com the: the earth, a Terra.",
+        "title": "Sand não se conta"
+      },
+      "title": "Plantas, paisagem e céu"
+    }
+  ],
+  "number": 87,
+  "section": "A1",
+  "subtitle": "Animais, plantas, paisagem, céu e mar",
+  "title": "Natureza, animais e o mundo lá fora",
+  "vocab": [
+    {
+      "en": "pet",
+      "exampleEn": "Beatriz has a pet dog.",
+      "examplePt": "A Beatriz tem um cachorro de estimação.",
+      "ipa": "/pɛt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "animal de estimação"
+    },
+    {
+      "en": "wolf",
+      "exampleEn": "A wolf is strong.",
+      "examplePt": "Um lobo é forte.",
+      "ipa": "/wʊlf/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "lobo"
+    },
+    {
+      "en": "elephant",
+      "exampleEn": "There is an elephant at the zoo.",
+      "examplePt": "Há um elefante no zoológico.",
+      "ipa": "/ˈɛlɪfənt/",
+      "lesson": 1,
+      "note": "Com an: an elephant.",
+      "pos": "substantivo",
+      "pt": "elefante"
+    },
+    {
+      "en": "lion",
+      "exampleEn": "The lion is at the zoo.",
+      "examplePt": "O leão está no zoológico.",
+      "ipa": "/ˈlaɪən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "leão"
+    },
+    {
+      "en": "tiger",
+      "exampleEn": "A tiger is big and strong.",
+      "examplePt": "Um tigre é grande e forte.",
+      "ipa": "/ˈtaɪɡər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "tigre"
+    },
+    {
+      "en": "giraffe",
+      "exampleEn": "The giraffe is tall.",
+      "examplePt": "A girafa é alta.",
+      "ipa": "/dʒəˈræf/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "girafa"
+    },
+    {
+      "en": "squirrel",
+      "exampleEn": "The squirrel is in the tree.",
+      "examplePt": "O esquilo está na árvore.",
+      "ipa": "/ˈskwɜrəl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "esquilo"
+    },
+    {
+      "en": "donkey",
+      "exampleEn": "The donkey is near the goats.",
+      "examplePt": "O burro está perto das cabras.",
+      "ipa": "/ˈdɑŋki/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "burro, jumento"
+    },
+    {
+      "en": "pig",
+      "exampleEn": "The pig is big.",
+      "examplePt": "O porco é grande.",
+      "ipa": "/pɪɡ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "porco"
+    },
+    {
+      "en": "sheep",
+      "exampleEn": "I see two sheep near the river.",
+      "examplePt": "Vejo duas ovelhas perto do rio.",
+      "ipa": "/ʃip/",
+      "lesson": 1,
+      "note": "Plural igual ao singular: two sheep.",
+      "pos": "substantivo",
+      "pt": "ovelha"
+    },
+    {
+      "en": "goat",
+      "exampleEn": "There are two goats near the river.",
+      "examplePt": "Há duas cabras perto do rio.",
+      "ipa": "/ɡoʊt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "cabra, bode"
+    },
+    {
+      "en": "crab",
+      "exampleEn": "There is a crab near the water.",
+      "examplePt": "Há um caranguejo perto da água.",
+      "ipa": "/kræb/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "caranguejo"
+    },
+    {
+      "en": "snake",
+      "exampleEn": "I see a snake near the river.",
+      "examplePt": "Vejo uma cobra perto do rio.",
+      "ipa": "/sneɪk/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "cobra"
+    },
+    {
+      "en": "turtle",
+      "exampleEn": "The turtle is slow.",
+      "examplePt": "A tartaruga é lenta.",
+      "ipa": "/ˈtɜrtəl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "tartaruga"
+    },
+    {
+      "en": "dragonfly",
+      "exampleEn": "A dragonfly can fly.",
+      "examplePt": "Uma libélula sabe voar.",
+      "ipa": "/ˈdræɡənˌflaɪ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "libélula"
+    },
+    {
+      "en": "ant",
+      "exampleEn": "Ants are very small.",
+      "examplePt": "Formigas são muito pequenas.",
+      "ipa": "/ænt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "formiga"
+    },
+    {
+      "en": "spider",
+      "exampleEn": "There is a spider on the wall.",
+      "examplePt": "Há uma aranha na parede.",
+      "ipa": "/ˈspaɪdər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "aranha"
+    },
+    {
+      "en": "owl",
+      "exampleEn": "The owl is in the tree at night.",
+      "examplePt": "A coruja está na árvore à noite.",
+      "ipa": "/aʊl/",
+      "lesson": 2,
+      "note": "Com an: an owl.",
+      "pos": "substantivo",
+      "pt": "coruja"
+    },
+    {
+      "en": "penguin",
+      "exampleEn": "A penguin can't fly, but it can swim.",
+      "examplePt": "Um pinguim não sabe voar, mas sabe nadar.",
+      "ipa": "/ˈpɛŋɡwɪn/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "pinguim"
+    },
+    {
+      "en": "shark",
+      "exampleEn": "Sharks live in the sea.",
+      "examplePt": "Tubarões vivem no mar.",
+      "ipa": "/ʃɑrk/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "tubarão"
+    },
+    {
+      "en": "whale",
+      "exampleEn": "A whale is very big.",
+      "examplePt": "Uma baleia é muito grande.",
+      "ipa": "/weɪl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "baleia"
+    },
+    {
+      "en": "dolphin",
+      "exampleEn": "Dolphins are friendly.",
+      "examplePt": "Golfinhos são amigáveis.",
+      "ipa": "/ˈdɑlfɪn/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "golfinho"
+    },
+    {
+      "en": "tulip",
+      "exampleEn": "There are tulips near the bush.",
+      "examplePt": "Há tulipas perto do arbusto.",
+      "ipa": "/ˈtulɪp/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "tulipa"
+    },
+    {
+      "en": "feather",
+      "exampleEn": "There is a feather under the tree.",
+      "examplePt": "Há uma pena debaixo da árvore.",
+      "ipa": "/ˈfɛðər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "pena (de ave)"
+    },
+    {
+      "en": "bush",
+      "exampleEn": "There is a bush near the tree.",
+      "examplePt": "Há um arbusto perto da árvore.",
+      "ipa": "/bʊʃ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "arbusto, moita"
+    },
+    {
+      "en": "root",
+      "exampleEn": "The roots are under the tree.",
+      "examplePt": "As raízes estão debaixo da árvore.",
+      "ipa": "/rut/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "raiz"
+    },
+    {
+      "en": "rock",
+      "exampleEn": "There are rocks near the river.",
+      "examplePt": "Há pedras perto do rio.",
+      "ipa": "/rɑk/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "pedra, rocha"
+    },
+    {
+      "en": "sand",
+      "exampleEn": "There is sand on the beach.",
+      "examplePt": "Há areia na praia.",
+      "ipa": "/sænd/",
+      "lesson": 3,
+      "note": "Incontável: some sand.",
+      "pos": "substantivo",
+      "pt": "areia"
+    },
+    {
+      "en": "shore",
+      "exampleEn": "We walk on the shore in the morning.",
+      "examplePt": "Caminhamos na beira do mar de manhã.",
+      "ipa": "/ʃɔr/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "margem, beira (do mar, do rio)"
+    },
+    {
+      "en": "earth",
+      "exampleEn": "The earth is our home.",
+      "examplePt": "A Terra é a nossa casa.",
+      "ipa": "/ɜrθ/",
+      "lesson": 3,
+      "note": "Quase sempre com the: the earth.",
+      "pos": "substantivo",
+      "pt": "terra; a Terra"
+    },
+    {
+      "en": "star",
+      "exampleEn": "There are stars in the sky.",
+      "examplePt": "Há estrelas no céu.",
+      "ipa": "/stɑr/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "estrela"
+    },
+    {
+      "en": "sunset",
+      "exampleEn": "The sunset is beautiful at the beach.",
+      "examplePt": "O pôr do sol é lindo na praia.",
+      "ipa": "/ˈsʌnˌsɛt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "pôr do sol"
+    }
+  ]
+}

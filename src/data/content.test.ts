@@ -3,16 +3,36 @@ import { MODULES, ALL_VOCAB } from './curriculum';
 import { ALPHABET, SOUND_GROUPS } from './alphabet';
 
 describe('currículo english-zero', () => {
-  it('tem 80 módulos: 20 por seção A1/A2/B1/B2, numerados em ordem', () => {
-    expect(MODULES).toHaveLength(80);
+  it('tem 97 módulos: 80 do curso + 17 de expansão lexical ao fim de cada seção', () => {
+    expect(MODULES).toHaveLength(97);
+    // Expansão: +8 no A1 (81–88), +6 no A2 (89–94), +3 no B1 (95–97), B2 sem expansão.
+    const expected = { A1: 28, A2: 26, B1: 23, B2: 20 } as const;
     for (const section of ['A1', 'A2', 'B1', 'B2'] as const) {
-      expect(MODULES.filter((m) => m.section === section)).toHaveLength(20);
+      expect(MODULES.filter((m) => m.section === section)).toHaveLength(expected[section]);
     }
+    // Ordem da trilha: seções em sequência; dentro da seção, curso antes da expansão.
+    const order = { A1: 0, A2: 1, B1: 2, B2: 3 } as const;
     MODULES.forEach((m, i) => {
-      expect(m.number).toBe(i + 1);
-      expect(m.id).toBe(`m${String(i + 1).padStart(2, '0')}`);
-      expect(m.section).toBe(['A1', 'A2', 'B1', 'B2'][Math.floor(i / 20)]);
+      expect(m.id).toBe(`m${String(m.number).padStart(2, '0')}`);
+      if (i > 0) {
+        const prev = MODULES[i - 1];
+        expect(order[m.section]).toBeGreaterThanOrEqual(order[prev.section]);
+        if (m.section === prev.section) expect(m.number).toBeGreaterThan(prev.number);
+      }
     });
+    expect(new Set(MODULES.map((m) => m.number)).size).toBe(97);
+  });
+
+  it('vocabulário cumulativo empata com o Oxford 3000 em todos os níveis', () => {
+    const bySection = (s: string) => ALL_VOCAB.filter((v) => v.section === s).length;
+    const a1 = bySection('A1');
+    const a2 = a1 + bySection('A2');
+    const b1 = a2 + bySection('B1');
+    const b2 = b1 + bySection('B2');
+    expect(a1).toBeGreaterThanOrEqual(900);
+    expect(a2).toBeGreaterThanOrEqual(1700);
+    expect(b1).toBeGreaterThanOrEqual(2400);
+    expect(b2).toBeGreaterThanOrEqual(3000);
   });
 
   it('cada módulo tem 3 lições completas e diálogo coerente', () => {
