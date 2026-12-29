@@ -8,38 +8,38 @@
   "dialogue": {
     "lines": [
       {
-        "en": "Ana, would you like to come to a picnic on Saturday?",
-        "pt": "Ana, você gostaria de vir a um piquenique no sábado?",
+        "en": "Ana, would you like to come to a picnic in the park on Saturday?",
+        "pt": "Ana, você gostaria de vir a um piquenique no parque no sábado?",
         "speaker": "Maya"
       },
       {
-        "en": "I'd love to, if I finish my homework. I have an exam on Monday.",
-        "pt": "Eu adoraria, se eu terminar minha lição de casa. Eu tenho uma prova na segunda-feira.",
+        "en": "I'd love to, if I finish my homework. I have an exam at school on Monday.",
+        "pt": "Eu adoraria, se eu terminar minha lição de casa. Eu tenho uma prova na escola na segunda-feira.",
         "speaker": "Ana"
       },
       {
-        "en": "If you pass the exam, we'll celebrate with a barbecue!",
-        "pt": "Se você passar na prova, vamos comemorar com um churrasco!",
+        "en": "If you pass the exam, we'll celebrate with a barbecue and soccer in the park!",
+        "pt": "Se você passar na prova, vamos comemorar com um churrasco e futebol no parque!",
         "speaker": "Tom"
       },
       {
-        "en": "Deal! But what does the forecast say?",
-        "pt": "Combinado! Mas o que a previsão do tempo diz?",
+        "en": "Deal! But what does the forecast say about the weather?",
+        "pt": "Combinado! Mas o que a previsão diz sobre o tempo?",
         "speaker": "Ana"
       },
       {
-        "en": "It says it will be sunny. If it's sunny, we'll have the picnic in the park.",
-        "pt": "Ela diz que vai fazer sol. Se fizer sol, faremos o piquenique no parque.",
+        "en": "It says it will be sunny. If it's sunny, we'll have the picnic near the lake.",
+        "pt": "Ela diz que vai fazer sol. Se fizer sol, faremos o piquenique perto do lago.",
         "speaker": "Maya"
       },
       {
-        "en": "And if it rains, we'll watch a movie at my place.",
-        "pt": "E se chover, vamos assistir a um filme na minha casa.",
+        "en": "And if it rains, we'll watch a movie at my place and eat cake.",
+        "pt": "E se chover, vamos assistir a um filme na minha casa e comer bolo.",
         "speaker": "Tom"
       },
       {
-        "en": "Perfect. I'll bring my camera and some fruit.",
-        "pt": "Perfeito. Eu vou levar minha câmera e algumas frutas.",
+        "en": "Perfect. I'll bring my camera, some fruit and a cake for my friends.",
+        "pt": "Perfeito. Eu vou levar minha câmera, algumas frutas e um bolo para meus amigos.",
         "speaker": "Ana"
       },
       {
@@ -53,13 +53,13 @@
         "speaker": "Ana"
       },
       {
-        "en": "Great. And Ana — if you need help with the exam, I'll help you tomorrow.",
-        "pt": "Ótimo. E Ana — se você precisar de ajuda com a prova, eu te ajudo amanhã.",
+        "en": "Great. And Ana — if you need help with the exam, I'll help you tomorrow after class.",
+        "pt": "Ótimo. E Ana — se você precisar de ajuda com a prova, eu te ajudo amanhã depois da aula.",
         "speaker": "Tom"
       },
       {
-        "en": "Thanks, Tom. I promise I'll study hard tonight!",
-        "pt": "Obrigada, Tom. Eu prometo que vou estudar bastante hoje à noite!",
+        "en": "Thanks, Tom. I promise I'll study hard tonight and sleep early!",
+        "pt": "Obrigada, Tom. Eu prometo que vou estudar bastante hoje à noite e dormir cedo!",
         "speaker": "Ana"
       }
     ],

@@ -1,0 +1,607 @@
+{
+  "canDo": [
+    "Deduzo com quase certeza usando must be",
+    "Especulo com might e may be",
+    "Descarto o impossível com can't be",
+    "Uso pistas e evidências para justificar minhas deduções"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Ana, I can't find my wallet anywhere!",
+        "pt": "Ana, não consigo encontrar minha carteira em lugar nenhum!",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Don't worry. Where did you use it last?",
+        "pt": "Não se preocupe. Onde você a usou pela última vez?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "At the cafeteria at lunch. I bought a sandwich and coffee.",
+        "pt": "Na lanchonete no almoço. Comprei um sanduíche e um café.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Then it might be on the table there. Or it may be in your bag.",
+        "pt": "Então ela talvez esteja na mesa de lá. Ou talvez esteja na sua bolsa.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "It can't be in my bag. I checked twice already.",
+        "pt": "Não pode estar na minha bolsa. Já verifiquei duas vezes.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Look, your jacket is on the chair, and I can see something black in it. The wallet must be in your jacket!",
+        "pt": "Olha, sua jaqueta está na cadeira, e consigo ver algo preto nela. A carteira deve estar na sua jaqueta!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "You're right! Here it is. I am so relieved.",
+        "pt": "Você tem razão! Aqui está ela. Estou tão aliviada.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "You must be tired today. You forgot your keys yesterday too, and you are walking slowly.",
+        "pt": "Você deve estar cansada hoje. Você esqueceu suas chaves ontem também, e está andando devagar.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I hurt my toe when I was running. The doctor said the bone is fine — no operation, just a painkiller and rest to recover.",
+        "pt": "Machuquei o dedo do pé quando estava correndo. O médico disse que o osso está bem — sem operação, só um analgésico e descanso para me recuperar.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Then you should rest tonight. No work, no emails. Your toe must get better first.",
+        "pt": "Então você deveria descansar esta noite. Nada de trabalho, nada de e-mails. Seu dedo precisa melhorar primeiro.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Good idea. Thank you, Ana!",
+        "pt": "Boa ideia. Obrigada, Ana!",
+        "speaker": "Maya"
+      }
+    ],
+    "setting": "Maya não encontra a carteira no escritório e Ana ajuda a pensar nas pistas.",
+    "title": "Onde está a carteira da Maya?"
+  },
+  "goal": "Expressar certeza, possibilidade e impossibilidade a partir de pistas: must be, might/may be e can't be.",
+  "icon": "🔍",
+  "id": "m47",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Pistas fortes de cansaço pedem dedução com must be.",
+          "options": [
+            "can't be",
+            "might be",
+            "must be"
+          ],
+          "prompt": "Ana está muito quieta hoje. A melhor dedução é: “She ___ tired.”"
+        },
+        {
+          "answer": 0,
+          "explanation": "Luzes acesas são uma pista: must be home é conclusão lógica.",
+          "options": [
+            "The lights are on. Someone must be home.",
+            "You must finish this report today.",
+            "You must wear a uniform at work."
+          ],
+          "prompt": "Qual frase é uma dedução, e não uma obrigação?"
+        },
+        {
+          "answer": 1,
+          "audio": "You didn't eat lunch. You must be hungry!",
+          "explanation": "Você ouviu “You must be hungry!”: dedução a partir da pista de não ter almoçado.",
+          "options": [
+            "Você deve descansar agora.",
+            "Você deve estar com fome!",
+            "Você não pode comer agora."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Pistas fortes pedem must be: todo mundo deve estar na reunião.",
+          "options": [
+            "might be",
+            "must be",
+            "should be"
+          ],
+          "prompt": "O escritório está silencioso. A melhor dedução é: “Everyone ___ in the meeting.”"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ana has a runny nose and her forehead is hot. She must be sick — she needs to sneeze every minute.",
+          "pt": "A Ana está com o nariz escorrendo e a testa quente. Ela deve estar doente — ela precisa espirrar a cada minuto."
+        },
+        {
+          "en": "The lights are on and I heard a knock after the doorbell, so someone must be at home.",
+          "pt": "As luzes estão acesas e ouvi uma batida depois da campainha, então alguém deve estar em casa."
+        },
+        {
+          "en": "You didn't eat lunch. You must be hungry!",
+          "pt": "Você não almoçou. Você deve estar com fome!"
+        },
+        {
+          "en": "That woman is carrying a cake and the children are ready to scream 'Surprise!'. It must be a birthday party.",
+          "pt": "Aquela mulher está carregando um bolo e as crianças estão prontas para gritar 'Surpresa!'. Deve ser uma festa de aniversário."
+        },
+        {
+          "en": "Tom is smiling at his phone. Good news must appear on that screen — he must be happy.",
+          "pt": "O Tom está sorrindo para o celular. Uma boa notícia deve aparecer naquela tela — ele deve estar feliz."
+        },
+        {
+          "en": "The office is silent and the sidewalk outside is empty. Everyone must be in the meeting, not on the path to the park.",
+          "pt": "O escritório está silencioso e a calçada lá fora está vazia. Todo mundo deve estar na reunião, não no caminho para o parque."
+        }
+      ],
+      "focus": "must be + adjetivo/substantivo · pistas",
+      "theory": [
+        "Você já conhece must como obrigação (“You must study”). Agora ele ganha um segundo trabalho: dedução. Quando as pistas são fortes e você está quase certo, diga must be: “Ana is very quiet today. She must be tired.” Não é uma ordem; é uma conclusão lógica — “ela deve estar cansada”. A estrutura é must be + adjetivo ou substantivo: must be hungry, must be the new manager, must be at home.",
+        "Repare no contraste com o português: para uma dedução forte, “deve estar” é must be. Should be também existe, mas passa ideia de expectativa (“ela já deve estar em casa a esta hora”), e should + verbo continua sendo conselho (“You should rest”). Se a ideia é “pelas pistas, concluo que…”, must be é a ferramenta certa.",
+        "Você também pode deduzir uma ação em andamento com must be + verbo-ing, que você já conhece do present continuous: “The lights are on. Someone must be working late.” E para reforçar, advérbios como surely e clearly combinam bem com deduções fortes."
+      ],
+      "tip": {
+        "text": "“Ela deve estar cansada” (dedução forte, pelas pistas) = “She must be tired”. “She should be tired” soa mais como expectativa ou como “ela deveria estar cansada” — não é a dedução forte que queremos aqui.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Quase certeza: must be"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Sem certeza, só possibilidade: might be (ou may be).",
+          "options": [
+            "might be",
+            "must be",
+            "can't be"
+          ],
+          "prompt": "Você não tem nenhuma pista sobre onde Tom está. Complete: “He ___ at the gym.”"
+        },
+        {
+          "answer": 1,
+          "explanation": "Might not be = talvez não esteja; a possibilidade continua aberta.",
+          "options": [
+            "He can't be home.",
+            "He might not be home.",
+            "He must be home."
+          ],
+          "prompt": "Qual frase deixa a possibilidade aberta?"
+        },
+        {
+          "answer": 2,
+          "audio": "She might be sleeping. Let's call later.",
+          "explanation": "Você ouviu might: é só uma possibilidade, sem certeza.",
+          "options": [
+            "She must be sleeping.",
+            "She can't be sleeping.",
+            "She might be sleeping."
+          ],
+          "prompt": "Ouça e escolha a frase que você ouviu."
+        },
+        {
+          "answer": 0,
+          "explanation": "Might + verbo na forma base expressa possibilidade: talvez chova.",
+          "options": [
+            "might",
+            "must",
+            "can't"
+          ],
+          "prompt": "Talvez chova mais tarde. Complete: “It ___ rain later, so take an umbrella.”"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Tom isn't answering his phone. He might be at the clinic for his checkup.",
+          "pt": "O Tom não está atendendo o celular. Ele talvez esteja na clínica para o check-up dele."
+        },
+        {
+          "en": "Maya may be at the gym now, but she must be careful with her wrist and her waist.",
+          "pt": "A Maya talvez esteja na academia agora, mas ela deve ter cuidado com o pulso e a cintura dela."
+        },
+        {
+          "en": "It might rain later. I can hear thunder, and lightning may appear over the hills, so take an umbrella.",
+          "pt": "Talvez chova mais tarde. Consigo ouvir trovões, e relâmpagos podem aparecer sobre as colinas, então leve um guarda-chuva."
+        },
+        {
+          "en": "She might be sleeping. Her backache and earache kept her awake last night.",
+          "pt": "Ela talvez esteja dormindo. A dor nas costas e a dor de ouvido a mantiveram acordada ontem à noite."
+        },
+        {
+          "en": "The keys may be in your bag, next to your prescription and that pill for your headache.",
+          "pt": "As chaves talvez estejam na sua bolsa, ao lado da sua receita e daquele comprimido para sua dor de cabeça."
+        },
+        {
+          "en": "He might not be home yet. His car isn't here, and the wet steps are easy to slip on.",
+          "pt": "Ele talvez ainda não esteja em casa. O carro dele não está aqui, e é fácil escorregar nos degraus molhados."
+        }
+      ],
+      "focus": "might / may be · possibilidade",
+      "theory": [
+        "Quando você não tem certeza — é só uma possibilidade — use might be ou may be: “Tom isn't answering. He might be busy” ou “He may be busy”. As duas formas são quase iguais; might é um pouquinho mais comum na conversa e passa uma ideia de possibilidade um pouco menor, mas na prática você pode usar qualquer uma das duas nesse nível.",
+        "Compare a escala de certeza: must be (quase certo que sim) · might/may be (talvez) · can't be (quase certo que não, próxima lição). Advérbios como probably (“provavelmente”, mais forte) e maybe/perhaps (“talvez”, no início da frase) ajudam a ajustar o tom: “He is probably busy” é mais confiante que “He might be busy”.",
+        "Para especular sobre ações em andamento, use might/may be + verbo-ing: “She might be sleeping” (ela talvez esteja dormindo). E atenção à negativa: might not be significa “talvez não esteja” — bem diferente de can't be, que descarta a possibilidade. “He might not be home” deixa a porta aberta; “He can't be home” fecha."
+      ],
+      "tip": {
+        "text": "Pense num termômetro: must be ≈ 95% de certeza que sim; probably ≈ 75%; might/may be ≈ 50%; might not be ≈ 50% que não; can't be ≈ 95% de certeza que não.",
+        "title": "Macete da escala"
+      },
+      "title": "Talvez sim, talvez não: might e may be"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Dedução de impossibilidade usa can't be; mustn't é a forma de proibição.",
+          "options": [
+            "mustn't be",
+            "can't be",
+            "might be"
+          ],
+          "prompt": "Ana dormiu dez horas e está cheia de energia. Complete: “She ___ tired.”"
+        },
+        {
+          "answer": 2,
+          "explanation": "Mustn't + verbo = é proibido fazer isso.",
+          "options": [
+            "He can't be home.",
+            "She must be tired.",
+            "You mustn't smoke here."
+          ],
+          "prompt": "Qual frase expressa proibição?"
+        },
+        {
+          "answer": 0,
+          "audio": "That can't be Ana. Ana is in Brazil this week.",
+          "explanation": "Você ouviu can't be: as pistas descartam essa possibilidade.",
+          "options": [
+            "Aquela não pode ser a Ana.",
+            "Aquela deve ser a Ana.",
+            "Aquela talvez seja a Ana."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Porta trancada e luzes apagadas tornam “aberta” impossível: can't be.",
+          "options": [
+            "The store must be open.",
+            "The store can't be open.",
+            "The store might be open."
+          ],
+          "prompt": "A porta da loja está trancada e as luzes apagadas. A melhor dedução é:"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Tom can't be at home. I just saw him at the office, holding his elbow after the game.",
+          "pt": "O Tom não pode estar em casa. Acabei de vê-lo no escritório, segurando o cotovelo depois do jogo."
+        },
+        {
+          "en": "She slept ten hours. She can't be tired.",
+          "pt": "Ela dormiu dez horas. Ela não pode estar cansada."
+        },
+        {
+          "en": "That can't be Ana. Ana is in Brazil this week.",
+          "pt": "Aquela não pode ser a Ana. A Ana está no Brasil esta semana."
+        },
+        {
+          "en": "The door is locked, so the store can't be open. Even a strong wind can't blow it open.",
+          "pt": "A porta está trancada, então a loja não pode estar aberta. Nem um vento forte pode abri-la soprando."
+        },
+        {
+          "en": "He can't be hungry. He ate two sandwiches! That pain in his chest must be a tired muscle.",
+          "pt": "Ele não pode estar com fome. Ele comeu dois sanduíches! Aquela dor no peito dele deve ser um músculo cansado."
+        },
+        {
+          "en": "This can't be my bag. Mine is blue, and this one is black, on that wheelchair by the door.",
+          "pt": "Esta não pode ser minha bolsa. A minha é azul, e esta é preta, naquela cadeira de rodas perto da porta."
+        }
+      ],
+      "focus": "can't be · descartar hipóteses",
+      "theory": [
+        "Quando as pistas mostram que algo é impossível, use can't be: “Tom can't be at home. I just saw him at the office.” É o oposto de must be: certeza forte de que não. Repare que a negativa da dedução não é mustn't — mustn't continua sendo proibição (“You mustn't smoke here”). Para deduzir “não pode ser”, o inglês usa can't.",
+        "Essa diferença é clássica em provas e na vida real: para deduzir “não pode ser”, a forma que você deve usar é can't be — mustn't fica para proibição com verbos de ação. Se Ana dormiu dez horas e está cheia de energia, diga “She can't be tired”. O mesmo vale para identidade: “That can't be Ana. Ana is in Brazil this week.”",
+        "Juntando tudo, você agora consegue pensar em voz alta como um detetive: observar os sinais, levantar hipóteses com might/may, concluir com must e descartar com can't. Expressões como “I'm sure”, “I doubt it” e “That makes sense” deixam a conversa ainda mais natural. Mais adiante no curso, você verá como deduzir sobre o passado; por enquanto, domine o presente."
+      ],
+      "tip": {
+        "text": "Dedução negativa é can't be, nunca mustn't be. Mustn't = proibido (“You mustn't park here”). “Ele não pode estar em casa” (pelas pistas) = “He can't be home”.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Impossível: can't be"
+    }
+  ],
+  "number": 47,
+  "section": "B1",
+  "subtitle": "Dedução com must, might, may e can't",
+  "title": "Deve ser… ou será que não?",
+  "vocab": [
+    {
+      "en": "surely",
+      "exampleEn": "Surely Ana must be tired after that trip.",
+      "examplePt": "Certamente a Ana deve estar cansada depois daquela viagem.",
+      "ipa": "/ˈʃʊrli/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "certamente, com certeza"
+    },
+    {
+      "en": "intuition",
+      "exampleEn": "My intuition says she must be at home.",
+      "examplePt": "Minha intuição diz que ela deve estar em casa.",
+      "ipa": "/ˌɪntuˈɪʃən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "intuição"
+    },
+    {
+      "en": "guesswork",
+      "exampleEn": "This is not guesswork. Look at the signs.",
+      "examplePt": "Isso não é adivinhação. Olhe os sinais.",
+      "ipa": "/ˈɡeswɜrk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "adivinhação, chute"
+    },
+    {
+      "en": "clearly",
+      "exampleEn": "She is clearly upset about the news.",
+      "examplePt": "Ela está claramente chateada com a notícia.",
+      "ipa": "/ˈklɪrli/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "claramente"
+    },
+    {
+      "en": "uncertain",
+      "exampleEn": "I am uncertain about the answer.",
+      "examplePt": "Estou incerto quanto à resposta.",
+      "ipa": "/ʌnˈsɜrtən/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "incerto(a), inseguro(a)"
+    },
+    {
+      "en": "sure",
+      "exampleEn": "Are you sure he is at home?",
+      "examplePt": "Você tem certeza de que ele está em casa?",
+      "ipa": "/ʃʊr/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "certo(a), seguro(a)"
+    },
+    {
+      "en": "convinced",
+      "exampleEn": "I am convinced she must be right.",
+      "examplePt": "Estou convencido de que ela deve estar certa.",
+      "ipa": "/kənˈvɪnst/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "convencido(a)"
+    },
+    {
+      "en": "likelihood",
+      "exampleEn": "The likelihood of rain today is high.",
+      "examplePt": "A probabilidade de chuva hoje é alta.",
+      "ipa": "/ˈlaɪklihʊd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "probabilidade, chance"
+    },
+    {
+      "en": "odds",
+      "exampleEn": "The odds are that he is late.",
+      "examplePt": "As chances são de que ele esteja atrasado.",
+      "ipa": "/ɑdz/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "chances, probabilidade"
+    },
+    {
+      "en": "insecurity",
+      "exampleEn": "Her insecurity makes her check everything twice.",
+      "examplePt": "A insegurança dela faz com que ela verifique tudo duas vezes.",
+      "ipa": "/ˌɪnsɪˈkjʊrəti/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "insegurança"
+    },
+    {
+      "en": "doubt",
+      "exampleEn": "I doubt he is home; his car isn't here.",
+      "examplePt": "Duvido que ele esteja em casa; o carro dele não está aqui.",
+      "ipa": "/daʊt/",
+      "lesson": 2,
+      "note": "o b é mudo: pronuncia-se /daʊt/",
+      "pos": "substantivo/verbo",
+      "pt": "dúvida; duvidar"
+    },
+    {
+      "en": "reckon",
+      "exampleEn": "I reckon she might be at the library.",
+      "examplePt": "Acho que ela talvez esteja na biblioteca.",
+      "ipa": "/ˈrekən/",
+      "lesson": 2,
+      "note": "informal; nos Estados Unidos, I guess / I think são mais comuns no dia a dia",
+      "pos": "verbo",
+      "pt": "achar, supor (informal)"
+    },
+    {
+      "en": "anxiety",
+      "exampleEn": "Anxiety is common before a big test.",
+      "examplePt": "A ansiedade é comum antes de uma prova importante.",
+      "ipa": "/æŋˈzaɪəti/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "ansiedade"
+    },
+    {
+      "en": "presume",
+      "exampleEn": "I presume they might be late.",
+      "examplePt": "Presumo que eles talvez estejam atrasados.",
+      "ipa": "/prɪˈzum/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "presumir, supor"
+    },
+    {
+      "en": "hunch",
+      "exampleEn": "I have a hunch she might be at home.",
+      "examplePt": "Tenho um palpite de que ela talvez esteja em casa.",
+      "ipa": "/hʌntʃ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "palpite"
+    },
+    {
+      "en": "mystery",
+      "exampleEn": "The missing keys are a mystery.",
+      "examplePt": "As chaves desaparecidas são um mistério.",
+      "ipa": "/ˈmɪstəri/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "mistério"
+    },
+    {
+      "en": "instinct",
+      "exampleEn": "Trust your instinct, but check the signs.",
+      "examplePt": "Confie no seu instinto, mas verifique os sinais.",
+      "ipa": "/ˈɪnstɪŋkt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "instinto"
+    },
+    {
+      "en": "unfamiliar",
+      "exampleEn": "This is an unfamiliar street. We might be lost.",
+      "examplePt": "Esta é uma rua desconhecida. Talvez estejamos perdidos.",
+      "ipa": "/ˌʌnfəˈmɪljər/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "desconhecido(a), não familiar"
+    },
+    {
+      "en": "pressure",
+      "exampleEn": "He must be under pressure at work.",
+      "examplePt": "Ele deve estar sob pressão no trabalho.",
+      "ipa": "/ˈpreʃər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "pressão"
+    },
+    {
+      "en": "locked",
+      "exampleEn": "The door is locked, so nobody is inside.",
+      "examplePt": "A porta está trancada, então não há ninguém dentro.",
+      "ipa": "/lɑkt/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "trancado(a)"
+    },
+    {
+      "en": "awake",
+      "exampleEn": "The baby is awake and crying.",
+      "examplePt": "O bebê está acordado e chorando.",
+      "ipa": "/əˈweɪk/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "acordado(a)"
+    },
+    {
+      "en": "asleep",
+      "exampleEn": "He must be asleep; he isn't answering.",
+      "examplePt": "Ele deve estar dormindo; não está atendendo.",
+      "ipa": "/əˈslip/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "dormindo"
+    },
+    {
+      "en": "certainty",
+      "exampleEn": "We can't say with certainty, but he must be tired.",
+      "examplePt": "Não podemos dizer com certeza, mas ele deve estar cansado.",
+      "ipa": "/ˈsɜrtənti/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "certeza"
+    },
+    {
+      "en": "upset",
+      "exampleEn": "He looks upset. He might be worried.",
+      "examplePt": "Ele parece chateado. Talvez esteja preocupado.",
+      "ipa": "/ʌpˈset/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "chateado(a), abalado(a)"
+    },
+    {
+      "en": "discomfort",
+      "exampleEn": "He felt discomfort in the cold room.",
+      "examplePt": "Ele sentiu desconforto na sala fria.",
+      "ipa": "/dɪsˈkʌmfərt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "desconforto"
+    },
+    {
+      "en": "disappointed",
+      "exampleEn": "Tom was disappointed with the test result.",
+      "examplePt": "O Tom ficou decepcionado com o resultado da prova.",
+      "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "decepcionado(a)"
+    },
+    {
+      "en": "satisfied",
+      "exampleEn": "Are you satisfied with your new job?",
+      "examplePt": "Você está satisfeito(a) com seu novo emprego?",
+      "ipa": "/ˈsætɪsfaɪd/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "satisfeito(a)"
+    },
+    {
+      "en": "annoyed",
+      "exampleEn": "She must be annoyed by the noise.",
+      "examplePt": "Ela deve estar irritada com o barulho.",
+      "ipa": "/əˈnɔɪd/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "irritado(a), incomodado(a)"
+    },
+    {
+      "en": "embarrassed",
+      "exampleEn": "He was embarrassed when he forgot her name.",
+      "examplePt": "Ele ficou constrangido quando esqueceu o nome dela.",
+      "ipa": "/ɪmˈbærəst/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "envergonhado(a), constrangido(a)"
+    },
+    {
+      "en": "pleased",
+      "exampleEn": "I am pleased with your progress.",
+      "examplePt": "Estou contente com seu progresso.",
+      "ipa": "/plizd/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "contente, satisfeito(a)"
+    },
+    {
+      "en": "excitement",
+      "exampleEn": "Her excitement about the trip is easy to see.",
+      "examplePt": "A empolgação dela com a viagem é fácil de ver.",
+      "ipa": "/ɪkˈsaɪtmənt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "empolgação, entusiasmo"
+    }
+  ]
+}

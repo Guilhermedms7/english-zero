@@ -48,8 +48,8 @@
         "speaker": "Tom"
       },
       {
-        "en": "He's seventeen. And we have a pet too!",
-        "pt": "Ele tem dezessete. E nós temos um animal de estimação também!",
+        "en": "He's seventeen. This photo is for him.",
+        "pt": "Ele tem dezessete. Esta foto é para ele.",
         "speaker": "Ana"
       },
       {
@@ -219,7 +219,7 @@
       ],
       "focus": "parents / grandparents / children · 's de posse",
       "theory": [
-        "A família completa: parents (pais, o casal) · son (filho) · daughter (filha) · husband (marido) · wife (esposa) · baby (bebê) · child (criança) · children (crianças) · grandmother (avó) · grandfather (avô) · aunt (tia) · uncle (tio) · cousin (primo/prima). Avó e avô no carinho são grandma e grandpa. Repare: parents é só 'os pais'; 'parentes' em geral é outra palavra, relatives.",
+        "A família completa: parents (pais, o casal) · son (filho) · daughter (filha) · husband (marido) · wife (esposa) · baby (bebê) · child (criança) · children (crianças) · grandmother (avó) · grandfather (avô) · aunt (tia) · uncle (tio) · cousin (primo/prima). No carinho, mother vira mom (mãe/mamãe): My mom is happy. (Minha mãe está feliz.) E girl é menina/garota: She's a nice girl. (Ela é uma menina legal.) Repare: parents é só 'os pais'; 'parentes' em geral é outra palavra, relatives.",
         "Para dizer de quem é algo usando o nome da pessoa, coloque 's depois do nome: Ana's mother (a mãe da Ana) · Tom's sister (a irmã do Tom) · Maya's family (a família da Maya). É o contrário do português: em inglês o dono vem primeiro, depois a coisa. Ana's mother, palavra por palavra, é 'da Ana, a mãe'.",
         "Duas palavras têm plural especial que você já encontra aqui: child vira children (crianças) e person (pessoa) vira people (pessoas/gente). Você estuda os plurais a fundo no próximo módulo; por enquanto, guarde esses dois pares como blocos: one child, two children · one person, two people."
       ],
@@ -264,11 +264,11 @@
         },
         {
           "answer": 2,
-          "explanation": "Com they usa-se have: They have a pet. Has é só para he/she/it.",
+          "explanation": "Com they usa-se have: They have a family. Has é só para he/she/it.",
           "options": [
-            "They has a pet.",
-            "They is a pet.",
-            "They have a pet."
+            "They has a family.",
+            "They is a family.",
+            "They have a family."
           ],
           "prompt": "Qual frase está certa?"
         }
@@ -279,8 +279,8 @@
           "pt": "Tenho um irmão e duas irmãs."
         },
         {
-          "en": "She has a pet. His name is Rex.",
-          "pt": "Ela tem um animal de estimação. O nome dele é Rex."
+          "en": "I have a photo for him.",
+          "pt": "Tenho uma foto para ele."
         },
         {
           "en": "Who is he? — He's my uncle.",
@@ -302,8 +302,9 @@
       "focus": "have / has (posse) · Who is she?",
       "theory": [
         "Para dizer o que você tem, use have: I have · you have · we have · they have. Com he, she e it, o have vira has: he has · she has. Exemplos: I have one brother. (Tenho um irmão.) · She has two sisters. (Ela tem duas irmãs.) · They have a big family — repare que aqui já aparece o a (um/uma), que você estuda no próximo módulo; por enquanto, use números: one, two, three.",
-        "Cuidado com a idade: have é posse, não idade. 'Tenho vinte anos' continua sendo I'm twenty, como você viu no Módulo 2. Have entra para família, coisas e animais: I have a pet. (Tenho um animal de estimação.) · He has a phone. (Ele tem um telefone.)",
-        "Para perguntar quem é alguém, use who: Who is she? (Quem é ela?) — She's my cousin. (Ela é minha prima.) · Who is he? — He's Maya's uncle. (Ele é o tio da Maya.) E para mostrar uma foto: This is a photo of my family. (Esta é uma foto da minha família.) As palavras man (homem), woman (mulher), person (pessoa) e people (pessoas) fecham o vocabulário de gente deste módulo."
+        "Cuidado com a idade: have é posse, não idade. 'Tenho vinte anos' continua sendo I'm twenty, como você viu no Módulo 2. Have entra para família e coisas: I have two sisters. (Tenho duas irmãs.) · He has a phone. (Ele tem um telefone.)",
+        "Para perguntar quem é alguém, use who: Who is she? (Quem é ela?) — She's my cousin. (Ela é minha prima.) · Who is he? — He's Maya's uncle. (Ele é o tio da Maya.) E para mostrar uma foto: This is a photo of my family. (Esta é uma foto da minha família.) As palavras man (homem), woman (mulher), person (pessoa) e people (pessoas) fecham o vocabulário de gente deste módulo.",
+        "Um primeiro olhar nos pronomes objeto — as palavrinhas que vêm depois do verbo ou de uma preposição como for (para): him (ele, como objeto) · her (ela, como objeto) · us (nós) · them (eles/elas). Exemplos: This photo is for him. (Esta foto é para ele.) · This photo is for her. (Esta foto é para ela.) Repare no her: antes de um substantivo, her é 'dela' (her mother = a mãe dela); depois de for, her é 'ela' (for her = para ela). Him é cartão desta lição; us e them você encontra como cartão nos próximos módulos — por enquanto, só reconheça."
       ],
       "tip": {
         "text": "Com he/she/it, have vira has — sempre. 'She have a brother' é erro que entrega o brasileiro na hora. Repita o bloco: he has, she has, it has.",
@@ -511,22 +512,23 @@
       "pt": "avô"
     },
     {
-      "en": "grandma",
-      "exampleEn": "Grandma is happy!",
-      "examplePt": "A vovó está feliz!",
-      "ipa": "/ˈɡrænmɑː/",
+      "en": "mom",
+      "exampleEn": "My mom is happy.",
+      "examplePt": "Minha mãe está feliz.",
+      "ipa": "/mɑːm/",
       "lesson": 2,
+      "note": "Forma carinhosa de mother, muito comum nos Estados Unidos.",
       "pos": "substantivo",
-      "pt": "vó, vovó"
+      "pt": "mãe; mamãe"
     },
     {
-      "en": "grandpa",
-      "exampleEn": "Grandpa is nice.",
-      "examplePt": "O vovô é legal.",
-      "ipa": "/ˈɡrænpɑː/",
+      "en": "girl",
+      "exampleEn": "She's a nice girl.",
+      "examplePt": "Ela é uma menina legal.",
+      "ipa": "/ɡɜːrl/",
       "lesson": 2,
       "pos": "substantivo",
-      "pt": "vô, vovô"
+      "pt": "menina; garota"
     },
     {
       "en": "aunt",
@@ -584,13 +586,14 @@
       "pt": "foto"
     },
     {
-      "en": "pet",
-      "exampleEn": "We have a pet.",
-      "examplePt": "Nós temos um animal de estimação.",
-      "ipa": "/pet/",
+      "en": "him",
+      "exampleEn": "This photo is for him.",
+      "examplePt": "Esta foto é para ele.",
+      "ipa": "/hɪm/",
       "lesson": 3,
-      "pos": "substantivo",
-      "pt": "animal de estimação"
+      "note": "He é sujeito (He is happy); him vem depois: for him.",
+      "pos": "pronome objeto",
+      "pt": "ele (depois de verbo ou preposição)"
     },
     {
       "en": "man",

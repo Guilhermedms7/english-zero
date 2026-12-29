@@ -1,0 +1,603 @@
+{
+  "id": "m53",
+  "section": "B1",
+  "number": 53,
+  "title": "Reuniões que funcionam",
+  "subtitle": "Trabalho em equipe: sugestões, concordar, discordar e prazos",
+  "goal": "Participar de reuniões: sugerir, concordar e discordar com educação e combinar prazos.",
+  "canDo": [
+    "Faço sugestões com Why don't we…? e How about…?",
+    "Concordo e discordo sem soar rude",
+    "Combino prazos e responsabilidades com a equipe"
+  ],
+  "icon": "🤝",
+  "lessons": [
+    {
+      "title": "Sugerindo sem impor",
+      "focus": "Why don't we…? / How about -ing? / I suggest…",
+      "theory": [
+        "Em reunião, sugestão boa soa como convite, não ordem. Três fórmulas essenciais: Why don't we start with the budget? (Por que não começamos pelo orçamento?) · How about starting with the budget? · What about a short break? Repare: depois de How about/What about vem verbo-ing ou substantivo.",
+        "Let's também convida: Let's check the schedule first. E I suggest é mais formal: I suggest that we reschedule the meeting. ou I suggest rescheduling the meeting. Cuidado: suggest não aceita “suggest someone to do” — nada de I suggest you to come.",
+        "Para abrir espaço para ideias, peça input (contribuição): What is your input on this? · Does anyone have a suggestion? Brainstorm é a chuva de ideias: Let's brainstorm for ten minutes. Depois, a equipe vota (vote) ou chega a um agreement (acordo) e a um consensus (consenso), cedendo um pouco de cada lado."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "How about + verbo pede -ing: How about taking a break? — nunca “How about take a break?”. Já Why don't we pede o verbo puro: Why don't we take a break?"
+      },
+      "examples": [
+        {
+          "en": "Why don't we start with the timetable for the project?",
+          "pt": "Por que não começamos pelo cronograma do projeto?"
+        },
+        {
+          "en": "How about meeting on Friday morning? I will send a reminder.",
+          "pt": "Que tal nos reunirmos na sexta de manhã? Vou enviar um lembrete."
+        },
+        {
+          "en": "I suggest that we check the schedule in the folder first.",
+          "pt": "Sugiro que verifiquemos primeiro a agenda que está na pasta."
+        },
+        {
+          "en": "Does anyone have a creative suggestion for the new project?",
+          "pt": "Alguém tem uma proposta criativa para o novo projeto?"
+        },
+        {
+          "en": "Let's brainstorm several ideas for ten minutes, then vote.",
+          "pt": "Vamos fazer uma chuva de ideias com várias ideias por dez minutos e depois votar."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete a sugestão: “How about ___ a short break?”",
+          "options": [
+            "take",
+            "to take",
+            "taking"
+          ],
+          "answer": 2,
+          "explanation": "Depois de How about vem verbo-ing: How about taking a break?"
+        },
+        {
+          "prompt": "Qual frase sugere corretamente?",
+          "options": [
+            "I suggest you to come early.",
+            "I suggest we to come early.",
+            "I suggest that we come early."
+          ],
+          "answer": 2,
+          "explanation": "Suggest + that + sujeito + verbo, ou suggest + -ing. Nunca suggest someone to do."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "Why don't we check the deadline first?",
+            "Why don't we check the deadline yesterday?",
+            "Why we don't check the deadline first?"
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu Why don't we check the deadline first?",
+          "audio": "Why don't we check the deadline first?"
+        },
+        {
+          "prompt": "“We reached a consensus” significa que a equipe…",
+          "options": [
+            "brigou e parou a reunião",
+            "adiou tudo para o mês que vem",
+            "chegou a um consenso"
+          ],
+          "answer": 2,
+          "explanation": "Consensus é o acordo geral do grupo."
+        }
+      ]
+    },
+    {
+      "title": "Concordar e discordar com educação",
+      "focus": "That's a good point / I see your point, but…",
+      "theory": [
+        "Concordar é fácil: I agree. · Exactly! · Absolutely. · That's a good point. (Esse é um bom ponto.) Para dar sua opinião: In my opinion, this approach is more effective. E fair enough reconhece que o outro tem razão: “The meeting was too long.” “Fair enough.”",
+        "Discordar sem brigar pede uma almofada antes do “mas”: I see your point, but I have a concern about the deadline. · I'm not sure about that. · I agree with the idea, but the plan needs more time. O but vem depois do reconhecimento — é isso que soa profissional.",
+        "Para apoiar ou questionar: I support this proposal. · Can we discuss this issue first? Discutir em inglês, discuss, é debater com calma — não é brigar. Brigar seria argue/fight. Raise an issue é levantar uma questão: Ana raised an important issue in the meeting."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Discuss não é “discutir brigando”: é debater, conversar sobre. E não use “I am agree” — agree é verbo: I agree, I don't agree."
+      },
+      "examples": [
+        {
+          "en": "That's a good point from a trustworthy teammate. I completely agree.",
+          "pt": "Esse é um bom ponto de um colega de equipe confiável. Concordo totalmente."
+        },
+        {
+          "en": "I see your point, but we should double-check the cost first.",
+          "pt": "Entendo seu ponto, mas deveríamos conferir o custo duas vezes primeiro."
+        },
+        {
+          "en": "In my opinion, this approach is far more practical and sensible.",
+          "pt": "Na minha opinião, esta abordagem é bem mais prática e sensata."
+        },
+        {
+          "en": "I'm not sure about that. Can we discuss the issue before it becomes a conflict?",
+          "pt": "Não tenho certeza disso. Podemos debater a questão antes que ela vire um conflito?"
+        },
+        {
+          "en": "I support the suggestion from my coworker, Ana.",
+          "pt": "Apoio a proposta da minha colega de trabalho, a Ana."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual frase discorda com educação?",
+          "options": [
+            "You are wrong. End of discussion.",
+            "I am disagree with you.",
+            "I see your point, but I am not sure about the deadline."
+          ],
+          "answer": 2,
+          "explanation": "Reconhecer o ponto do outro antes do but soa profissional e educado."
+        },
+        {
+          "prompt": "Complete: “In my ___, we need more time.”",
+          "options": [
+            "opinion",
+            "agree",
+            "suggestion"
+          ],
+          "answer": 0,
+          "explanation": "A expressão é in my opinion (na minha opinião)."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Esse é um bom ponto. Concordo totalmente.",
+            "Esse é um ponto fraco. Discordo.",
+            "Não entendi seu ponto."
+          ],
+          "answer": 0,
+          "explanation": "That's a good point + I completely agree: concordância total.",
+          "audio": "That's a good point. I completely agree."
+        },
+        {
+          "prompt": "“Let's discuss the budget” significa…",
+          "options": [
+            "Vamos brigar por causa do orçamento",
+            "Vamos debater o orçamento",
+            "Vamos esquecer o orçamento"
+          ],
+          "answer": 1,
+          "explanation": "Discuss é debater/conversar sobre, sem briga."
+        }
+      ]
+    },
+    {
+      "title": "Prazos e responsabilidades",
+      "focus": "by Friday, ahead of/behind schedule, in charge of",
+      "theory": [
+        "Prazo em reunião se combina com by (até): Can you finish the report by Thursday? On time é pontual, no horário combinado; ahead of schedule é adiantado; behind schedule é atrasado: We are two days behind schedule. (Estamos dois dias atrasados.)",
+        "Responsabilidade clara evita confusão: Who is in charge of the presentation? (Quem é responsável pela apresentação?) · Assign tasks by name: Ana assigned the slides to Tom, and she facilitates the meeting. · Cada action item (tarefa combinada) tem um dono e um prazo: uma pessoa dedicated (dedicada), com title (cargo) claro, para supervise (supervisionar) a entrega. Prioridades: This is urgent; it is our top priority.",
+        "Se algo precisa mudar, remarque com move: Can we move the meeting to Monday? (Podemos remarcar a reunião para segunda?) E registre tudo: minutes é a ata da reunião. E teamwork (trabalho em equipe) aparece quando cada teammate (colega de equipe) colabora: Good teams collaborate and share feedback (retorno) early — the more feedback, the better the result."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "By Thursday = até quinta (prazo final). On Thursday = na quinta (o dia do evento). “Send it by Thursday” pode ser quarta; “send it on Thursday” é quinta mesmo."
+      },
+      "examples": [
+        {
+          "en": "Can you finish and hand in the report by Thursday?",
+          "pt": "Você consegue terminar e entregar o relatório até quinta?"
+        },
+        {
+          "en": "We are two days behind schedule this period.",
+          "pt": "Estamos dois dias atrasados em relação ao cronograma neste período."
+        },
+        {
+          "en": "Who is responsible and in charge of the presentation?",
+          "pt": "Quem é o responsável pela apresentação?"
+        },
+        {
+          "en": "My action item is to send the report and a short memo by Thursday.",
+          "pt": "Minha tarefa combinada é enviar o relatório e um memorando curto até quinta."
+        },
+        {
+          "en": "This urgent task is our duty and our top priority.",
+          "pt": "Esta tarefa urgente é nosso dever e nossa prioridade máxima."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "“Send the email by Friday” significa enviar…",
+          "options": [
+            "somente na sexta",
+            "até sexta, no máximo",
+            "depois de sexta"
+          ],
+          "answer": 1,
+          "explanation": "By + prazo marca o limite final: até sexta."
+        },
+        {
+          "prompt": "Complete: “Good news! We finished ahead of ___.”",
+          "options": [
+            "deadline",
+            "schedule",
+            "priority"
+          ],
+          "answer": 1,
+          "explanation": "A expressão é ahead of schedule (adiantado em relação ao cronograma)."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "Who is in charge of the project?",
+            "Who is in charge for the project?",
+            "Who is charge of the project?"
+          ],
+          "answer": 0,
+          "explanation": "A expressão é in charge of: Who is in charge of the project?",
+          "audio": "Who is in charge of the project?"
+        },
+        {
+          "prompt": "“Can we move the meeting to Monday?” é um pedido para…",
+          "options": [
+            "cancelar a reunião para sempre",
+            "remarcar a reunião para segunda",
+            "começar a reunião agora"
+          ],
+          "answer": 1,
+          "explanation": "Move the meeting to Monday = remarcar a reunião para segunda."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "consensus",
+      "pt": "consenso",
+      "ipa": "/kənˈsɛnsəs/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The team reached a consensus in the meeting.",
+      "examplePt": "A equipe chegou a um consenso na reunião."
+    },
+    {
+      "en": "propose",
+      "pt": "propor",
+      "ipa": "/prəˈpoʊz/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "I propose a new schedule for the team.",
+      "examplePt": "Proponho um novo cronograma para a equipe."
+    },
+    {
+      "en": "brainstorm",
+      "pt": "fazer chuva de ideias",
+      "ipa": "/ˈbreɪnstɔːrm/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Let's brainstorm ideas for the presentation.",
+      "examplePt": "Vamos fazer uma chuva de ideias para a apresentação."
+    },
+    {
+      "en": "majority",
+      "pt": "maioria",
+      "ipa": "/məˈdʒɔːrəti/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The majority of the team agreed.",
+      "examplePt": "A maioria da equipe concordou."
+    },
+    {
+      "en": "input",
+      "pt": "contribuição, opinião",
+      "ipa": "/ˈɪnpʊt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "We need your input on this project.",
+      "examplePt": "Precisamos da sua contribuição neste projeto."
+    },
+    {
+      "en": "approach",
+      "pt": "abordagem",
+      "ipa": "/əˈproʊtʃ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "This approach is simple and effective.",
+      "examplePt": "Esta abordagem é simples e eficaz."
+    },
+    {
+      "en": "summarize",
+      "pt": "resumir",
+      "ipa": "/ˈsʌməraɪz/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Can you summarize the plan, please?",
+      "examplePt": "Você pode resumir o plano, por favor?"
+    },
+    {
+      "en": "alternative",
+      "pt": "alternativa",
+      "ipa": "/ɔːlˈtɜːrnətɪv/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Is there a cheaper alternative?",
+      "examplePt": "Existe uma alternativa mais barata?"
+    },
+    {
+      "en": "vote",
+      "pt": "votar; voto",
+      "ipa": "/voʊt/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "The team will vote on Friday.",
+      "examplePt": "A equipe votará na sexta."
+    },
+    {
+      "en": "agreement",
+      "pt": "acordo",
+      "ipa": "/əˈɡrimənt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "We reached an agreement in the meeting.",
+      "examplePt": "Chegamos a um acordo na reunião."
+    },
+    {
+      "en": "client",
+      "pt": "cliente (de empresa/serviço)",
+      "ipa": "/ˈklaɪənt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Our client loved the presentation.",
+      "examplePt": "Nosso cliente adorou a apresentação."
+    },
+    {
+      "en": "good point",
+      "pt": "bom ponto (argumento)",
+      "ipa": "/ɡʊd pɔɪnt/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "That's a good point, Maya.",
+      "examplePt": "Esse é um bom ponto, Maya."
+    },
+    {
+      "en": "in my opinion",
+      "pt": "na minha opinião",
+      "ipa": "/ɪn maɪ əˈpɪnjən/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "In my opinion, the plan is ready.",
+      "examplePt": "Na minha opinião, o plano está pronto."
+    },
+    {
+      "en": "fair enough",
+      "pt": "justo; faz sentido",
+      "ipa": "/fɛr ɪˈnʌf/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "You need more time? Fair enough.",
+      "examplePt": "Você precisa de mais tempo? Justo."
+    },
+    {
+      "en": "objection",
+      "pt": "objeção",
+      "ipa": "/əbˈdʒɛkʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "I have one objection: the deadline is too short.",
+      "examplePt": "Tenho uma objeção: o prazo é curto demais."
+    },
+    {
+      "en": "absolutely",
+      "pt": "absolutamente, com certeza",
+      "ipa": "/ˌæbsəˈlutli/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "Absolutely. I agree with you.",
+      "examplePt": "Com certeza. Concordo com você."
+    },
+    {
+      "en": "concern",
+      "pt": "preocupação",
+      "ipa": "/kənˈsɜːrn/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "My main concern is the deadline.",
+      "examplePt": "Minha principal preocupação é o prazo."
+    },
+    {
+      "en": "issue",
+      "pt": "questão, problema",
+      "ipa": "/ˈɪʃuː/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We discussed the issue in the meeting.",
+      "examplePt": "Debatemos a questão na reunião."
+    },
+    {
+      "en": "discuss",
+      "pt": "debater, conversar sobre",
+      "ipa": "/dɪˈskʌs/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "Let's discuss the budget tomorrow.",
+      "examplePt": "Vamos debater o orçamento amanhã.",
+      "note": "Discuss + objeto direto: discuss the plan, sem about."
+    },
+    {
+      "en": "preference",
+      "pt": "preferência",
+      "ipa": "/ˈprɛfərəns/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "My preference is Friday morning.",
+      "examplePt": "Minha preferência é sexta de manhã."
+    },
+    {
+      "en": "teammate",
+      "pt": "colega de equipe",
+      "ipa": "/ˈtimmeɪt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "My teammates are very helpful.",
+      "examplePt": "Meus colegas de equipe são muito prestativos."
+    },
+    {
+      "en": "teamwork",
+      "pt": "trabalho em equipe",
+      "ipa": "/ˈtimwɜːrk/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Teamwork makes the project easier.",
+      "examplePt": "O trabalho em equipe facilita o projeto."
+    },
+    {
+      "en": "collaborate",
+      "pt": "colaborar",
+      "ipa": "/kəˈlæbəreɪt/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Our teams collaborate every week.",
+      "examplePt": "Nossas equipes colaboram toda semana."
+    },
+    {
+      "en": "assign",
+      "pt": "designar, atribuir",
+      "ipa": "/əˈsaɪn/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Ana assigned the presentation to Tom.",
+      "examplePt": "Ana designou a apresentação para o Tom."
+    },
+    {
+      "en": "ahead of time",
+      "pt": "com antecedência, antes do horário",
+      "ipa": "/əˈhɛd əv taɪm/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Please send the report ahead of time.",
+      "examplePt": "Por favor, envie o relatório com antecedência."
+    },
+    {
+      "en": "ahead of schedule",
+      "pt": "adiantado em relação ao cronograma",
+      "ipa": "/əˈhɛd əv ˈskɛdʒul/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "We finished the project ahead of schedule.",
+      "examplePt": "Terminamos o projeto adiantados."
+    },
+    {
+      "en": "behind schedule",
+      "pt": "atrasado em relação ao cronograma",
+      "ipa": "/bɪˈhaɪnd ˈskɛdʒul/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "The project is behind schedule.",
+      "examplePt": "O projeto está atrasado."
+    },
+    {
+      "en": "facilitate",
+      "pt": "facilitar, conduzir (reunião)",
+      "ipa": "/fəˈsɪlɪteɪt/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Ana facilitates the weekly meeting.",
+      "examplePt": "Ana conduz a reunião semanal."
+    },
+    {
+      "en": "action item",
+      "pt": "item de ação, tarefa combinada",
+      "ipa": "/ˈækʃən ˈaɪtəm/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Each action item has an owner and a deadline.",
+      "examplePt": "Cada tarefa combinada tem um responsável e um prazo."
+    },
+    {
+      "en": "stand-up meeting",
+      "pt": "reunião rápida (geralmente diária)",
+      "ipa": "/ˈstænd ʌp ˈmitɪŋ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Our stand-up meeting is at 9 every morning.",
+      "examplePt": "Nossa reunião rápida diária é às 9 toda manhã."
+    },
+    {
+      "en": "urgent",
+      "pt": "urgente",
+      "ipa": "/ˈɜːrdʒənt/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "This email is urgent.",
+      "examplePt": "Este e-mail é urgente."
+    },
+    {
+      "en": "minutes",
+      "pt": "ata da reunião",
+      "ipa": "/ˈmɪnɪts/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Maya took minutes during the meeting.",
+      "examplePt": "Maya fez a ata durante a reunião.",
+      "note": "Neste sentido, sempre no plural: the minutes."
+    }
+  ],
+  "dialogue": {
+    "title": "A reunião de segunda",
+    "setting": "Ana lidera a reunião semanal da equipe no escritório; Tom e Maya participam do projeto.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Good morning, team. Why don't we start with the project schedule? Please pay attention to the dates.",
+        "pt": "Bom dia, equipe. Por que não começamos pelo cronograma do projeto? Prestem atenção às datas, por favor."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Good idea. In my opinion, we are a bit behind schedule because we put off two tasks last week.",
+        "pt": "Boa ideia. Na minha opinião, estamos um pouco atrasados porque adiamos duas tarefas na semana passada."
+      },
+      {
+        "speaker": "Maya",
+        "en": "I see your point, Tom, but the presentation is almost ready. May I bring up the new design?",
+        "pt": "Entendo seu ponto, Tom, mas a apresentação está quase pronta. Posso mencionar o novo design?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "That's a good point, Maya. Whose role is it to finish the final slides?",
+        "pt": "Esse é um bom ponto, Maya. De quem é a função de terminar os slides finais?"
+      },
+      {
+        "speaker": "Tom",
+        "en": "Mine. I will finish them by Thursday, and I will get in touch with the customer again on Friday.",
+        "pt": "Minha. Termino até quinta e entro em contato com o cliente de novo na sexta."
+      },
+      {
+        "speaker": "Maya",
+        "en": "How about asking the customer for feedback before Friday? We can give them a heads-up today.",
+        "pt": "Que tal pedir o retorno do cliente antes de sexta? Podemos dar um aviso prévio a ele hoje."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Absolutely. The more feedback we get, the better the result will be, so please pass on everything you learn.",
+        "pt": "Com certeza. Quanto mais retorno tivermos, melhor será o resultado, então repassem tudo o que aprenderem, por favor."
+      },
+      {
+        "speaker": "Tom",
+        "en": "My only concern is the deadline next week. It is urgent, but we can deal with it together.",
+        "pt": "Minha única preocupação é o prazo da semana que vem. É urgente, mas podemos lidar com isso juntos."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Fair enough. Let's make it our top priority and carry on with the other meeting on Friday.",
+        "pt": "Justo. Vamos fazer disso nossa prioridade máxima e seguir com a outra reunião na sexta."
+      },
+      {
+        "speaker": "Ana",
+        "en": "I support that suggestion. Teamwork makes everything easier, and I want to give credit to everyone here.",
+        "pt": "Apoio essa proposta. O trabalho em equipe facilita tudo, e quero dar crédito a todo mundo aqui."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Perfect. We have an agreement. Let's wrap up — coffee is on me!",
+        "pt": "Perfeito. Temos um acordo. Vamos encerrar — o café é por minha conta!"
+      }
+    ]
+  }
+}

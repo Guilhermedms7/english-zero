@@ -1,0 +1,589 @@
+{
+  "canDo": [
+    "Faço depósitos, saques e transferências e pergunto sobre taxas",
+    "Entendo um contrato de aluguel e falo com o proprietário",
+    "Monto um orçamento, comparo renda e despesas e digo o que consigo pagar"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Hi, Mr. Lee. I'm calling about the rent increase in my apartment. Could we postpone it a little?",
+        "pt": "Olá, Sr. Lee. Estou ligando sobre o aumento do aluguel do meu apartamento. Poderíamos adiá-lo um pouco?"
+      },
+      {
+        "speaker": "Mr. Lee",
+        "en": "Hello, Ana. The new lease, on paper, starts next month, and the monthly rent will be higher.",
+        "pt": "Olá, Ana. O novo contrato, no papel, começa no mês que vem, e o aluguel mensal será maior."
+      },
+      {
+        "speaker": "Ana",
+        "en": "I love the kitchen, my neighbors and the laundry room, but the increase is more than my budget allows.",
+        "pt": "Adoro a cozinha, meus vizinhos e a lavanderia, mas o aumento é maior do que meu orçamento permite."
+      },
+      {
+        "speaker": "Mr. Lee",
+        "en": "I understand. Utilities and heating cost more every winter, and the old metal pipes do not help.",
+        "pt": "Entendo. As contas de serviços e o aquecimento custam mais todo inverno, e os canos velhos de metal não ajudam."
+      },
+      {
+        "speaker": "Ana",
+        "en": "My salary went up a little, and I've been saving money in my bank account. I do every chore and errand myself, but if the rent goes up this much, I can't afford the bill every month.",
+        "pt": "Meu salário subiu um pouco, e tenho guardado dinheiro na minha conta bancária. Faço todas as tarefas domésticas e recados eu mesma, mas se o aluguel subir tanto, não consigo pagar a conta todo mês."
+      },
+      {
+        "speaker": "Mr. Lee",
+        "en": "Would a two-year lease help, to your satisfaction? Then I could make the increase smaller.",
+        "pt": "Um contrato de dois anos ajudaria, para sua satisfação? Aí eu poderia deixar o aumento menor."
+      },
+      {
+        "speaker": "Ana",
+        "en": "That sounds fair. I don't want to move out, I made the cotton curtains myself, and this place is cheaper than others downtown.",
+        "pt": "Parece justo. Não quero me mudar, fiz as cortinas de algodão eu mesma, e este lugar é mais barato que outros no centro."
+      },
+      {
+        "speaker": "Mr. Lee",
+        "en": "Great. I'll send the new lease by email and label the message clearly, with the due date on the fifth.",
+        "pt": "Ótimo. Vou enviar o novo contrato por e-mail e rotular a mensagem claramente, com o vencimento no dia cinco."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Thank you! After a night to reflect, I'll transfer the first payment tomorrow morning.",
+        "pt": "Obrigada! Depois de uma noite para refletir, transfiro o primeiro pagamento amanhã de manhã."
+      },
+      {
+        "speaker": "Mr. Lee",
+        "en": "Perfect. A good tenant with the right mindset is worth more than a higher rent, even if the old kitchen is the only flaw.",
+        "pt": "Perfeito. Uma boa inquilina com a mentalidade certa vale mais que um aluguel maior, mesmo que a cozinha velha seja o único defeito."
+      }
+    ],
+    "setting": "Ana recebe um aviso de aumento e liga para o proprietário do apartamento.",
+    "title": "Ana negocia o aluguel"
+  },
+  "goal": "Falar de conta bancária, contrato de aluguel e orçamento doméstico sem travar.",
+  "icon": "🏠",
+  "id": "m56",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "audio": "She deposited two hundred dollars into her account.",
+          "explanation": "Deposit into é colocar dinheiro na conta; withdraw from seria sacar.",
+          "options": [
+            "Ela depositou dinheiro na conta.",
+            "Ela fechou a conta.",
+            "Ela sacou dinheiro da conta."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Balance é o saldo, quanto dinheiro há na conta.",
+          "options": [
+            "fee",
+            "branch",
+            "balance"
+          ],
+          "prompt": "Complete: 'What's my ___? I want to know how much money I have.'"
+        },
+        {
+          "answer": 0,
+          "explanation": "Withdraw combina com from (tirar de); deposit combina com into (colocar em).",
+          "options": [
+            "I withdrew $100 from my account.",
+            "I withdrew $100 into my account.",
+            "I deposited $100 from my account."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Fee é a taxa cobrada pelo serviço.",
+          "options": [
+            "o horário da agência",
+            "o nome do caixa",
+            "uma taxa pela transferência"
+          ],
+          "prompt": "'Is there a fee for this transfer?' pergunta sobre…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'd like to deposit this check from the envelope into my account, please.",
+          "pt": "Eu gostaria de depositar este cheque que veio no envelope na minha conta, por favor."
+        },
+        {
+          "en": "You can withdraw up to $500 a day from this machine with your debit card.",
+          "pt": "Você pode sacar até 500 dólares por dia neste caixa eletrônico com seu cartão de débito."
+        },
+        {
+          "en": "My balance is lower than I expected, down to the last coin, because of a fee.",
+          "pt": "Meu saldo está menor do que eu esperava, até a última moeda, por causa de uma taxa."
+        },
+        {
+          "en": "I've been saving up since January to buy a new laptop on sale, with a discount.",
+          "pt": "Estou juntando dinheiro desde janeiro para comprar um laptop novo em promoção, com desconto."
+        },
+        {
+          "en": "The teller at my branch explained the statement from my mailbox to me.",
+          "pt": "O caixa da minha agência me explicou o extrato que chegou na minha caixa de correio."
+        }
+      ],
+      "focus": "deposit / withdraw / balance / fee / statement",
+      "theory": [
+        "Você já conhece bank, account, money, cash e credit card. Agora o vocabulário fino: deposit é depositar (colocar dinheiro na conta) e withdraw é sacar (tirar dinheiro, no caixa eletrônico ou na agência). Balance é o saldo, statement é o extrato e fee é a taxa que o banco cobra por um serviço. Savings são as suas economias, o dinheiro guardado para o futuro.",
+        "Frases úteis do dia a dia: I'd like to deposit $200 into my account. · How much can I withdraw today? · What's my balance? · Is there a fee for this transfer? Transfer serve como verbo (transferir) e substantivo (a transferência). A agência física é a branch, e a pessoa que atende no balcão é o teller. Cuidado com o overdraft: gastar além do saldo, parecido com o cheque especial, e cobra taxas altas.",
+        "Repare nos pares que os brasileiros confundem: lend é emprestar (você dá) e borrow é pegar emprestado (você recebe), ambos já vistos. Com dinheiro guardado, dizemos save money e, juntando aos poucos para um objetivo, save up for something: I'm saving up for a trip. O present perfect continuous do M41 aparece aqui naturalmente: I've been saving for six months."
+      ],
+      "tip": {
+        "text": "Make a deposit (fazer um depósito) está certo; o erro é a preposição: deposit money into my account e withdraw money from my account — into para dentro, from para fora. Nada de 'take money of the bank'.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "No banco: conta, extrato e taxas"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Tenant é quem aluga e mora; landlord é o proprietário.",
+          "options": [
+            "O proprietário do imóvel",
+            "O inquilino que mora no imóvel",
+            "O vizinho do lado"
+          ],
+          "prompt": "Quem é o tenant?"
+        },
+        {
+          "answer": 1,
+          "audio": "Heating is not included in the utilities.",
+          "explanation": "Heating is not included in the utilities: o aquecimento não está incluído.",
+          "options": [
+            "O aquecimento está incluído nas contas.",
+            "O aquecimento não está incluído nas contas.",
+            "As contas vencem no inverno."
+          ],
+          "prompt": "Ouça e escolha o que foi dito."
+        },
+        {
+          "answer": 0,
+          "explanation": "Due date é a data de vencimento.",
+          "options": [
+            "due",
+            "monthly",
+            "furnished"
+          ],
+          "prompt": "Complete: 'The ___ date is the fifth, so pay before that.'"
+        },
+        {
+          "answer": 0,
+          "explanation": "Move out é sair/mudar-se do imóvel; move in é entrar.",
+          "options": [
+            "saímos do imóvel no fim de junho",
+            "pagamos o aluguel no fim de junho",
+            "entramos no imóvel no fim de junho"
+          ],
+          "prompt": "'We move out at the end of June' significa…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our landlord fixed the wooden frame of the kitchen window right away.",
+          "pt": "Nosso proprietário consertou a moldura de madeira da janela da cozinha na hora."
+        },
+        {
+          "en": "The lease with the owner says the rent is due on the first day of the month.",
+          "pt": "O contrato com o dono diz que o aluguel vence no primeiro dia do mês."
+        },
+        {
+          "en": "Utilities are not included, so the apartment costs more in the freezing winter.",
+          "pt": "As contas de serviços não estão incluídas, então o apartamento custa mais no inverno gelado."
+        },
+        {
+          "en": "We moved in in June, and the neighbors in the courtyard have been very friendly.",
+          "pt": "Nós nos mudamos em junho, e os vizinhos do pátio têm sido muito amigáveis."
+        },
+        {
+          "en": "If the apartment were furnished, we wouldn't need to buy a leather sofa.",
+          "pt": "Se o apartamento fosse mobiliado, não precisaríamos comprar um sofá de couro."
+        }
+      ],
+      "focus": "landlord / tenant / lease / utilities / due date",
+      "theory": [
+        "Rent você já conhece (aluguel/alugar), e housing é a moradia em geral: Housing is expensive here. As pessoas: o landlord é o proprietário que aluga o imóvel e o tenant é o inquilino. O contrato é o lease, geralmente de um ano: I signed a one-year lease. Nele aparecem o valor mensal (monthly rent), a data de vencimento (due date) e quem paga as utilities — as contas de serviços como água, luz e gás.",
+        "Descrevendo o imóvel: furnished é mobiliado (com móveis) e heating é o aquecimento, essencial no inverno americano. Para as mudanças: move in é mudar-se para dentro do imóvel novo e move out é sair dele. Ana, por exemplo: She moved in last spring and doesn't want to move out yet. Insulation, o isolamento térmico, segura o calor no inverno, e appliance é qualquer eletrodoméstico da cozinha ou da lavanderia. Materiais do imóvel também aparecem no anúncio: wood (madeira), steel (aço), fabric (tecido) e uma parede smooth (lisa).",
+        "Perguntas educadas ao proprietário usam as perguntas indiretas do M55: Could you tell me when the rent is due? · Do you know if heating is included in the utilities? E para negociar um aumento (rent increase): The rent increase is higher than I expected. Would a longer lease make it lower? Repare no segundo condicional do M45 ajudando a negociar sem soar duro."
+      ],
+      "tip": {
+        "text": "Utilities não é 'utilidades': são as contas de água, luz, gás e internet. E landlord não se traduz palavra por palavra — é simplesmente o proprietário/locador, homem ou mulher (landlady existe, mas landlord é o termo comum).",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Aluguel: contrato, proprietário e contas"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Afford é ter condições financeiras de pagar.",
+          "options": [
+            "Não quero isso.",
+            "Não encontrei isso.",
+            "Não tenho condições de pagar isso."
+          ],
+          "prompt": "'I can't afford it' quer dizer…"
+        },
+        {
+          "answer": 0,
+          "explanation": "Owe é dever dinheiro a alguém.",
+          "options": [
+            "owes",
+            "affords",
+            "deposits"
+          ],
+          "prompt": "Complete: 'She ___ her brother $200, so she pays him every month.'"
+        },
+        {
+          "answer": 1,
+          "audio": "They cut down on eating out to save money.",
+          "explanation": "Cut down on é reduzir; eating out é comer fora.",
+          "options": [
+            "Eles aumentaram os gastos com restaurantes.",
+            "Eles reduziram os gastos com restaurantes.",
+            "Eles abriram um restaurante."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 0,
+          "explanation": "Overdue é vencida/atrasada.",
+          "options": [
+            "an overdue bill",
+            "a monthly bill",
+            "an affordable bill"
+          ],
+          "prompt": "Qual expressão descreve uma conta vencida, atrasada?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Her income is higher now because of overtime, but her expenses went up too.",
+          "pt": "A renda dela é maior agora por causa das horas extras, mas as despesas dela também subiram."
+        },
+        {
+          "en": "We can't afford a bigger studio this year.",
+          "pt": "Não temos condições de pagar um estúdio maior este ano."
+        },
+        {
+          "en": "I still owe the bank some money, but I will attempt to pay it off in March.",
+          "pt": "Ainda devo algum dinheiro ao banco, mas vou tentar quitar em março."
+        },
+        {
+          "en": "He cut down on coffee at cafés, checked every price list, and saved a lot of money.",
+          "pt": "Ele reduziu o café em cafeterias, conferiu cada lista de preços e economizou muito dinheiro."
+        },
+        {
+          "en": "This bill for garbage collection is overdue, so there may be an extra fee.",
+          "pt": "Esta conta da coleta de lixo está vencida, então pode haver uma taxa extra."
+        }
+      ],
+      "focus": "income / expense / afford / owe / cut down / pay off",
+      "theory": [
+        "Budget você já viu no M40. Agora as peças dele: income é a renda (salary é o salário, uma parte da renda) e expense é cada despesa. A pergunta central do orçamento: Can I afford it? — afford é ter condições de pagar sem apertar. O adjetivo é affordable: an affordable apartment, um apartamento com preço que cabe no bolso.",
+        "Quando o dinheiro não fecha: owe é dever dinheiro a alguém (I owe Tom $50), debt é a dívida em si e payment é o pagamento/parcela. Overdue é vencido, atrasado: an overdue bill. As saídas: cut down on expenses (reduzir gastos), save up (juntar) e pay off a debt (quitar a dívida de vez).",
+        "Junte com o que você já sabe: comparativos avançados do M51 (The more I save, the less I worry), futuro com planos (I'm going to cut down on eating out) e causa com because: Because my income went up, I could finally pay off my credit card. Falar de orçamento em inglês é, no fundo, falar de escolhas. Quando a renda cobre as despesas, dizemos que a pessoa consegue make ends meet; e um raise, aumento de salário, ajuda qualquer orçamento."
+      ],
+      "tip": {
+        "text": "Afford não é 'oferecer' (offer) nem 'pagar' (pay): é caber no bolso. 'I can't afford a new car' = não tenho condições de comprar um carro novo. E debt se pronuncia /det/, sem o b.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Orçamento: renda, despesas e o que cabe no bolso"
+    }
+  ],
+  "number": 56,
+  "section": "B1",
+  "subtitle": "Banco, aluguel, contas e orçamento",
+  "title": "Dinheiro e moradia",
+  "vocab": [
+    {
+      "en": "deposit",
+      "exampleEn": "I deposit my salary every month.",
+      "examplePt": "Eu deposito meu salário todo mês.",
+      "ipa": "/dɪˈpɑːzɪt/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "depositar"
+    },
+    {
+      "en": "withdraw",
+      "exampleEn": "She withdrew cash for the trip.",
+      "examplePt": "Ela sacou dinheiro em espécie para a viagem.",
+      "ipa": "/wɪðˈdrɔː/",
+      "lesson": 1,
+      "note": "passado: withdrew",
+      "pos": "verbo",
+      "pt": "sacar"
+    },
+    {
+      "en": "balance",
+      "exampleEn": "My balance is two hundred dollars.",
+      "examplePt": "Meu saldo é de duzentos dólares.",
+      "ipa": "/ˈbæləns/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "saldo"
+    },
+    {
+      "en": "transfer",
+      "exampleEn": "Please transfer the money today.",
+      "examplePt": "Por favor, transfira o dinheiro hoje.",
+      "ipa": "/trænsˈfɜːr/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "transferir; transferência"
+    },
+    {
+      "en": "fee",
+      "exampleEn": "The bank charges a small fee.",
+      "examplePt": "O banco cobra uma taxa pequena.",
+      "ipa": "/fiː/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "taxa"
+    },
+    {
+      "en": "overdraft",
+      "pt": "saldo negativo, uso do limite",
+      "ipa": "/ˈoʊvərdræft/",
+      "pos": "substantivo",
+      "exampleEn": "An overdraft costs extra fees.",
+      "examplePt": "Ficar no saldo negativo custa taxas extras.",
+      "lesson": 1
+    },
+    {
+      "en": "savings",
+      "exampleEn": "Her savings are growing slowly.",
+      "examplePt": "As economias dela estão crescendo devagar.",
+      "ipa": "/ˈseɪvɪŋz/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "economias, poupança"
+    },
+    {
+      "en": "branch",
+      "exampleEn": "The branch near my house opens at nine.",
+      "examplePt": "A agência perto da minha casa abre às nove.",
+      "ipa": "/bræntʃ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "agência, filial"
+    },
+    {
+      "en": "teller",
+      "exampleEn": "The teller was very helpful.",
+      "examplePt": "O caixa foi muito prestativo.",
+      "ipa": "/ˈtelər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "caixa de banco"
+    },
+    {
+      "en": "landlord",
+      "exampleEn": "Our landlord lives next door.",
+      "examplePt": "Nosso proprietário mora na casa ao lado.",
+      "ipa": "/ˈlændlɔːrd/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "proprietário, locador"
+    },
+    {
+      "en": "tenant",
+      "exampleEn": "The tenant pays rent on time.",
+      "examplePt": "O inquilino paga o aluguel em dia.",
+      "ipa": "/ˈtenənt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "inquilino"
+    },
+    {
+      "en": "lease",
+      "exampleEn": "We signed a one-year lease.",
+      "examplePt": "Assinamos um contrato de aluguel de um ano.",
+      "ipa": "/liːs/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "contrato de aluguel"
+    },
+    {
+      "en": "utilities",
+      "exampleEn": "Utilities cost more in winter.",
+      "examplePt": "As contas de serviços custam mais no inverno.",
+      "ipa": "/juːˈtɪlətiz/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "contas de serviços (água, luz, gás)"
+    },
+    {
+      "en": "insulation",
+      "pt": "isolamento térmico",
+      "ipa": "/ˌɪnsəˈleɪʃən/",
+      "pos": "substantivo",
+      "exampleEn": "Good insulation keeps the house warm.",
+      "examplePt": "Um bom isolamento mantém a casa aquecida.",
+      "lesson": 2
+    },
+    {
+      "en": "furnished",
+      "exampleEn": "A furnished room is more expensive.",
+      "examplePt": "Um quarto mobiliado é mais caro.",
+      "ipa": "/ˈfɜːrnɪʃt/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "mobiliado"
+    },
+    {
+      "en": "appliance",
+      "pt": "eletrodoméstico",
+      "ipa": "/əˈplaɪəns/",
+      "pos": "substantivo",
+      "exampleEn": "The kitchen appliances are new.",
+      "examplePt": "Os eletrodomésticos da cozinha são novos.",
+      "lesson": 2
+    },
+    {
+      "en": "move out",
+      "exampleEn": "They move out in July.",
+      "examplePt": "Eles saem do imóvel em julho.",
+      "ipa": "/muːv aʊt/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "mudar-se de (sair)"
+    },
+    {
+      "en": "housing",
+      "exampleEn": "Housing is expensive in this city.",
+      "examplePt": "A moradia é cara nesta cidade.",
+      "ipa": "/ˈhaʊzɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "moradia, habitação"
+    },
+    {
+      "en": "due date",
+      "exampleEn": "The due date is May fifth.",
+      "examplePt": "A data de vencimento é 5 de maio.",
+      "ipa": "/duː deɪt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "data de vencimento"
+    },
+    {
+      "en": "expense",
+      "exampleEn": "Food is my biggest expense.",
+      "examplePt": "Comida é minha maior despesa.",
+      "ipa": "/ɪkˈspens/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "despesa"
+    },
+    {
+      "en": "income",
+      "exampleEn": "His income went up this year.",
+      "examplePt": "A renda dele aumentou este ano.",
+      "ipa": "/ˈɪnkʌm/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "renda"
+    },
+    {
+      "en": "afford",
+      "exampleEn": "I can't afford a new car.",
+      "examplePt": "Não tenho condições de comprar um carro novo.",
+      "ipa": "/əˈfɔːrd/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "ter condições de pagar"
+    },
+    {
+      "en": "owe",
+      "exampleEn": "I owe you ten dollars.",
+      "examplePt": "Eu te devo dez dólares.",
+      "ipa": "/oʊ/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "dever (dinheiro)"
+    },
+    {
+      "en": "debt",
+      "exampleEn": "She has no debt now.",
+      "examplePt": "Ela não tem nenhuma dívida agora.",
+      "ipa": "/det/",
+      "lesson": 3,
+      "note": "o b não se pronuncia",
+      "pos": "substantivo",
+      "pt": "dívida"
+    },
+    {
+      "en": "payment",
+      "exampleEn": "The payment is due tomorrow.",
+      "examplePt": "O pagamento vence amanhã.",
+      "ipa": "/ˈpeɪmənt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "pagamento, parcela"
+    },
+    {
+      "en": "overdue",
+      "exampleEn": "This bill is overdue.",
+      "examplePt": "Esta conta está vencida.",
+      "ipa": "/ˌoʊvərˈduː/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "vencido, atrasado"
+    },
+    {
+      "en": "cut down on",
+      "exampleEn": "We cut down on eating out.",
+      "examplePt": "Reduzimos as saídas para comer fora.",
+      "ipa": "/kʌt daʊn ɑːn/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "reduzir (gastos, consumo)"
+    },
+    {
+      "en": "save up",
+      "exampleEn": "I'm saving up for a bike.",
+      "examplePt": "Estou juntando dinheiro para uma bicicleta.",
+      "ipa": "/seɪv ʌp/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "juntar dinheiro economizando"
+    },
+    {
+      "en": "pay off",
+      "exampleEn": "He paid off his credit card.",
+      "examplePt": "Ele quitou o cartão de crédito.",
+      "ipa": "/peɪ ɔːf/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "quitar"
+    },
+    {
+      "en": "make ends meet",
+      "pt": "fechar as contas, viver com a renda",
+      "ipa": "/meɪk endz miːt/",
+      "pos": "expressão",
+      "exampleEn": "With two jobs, they make ends meet.",
+      "examplePt": "Com dois empregos, eles fecham as contas.",
+      "lesson": 3
+    },
+    {
+      "en": "raise",
+      "pt": "aumento de salário",
+      "ipa": "/reɪz/",
+      "pos": "substantivo",
+      "exampleEn": "She asked her boss for a raise.",
+      "examplePt": "Ela pediu um aumento ao chefe.",
+      "lesson": 3
+    }
+  ]
+}

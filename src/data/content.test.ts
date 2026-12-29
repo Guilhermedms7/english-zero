@@ -3,14 +3,15 @@ import { MODULES, ALL_VOCAB } from './curriculum';
 import { ALPHABET, SOUND_GROUPS } from './alphabet';
 
 describe('currículo english-zero', () => {
-  it('tem 40 módulos: 20 A1 + 20 A2, numerados em ordem', () => {
-    expect(MODULES).toHaveLength(40);
-    expect(MODULES.filter((m) => m.section === 'A1')).toHaveLength(20);
-    expect(MODULES.filter((m) => m.section === 'A2')).toHaveLength(20);
+  it('tem 80 módulos: 20 por seção A1/A2/B1/B2, numerados em ordem', () => {
+    expect(MODULES).toHaveLength(80);
+    for (const section of ['A1', 'A2', 'B1', 'B2'] as const) {
+      expect(MODULES.filter((m) => m.section === section)).toHaveLength(20);
+    }
     MODULES.forEach((m, i) => {
       expect(m.number).toBe(i + 1);
       expect(m.id).toBe(`m${String(i + 1).padStart(2, '0')}`);
-      expect(m.section).toBe(i < 20 ? 'A1' : 'A2');
+      expect(m.section).toBe(['A1', 'A2', 'B1', 'B2'][Math.floor(i / 20)]);
     });
   });
 

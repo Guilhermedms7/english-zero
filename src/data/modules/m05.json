@@ -211,8 +211,8 @@
           "pt": "Nós tomamos café da manhã às sete e trinta."
         },
         {
-          "en": "I brush my teeth in the morning and at night.",
-          "pt": "Eu escovo os dentes de manhã e à noite."
+          "en": "I study for one hour in the evening.",
+          "pt": "Eu estudo por uma hora à noite."
         },
         {
           "en": "What time do you get up? — At six o'clock.",
@@ -221,9 +221,9 @@
       ],
       "focus": "o'clock / half past · rotina da manhã",
       "theory": [
-        "Para dizer a hora cheia, use o'clock: It's seven o'clock. (São sete horas.) · It's ten o'clock. (São dez horas.) Repare que a hora em inglês usa it's (é), no singular, mesmo quando em português dizemos 'são'. Para a meia hora, há duas formas: half past seven (sete e meia, literalmente 'meia hora depois das sete') e seven thirty (sete e trinta), muito comum no inglês americano. As duas estão certas.",
+        "Para dizer a hora cheia, use o'clock: It's seven o'clock. (São sete horas.) · It's ten o'clock. (São dez horas.) Repare que a hora em inglês usa it's (é), no singular, mesmo quando em português dizemos 'são'. Para a meia hora, há duas formas: half past seven (sete e meia, literalmente 'meia hora depois das sete') e seven thirty (sete e trinta), muito comum no inglês americano. As duas estão certas. A palavra para 'hora' como duração é hour: one hour (uma hora) — o h é mudo, por isso an hour. E minutes são minutos: thirty minutes (trinta minutos). Assim: I study for one hour. (Eu estudo por uma hora.)",
         "A pergunta é What time is it? (Que horas são?) e, para a rotina, What time do you get up? (A que horas você levanta?) — guarde esse do you como bloco pronto; as perguntas com do são o coração do próximo módulo. Para dizer 'às sete', use at: at seven o'clock, at half past six.",
-        "A rotina da manhã em blocos: get up (levantar da cama) · take a shower (tomar banho) · brush my teeth (escovar os dentes) · have breakfast (tomar café da manhã). E os pedaços do dia: morning (manhã) · afternoon (tarde) · evening (noite, começo) · night (noite). Com eles, o bloco é in the morning (de manhã), in the afternoon (à tarde), in the evening (à noite) — mas at night (à noite, para dormir)."
+        "A rotina da manhã em blocos: get up (levantar da cama) · take a shower (tomar banho) · have breakfast (tomar café da manhã). E os pedaços do dia: morning (manhã) · afternoon (tarde) · evening (noite, começo) · night (noite). Com eles, o bloco é in the morning (de manhã), in the afternoon (à tarde), in the evening (à noite) — mas at night (à noite, para dormir)."
       ],
       "tip": {
         "text": "Half past seven é 7:30, não 7:30 'menos meia'. Half é metade e past é 'depois de': meia hora depois das sete. Não confunda com o alemão ou com o nosso 'sete e meia' ao contrário.",
@@ -485,14 +485,14 @@
       "pt": "tomar banho"
     },
     {
-      "en": "brush",
-      "exampleEn": "I brush my teeth.",
-      "examplePt": "Eu escovo os dentes.",
-      "ipa": "/brʌʃ/",
+      "en": "hour",
+      "exampleEn": "I study for one hour.",
+      "examplePt": "Eu estudo por uma hora.",
+      "ipa": "/aʊər/",
       "lesson": 2,
-      "note": "Teeth é 'dentes' (plural de tooth).",
-      "pos": "verbo",
-      "pt": "escovar"
+      "note": "O h é mudo: an hour. Minutes = minutos.",
+      "pos": "substantivo",
+      "pt": "hora (duração)"
     },
     {
       "en": "breakfast",

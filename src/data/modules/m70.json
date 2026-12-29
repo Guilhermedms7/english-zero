@@ -1,0 +1,622 @@
+{
+  "id": "m70",
+  "section": "B2",
+  "number": 70,
+  "title": "Phrasal verbs nível B2",
+  "subtitle": "Come up with, put up with, look forward to e mais",
+  "goal": "Usar phrasal verbs avançados para ideias, convivência, mudanças e imprevistos.",
+  "canDo": [
+    "Falo de ideias e problemas com come up with e sort out",
+    "Falo de convivência com put up with e look forward to",
+    "Narro imprevistos com break down, call off e get through"
+  ],
+  "icon": "🚀",
+  "lessons": [
+    {
+      "title": "Ideias e problemas: come up with, sort out",
+      "focus": "come up with / put forward / sort out / work out / think through",
+      "theory": [
+        "No B2, os phrasal verbs ficam mais abstratos. Come up with é ter uma ideia: \"Ana came up with a great plan.\" Put forward é propor uma ideia formalmente: \"He put forward a new plan at the meeting.\" Think through é pensar bem em algo, em todos os detalhes: \"Think through the plan before Friday.\"",
+        "Sort out é organizar ou resolver uma confusão: \"Let's sort out the schedule.\" Work out é resolver e também dar certo: \"Everything worked out in the end.\" Iron out é resolver os últimos detalhes de um problema: \"We ironed out the details yesterday.\" Talk over é conversar sobre algo com calma: \"Let's talk over the plan.\"",
+        "Weigh up é pesar prós e contras: \"Weigh up the options carefully.\" Rule out é descartar uma possibilidade: \"We ruled out the expensive hotel.\" Bring about é causar uma mudança: \"The new plan brought about big changes.\" Repare no passado irregular: bring → brought."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Come up with não tem nada a ver com subir: é \"ter uma ideia\". E sort out não é \"sortear\": é organizar ou resolver. Traduza o bloco inteiro, nunca palavra por palavra."
+      },
+      "examples": [
+        {
+          "en": "Ana came up with a backup plan for the upcoming trip.",
+          "pt": "A Ana criou um plano reserva para a próxima viagem."
+        },
+        {
+          "en": "He put forward a temporary solution at the meeting.",
+          "pt": "Ele propôs uma solução temporária na reunião."
+        },
+        {
+          "en": "Let's sort out the program for the next phase.",
+          "pt": "Vamos organizar o programa da próxima fase."
+        },
+        {
+          "en": "Everything worked out after we found the first clue.",
+          "pt": "Tudo deu certo depois que encontramos a primeira pista."
+        },
+        {
+          "en": "Weigh up the proof carefully before you decide.",
+          "pt": "Pese as provas com cuidado antes de decidir."
+        },
+        {
+          "en": "We ruled out the hotel with thin walls.",
+          "pt": "Descartamos o hotel de paredes finas."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"Ana ___ a great plan.\" (teve uma ideia)",
+          "options": [
+            "sorted out",
+            "came up with",
+            "talked over"
+          ],
+          "answer": 1,
+          "explanation": "Come up with = ter uma ideia."
+        },
+        {
+          "prompt": "Complete: \"Let's ___ the schedule.\" (organizar)",
+          "options": [
+            "sort out",
+            "put forward",
+            "bring about"
+          ],
+          "answer": 0,
+          "explanation": "Sort out = organizar, resolver."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Tudo deu errado no fim.",
+            "Tudo deu certo no fim.",
+            "Nada começou ainda."
+          ],
+          "answer": 1,
+          "explanation": "Work out = dar certo.",
+          "audio": "Everything worked out in the end."
+        },
+        {
+          "prompt": "Complete: \"We ___ the expensive hotel.\" (descartamos)",
+          "options": [
+            "talked over",
+            "weighed up",
+            "ruled out"
+          ],
+          "answer": 2,
+          "explanation": "Rule out = descartar uma possibilidade."
+        }
+      ]
+    },
+    {
+      "title": "Pessoas e convivência: put up with, look forward to",
+      "focus": "put up with / look forward to / get away with / let down / stand by",
+      "theory": [
+        "Put up with é tolerar algo chato: \"I can't put up with this noise.\" Look forward to é esperar algo com vontade — e pede substantivo ou verbo com -ing: \"I look forward to seeing you.\" Esse to é preposição, não infinitivo, por isso seeing e não see. É uma das expressões mais usadas em e-mails educados.",
+        "Get away with é escapar sem punição ou sem ser notado: \"He arrived late and got away with it.\" Let down é decepcionar alguém: \"I won't let you down.\" Make up for é compensar: \"She worked late to make up for the delay.\" Live up to é corresponder às expectativas: \"The trip lived up to our hopes.\"",
+        "Stand by é apoiar alguém nos momentos difíceis: \"True friends stand by you.\" Speak up é falar mais alto ou manifestar-se: \"Speak up if you disagree.\" Look down on é desprezar, olhar de cima: \"Never look down on beginners.\" E hang out é passar tempo junto, sem programa definido: \"We hang out on Fridays.\" Vários são verbos de três partes — aprenda o bloco inteiro."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Depois de look forward to, o verbo leva -ing: \"I look forward to meeting you\", nunca \"to meet you\" nesse sentido. É o erro mais comum com esse phrasal verb, inclusive em e-mails formais."
+      },
+      "examples": [
+        {
+          "en": "I can't put up with this suspicion any longer.",
+          "pt": "Não aguento mais esta suspeita."
+        },
+        {
+          "en": "I look forward to seeing you during the layover.",
+          "pt": "Não vejo a hora de ver você durante a escala."
+        },
+        {
+          "en": "He arrived late and got away with it; his explanation was obviously honest.",
+          "pt": "Ele chegou atrasado e escapou sem consequência; a explicação dele era obviamente honesta."
+        },
+        {
+          "en": "I won't let you down; I'll be at the front desk in advance.",
+          "pt": "Não vou decepcionar você; estarei na recepção com antecedência."
+        },
+        {
+          "en": "True friends stand by you when you misplace your keys.",
+          "pt": "Amigos de verdade apoiam você quando você não encontra suas chaves."
+        },
+        {
+          "en": "When we travel, we hang out together and order room service.",
+          "pt": "Quando viajamos, passamos tempo juntos e pedimos serviço de quarto."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"I look forward to ___ you.\"",
+          "options": [
+            "see",
+            "seeing",
+            "saw"
+          ],
+          "answer": 1,
+          "explanation": "Look forward to pede verbo com -ing."
+        },
+        {
+          "prompt": "Complete: \"I can't ___ this noise.\" (tolerar)",
+          "options": [
+            "come up with",
+            "stand by",
+            "put up with"
+          ],
+          "answer": 2,
+          "explanation": "Put up with = tolerar, aguentar."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Não vou decepcionar você.",
+            "Vou deixar você sozinho.",
+            "Não vou esperar você."
+          ],
+          "answer": 0,
+          "explanation": "Let down = decepcionar.",
+          "audio": "I won't let you down."
+        },
+        {
+          "prompt": "Complete: \"Never ___ beginners.\" (desprezar)",
+          "options": [
+            "look down on",
+            "look forward to",
+            "stand by"
+          ],
+          "answer": 0,
+          "explanation": "Look down on = desprezar, olhar de cima."
+        }
+      ]
+    },
+    {
+      "title": "Mudanças e imprevistos: break down, call off",
+      "focus": "break down / come across / set off / call off / get through",
+      "theory": [
+        "Break down é quebrar (máquina, carro) e também desabar emocionalmente: \"Our bus broke down.\" Come across é encontrar por acaso: \"I came across an old photo.\" Set off é partir, sair em viagem: \"We set off early.\" Hold on é esperar um pouco: \"Hold on, let me check.\"",
+        "Call off é cancelar: \"They called off the meeting.\" Fall apart é desmoronar, cair aos pedaços: \"The old chair fell apart.\" Wear out é desgastar ou cansar muito: \"These shoes are worn out.\" Get rid of é livrar-se de algo: \"We got rid of the old chairs.\" Give in é ceder: \"After an hour, he gave in.\"",
+        "Get through é atravessar um período difícil ou conseguir contato: \"We got through the hard week together.\" Catch up with é alcançar quem está na frente ou pôr-se em dia: \"I need to catch up with my emails.\" Take up é começar um hobby ou ocupar tempo: \"She took up yoga.\" Com esses blocos, você narra imprevistos, mudanças e decisões com naturalidade."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "Agrupe por cena: viagem (set off, break down, hold on), problemas (call off, fall apart, wear out) e superação (get through, catch up with, give in). Aprender por cena fixa melhor que lista alfabética."
+      },
+      "examples": [
+        {
+          "en": "Our bus broke down near the hotel, and the driver told us not to leave behind any bags.",
+          "pt": "Nosso ônibus quebrou perto do hotel, e o motorista nos disse para não deixar nenhuma mala para trás."
+        },
+        {
+          "en": "I came across an old photo at the lost and found.",
+          "pt": "Encontrei uma foto antiga no achados e perdidos por acaso."
+        },
+        {
+          "en": "They called off the meeting because of a flight cancellation.",
+          "pt": "Eles cancelaram a reunião por causa do cancelamento de um voo."
+        },
+        {
+          "en": "We got through the hard week without hot water.",
+          "pt": "Atravessamos a semana difícil sem água quente."
+        },
+        {
+          "en": "I need to catch up with my emails and log out of the old account.",
+          "pt": "Preciso pôr meus e-mails em dia e sair da conta antiga."
+        },
+        {
+          "en": "She took up yoga as a permanent habit last month.",
+          "pt": "Ela começou a fazer ioga como hábito permanente no mês passado."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"Our bus ___ on the way to work.\" (quebrou)",
+          "options": [
+            "came up with",
+            "broke down",
+            "stood by"
+          ],
+          "answer": 1,
+          "explanation": "Break down = quebrar (máquina/veículo)."
+        },
+        {
+          "prompt": "Complete: \"They ___ the meeting.\" (cancelaram)",
+          "options": [
+            "called off",
+            "put up with",
+            "hung out"
+          ],
+          "answer": 0,
+          "explanation": "Call off = cancelar."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Atravessamos a semana difícil juntos.",
+            "A semana difícil nem começou.",
+            "Desistimos na primeira semana."
+          ],
+          "answer": 0,
+          "explanation": "Get through = atravessar um período difícil.",
+          "audio": "We got through the hard week together."
+        },
+        {
+          "prompt": "Complete: \"She ___ yoga last month.\" (começou um hobby)",
+          "options": [
+            "gave in",
+            "wore out",
+            "took up"
+          ],
+          "answer": 2,
+          "explanation": "Take up = começar um hobby ou atividade."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "come up with",
+      "pt": "ter uma ideia, inventar",
+      "ipa": "/kʌm ʌp wɪð/",
+      "pos": "verbo frasal",
+      "lesson": 1,
+      "exampleEn": "She came up with a plan.",
+      "examplePt": "Ela teve uma ideia de plano."
+    },
+    {
+      "en": "put forward",
+      "pt": "propor (formal)",
+      "ipa": "/pʊt ˈfɔrwərd/",
+      "pos": "verbo frasal",
+      "lesson": 1,
+      "exampleEn": "He put forward an idea.",
+      "examplePt": "Ele propôs uma ideia."
+    },
+    {
+      "en": "sort out",
+      "pt": "organizar, resolver",
+      "ipa": "/sɔrt aʊt/",
+      "pos": "verbo frasal",
+      "lesson": 1,
+      "exampleEn": "Sort out the schedule.",
+      "examplePt": "Organize a agenda."
+    },
+    {
+      "en": "work out",
+      "pt": "resolver; dar certo",
+      "ipa": "/wɜrk aʊt/",
+      "pos": "verbo frasal",
+      "lesson": 1,
+      "exampleEn": "It worked out well.",
+      "examplePt": "Deu certo."
+    },
+    {
+      "en": "bring about",
+      "pt": "causar, provocar mudança",
+      "ipa": "/brɪŋ əˈbaʊt/",
+      "pos": "verbo frasal",
+      "lesson": 1,
+      "exampleEn": "It brought about a big change.",
+      "examplePt": "Isso causou uma grande mudança.",
+      "note": "passado: brought about"
+    },
+    {
+      "en": "think through",
+      "pt": "pensar bem em, analisar",
+      "ipa": "/θɪŋk θru/",
+      "pos": "verbo frasal",
+      "lesson": 1,
+      "exampleEn": "Think through the plan.",
+      "examplePt": "Pense bem no plano."
+    },
+    {
+      "en": "weigh up",
+      "pt": "pesar prós e contras",
+      "ipa": "/weɪ ʌp/",
+      "pos": "verbo frasal",
+      "lesson": 1,
+      "exampleEn": "Weigh up the options.",
+      "examplePt": "Pese as opções.",
+      "note": "no inglês americano, weigh sozinho também é comum: weigh the options"
+    },
+    {
+      "en": "iron out",
+      "pt": "resolver os detalhes",
+      "ipa": "/ˈaɪərn aʊt/",
+      "pos": "verbo frasal",
+      "lesson": 1,
+      "exampleEn": "Iron out the details.",
+      "examplePt": "Resolva os detalhes."
+    },
+    {
+      "en": "rule out",
+      "pt": "descartar possibilidade",
+      "ipa": "/rul aʊt/",
+      "pos": "verbo frasal",
+      "lesson": 1,
+      "exampleEn": "Rule out that hotel.",
+      "examplePt": "Descarte aquele hotel."
+    },
+    {
+      "en": "talk over",
+      "pt": "conversar sobre com calma",
+      "ipa": "/tɔk ˈoʊvər/",
+      "pos": "verbo frasal",
+      "lesson": 1,
+      "exampleEn": "Talk over the plan.",
+      "examplePt": "Converse sobre o plano."
+    },
+    {
+      "en": "put up with",
+      "pt": "tolerar, aguentar",
+      "ipa": "/pʊt ʌp wɪð/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "I put up with the noise.",
+      "examplePt": "Aguento o barulho."
+    },
+    {
+      "en": "look forward to",
+      "pt": "esperar com vontade",
+      "ipa": "/lʊk ˈfɔrwərd tə/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "I look forward to Friday.",
+      "examplePt": "Estou contando os dias para sexta-feira.",
+      "note": "seguido de substantivo ou -ing"
+    },
+    {
+      "en": "get away with",
+      "pt": "escapar sem consequência",
+      "ipa": "/ɡet əˈweɪ wɪð/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "He got away with it.",
+      "examplePt": "Ele escapou sem consequência."
+    },
+    {
+      "en": "let down",
+      "pt": "decepcionar",
+      "ipa": "/let daʊn/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "Do not let me down.",
+      "examplePt": "Não me decepcione."
+    },
+    {
+      "en": "make up for",
+      "pt": "compensar",
+      "ipa": "/meɪk ʌp fər/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "Work late to make up for it.",
+      "examplePt": "Trabalhe até tarde para compensar."
+    },
+    {
+      "en": "live up to",
+      "pt": "corresponder às expectativas",
+      "ipa": "/lɪv ʌp tə/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "It lived up to our hopes.",
+      "examplePt": "Correspondeu às nossas esperanças."
+    },
+    {
+      "en": "look down on",
+      "pt": "desprezar",
+      "ipa": "/lʊk daʊn ɑn/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "Never look down on others.",
+      "examplePt": "Nunca despreze os outros."
+    },
+    {
+      "en": "hang out",
+      "pt": "passar tempo junto",
+      "ipa": "/hæŋ aʊt/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "We hang out on Fridays.",
+      "examplePt": "Passamos tempo juntos às sextas."
+    },
+    {
+      "en": "stand by",
+      "pt": "apoiar alguém",
+      "ipa": "/stænd baɪ/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "Friends stand by you.",
+      "examplePt": "Amigos apoiam você."
+    },
+    {
+      "en": "speak up",
+      "pt": "falar mais alto; manifestar-se",
+      "ipa": "/spik ʌp/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "Speak up if you disagree.",
+      "examplePt": "Manifeste-se se discordar."
+    },
+    {
+      "en": "break down",
+      "pt": "quebrar; desabar",
+      "ipa": "/breɪk daʊn/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "The bus broke down.",
+      "examplePt": "O ônibus quebrou.",
+      "note": "passado: broke down"
+    },
+    {
+      "en": "come across",
+      "pt": "encontrar por acaso",
+      "ipa": "/kʌm əˈkrɔs/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "I came across a photo.",
+      "examplePt": "Encontrei uma foto por acaso.",
+      "note": "passado: came across"
+    },
+    {
+      "en": "set off",
+      "pt": "partir, sair em viagem",
+      "ipa": "/set ɔf/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "We set off early.",
+      "examplePt": "Partimos cedo."
+    },
+    {
+      "en": "hold on",
+      "pt": "esperar um pouco",
+      "ipa": "/hoʊld ɑn/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "Hold on, please.",
+      "examplePt": "Espere um pouco, por favor."
+    },
+    {
+      "en": "call off",
+      "pt": "cancelar",
+      "ipa": "/kɔl ɔf/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "Call off the meeting.",
+      "examplePt": "Cancele a reunião."
+    },
+    {
+      "en": "fall apart",
+      "pt": "desmoronar, cair aos pedaços",
+      "ipa": "/fɔl əˈpɑrt/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "The chair fell apart.",
+      "examplePt": "A cadeira desmoronou.",
+      "note": "passado: fell apart"
+    },
+    {
+      "en": "wear out",
+      "pt": "desgastar; cansar muito",
+      "ipa": "/wer aʊt/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "These shoes are worn out.",
+      "examplePt": "Estes sapatos estão desgastados."
+    },
+    {
+      "en": "get rid of",
+      "pt": "livrar-se de",
+      "ipa": "/ɡet rɪd əv/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "Get rid of old papers.",
+      "examplePt": "Livre-se de papéis antigos."
+    },
+    {
+      "en": "give in",
+      "pt": "ceder",
+      "ipa": "/ɡɪv ɪn/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "He finally gave in.",
+      "examplePt": "Ele finalmente cedeu.",
+      "note": "passado: gave in"
+    },
+    {
+      "en": "get through",
+      "pt": "atravessar período difícil; conseguir contato",
+      "ipa": "/ɡet θru/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "We got through the week.",
+      "examplePt": "Atravessamos a semana."
+    },
+    {
+      "en": "catch up with",
+      "pt": "alcançar; pôr-se em dia com",
+      "ipa": "/kætʃ ʌp wɪð/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "I need to catch up with my emails.",
+      "examplePt": "Preciso pôr meus e-mails em dia.",
+      "note": "passado: caught up with"
+    },
+    {
+      "en": "take up",
+      "pt": "começar hobby; ocupar tempo",
+      "ipa": "/teɪk ʌp/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "She took up yoga.",
+      "examplePt": "Ela começou a fazer ioga.",
+      "note": "passado: took up"
+    }
+  ],
+  "dialogue": {
+    "title": "A ideia de sexta-feira",
+    "setting": "Ana, Tom e Maya organizam a apresentação da sexta-feira no escritório.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Tom, did you come up with an idea for Friday's presentation?",
+        "pt": "Tom, você teve uma ideia para a apresentação de sexta-feira?"
+      },
+      {
+        "speaker": "Tom",
+        "en": "I did, but my bus broke down and I arrived late today.",
+        "pt": "Tive, mas meu ônibus quebrou e cheguei atrasado hoje."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Hold on. Let's talk over the schedule first, then the idea.",
+        "pt": "Esperem. Vamos conversar sobre a agenda primeiro, depois a ideia."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Good point. Maya, can you sort out the deadline with our manager?",
+        "pt": "Bom ponto. Maya, você pode resolver o prazo com nossa gerente?"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Sure. She always stands by the team, so I will ask after lunch.",
+        "pt": "Claro. Ela sempre apoia a equipe, então pergunto depois do almoço."
+      },
+      {
+        "speaker": "Tom",
+        "en": "I look forward to presenting with this team. The room is located near the front desk.",
+        "pt": "Estou ansioso para apresentar com esta equipe. A sala fica perto da recepção."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Me too. Last month's project worked out really well.",
+        "pt": "Eu também. O projeto do mês passado deu muito certo."
+      },
+      {
+        "speaker": "Maya",
+        "en": "And nobody let the team down. We even hung out after work.",
+        "pt": "E ninguém decepcionou a equipe. Até passamos tempo juntos depois do trabalho."
+      },
+      {
+        "speaker": "Tom",
+        "en": "I came across an obvious assumption in the old report, by the way.",
+        "pt": "Encontrei uma suposição óbvia no relatório antigo, aliás."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Perfect. Let's iron out the details now; look up the numbers and send back the corrected file tonight.",
+        "pt": "Perfeito. Vamos resolver os detalhes agora; consulte os números e devolva o arquivo corrigido hoje à noite."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Go ahead, Tom. Tell us your idea; you deserve a pat on the back already.",
+        "pt": "Pode falar, Tom. Conte sua ideia para a gente; você já merece um tapinha nas costas."
+      }
+    ]
+  }
+}

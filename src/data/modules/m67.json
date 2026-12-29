@@ -1,0 +1,596 @@
+{
+  "id": "m67",
+  "section": "B2",
+  "number": 67,
+  "title": "O que eu preciso é…: frases de destaque",
+  "subtitle": "Cleft sentences com What… e It was… who",
+  "goal": "Destacar a informação mais importante da frase com What I need is… e It was Ana who…",
+  "canDo": [
+    "Destaco necessidades e ideias com What… is/was",
+    "Dou crédito e aponto responsáveis com It was… who/that",
+    "Uso All I want is… e The thing is… para resumir e explicar"
+  ],
+  "icon": "🔦",
+  "lessons": [
+    {
+      "title": "What I need is…: destacar com what",
+      "focus": "What + sujeito + verbo + is/was + destaque",
+      "theory": [
+        "Uma cleft sentence (frase de destaque) corta a frase em duas partes para colocar o holofote numa informação. A forma mais comum começa com what: \"What I need is more time.\" A frase normal seria \"I need more time\", mas a versão com what destaca exatamente do que você precisa. A estrutura é: What + sujeito + verbo + is/was + a parte destacada.",
+        "O verbo depois de what concorda com a ideia geral, e o is/was acompanha o tempo da frase: \"What happened was very strange.\" · \"What she said was true.\" · \"What we need are new computers.\" (quando o destaque é plural, are também aparece, embora is seja muito comum na fala). A parte destacada pode ser um substantivo, um infinitivo ou uma frase inteira: \"What I want is to travel.\"",
+        "Use esse recurso quando quiser corrigir um mal-entendido ou deixar a prioridade cristalina: \"What the team needs is a clear plan, not more meetings.\" É uma estrutura muito frequente em apresentações, negociações e conversas sérias — e soa natural no inglês americano do dia a dia também."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não diga \"What I need it is more time\": o it sobra. A estrutura já está completa com what + is. E cuidado com a ordem: \"What I need is…\", nunca \"What need I is…\"."
+      },
+      "examples": [
+        {
+          "en": "What I yearn for is a quieter life.",
+          "pt": "O que eu anseio é uma vida mais tranquila."
+        },
+        {
+          "en": "What I dream of is a small house near the sea.",
+          "pt": "Com o que eu sonho é uma casinha perto do mar."
+        },
+        {
+          "en": "What makes him content is simple work with his hands.",
+          "pt": "O que o deixa satisfeito é o trabalho simples com as mãos."
+        },
+        {
+          "en": "What the team needs nowadays is fewer meetings.",
+          "pt": "O que a equipe precisa hoje em dia é de menos reuniões."
+        },
+        {
+          "en": "What I love about this workplace is the people.",
+          "pt": "O que eu adoro neste local de trabalho são as pessoas."
+        },
+        {
+          "en": "What we need is a reasonable plan, not a perfect one.",
+          "pt": "O que precisamos é de um plano razoável, não de um perfeito."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"What I need ___ more time.\"",
+          "options": [
+            "it is",
+            "is",
+            "are need"
+          ],
+          "answer": 1,
+          "explanation": "A estrutura é What + sujeito + verbo + is: What I need is…"
+        },
+        {
+          "prompt": "Qual frase destaca o plano?",
+          "options": [
+            "What wants the team is a clear plan.",
+            "The team what wants a clear plan.",
+            "What the team wants is a clear plan."
+          ],
+          "answer": 2,
+          "explanation": "What the team wants is + destaque."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "O que ela disse era mentira.",
+            "O que ela disse era verdade.",
+            "Ela não disse nada."
+          ],
+          "answer": 1,
+          "explanation": "What she said was true = o que ela disse era verdade.",
+          "audio": "What she said was true."
+        },
+        {
+          "prompt": "Complete no passado: \"What happened yesterday ___ strange.\"",
+          "options": [
+            "is",
+            "was",
+            "were happen"
+          ],
+          "answer": 1,
+          "explanation": "Com yesterday, o destaque fica no passado: was."
+        }
+      ]
+    },
+    {
+      "title": "It was Ana who…: destacar com it",
+      "focus": "It + be + destaque + who/that + resto da frase",
+      "theory": [
+        "A segunda forma de destaque começa com it: \"It was Ana who solved the problem.\" Aqui o holofote cai sobre Ana — foi ela, e não outra pessoa. A estrutura é: It + be + parte destacada + who (pessoas) ou that (coisas, tempo, lugar) + resto da frase. \"It was the deadline that worried us.\" · \"It was in June that we moved.\"",
+        "O tempo do be acompanha a história: \"It is patience that matters now.\" (presente) e \"It was Maya who called yesterday.\" (passado). Repare que o verbo depois de who/that fica normal: \"It was Tom who wrote the report.\" Nada de repetir o sujeito: nunca \"It was Ana who she solved…\".",
+        "Essa forma é perfeita para dar crédito ou apontar responsabilidade sem rodeios: \"It was Ana who led the project.\" Também serve para corrigir: \"It wasn't the price that stopped us; it was the deadline.\" Na fala, that também pode destacar pessoas (It was Ana that led the project), mas who é a escolha mais clara e segura para pessoas."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "Pergunte \"quem foi?\" ou \"o que foi?\". Se a resposta é uma pessoa, use who; se é coisa, tempo ou lugar, use that. \"It was Ana who…\" · \"It was the rain that…\"."
+      },
+      "examples": [
+        {
+          "en": "It was her ambition that pushed her to study at night.",
+          "pt": "Foi a ambição dela que a empurrou a estudar à noite."
+        },
+        {
+          "en": "It is his behavior that worries the teacher, not his silence.",
+          "pt": "É o comportamento dele que preocupa a professora, não o silêncio dele."
+        },
+        {
+          "en": "It was a curious acquaintance who told me the news.",
+          "pt": "Foi um conhecido curioso que me contou a notícia."
+        },
+        {
+          "en": "It is the importance of sleep that people forget.",
+          "pt": "É a importância do sono que as pessoas esquecem."
+        },
+        {
+          "en": "It wasn't reluctance that stopped us; it was the price.",
+          "pt": "Não foi a relutância que nos impediu; foi o preço."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"It was Maya ___ called yesterday.\"",
+          "options": [
+            "that she",
+            "who",
+            "which she"
+          ],
+          "answer": 1,
+          "explanation": "Pessoa destacada pede who, sem repetir o sujeito."
+        },
+        {
+          "prompt": "Complete: \"It was the rain ___ stopped the game.\"",
+          "options": [
+            "who",
+            "that",
+            "whom she"
+          ],
+          "answer": 1,
+          "explanation": "Coisa destacada pede that."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Foi o Tom que escreveu o relatório.",
+            "O Tom não escreveu o relatório.",
+            "O relatório foi escrito para o Tom."
+          ],
+          "answer": 0,
+          "explanation": "It was Tom who wrote… destaca o Tom como autor.",
+          "audio": "It was Tom who wrote the report."
+        },
+        {
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "It was Ana who led the team.",
+            "It was Ana who she led the team.",
+            "It Ana was who led the team."
+          ],
+          "answer": 0,
+          "explanation": "Depois de who, o verbo vem direto: who led."
+        }
+      ]
+    },
+    {
+      "title": "All I want is…: outros destaques úteis",
+      "focus": "All… is; The thing is…; The reason why… is",
+      "theory": [
+        "All também cria destaque, com sentido de \"tudo o que\": \"All I want is a quiet weekend.\" · \"All she said was 'thank you'.\" É uma forma simples e muito usada para resumir um desejo ou uma fala. Note que all aqui funciona como sujeito singular: all… is/was.",
+        "The thing is… (a questão é que…) introduz o ponto central de uma explicação, muito comum na conversa: \"The thing is, we don't have enough time.\" Já the reason why… is… explica o motivo com destaque: \"The reason why she left early is that she felt sick.\" O that depois de is é opcional na fala.",
+        "Escolha o destaque conforme a intenção: what para a coisa necessária, it para a pessoa ou o fator responsável, all para resumir, the thing is para o ponto central. Um destaque por frase basta: empilhar vários deixa o texto pesado. Em apresentações, uma frase de destaque bem colocada vale mais que três."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "\"The thing is\" não se traduz palavra por palavra em toda frase: use só quando for apresentar o ponto central, como o nosso \"a questão é que…\". E não confunda: \"All I want is…\" (tudo o que eu quero é…) não leva it depois de all."
+      },
+      "examples": [
+        {
+          "en": "All I want is to daydream by the window for an hour.",
+          "pt": "Tudo o que eu quero é passar uma hora sonhando junto à janela."
+        },
+        {
+          "en": "All she said was that she felt dissatisfied with the result.",
+          "pt": "Tudo o que ela disse foi que se sentia insatisfeita com o resultado."
+        },
+        {
+          "en": "The thing is, at present we don't have a clear intention.",
+          "pt": "A questão é que, no momento, não temos uma intenção clara."
+        },
+        {
+          "en": "The reason why he is impatient is that the situation keeps changing.",
+          "pt": "O motivo pelo qual ele está impaciente é que a situação fica mudando."
+        },
+        {
+          "en": "What matters most is a dependable friend.",
+          "pt": "O que mais importa é um amigo confiável."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"All I want ___ a quiet weekend.\"",
+          "options": [
+            "are",
+            "it is",
+            "is"
+          ],
+          "answer": 2,
+          "explanation": "All… is: tudo o que eu quero é…"
+        },
+        {
+          "prompt": "\"The thing is, we don't have enough time\" significa…",
+          "options": [
+            "A coisa não tem tempo.",
+            "A questão é que não temos tempo suficiente.",
+            "Não temos a coisa do tempo."
+          ],
+          "answer": 1,
+          "explanation": "The thing is introduz o ponto central: a questão é que…"
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela saiu cedo porque se sentiu mal.",
+            "Ela se sentiu mal porque saiu cedo.",
+            "Ela não saiu cedo."
+          ],
+          "answer": 0,
+          "explanation": "The reason why she left early is that she felt sick.",
+          "audio": "The reason why she left early is that she felt sick."
+        },
+        {
+          "prompt": "Qual frase resume um desejo com destaque?",
+          "options": [
+            "All need I a day off is.",
+            "It all is I need a day off.",
+            "All I need is a day off."
+          ],
+          "answer": 2,
+          "explanation": "All I need is + destaque."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "central",
+      "pt": "central, principal",
+      "ipa": "/ˈsentrəl/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "The central point is time.",
+      "examplePt": "O ponto central é o tempo."
+    },
+    {
+      "en": "precisely",
+      "pt": "precisamente",
+      "ipa": "/prɪˈsaɪsli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "Precisely that point matters.",
+      "examplePt": "Precisamente esse ponto importa."
+    },
+    {
+      "en": "in fact",
+      "pt": "na verdade, de fato",
+      "ipa": "/ɪn fækt/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "In fact, she was right.",
+      "examplePt": "Na verdade, ela estava certa."
+    },
+    {
+      "en": "the thing is",
+      "pt": "a questão é que",
+      "ipa": "/ðə θɪŋ ɪz/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "The thing is, we are late.",
+      "examplePt": "A questão é que estamos atrasados."
+    },
+    {
+      "en": "difference",
+      "pt": "diferença",
+      "ipa": "/ˈdɪfərəns/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "What is the difference?",
+      "examplePt": "Qual é a diferença?"
+    },
+    {
+      "en": "aspect",
+      "pt": "aspecto",
+      "ipa": "/ˈæspekt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "One aspect is the price.",
+      "examplePt": "Um aspecto é o preço."
+    },
+    {
+      "en": "matter",
+      "pt": "importar",
+      "ipa": "/ˈmætər/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Your opinion matters.",
+      "examplePt": "Sua opinião importa."
+    },
+    {
+      "en": "perspective",
+      "pt": "perspectiva, ponto de vista",
+      "ipa": "/pərˈspektɪv/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Her perspective is different.",
+      "examplePt": "A perspectiva dela é diferente."
+    },
+    {
+      "en": "attention",
+      "pt": "atenção",
+      "ipa": "/əˈtenʃən/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Pay attention to the details.",
+      "examplePt": "Preste atenção aos detalhes."
+    },
+    {
+      "en": "essential",
+      "pt": "essencial",
+      "ipa": "/ɪˈsenʃəl/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "Sleep is essential.",
+      "examplePt": "Dormir é essencial."
+    },
+    {
+      "en": "vital",
+      "pt": "vital, crucial",
+      "ipa": "/ˈvaɪtəl/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "Trust is vital here.",
+      "examplePt": "A confiança é vital aqui."
+    },
+    {
+      "en": "credit",
+      "pt": "crédito, reconhecimento",
+      "ipa": "/ˈkredɪt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Ana deserves the credit.",
+      "examplePt": "A Ana merece o crédito."
+    },
+    {
+      "en": "fault",
+      "pt": "culpa",
+      "ipa": "/fɔlt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "It was not her fault.",
+      "examplePt": "Não foi culpa dela."
+    },
+    {
+      "en": "recognition",
+      "pt": "reconhecimento",
+      "ipa": "/ˌrekəɡˈnɪʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "She got recognition for her work.",
+      "examplePt": "Ela recebeu reconhecimento pelo trabalho dela."
+    },
+    {
+      "en": "cherish",
+      "pt": "valorizar muito, prezar",
+      "ipa": "/ˈtʃerɪʃ/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "We cherish her kindness.",
+      "examplePt": "Prezamos muito a gentileza dela."
+    },
+    {
+      "en": "admire",
+      "pt": "admirar",
+      "ipa": "/ədˈmaɪər/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "I admire her patience.",
+      "examplePt": "Admiro a paciência dela."
+    },
+    {
+      "en": "inspire",
+      "pt": "inspirar",
+      "ipa": "/ɪnˈspaɪər/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "She inspires the team.",
+      "examplePt": "Ela inspira a equipe."
+    },
+    {
+      "en": "turn to",
+      "pt": "recorrer a",
+      "ipa": "/tɜrn tə/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "Turn to Maya for help.",
+      "examplePt": "Recorra à Maya por ajuda."
+    },
+    {
+      "en": "commitment",
+      "pt": "compromisso, dedicação",
+      "ipa": "/kəˈmɪtmənt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Her commitment is clear.",
+      "examplePt": "O compromisso dela é claro."
+    },
+    {
+      "en": "crucial",
+      "pt": "crucial",
+      "ipa": "/ˈkruʃəl/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "This week is crucial.",
+      "examplePt": "Esta semana é crucial."
+    },
+    {
+      "en": "determination",
+      "pt": "determinação",
+      "ipa": "/dɪˌtɜrmɪˈneɪʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Determination helps a lot.",
+      "examplePt": "A determinação ajuda muito."
+    },
+    {
+      "en": "generosity",
+      "pt": "generosidade",
+      "ipa": "/ˌdʒenəˈrɑsəti/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Thank you for your generosity.",
+      "examplePt": "Obrigada pela sua generosidade."
+    },
+    {
+      "en": "wisdom",
+      "pt": "sabedoria",
+      "ipa": "/ˈwɪzdəm/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Wisdom comes with time.",
+      "examplePt": "A sabedoria vem com o tempo."
+    },
+    {
+      "en": "integrity",
+      "pt": "integridade",
+      "ipa": "/ɪnˈteɡrəti/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Integrity matters here.",
+      "examplePt": "A integridade importa aqui."
+    },
+    {
+      "en": "privacy",
+      "pt": "privacidade",
+      "ipa": "/ˈpraɪvəsi/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Privacy is important.",
+      "examplePt": "A privacidade é importante."
+    },
+    {
+      "en": "kindness",
+      "pt": "gentileza, bondade",
+      "ipa": "/ˈkaɪndnəs/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Thank you for your kindness.",
+      "examplePt": "Obrigada pela sua gentileza."
+    },
+    {
+      "en": "inspiration",
+      "pt": "inspiração",
+      "ipa": "/ˌɪnspəˈreɪʃən/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "She is an inspiration to the team.",
+      "examplePt": "Ela é uma inspiração para a equipe."
+    },
+    {
+      "en": "friendship",
+      "pt": "amizade",
+      "ipa": "/ˈfrendʃɪp/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Friendship needs time.",
+      "examplePt": "A amizade precisa de tempo."
+    },
+    {
+      "en": "guide",
+      "pt": "orientar, guiar",
+      "ipa": "/ɡaɪd/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Guide the new student.",
+      "examplePt": "Oriente o aluno novo."
+    },
+    {
+      "en": "in particular",
+      "pt": "em particular",
+      "ipa": "/ɪn pərˈtɪkjələr/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "I liked the ending in particular.",
+      "examplePt": "Gostei do final em particular."
+    },
+    {
+      "en": "above all",
+      "pt": "acima de tudo",
+      "ipa": "/əˈbʌv ɔl/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Above all, be honest.",
+      "examplePt": "Acima de tudo, seja honesto."
+    }
+  ],
+  "dialogue": {
+    "title": "O plano novo",
+    "setting": "Ana, Tom e Maya conversam no escritório sobre o atraso do projeto.",
+    "lines": [
+      {
+        "speaker": "Tom",
+        "en": "The project is late again. What we need is a better plan.",
+        "pt": "O projeto está atrasado de novo. O que precisamos é de um plano melhor."
+      },
+      {
+        "speaker": "Ana",
+        "en": "The thing is, the deadline changed twice this month.",
+        "pt": "A questão é que o prazo mudou duas vezes este mês."
+      },
+      {
+        "speaker": "Maya",
+        "en": "In a perfect world, what we would have is more people.",
+        "pt": "Num mundo perfeito, o que teríamos é mais gente."
+      },
+      {
+        "speaker": "Tom",
+        "en": "All I want is one quiet week to finish my part.",
+        "pt": "Tudo o que eu quero é uma semana tranquila para terminar minha parte."
+      },
+      {
+        "speaker": "Ana",
+        "en": "What matters most is the purpose of this project, not the speed.",
+        "pt": "O que mais importa é o propósito deste projeto, não a velocidade."
+      },
+      {
+        "speaker": "Maya",
+        "en": "It was Ana, our talented leader, who solved the last problem, remember?",
+        "pt": "Foi a Ana, nossa líder talentosa, que resolveu o último problema, lembram?"
+      },
+      {
+        "speaker": "Tom",
+        "en": "True. What she did was organize every task in one document.",
+        "pt": "Verdade. O que ela fez foi organizar cada tarefa num documento só."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Then let's do that again. Ideally, what I need from you is honesty about time.",
+        "pt": "Então vamos fazer isso de novo. Idealmente, o que eu preciso de vocês é honestidade sobre o tempo."
+      },
+      {
+        "speaker": "Maya",
+        "en": "My recommendation is simple: what we need is a real dialogue with the manager.",
+        "pt": "Minha recomendação é simples: o que precisamos é de um diálogo de verdade com a gerente."
+      },
+      {
+        "speaker": "Tom",
+        "en": "What distracts me is social media, above all.",
+        "pt": "O que me distrai são as redes sociais, acima de tudo."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Exactly. From now on, let's check the plan every Friday; in the future, that will save us.",
+        "pt": "Exatamente. De agora em diante, vamos revisar o plano toda sexta; no futuro, isso vai nos salvar."
+      }
+    ]
+  }
+}

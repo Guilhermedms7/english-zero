@@ -1,3 +1,4 @@
+export type Section = 'A1' | 'A2' | 'B1' | 'B2';
 export interface Example { en: string; pt: string; note?: string }
 export interface Check {
   prompt: string;
@@ -24,12 +25,12 @@ export interface VocabItem {
   examplePt: string;
   note?: string;
   moduleId?: string;
-  section?: 'A1' | 'A2';
+  section?: Section;
 }
 export interface DialogueLine { speaker: string; en: string; pt: string }
 export interface CourseModule {
   id: string;
-  section: 'A1' | 'A2';
+  section: Section;
   number: number;
   title: string;
   subtitle: string;

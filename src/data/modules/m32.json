@@ -23,13 +23,13 @@
         "speaker": "Ana"
       },
       {
-        "en": "Click here and create a new password. Never share it with anyone.",
-        "pt": "Clique aqui e crie uma senha nova. Nunca a compartilhe com ninguém.",
+        "en": "No problem. Click here, and you will find out how to make a new password. Never share it with anyone.",
+        "pt": "Sem problema. Clique aqui e você vai descobrir como fazer uma senha nova. Nunca a compartilhe com ninguém.",
         "speaker": "Tom"
       },
       {
-        "en": "Done! Now I'm downloading my favorite apps.",
-        "pt": "Pronto! Agora estou baixando meus aplicativos favoritos.",
+        "en": "Done! Now I'm downloading my favorite apps for school and music.",
+        "pt": "Pronto! Agora estou baixando meus aplicativos favoritos para a escola e para música.",
         "speaker": "Ana"
       },
       {
@@ -48,13 +48,13 @@
         "speaker": "Tom"
       },
       {
-        "en": "Good idea. Look, I'm uploading our photos now.",
-        "pt": "Boa ideia. Olha, estou enviando nossas fotos agora.",
+        "en": "Good idea. Look, I'm uploading our trip photos from the beach now.",
+        "pt": "Boa ideia. Olha, estou enviando nossas fotos da viagem à praia agora.",
         "speaker": "Ana"
       },
       {
-        "en": "Great! Share the best one with Maya.",
-        "pt": "Ótimo! Compartilhe a melhor com a Maya.",
+        "en": "Great! Share the best one with Maya. She is your best friend.",
+        "pt": "Ótimo! Compartilhe a melhor com a Maya. Ela é sua melhor amiga.",
         "speaker": "Tom"
       },
       {
@@ -132,17 +132,17 @@
           "pt": "Procure a palavra no dicionário."
         },
         {
-          "en": "He set up the new printer yesterday.",
-          "pt": "Ele configurou a impressora nova ontem."
+          "en": "I want to find out the price of this phone.",
+          "pt": "Eu quero descobrir o preço deste celular."
         },
         {
           "en": "The phone was broken, so I sent it back.",
           "pt": "O celular estava quebrado, então eu o devolvi."
         }
       ],
-      "focus": "turn on/off · log in/out · look up · set up · send back",
+      "focus": "turn on/off · log in/out · look up · find out · set up · send back",
       "theory": [
-        "Phrasal verbs são verbos com uma palavrinha depois (on, off, up, in, out) que muda o sentido. Na tecnologia, os mais úteis são: turn on (ligar), turn off (desligar), log in (entrar na conta), log out (sair da conta), look up (procurar uma informação), set up (configurar; montar) e send back (devolver enviando). Você já conhece alguns de viagem e compras, como check in e try on.",
+        "Phrasal verbs são verbos com uma palavrinha depois (on, off, up, in, out) que muda o sentido. Na tecnologia, os mais úteis são: turn on (ligar), turn off (desligar), log in (entrar na conta), log out (sair da conta), look up (procurar uma informação), find out (descobrir uma informação), set up (configurar; montar) e send back (devolver enviando). Você já conhece alguns de viagem e compras, como check in e try on.",
         "Com substantivos, a palavrinha pode vir antes ou depois: Turn on the computer ou Turn the computer on — os dois estão certos. Mas com pronomes (it, them), ela vem no meio, obrigatoriamente: Turn it on, nunca Turn on it. O mesmo vale para look it up e send it back.",
         "Cuidado com o sentido literal: look up não é \"olhar para cima\" quando você procura uma palavra no dicionário, e set up não é \"colocar para cima\". Aprenda cada phrasal verb como um bloco único, com um exemplo seu: I look up new words every day."
       ],
@@ -592,6 +592,16 @@
       "lesson": 1,
       "pos": "substantivo",
       "pt": "fones de ouvido"
+    },
+    {
+      "en": "find out",
+      "exampleEn": "I want to find out the price of this phone.",
+      "examplePt": "Eu quero descobrir o preço deste celular.",
+      "ipa": "/faɪnd aʊt/",
+      "lesson": 1,
+      "note": "passado: found out",
+      "pos": "verbo",
+      "pt": "descobrir (uma informação)"
     }
   ]
 }

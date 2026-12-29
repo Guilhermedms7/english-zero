@@ -1,0 +1,597 @@
+{
+  "id": "m78",
+  "section": "B2",
+  "number": 78,
+  "title": "Longe de casa, em casa",
+  "subtitle": "Choque cultural, expressões e pertencimento",
+  "goal": "Falar de choque cultural, usar expressões idiomáticas e expressar identidade e pertencimento.",
+  "canDo": [
+    "Descrevo o choque cultural",
+    "Uso expressões idiomáticas comuns",
+    "Falo de identidade e pertencimento"
+  ],
+  "icon": "🌎",
+  "lessons": [
+    {
+      "title": "Choque cultural: o começo é estranho",
+      "focus": "culture shock · longing · adapt · small talk",
+      "theory": [
+        "Culture shock é o estranhamento dos primeiros meses fora: costumes e tradições diferentes, regras de etiqueta (etiquette) que ninguém explica e até outro senso de personal space, o espaço pessoal ao conversar. Sentir-se um outsider, alguém de fora, é normal no começo.",
+        "Homesick é estar com saudade de casa; a saudade brasileira não tem tradução exata, então dizemos 'I miss my family' ou 'I feel homesick'. Small talk, a conversa social leve sobre clima e fim de semana, é a porta de entrada para amizades nos EUA. Ao chegar, por exemplo: when you land in a new country, small talk helps (quando você pousa num país novo, a conversa leve ajuda).",
+        "Mal-entendidos (misunderstandings) acontecem, e estereótipos (stereotypes) atrapalham dos dois lados. Adapt, adaptar-se, não é apagar quem você é: é aprender os códigos do lugar novo mantendo os seus. Essa saudade também se chama longing, um desejo forte do que ficou longe, enquanto você aprende um novo way of life, modo de vida."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não existe 'I have saudade'. Diga 'I miss you' (sinto sua falta) ou 'I'm homesick' (estou com saudade de casa)."
+      },
+      "examples": [
+        {
+          "en": "Culture shock hit me in the second month, when I had to get on the wrong bus and get off in a strange neighborhood.",
+          "pt": "O choque cultural me pegou no segundo mês, quando precisei entrar no ônibus errado e descer num bairro estranho."
+        },
+        {
+          "en": "She felt homesick every Sunday and looked at her photo album after lunch.",
+          "pt": "Ela sentia saudade de casa todo domingo e olhava seu álbum de fotos depois do almoço."
+        },
+        {
+          "en": "Small talk is common at work in the US, even with a traveler who has just arrived from overseas.",
+          "pt": "Conversa social leve é comum no trabalho nos EUA, até com um viajante que acabou de chegar do exterior."
+        },
+        {
+          "en": "It was a misunderstanding, not a fight: she said 'pick up' and I heard 'drop off' at the airport.",
+          "pt": "Foi um mal-entendido, não uma briga: ela disse 'buscar' e eu ouvi 'deixar' no aeroporto."
+        },
+        {
+          "en": "He adapted quickly to the new city, learned the commute, and bought a bicycle for sunny days.",
+          "pt": "Ele se adaptou rápido à cidade nova, aprendeu o trajeto diário e comprou uma bicicleta para os dias de sol."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'I'm homesick' significa…",
+          "options": [
+            "estou doente em casa",
+            "estou com saudade de casa",
+            "quero vender a casa"
+          ],
+          "answer": 1,
+          "explanation": "Homesick é saudade de casa, não doença."
+        },
+        {
+          "prompt": "Small talk é…",
+          "options": [
+            "falar baixo",
+            "conversa social leve",
+            "uma reunião curta"
+          ],
+          "answer": 1,
+          "explanation": "Small talk é a conversa leve para quebrar o gelo."
+        },
+        {
+          "prompt": "Um stereotype é…",
+          "options": [
+            "uma ideia generalizada sobre um grupo",
+            "um costume antigo",
+            "uma regra de etiqueta"
+          ],
+          "answer": 0,
+          "explanation": "Estereótipo é a generalização sobre um grupo inteiro."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela se adaptou à vida nova.",
+            "Ela adotou um cachorro.",
+            "Ela mudou de casa ontem."
+          ],
+          "answer": 0,
+          "explanation": "'She adapted to her new life' = ela se adaptou à vida nova.",
+          "audio": "She adapted to her new life."
+        }
+      ]
+    },
+    {
+      "title": "Expressões que não se traduzem ao pé da letra",
+      "focus": "break the ice · piece of cake · get the hang of",
+      "theory": [
+        "Expressões idiomáticas (idioms) têm sentido figurado: break the ice é quebrar o gelo social; piece of cake é algo muito fácil; under the weather é estar meio doente; once in a blue moon é raramente; cost an arm and a leg é custar os olhos da cara.",
+        "Outras úteis: spill the beans (contar o segredo), get the hang of (pegar o jeito de), feel at home (sentir-se em casa), in the same boat (no mesmo barco), call it a day (encerrar por hoje) e better late than never (antes tarde do que nunca).",
+        "Use idioms na conversa informal, com moderação: um por vez soa natural; cinco numa frase soa como dicionário. Em textos formais e provas de escrita, prefira linguagem direta."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não traduza idiom palavra por palavra ao falar: 'piece of cake' não é sobremesa, é 'mamão com açúcar'. Aprenda a expressão inteira, como um bloco."
+      },
+      "examples": [
+        {
+          "en": "A joke helped break the ice with the flight attendant before departure.",
+          "pt": "Uma piada ajudou a quebrar o gelo com a comissária de bordo antes da partida."
+        },
+        {
+          "en": "The exam was a piece of cake; I could reserve a single room at the hostel and sleep well the night before.",
+          "pt": "A prova foi mamão com açúcar; eu pude reservar um quarto individual no albergue e dormir bem na noite anterior."
+        },
+        {
+          "en": "I'm feeling under the weather today, so I will check out of the hotel late and rest.",
+          "pt": "Estou meio doente hoje, então vou fazer o check-out do hotel tarde e descansar."
+        },
+        {
+          "en": "You'll get the hang of driving here, even in crowded streets at noon.",
+          "pt": "Você vai pegar o jeito de dirigir aqui, até em ruas lotadas ao meio-dia."
+        },
+        {
+          "en": "It's late; let's call it a day and watch a cartoon before bedtime.",
+          "pt": "Está tarde; vamos encerrar por hoje e assistir a um desenho animado antes de dormir."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'It cost an arm and a leg' quer dizer que foi…",
+          "options": [
+            "muito barato",
+            "caríssimo",
+            "doloroso"
+          ],
+          "answer": 1,
+          "explanation": "Cost an arm and a leg = custar os olhos da cara."
+        },
+        {
+          "prompt": "'Don't spill the beans!' é um pedido para…",
+          "options": [
+            "não derrubar comida",
+            "não contar o segredo",
+            "não cozinhar feijão"
+          ],
+          "answer": 1,
+          "explanation": "Spill the beans é revelar o segredo."
+        },
+        {
+          "prompt": "Complete: 'We are all in the same ___.'",
+          "options": [
+            "boat",
+            "cake",
+            "ice"
+          ],
+          "answer": 0,
+          "explanation": "In the same boat = no mesmo barco, na mesma situação."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela visita raramente.",
+            "Ela visita toda lua cheia.",
+            "Ela mora na lua."
+          ],
+          "answer": 0,
+          "explanation": "'Once in a blue moon' = raramente.",
+          "audio": "She visits once in a blue moon."
+        }
+      ]
+    },
+    {
+      "title": "Pertencer sem deixar de ser você",
+      "focus": "belonging · identity · roots · mother tongue",
+      "theory": [
+        "Belonging é o sentimento de pertencimento; identity, quem você é; roots, suas raízes; heritage, a herança cultural que você carrega. A hometown é a cidade onde você cresceu, mesmo morando longe dela.",
+        "Sua rede de apoio pode ser o bairro, a igreja, o time ou os brasileiros da cidade — uma comunidade nova, sem apagar a hometown. Fit in é encaixar-se num grupo; feel at home é o passo seguinte, quando o lugar novo também vira casa.",
+        "Ser bilingual e fluent em inglês não apaga seu accent, seu sotaque: sotaque é história, não erro. Como Ana aprendeu: 'I have roots in Brazil and a future here. Both are mine.' Sua mother tongue, língua materna, continua sua; tornar-se proficient em inglês e fazer code-switching entre os dois idiomas é riqueza, e seu birthplace, onde você nasceu, segue na sua história."
+      ],
+      "tip": {
+        "title": "Macete de identidade",
+        "text": "Diga 'I'm fluent in English' (fluente em inglês), com in. E accent não se 'corrige': clareza importa mais que imitar um nativo."
+      },
+      "examples": [
+        {
+          "en": "Belonging takes time, especially when your backyard and playground are now in another country.",
+          "pt": "O pertencimento leva tempo, especialmente quando seu quintal e seu parquinho agora estão em outro país."
+        },
+        {
+          "en": "Her roots are in a small town where board game nights happened every Friday.",
+          "pt": "As raízes dela estão numa cidadezinha onde noites de jogo de tabuleiro aconteciam toda sexta-feira."
+        },
+        {
+          "en": "He is bilingual and happy with both languages; he can read a comic book in English and Portuguese.",
+          "pt": "Ele é bilíngue e feliz com os dois idiomas; ele consegue ler uma história em quadrinhos em inglês e português."
+        },
+        {
+          "en": "I finally fit in at work, and my weekly ritual is coffee with colleagues on Monday.",
+          "pt": "Finalmente me encaixei no trabalho, e meu ritual semanal é café com colegas na segunda-feira."
+        },
+        {
+          "en": "My hometown will always be part of me, from sunrise over the river to midnight music in the square.",
+          "pt": "Minha cidade natal sempre fará parte de mim, do nascer do sol sobre o rio à música da meia-noite na praça."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'Fit in' significa…",
+          "options": [
+            "ficar em forma",
+            "encaixar-se num grupo",
+            "entrar numa roupa"
+          ],
+          "answer": 1,
+          "explanation": "Fit in é encaixar-se socialmente num grupo."
+        },
+        {
+          "prompt": "Heritage é…",
+          "options": [
+            "herança cultural",
+            "bagagem",
+            "passaporte"
+          ],
+          "answer": 0,
+          "explanation": "Heritage é a herança cultural e familiar."
+        },
+        {
+          "prompt": "Complete: 'She is fluent ___ English and Portuguese.'",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": 1,
+          "explanation": "Fluent in + idioma: fluent in English."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ele se sente em casa aqui.",
+            "Ele comprou uma casa aqui.",
+            "Ele está doente em casa."
+          ],
+          "answer": 0,
+          "explanation": "'He feels at home here' = ele se sente em casa aqui.",
+          "audio": "He feels at home here."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "culture shock",
+      "pt": "choque cultural",
+      "ipa": "/ˈkʌltʃər ʃɑk/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Culture shock is normal.",
+      "examplePt": "Choque cultural é normal."
+    },
+    {
+      "en": "longing",
+      "pt": "saudade, desejo forte",
+      "ipa": "/ˈlɔŋɪŋ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "She felt a longing for home.",
+      "examplePt": "Ela sentiu uma saudade de casa."
+    },
+    {
+      "en": "adapt",
+      "pt": "adaptar-se",
+      "ipa": "/əˈdæpt/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Children adapt fast.",
+      "examplePt": "Crianças se adaptam rápido."
+    },
+    {
+      "en": "way of life",
+      "pt": "modo de vida",
+      "ipa": "/weɪ əv laɪf/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "It's a different way of life.",
+      "examplePt": "É um modo de vida diferente."
+    },
+    {
+      "en": "personal space",
+      "pt": "espaço pessoal",
+      "ipa": "/ˈpɜrsənəl speɪs/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Personal space is bigger in some cultures.",
+      "examplePt": "O espaço pessoal é maior em algumas culturas."
+    },
+    {
+      "en": "etiquette",
+      "pt": "etiqueta, boas maneiras",
+      "ipa": "/ˈɛtəkət/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Table etiquette varies by country.",
+      "examplePt": "A etiqueta à mesa varia por país."
+    },
+    {
+      "en": "small talk",
+      "pt": "conversa social leve",
+      "ipa": "/smɔl tɔk/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Small talk opens doors.",
+      "examplePt": "A conversa leve abre portas."
+    },
+    {
+      "en": "stereotype",
+      "pt": "estereótipo",
+      "ipa": "/ˈstɛriəˌtaɪp/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Avoid stereotypes about cultures.",
+      "examplePt": "Evite estereótipos sobre culturas."
+    },
+    {
+      "en": "misunderstanding",
+      "pt": "mal-entendido",
+      "ipa": "/ˌmɪsʌndərˈstændɪŋ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "It was just a misunderstanding.",
+      "examplePt": "Foi só um mal-entendido."
+    },
+    {
+      "en": "outsider",
+      "pt": "pessoa de fora",
+      "ipa": "/ˌaʊtˈsaɪdər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I felt like an outsider.",
+      "examplePt": "Eu me sentia uma pessoa de fora."
+    },
+    {
+      "en": "break the ice",
+      "pt": "quebrar o gelo",
+      "ipa": "/breɪk ði aɪs/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Music breaks the ice at parties.",
+      "examplePt": "Música quebra o gelo em festas."
+    },
+    {
+      "en": "piece of cake",
+      "pt": "mamão com açúcar, muito fácil",
+      "ipa": "/pis əv keɪk/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "The test was a piece of cake.",
+      "examplePt": "A prova foi mamão com açúcar."
+    },
+    {
+      "en": "under the weather",
+      "pt": "meio doente",
+      "ipa": "/ˈʌndər ðə ˈwɛðər/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "She stayed home, under the weather.",
+      "examplePt": "Ela ficou em casa, meio doente."
+    },
+    {
+      "en": "once in a blue moon",
+      "pt": "raramente",
+      "ipa": "/wʌns ɪn ə blu mun/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "We eat out once in a blue moon.",
+      "examplePt": "Comemos fora raramente."
+    },
+    {
+      "en": "cost an arm and a leg",
+      "pt": "custar os olhos da cara",
+      "ipa": "/kɔst ən ɑrm ənd ə lɛɡ/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "That car costs an arm and a leg.",
+      "examplePt": "Aquele carro custa os olhos da cara."
+    },
+    {
+      "en": "spill the beans",
+      "pt": "contar o segredo",
+      "ipa": "/spɪl ðə binz/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Don't spill the beans about the party.",
+      "examplePt": "Não conte o segredo sobre a festa."
+    },
+    {
+      "en": "get the hang of",
+      "pt": "pegar o jeito de",
+      "ipa": "/ɡɛt ðə hæŋ əv/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "I'm getting the hang of it.",
+      "examplePt": "Estou pegando o jeito."
+    },
+    {
+      "en": "feel at home",
+      "pt": "sentir-se em casa",
+      "ipa": "/fil ət hoʊm/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "I feel at home in this city.",
+      "examplePt": "Sinto-me em casa nesta cidade."
+    },
+    {
+      "en": "in the same boat",
+      "pt": "no mesmo barco",
+      "ipa": "/ɪn ðə seɪm boʊt/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "We're all in the same boat.",
+      "examplePt": "Estamos todos no mesmo barco."
+    },
+    {
+      "en": "call it a day",
+      "pt": "encerrar por hoje",
+      "ipa": "/kɔl ɪt ə deɪ/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Let's call it a day.",
+      "examplePt": "Vamos encerrar por hoje."
+    },
+    {
+      "en": "better late than never",
+      "pt": "antes tarde do que nunca",
+      "ipa": "/ˈbɛtər leɪt ðən ˈnɛvər/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Better late than never!",
+      "examplePt": "Antes tarde do que nunca!"
+    },
+    {
+      "en": "belonging",
+      "pt": "pertencimento",
+      "ipa": "/bɪˈlɔŋɪŋ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Belonging grows with friendship.",
+      "examplePt": "O pertencimento cresce com a amizade."
+    },
+    {
+      "en": "identity",
+      "pt": "identidade",
+      "ipa": "/aɪˈdɛntəti/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Language is part of my identity.",
+      "examplePt": "A língua é parte da minha identidade."
+    },
+    {
+      "en": "roots",
+      "pt": "raízes",
+      "ipa": "/ruts/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Never forget your roots.",
+      "examplePt": "Nunca esqueça suas raízes."
+    },
+    {
+      "en": "hometown",
+      "pt": "cidade natal, cidade onde cresceu",
+      "ipa": "/ˈhoʊmˌtaʊn/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "My hometown is in Brazil, but I live here now.",
+      "examplePt": "Minha cidade natal é no Brasil, mas moro aqui agora."
+    },
+    {
+      "en": "mother tongue",
+      "pt": "língua materna",
+      "ipa": "/ˈmʌðər tʌŋ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Portuguese is my mother tongue.",
+      "examplePt": "Português é minha língua materna."
+    },
+    {
+      "en": "proficient",
+      "pt": "fluente, com alto domínio",
+      "ipa": "/prəˈfɪʃənt/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "She is proficient in English.",
+      "examplePt": "Ela é proficiente em inglês."
+    },
+    {
+      "en": "code-switching",
+      "pt": "alternância entre idiomas",
+      "ipa": "/ˈkoʊdˌswɪtʃɪŋ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Code-switching is natural for bilinguals.",
+      "examplePt": "Alternar idiomas é natural para bilíngues."
+    },
+    {
+      "en": "heritage",
+      "pt": "herança cultural",
+      "ipa": "/ˈhɛrətɪdʒ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "We celebrate our heritage.",
+      "examplePt": "Celebramos nossa herança cultural."
+    },
+    {
+      "en": "birthplace",
+      "pt": "local de nascimento",
+      "ipa": "/ˈbɜrθˌpleɪs/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Her birthplace is a small town.",
+      "examplePt": "O local de nascimento dela é uma cidadezinha."
+    },
+    {
+      "en": "fit in",
+      "pt": "encaixar-se, pertencer a um grupo",
+      "ipa": "/fɪt ɪn/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "It took time to fit in.",
+      "examplePt": "Levou tempo para me encaixar."
+    }
+  ],
+  "dialogue": {
+    "title": "Raízes e asas",
+    "setting": "Ana e Maya lembram os primeiros meses de Ana nos EUA.",
+    "lines": [
+      {
+        "speaker": "Maya",
+        "en": "Ana, do you remember your first winter here? You arrived in that freezing February and hated the weather!",
+        "pt": "Ana, você lembra do seu primeiro inverno aqui? Você chegou naquele fevereiro congelante e odiava o clima!"
+      },
+      {
+        "speaker": "Ana",
+        "en": "How could I forget? I arrived at the airport with zero friends. My checked bag was lost, and I only had a carry-on and a backpack.",
+        "pt": "Como eu poderia esquecer? Cheguei ao aeroporto com zero amigos. Minha mala despachada se perdeu, e eu só tinha uma mala de mão e uma mochila."
+      },
+      {
+        "speaker": "Maya",
+        "en": "And your neighbor invited you to dinner on your first night, right? She left a note for you at reception.",
+        "pt": "E sua vizinha te convidou para jantar na primeira noite, né? Ela deixou um bilhete para você na recepção."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Yes. I was nervous and homesick, but that small talk at the table broke the ice. Back then, I could not even ask for a window seat.",
+        "pt": "Sim. Eu estava nervosa e com saudade de casa, mas aquela conversa leve à mesa quebrou o gelo. Naquela época, eu nem conseguia pedir um assento na janela."
+      },
+      {
+        "speaker": "Maya",
+        "en": "You missed your family and Brazilian food so much. In those days, you called home whenever you felt lonely.",
+        "pt": "Você sentia tanta falta da sua família e da comida brasileira. Naqueles dias, você ligava para casa sempre que se sentia sozinha."
+      },
+      {
+        "speaker": "Ana",
+        "en": "I still miss my mother's cooking, but now this neighborhood feels like home too. I make an arrangement with neighbors for Sunday lunch.",
+        "pt": "Ainda sinto falta da comida da minha mãe, mas agora este bairro também parece casa. Faço um combinado com os vizinhos para o almoço de domingo."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Your English is fluent now, and you even understand my jokes. Your outlook changed so much since your arrival.",
+        "pt": "Seu inglês é fluente agora, e você até entende minhas piadas. Sua perspectiva mudou tanto desde a sua chegada."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Most of them! Once in a blue moon, an idiom still confuses me, especially on humid days when my brain is tired.",
+        "pt": "A maioria! Raramente, uma expressão idiomática ainda me confunde, especialmente em dias úmidos, quando meu cérebro está cansado."
+      },
+      {
+        "speaker": "Maya",
+        "en": "That's normal. Nobody fits in everywhere, every day.",
+        "pt": "Isso é normal. Ninguém se encaixa em todo lugar, todo dia."
+      },
+      {
+        "speaker": "Ana",
+        "en": "True. I have roots in Brazil and a community here. Both are part of my identity. My pastime now is downtime with both families.",
+        "pt": "Verdade. Tenho raízes no Brasil e uma comunidade aqui. As duas fazem parte da minha identidade. Meu passatempo agora é tempo livre com as duas famílias."
+      },
+      {
+        "speaker": "Maya",
+        "en": "So, coffee at my apartment tomorrow? We can call it a day after work. Set your alarm clock early and we can watch the sunrise together.",
+        "pt": "Então, café no meu apartamento amanhã? A gente encerra o dia depois do trabalho. Ponha seu despertador para cedo e podemos ver o nascer do sol juntas."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Perfect. And I'll bring that cake you love. My boarding pass for Brazil is already in my bag for December.",
+        "pt": "Perfeito. E eu levo aquele bolo que você adora. Meu cartão de embarque para o Brasil já está na minha bolsa para dezembro."
+      }
+    ]
+  }
+}

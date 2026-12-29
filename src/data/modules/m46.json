@@ -1,0 +1,610 @@
+{
+  "canDo": [
+    "Identifico pessoas com who e that",
+    "Descrevo coisas e lugares com which, that e where",
+    "Uso whose para falar de posse",
+    "Sei quando usar vírgulas em orações relativas"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Who is the woman who is talking to your boss?",
+        "pt": "Quem é a mulher que está conversando com seu chefe?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "That is Carla, who works with me. She is the coworker that sits next to me.",
+        "pt": "É a Carla, que trabalha comigo. Ela é a colega que senta ao meu lado.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "And the man whose jacket is green? I think I know him.",
+        "pt": "E o homem cuja jaqueta é verde? Acho que o conheço.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "He is a volunteer who helps at the school where I studied English.",
+        "pt": "Ele é um voluntário que ajuda na escola onde estudei inglês.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "What about the teenager who is playing the guitar?",
+        "pt": "E o adolescente que está tocando violão?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "That is Carla's daughter, who is very talkative. Tom's brother is the quiet one over there.",
+        "pt": "É a filha da Carla, que é muito falante. O irmão do Tom é o quieto ali.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "This rooftop is beautiful. Is it the place where your company has lunch?",
+        "pt": "Este terraço é lindo. É o lugar onde sua empresa almoça?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Sometimes. The cafeteria downstairs, which is bigger, is where we eat every day. The elevator is out of order today, so we took the stairs.",
+        "pt": "Às vezes. A lanchonete lá embaixo, que é maior, é onde comemos todos os dias. O elevador está fora de serviço hoje, então subimos de escada.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I love the music that the band is playing. Who chose it? And what is that door with the 'no entry' sign?",
+        "pt": "Adoro a música que a banda está tocando. Quem escolheu? E o que é aquela porta com a placa de 'entrada proibida'?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Carla chose the music. She is the person who organizes every party here. That door is the emergency exit, which we only use in an emergency.",
+        "pt": "A Carla escolheu a música. Ela é a pessoa que organiza todas as festas aqui. Aquela porta é a saída de emergência, que só usamos numa emergência.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Then let me introduce myself to her. I want to thank the woman who organized this party!",
+        "pt": "Então deixe-me me apresentar a ela. Quero agradecer à mulher que organizou esta festa!",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Great idea. And later I will show you the office where we work.",
+        "pt": "Ótima ideia. E depois vou te mostrar o escritório onde trabalhamos.",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Ana apresenta colegas e amigos a Maya numa festa no terraço do prédio da empresa.",
+    "title": "Quem é quem na festa da empresa"
+  },
+  "goal": "Ligar ideias com who, which, that, whose e where para identificar pessoas e coisas e acrescentar informações sem repetir frases curtas.",
+  "icon": "🔗",
+  "id": "m46",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Para pessoas, usamos who (ou that). Which é para coisas e where, para lugares.",
+          "options": [
+            "who",
+            "which",
+            "where"
+          ],
+          "prompt": "Complete: “The coworker ___ sits next to me is Maya.”"
+        },
+        {
+          "answer": 2,
+          "explanation": "Não repetimos o sujeito depois de who: “who called”, sem she.",
+          "options": [
+            "The woman who she called is my boss.",
+            "The woman which called is my boss.",
+            "The woman who called is my boss."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 1,
+          "audio": "The volunteer that helped us is kind.",
+          "explanation": "Você ouviu: “The volunteer that helped us is kind.”",
+          "options": [
+            "The volunteer that helped us is tired.",
+            "The volunteer that helped us is kind.",
+            "The volunteer that helped us is late."
+          ],
+          "prompt": "Ouça e escolha a frase que você ouviu."
+        },
+        {
+          "answer": 0,
+          "explanation": "Quando that/who é objeto e vem um sujeito depois (I), ele pode ser omitido.",
+          "options": [
+            "Porque depois de that vem um sujeito novo (I)",
+            "Porque mentor é uma pessoa",
+            "Porque a frase é uma pergunta"
+          ],
+          "prompt": "Em “The mentor (that) I met yesterday is kind”, por que that pode sumir?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The coworker who sits next to me is a programmer, and she is very cheerful.",
+          "pt": "A colega de trabalho que senta ao meu lado é programadora e é muito alegre."
+        },
+        {
+          "en": "Ana is the friend that helped me move last year, when I started college.",
+          "pt": "Ana é a amiga que me ajudou a me mudar no ano passado, quando comecei a faculdade."
+        },
+        {
+          "en": "The teenager who lives next door plays soccer every Saturday and is great at math and science.",
+          "pt": "O adolescente que mora na casa ao lado joga futebol todo sábado e é ótimo em matemática e ciências."
+        },
+        {
+          "en": "Do you know the volunteer that speaks Portuguese? She is a lawyer in her day job.",
+          "pt": "Você conhece a voluntária que fala português? Ela é advogada no trabalho dela."
+        },
+        {
+          "en": "The mentor I met at school is a writer who taught me history and geography.",
+          "pt": "O mentor que conheci na escola é um escritor que me ensinou história e geografia."
+        },
+        {
+          "en": "My aunt is the only relative who lives in the United States, with her husband.",
+          "pt": "Minha tia é a única parente que mora nos Estados Unidos, com o marido dela."
+        }
+      ],
+      "focus": "who / that · defining relative clauses",
+      "theory": [
+        "Você já viu no M33 frases como “a teacher who works at our school”. Agora vamos dominar esse recurso: a oração relativa (relative clause) vem logo depois do substantivo e diz qual pessoa ou coisa é aquela. Para pessoas, use who ou that: “The coworker who sits next to me is Maya” e “The coworker that sits next to me is Maya” dizem a mesma coisa. Repare que não repetimos o sujeito: não dizemos “who she sits”.",
+        "Quando a oração relativa é essencial para identificar de quem falamos, ela é defining (restritiva) e não leva vírgulas. “The volunteer who speaks Portuguese helped us” — há vários voluntários, e a oração mostra qual deles. Se tirarmos a oração, a frase perde a identificação. Esse é o uso mais comum no dia a dia e o que você mais vai produzir.",
+        "Também podemos omitir that/who quando eles são o objeto da oração relativa, isto é, quando depois vem um sujeito novo: “The mentor (that) I met yesterday is kind” — depois de that vem I, então that pode sumir. Mas quando who/that é o sujeito (“who sits next to me”), ele nunca some. Teste rápido: se logo depois vem um verbo, mantenha; se vem uma pessoa (I, you, Ana), pode omitir."
+      ],
+      "tip": {
+        "text": "Em português, “que” serve para tudo. Em inglês, escolha: pessoa = who/that; coisa = which/that. E nada de repetir o pronome: “the woman who she called” está errado — o certo é “the woman who called”.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Quem é quem: who e that para pessoas"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Lugar + ideia de “onde” pede where.",
+          "options": [
+            "who",
+            "whose",
+            "where"
+          ],
+          "prompt": "Complete: “The cafeteria ___ we have lunch is near here.”"
+        },
+        {
+          "answer": 1,
+          "explanation": "Posse (o cachorro do vizinho) pede whose + substantivo.",
+          "options": [
+            "who",
+            "whose",
+            "which"
+          ],
+          "prompt": "Complete: “The neighbor ___ dog barks at night is friendly.”"
+        },
+        {
+          "answer": 0,
+          "explanation": "Where já inclui a preposição; não repetimos in no fim.",
+          "options": [
+            "The house where I live is small.",
+            "The house where I live in is small.",
+            "The house who I live is small."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 2,
+          "audio": "The woman whose car is red is our new manager.",
+          "explanation": "Você ouviu “whose car is red”: o carro é dela (posse).",
+          "options": [
+            "A mulher que dirige um carro vermelho é nossa gerente.",
+            "A mulher de vermelho tem um carro novo.",
+            "A mulher cujo carro é vermelho é nossa gerente."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The workshop that Tom uses is behind his house, in the direction of the river. A mechanic works there on Saturdays.",
+          "pt": "A oficina que o Tom usa fica atrás da casa dele, na direção do rio. Um mecânico trabalha lá aos sábados."
+        },
+        {
+          "en": "This is the cafeteria where we have lunch on Fridays. The waiter is friendly, and the baker makes fresh bread every morning.",
+          "pt": "Esta é a lanchonete onde almoçamos às sextas. O garçom é simpático, e o padeiro faz pão fresco toda manhã."
+        },
+        {
+          "en": "The woman whose car is red is our new manager. She worked as a designer before.",
+          "pt": "A mulher cujo carro é vermelho é nossa nova gerente. Ela trabalhava como designer antes."
+        },
+        {
+          "en": "I love the rooftop where we watch the sunset. It is a convenient place for the whole team.",
+          "pt": "Adoro o terraço onde assistimos ao pôr do sol. É um lugar conveniente para a equipe inteira."
+        },
+        {
+          "en": "The hallway which leads to the kitchen is dark. The stairs at the end go down to the yard.",
+          "pt": "O corredor que leva à cozinha é escuro. As escadas no fim descem para o quintal."
+        },
+        {
+          "en": "Do you remember the town where Maya was born? She was a small girl there, and the distance from my town is only an hour by bus.",
+          "pt": "Você se lembra da cidade onde a Maya nasceu? Ela era uma menina pequena lá, e a distância da minha cidade é só uma hora de ônibus."
+        }
+      ],
+      "focus": "which / that · where · whose",
+      "theory": [
+        "Para coisas, animais e ideias, use which ou that: “The studio that we rented is small” ou “The studio which we rented is small”. No inglês americano do dia a dia, that é mais comum nas orações defining; which aparece mais na escrita e nas orações com vírgulas, que você verá na próxima lição. Como nas pessoas, that pode sumir quando é objeto: “The book (that) I bought yesterday is great”.",
+        "Para lugares, where substitui “in/at + which” e já traz a ideia de “onde”: “The cafeteria where we have lunch is near the office” (o lugar onde almoçamos). Não acrescente outra preposição no fim: nada de “where we have lunch in”. Compare: “the city where I was born” (lugar) × “the city that I visited” (a cidade como objeto da visita). Se depois do lugar vem sujeito + verbo com sentido de “lá dentro”, where é a escolha natural.",
+        "Whose mostra posse e vale para pessoas e, às vezes, coisas: “The neighbor whose dog barks at night is friendly” (o vizinho cujo cachorro late à noite). Whose sempre vem seguido de um substantivo (whose dog, whose car, whose hometown) e nunca leva vírgula antes em oração defining. Não confunda whose (cujo/de quem) com who's (who is): a pronúncia é igual, mas a escrita muda tudo."
+      ],
+      "tip": {
+        "text": "Troque mentalmente por “em que / onde”: se couber “o lugar onde…”, use where. E lembre: where já inclui a preposição — “the house where I live”, nunca “where I live in”.",
+        "title": "Macete do where"
+      },
+      "title": "Coisas e lugares: which, that e where"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Com vírgulas e pessoa, usamos who — nunca that.",
+          "options": [
+            "that",
+            "who",
+            "where"
+          ],
+          "prompt": "Complete: “Ana, ___ lives downtown, works with me.”"
+        },
+        {
+          "answer": 0,
+          "explanation": "Maya já está identificada pelo nome; a oração entre vírgulas é um extra.",
+          "options": [
+            "Maya, who sits next to me, is talkative.",
+            "The coworker who sits next to me is Maya.",
+            "The coworker that sits next to me is Maya."
+          ],
+          "prompt": "Em qual frase a oração relativa apenas acrescenta um comentário?"
+        },
+        {
+          "answer": 2,
+          "audio": "My hometown, which is in Brazil, is warm all year.",
+          "explanation": "Você ouviu “which is in Brazil… is warm”: coisa com which e vírgulas.",
+          "options": [
+            "My hometown, which is in Brazil, is cold.",
+            "My hometown, who is in Brazil, is warm.",
+            "My hometown, which is in Brazil, is warm."
+          ],
+          "prompt": "Ouça e escolha a frase que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Com vírgulas e coisa, usamos which; that não entra em oração explicativa.",
+          "options": [
+            "that",
+            "which",
+            "who"
+          ],
+          "prompt": "Complete: “The studio, ___ we rented in June, has a big kitchen.”"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ana, who lives downtown, knows the police officer who works on her street.",
+          "pt": "Ana, que mora no centro, conhece a policial que trabalha na rua dela."
+        },
+        {
+          "en": "My hometown, which is in Brazil, is where my brother works as a firefighter.",
+          "pt": "Minha cidade natal, que fica no Brasil, é onde meu irmão trabalha como bombeiro."
+        },
+        {
+          "en": "Tom, who is usually quiet, waited in the aisle while I was in the fitting room.",
+          "pt": "Tom, que geralmente é quieto, esperou no corredor da loja enquanto eu estava no provador."
+        },
+        {
+          "en": "The studio, which we rented in June, has a big kitchen. The owner gave us a refund for the broken window.",
+          "pt": "O estúdio, que alugamos em junho, tem uma cozinha grande. O dono nos deu um reembolso pela janela quebrada."
+        },
+        {
+          "en": "Ms. Carter, whose office is downtown, told us to take back the old printer and exchange it for a new one.",
+          "pt": "A Sra. Carter, cujo escritório fica no centro, nos disse para devolver a impressora velha e trocá-la por uma nova."
+        },
+        {
+          "en": "The coworker that sits next to me is Maya, who is very outgoing. She found a coin under her desk today!",
+          "pt": "A colega que senta ao meu lado é a Maya, que é muito extrovertida. Ela achou uma moeda embaixo da mesa dela hoje!"
+        }
+      ],
+      "focus": "non-defining relative clauses · who/which com vírgulas",
+      "theory": [
+        "Nem toda oração relativa serve para identificar. Às vezes já sabemos de quem falamos e só queremos acrescentar um comentário: “Ana, who lives downtown, works with me”. Essa é a oração non-defining (explicativa) e vem entre vírgulas — ou depois de uma vírgula, no fim da frase: “I called Tom, who was at home”. Se tirarmos a parte entre vírgulas, a frase principal continua completa e clara.",
+        "Nas orações com vírgulas, as regras mudam: usamos who para pessoas e which para coisas, nunca that, e nunca omitimos o pronome. Compare: “The coworker that sits next to me is Maya” (identifica qual colega, sem vírgulas) × “Maya, who sits next to me, is very talkative” (Maya já está identificada; a oração é um extra). Nomes próprios e pessoas únicas (my mother, the sun) quase sempre pedem vírgulas.",
+        "Na fala, as vírgulas viram uma pausa curta na voz. Ao escrever, teste assim: consigo tirar a oração e a frase ainda aponta para a mesma pessoa/coisa? Se sim, vírgulas e who/which. Se a oração é o que identifica, sem vírgulas e who/which/that — e where/whose quando eles cabem. Esse contraste é um dos pontos que mais aparecem em provas de nível B1 — e deixa seu inglês muito mais natural."
+      ],
+      "tip": {
+        "text": "Com vírgulas, that é proibido: “Ana, that lives downtown…” está errado. Use who (pessoa) ou which (coisa): “Ana, who lives downtown…”. Sem vírgulas, that volta a ser bem-vindo.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Vírgulas que mudam o sentido"
+    }
+  ],
+  "number": 46,
+  "section": "B1",
+  "subtitle": "Orações relativas para descrever pessoas, coisas e lugares",
+  "title": "A pessoa que…, o lugar onde…",
+  "vocab": [
+    {
+      "en": "acquaintance",
+      "exampleEn": "He is an acquaintance from the gym, not a close friend.",
+      "examplePt": "Ele é um conhecido da academia, não um amigo próximo.",
+      "ipa": "/əˈkweɪntəns/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "conhecido(a)"
+    },
+    {
+      "en": "coworker",
+      "exampleEn": "The coworker who helps me is very patient.",
+      "examplePt": "A colega de trabalho que me ajuda é muito paciente.",
+      "ipa": "/ˈkoʊˌwɜrkər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "colega de trabalho"
+    },
+    {
+      "en": "relative",
+      "exampleEn": "She is the only relative who lives near us.",
+      "examplePt": "Ela é a única parente que mora perto de nós.",
+      "ipa": "/ˈrelətɪv/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "parente"
+    },
+    {
+      "en": "grandchild",
+      "exampleEn": "The grandchild who visits every Sunday is Maya's son.",
+      "examplePt": "O neto que visita todo domingo é filho da Maya.",
+      "ipa": "/ˈɡræntʃaɪld/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "neto(a)"
+    },
+    {
+      "en": "senior citizen",
+      "exampleEn": "The senior citizen who walks in the park is my neighbor.",
+      "examplePt": "O idoso que caminha no parque é meu vizinho.",
+      "ipa": "/ˈsinjər ˈsɪtəzən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "idoso(a); pessoa mais velha"
+    },
+    {
+      "en": "twin",
+      "exampleEn": "Maya has a twin sister who lives in Canada.",
+      "examplePt": "A Maya tem uma irmã gêmea que mora no Canadá.",
+      "ipa": "/twɪn/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "gêmeo(a)"
+    },
+    {
+      "en": "mentor",
+      "exampleEn": "A mentor is a person who guides you at work.",
+      "examplePt": "Um mentor é uma pessoa que orienta você no trabalho.",
+      "ipa": "/ˈmentɔr/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "mentor(a)"
+    },
+    {
+      "en": "volunteer",
+      "exampleEn": "The volunteer who speaks Portuguese helped us.",
+      "examplePt": "A voluntária que fala português nos ajudou.",
+      "ipa": "/ˌvɑlənˈtɪr/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "voluntário(a)"
+    },
+    {
+      "en": "member",
+      "exampleEn": "Every member who comes early gets coffee.",
+      "examplePt": "Todo membro que chega cedo ganha café.",
+      "ipa": "/ˈmembər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "membro"
+    },
+    {
+      "en": "owner",
+      "exampleEn": "The owner of the store knows my name.",
+      "examplePt": "O dono da loja sabe meu nome.",
+      "ipa": "/ˈoʊnər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "dono(a), proprietário(a)"
+    },
+    {
+      "en": "cheerful",
+      "exampleEn": "Our teacher is cheerful every morning.",
+      "examplePt": "Nossa professora é alegre todas as manhãs.",
+      "ipa": "/ˈtʃɪrfəl/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "alegre, animado(a)"
+    },
+    {
+      "en": "outgoing",
+      "exampleEn": "Maya is outgoing and talks to everyone.",
+      "examplePt": "A Maya é extrovertida e conversa com todo mundo.",
+      "ipa": "/ˈaʊtˌɡoʊɪŋ/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "extrovertido(a), sociável"
+    },
+    {
+      "en": "talkative",
+      "exampleEn": "The talkative coworker sits next to me.",
+      "examplePt": "O colega falante senta ao meu lado.",
+      "ipa": "/ˈtɑkətɪv/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "falante, conversador(a)"
+    },
+    {
+      "en": "easygoing",
+      "exampleEn": "Maya is easygoing and never gets angry about small things.",
+      "examplePt": "A Maya é tranquila e nunca fica brava com coisas pequenas.",
+      "ipa": "/ˌiziˈɡoʊɪŋ/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "tranquilo(a), de bem com a vida"
+    },
+    {
+      "en": "stubborn",
+      "exampleEn": "My grandfather is stubborn about his habits.",
+      "examplePt": "Meu avô é teimoso com os hábitos dele.",
+      "ipa": "/ˈstʌbərn/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "teimoso(a)"
+    },
+    {
+      "en": "kindhearted",
+      "exampleEn": "Our kindhearted neighbor helps everyone on the street.",
+      "examplePt": "Nossa vizinha bondosa ajuda todo mundo na rua.",
+      "ipa": "/ˌkaɪndˈhɑrtɪd/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "bondoso(a), de bom coração"
+    },
+    {
+      "en": "curious",
+      "exampleEn": "Curious students ask a lot of questions.",
+      "examplePt": "Alunos curiosos fazem muitas perguntas.",
+      "ipa": "/ˈkjʊriəs/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "curioso(a)"
+    },
+    {
+      "en": "residence",
+      "exampleEn": "The residence where Ana lives is near the park.",
+      "examplePt": "A residência onde a Ana mora fica perto do parque.",
+      "ipa": "/ˈrezɪdəns/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "residência, moradia"
+    },
+    {
+      "en": "workplace",
+      "exampleEn": "The workplace where Ana works is downtown.",
+      "examplePt": "O local de trabalho onde a Ana trabalha fica no centro.",
+      "ipa": "/ˈwɜrkpleɪs/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "local de trabalho"
+    },
+    {
+      "en": "studio",
+      "exampleEn": "The studio that we rented has a small kitchen.",
+      "examplePt": "O estúdio que alugamos tem uma cozinha pequena.",
+      "ipa": "/ˈstudiˌoʊ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "estúdio; quitinete"
+    },
+    {
+      "en": "workshop",
+      "exampleEn": "The workshop where Tom fixes bikes is near here.",
+      "examplePt": "A oficina onde o Tom conserta bicicletas fica perto daqui.",
+      "ipa": "/ˈwɜrkʃɑp/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "oficina; workshop"
+    },
+    {
+      "en": "cafeteria",
+      "exampleEn": "This is the cafeteria where we have lunch.",
+      "examplePt": "Esta é a lanchonete onde almoçamos.",
+      "ipa": "/ˌkæfəˈtɪriə/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "lanchonete, refeitório"
+    },
+    {
+      "en": "hallway",
+      "exampleEn": "The hallway that leads to the kitchen is dark.",
+      "examplePt": "O corredor que leva à cozinha é escuro.",
+      "ipa": "/ˈhɑlˌweɪ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "corredor"
+    },
+    {
+      "en": "rooftop",
+      "exampleEn": "The rooftop where we watch the sunset is beautiful.",
+      "examplePt": "O terraço onde assistimos ao pôr do sol é lindo.",
+      "ipa": "/ˈruftɑp/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "terraço (no telhado)"
+    },
+    {
+      "en": "courtyard",
+      "exampleEn": "The courtyard where children play is safe.",
+      "examplePt": "O pátio onde as crianças brincam é seguro.",
+      "ipa": "/ˈkɔrtjɑrd/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "pátio interno"
+    },
+    {
+      "en": "introduce",
+      "exampleEn": "Let me introduce the coworker who just arrived.",
+      "examplePt": "Deixe-me apresentar a colega que acabou de chegar.",
+      "ipa": "/ˌɪntrəˈdus/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "apresentar (pessoas)"
+    },
+    {
+      "en": "greet",
+      "exampleEn": "I greeted the woman whose photo was online.",
+      "examplePt": "Cumprimentei a mulher cuja foto estava na internet.",
+      "ipa": "/ɡrit/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "cumprimentar"
+    },
+    {
+      "en": "wave",
+      "exampleEn": "The man who waved at us is my uncle.",
+      "examplePt": "O homem que acenou para nós é meu tio.",
+      "ipa": "/weɪv/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "acenar"
+    },
+    {
+      "en": "hire",
+      "exampleEn": "The company hired a designer who speaks Spanish.",
+      "examplePt": "A empresa contratou uma designer que fala espanhol.",
+      "ipa": "/ˈhaɪər/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "contratar"
+    },
+    {
+      "en": "nod",
+      "exampleEn": "She nodded at the coworker who was speaking.",
+      "examplePt": "Ela assentiu com a cabeça para a colega que estava falando.",
+      "ipa": "/nɑd/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "acenar com a cabeça, assentir"
+    },
+    {
+      "en": "stare",
+      "exampleEn": "Don't stare at people you don't know.",
+      "examplePt": "Não encare pessoas que você não conhece.",
+      "ipa": "/stɛr/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "encarar, olhar fixamente"
+    }
+  ]
+}

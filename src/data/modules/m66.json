@@ -1,0 +1,596 @@
+{
+  "id": "m66",
+  "section": "B2",
+  "number": 66,
+  "title": "Nunca vi isso! Inversão para ênfase",
+  "subtitle": "Never, Rarely e Only when no início da frase",
+  "goal": "Usar inversão depois de palavras negativas e de only para dar ênfase formal e dramática às frases.",
+  "canDo": [
+    "Inverto a frase depois de never, rarely e seldom para enfatizar",
+    "Uso Only when/then e Not only… but also com inversão",
+    "Reconheço e uso expressões formais como No sooner… than e Under no circumstances"
+  ],
+  "icon": "🔀",
+  "lessons": [
+    {
+      "title": "Never have I seen…: inversão com palavras negativas",
+      "focus": "Never / Rarely / Seldom / Hardly ever + auxiliar + sujeito",
+      "theory": [
+        "Em inglês, quando uma palavra negativa ou quase negativa abre a frase para dar ênfase, o auxiliar vem antes do sujeito, como numa pergunta. Compare: \"I have never seen such a big team.\" (normal) e \"Never have I seen such a big team.\" (enfático, mais formal). As palavras que disparam isso nesta lição são never (nunca), rarely e seldom (raramente) e hardly ever (quase nunca).",
+        "A receita é: palavra negativa + auxiliar + sujeito + verbo principal. O auxiliar é o mesmo que você usaria numa pergunta: do/does no presente simples, did no passado, have/has no present perfect, can/could/will nos modais e o próprio be. Exemplos: \"Rarely does she arrive late.\" · \"Seldom did we travel in winter.\" · \"Hardly ever can he stay for dinner.\"",
+        "Scarcely e barely (mal, quase não) também abrem frases enfáticas, muito comuns com had: \"Scarcely had we sat down when the phone rang.\" Note que, fora do início da frase, essas palavras não invertem nada: \"She rarely arrives late.\" A inversão é um recurso de estilo: aparece em discursos, textos formais e falas dramáticas, não na conversa de todo dia."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não traduza palavra por palavra: \"Never I have seen…\" está errado. Depois de never no início, pense numa pergunta: \"Have I seen…?\" → \"Never have I seen…\". E nada de dupla negação: nunca diga \"Never haven't I…\"."
+      },
+      "examples": [
+        {
+          "en": "Never have I seen such magic in a small wedding.",
+          "pt": "Nunca vi tanta magia num casamento pequeno."
+        },
+        {
+          "en": "Rarely does her intuition fail when she meets someone unfamiliar.",
+          "pt": "Raramente a intuição dela falha quando ela conhece alguém desconhecido."
+        },
+        {
+          "en": "Seldom did we look back after that unexpected trip.",
+          "pt": "Raramente olhávamos para trás depois daquela viagem inesperada."
+        },
+        {
+          "en": "Hardly ever can she explain her instinct to others.",
+          "pt": "Quase nunca ela consegue explicar o instinto dela para os outros."
+        },
+        {
+          "en": "Scarcely had we reached the beach when the sunrise surprised us.",
+          "pt": "Mal tínhamos chegado à praia quando o nascer do sol nos surpreendeu."
+        },
+        {
+          "en": "Barely had she put on her raincoat when the cloud disappeared.",
+          "pt": "Mal ela tinha vestido a capa de chuva quando a nuvem desapareceu."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete com ênfase: \"Never ___ such a big audience.\"",
+          "options": [
+            "have I seen",
+            "I have seen",
+            "I seen have"
+          ],
+          "answer": 0,
+          "explanation": "Com never no início, o auxiliar vem antes do sujeito: Never have I seen…"
+        },
+        {
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "Rarely she does arrive late.",
+            "Rarely does she arrive late.",
+            "Rarely does she arrives late."
+          ],
+          "answer": 1,
+          "explanation": "Inversão com does + sujeito + verbo na forma base: Rarely does she arrive late."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ele sempre fica para o jantar.",
+            "Ele quase nunca pode ficar para o jantar.",
+            "Ele nunca quis jantar."
+          ],
+          "answer": 1,
+          "explanation": "Hardly ever significa quase nunca, e a inversão é can he stay.",
+          "audio": "Hardly ever can he stay for dinner."
+        },
+        {
+          "prompt": "\"Seldom did we travel in winter\" significa…",
+          "options": [
+            "Sempre viajávamos no inverno.",
+            "Nunca mais viajaremos no inverno.",
+            "Raramente viajávamos no inverno."
+          ],
+          "answer": 2,
+          "explanation": "Seldom = raramente; did mostra que é passado."
+        }
+      ]
+    },
+    {
+      "title": "Only when…: inversão depois de only",
+      "focus": "Only when / Only then / Only after… + auxiliar; Not only… but also",
+      "theory": [
+        "Only no início de uma expressão de tempo também pede inversão, mas atenção: quem inverte é a oração principal, não a parte do only. \"Only when the meeting ended did we relax.\" A parte \"when the meeting ended\" fica normal; a principal vira \"did we relax\". O mesmo vale para only then (só então), only after (só depois de) e only later (só mais tarde): \"Only then did I realize the problem.\"",
+        "Not only (não só) também inverte e costuma vir acompanhado de but also: \"Not only did Ana finish the project, but she also helped the whole team.\" Repare no auxiliar did e no verbo na forma base (finish). Com be, o próprio be inverte: \"Not only is she a good leader, but she is also very patient.\"",
+        "Cuidado com o contraste: quando only modifica o sujeito, não há inversão. \"Only Ana knew the answer.\" (Só a Ana sabia.) A inversão aparece quando only limita o tempo ou a condição: only when, only then, only after, only if."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "Leia a frase em duas partes: a parte do only fica quietinha; a parte principal vira pergunta. \"Only when she spoke / did everyone listen.\" Se você consegue transformar a principal em pergunta, achou o auxiliar certo."
+      },
+      "examples": [
+        {
+          "en": "Only when she saw the aftermath of the storm did she call for help.",
+          "pt": "Só quando ela viu as consequências da tempestade é que pediu ajuda."
+        },
+        {
+          "en": "Only then did I realize, in hindsight, that the plan was wrong.",
+          "pt": "Só então percebi, olhando para trás, que o plano estava errado."
+        },
+        {
+          "en": "Only after the second chance did he finally move on.",
+          "pt": "Só depois da segunda chance é que ele finalmente seguiu em frente."
+        },
+        {
+          "en": "Not only did Ana show maturity, but she also gave the team closure.",
+          "pt": "A Ana não só mostrou maturidade, como também deu um fechamento à equipe."
+        },
+        {
+          "en": "Not only is the letter hidden, but it also holds a mystery.",
+          "pt": "A carta não só está escondida, como também guarda um mistério."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"Only when the meeting ended ___ relax.\"",
+          "options": [
+            "we did",
+            "did we",
+            "we relax did"
+          ],
+          "answer": 1,
+          "explanation": "A oração principal inverte: did we relax."
+        },
+        {
+          "prompt": "Qual frase NÃO tem inversão, e está correta assim?",
+          "options": [
+            "Only Ana knew the answer.",
+            "Only then I realized it.",
+            "Never I have seen it."
+          ],
+          "answer": 0,
+          "explanation": "Quando only modifica o sujeito (Only Ana), não há inversão."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela só liderou a equipe.",
+            "Ela não só liderou a equipe, como também escreveu o relatório.",
+            "Ela não liderou a equipe nem escreveu o relatório."
+          ],
+          "answer": 1,
+          "explanation": "Not only… but also = não só… como também.",
+          "audio": "Not only did Ana lead the team, but she also wrote the report."
+        },
+        {
+          "prompt": "Complete: \"Only after lunch ___ the manager.\"",
+          "options": [
+            "we called",
+            "did we call",
+            "called we did"
+          ],
+          "answer": 1,
+          "explanation": "Only after + tempo pede inversão na principal: did we call."
+        }
+      ]
+    },
+    {
+      "title": "No sooner… than: inversão formal e enfática",
+      "focus": "No sooner / At no point / Under no circumstances / In no way",
+      "theory": [
+        "Algumas expressões formais sempre invertem quando abrem a frase. No sooner… than (mal… quando / assim que) usa had + particípio: \"No sooner had we arrived than the meeting began.\" At no point (em nenhum momento) e at no time funcionam igual: \"At no point did she lose her confidence.\"",
+        "Under no circumstances (sob nenhuma circunstância) e on no account (de jeito nenhum) são fortes e formais, típicas de avisos e regras: \"Under no circumstances should you share your password.\" In no way (de forma alguma) nega uma ideia inteira: \"In no way is this plan finished.\" Never before (nunca antes) também inverte: \"Never before had the team worked so well together.\"",
+        "Use essas formas com moderação: elas dão peso e formalidade a um discurso, a um e-mail importante ou a uma história bem contada. Na conversa comum, a ordem normal continua sendo a escolha natural: \"We had never worked so well together before.\" Saber reconhecer e usar a inversão nos momentos certos é o que marca o nível B2."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "No sooner combina com than, não com when: \"No sooner had we arrived than…\". Já scarcely e barely combinam com when. E lembre: depois da inversão, o verbo principal fica na forma que o auxiliar pede (had + particípio, did + forma base)."
+      },
+      "examples": [
+        {
+          "en": "No sooner had we reached the crossroads than the rain began.",
+          "pt": "Mal tínhamos chegado ao cruzamento quando a chuva começou."
+        },
+        {
+          "en": "At no point did she blame her friends for the mistake.",
+          "pt": "Em nenhum momento ela culpou os amigos pelo erro."
+        },
+        {
+          "en": "Under no circumstances should you miss out on this opportunity.",
+          "pt": "Sob nenhuma circunstância você deve perder esta oportunidade."
+        },
+        {
+          "en": "In no way is this what-if question useful now.",
+          "pt": "De forma alguma esta pergunta do tipo “e se” é útil agora."
+        },
+        {
+          "en": "Never before had reality felt so strange.",
+          "pt": "Nunca antes a realidade tinha parecido tão estranha."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"No sooner had we arrived ___ the meeting began.\"",
+          "options": [
+            "than",
+            "when",
+            "then"
+          ],
+          "answer": 0,
+          "explanation": "No sooner combina com than; scarcely/barely combinam com when."
+        },
+        {
+          "prompt": "Complete: \"Under no circumstances ___ your password.\"",
+          "options": [
+            "you should share",
+            "share you should",
+            "should you share"
+          ],
+          "answer": 2,
+          "explanation": "Expressão formal no início pede inversão: should you share."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela hesitou o tempo todo.",
+            "Em nenhum momento ela hesitou.",
+            "Ela hesitou só no fim."
+          ],
+          "answer": 1,
+          "explanation": "At no point = em nenhum momento.",
+          "audio": "At no point did Ana hesitate during the presentation."
+        },
+        {
+          "prompt": "\"In no way is this plan finished\" significa…",
+          "options": [
+            "Este plano está quase pronto.",
+            "Este plano nunca vai ficar pronto.",
+            "De forma alguma este plano está pronto."
+          ],
+          "answer": 2,
+          "explanation": "In no way nega a ideia inteira: de forma alguma."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "seldom",
+      "pt": "raramente",
+      "ipa": "/ˈseldəm/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "We seldom travel in winter.",
+      "examplePt": "Raramente viajamos no inverno."
+    },
+    {
+      "en": "hardly ever",
+      "pt": "quase nunca",
+      "ipa": "/ˈhɑrdli ˈevər/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "He hardly ever arrives late.",
+      "examplePt": "Ele quase nunca chega atrasado."
+    },
+    {
+      "en": "scarcely",
+      "pt": "mal, quase não",
+      "ipa": "/ˈskersli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "Scarcely had we sat down when she called.",
+      "examplePt": "Mal tínhamos nos sentado quando ela ligou."
+    },
+    {
+      "en": "barely",
+      "pt": "mal, por pouco",
+      "ipa": "/ˈberli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "I barely slept last night.",
+      "examplePt": "Mal dormi ontem à noite."
+    },
+    {
+      "en": "dramatic",
+      "pt": "dramático, marcante",
+      "ipa": "/drəˈmætɪk/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "It was a dramatic change for the team.",
+      "examplePt": "Foi uma mudança marcante para a equipe."
+    },
+    {
+      "en": "emphasis",
+      "pt": "ênfase",
+      "ipa": "/ˈemfəsɪs/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The emphasis is on practice.",
+      "examplePt": "A ênfase está na prática."
+    },
+    {
+      "en": "register",
+      "pt": "registro (formal/informal da linguagem)",
+      "ipa": "/ˈrɛdʒəstər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Use a formal register in this email.",
+      "examplePt": "Use um registro formal neste e-mail."
+    },
+    {
+      "en": "colloquial",
+      "pt": "coloquial, informal",
+      "ipa": "/kəˈloʊkwiəl/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "That expression is colloquial.",
+      "examplePt": "Essa expressão é coloquial."
+    },
+    {
+      "en": "tone",
+      "pt": "tom (de voz ou texto)",
+      "ipa": "/toʊn/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Her tone was calm and friendly.",
+      "examplePt": "O tom dela era calmo e amigável."
+    },
+    {
+      "en": "remark",
+      "pt": "observação, comentário",
+      "ipa": "/rɪˈmɑrk/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "That was a kind remark.",
+      "examplePt": "Foi uma observação gentil."
+    },
+    {
+      "en": "silence",
+      "pt": "silêncio",
+      "ipa": "/ˈsaɪləns/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "There was silence in the room.",
+      "examplePt": "Havia silêncio na sala."
+    },
+    {
+      "en": "only then",
+      "pt": "só então",
+      "ipa": "/ˈoʊnli ðen/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Only then did I understand.",
+      "examplePt": "Só então eu entendi."
+    },
+    {
+      "en": "not only",
+      "pt": "não só, não apenas",
+      "ipa": "/nɑt ˈoʊnli/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Not only is she smart, but she is also kind.",
+      "examplePt": "Ela não só é inteligente, como também é gentil."
+    },
+    {
+      "en": "acknowledge",
+      "pt": "reconhecer, admitir",
+      "ipa": "/əkˈnɑlɪdʒ/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "She acknowledged her mistake.",
+      "examplePt": "Ela reconheceu o erro dela."
+    },
+    {
+      "en": "underestimate",
+      "pt": "subestimar",
+      "ipa": "/ˌʌndərˈestɪmeɪt/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "You should never underestimate the team.",
+      "examplePt": "Você nunca deve subestimar a equipe."
+    },
+    {
+      "en": "reveal",
+      "pt": "revelar",
+      "ipa": "/rɪˈvil/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "She revealed the secret.",
+      "examplePt": "Ela revelou o segredo."
+    },
+    {
+      "en": "overlook",
+      "pt": "deixar passar, não perceber",
+      "ipa": "/ˌoʊvərˈlʊk/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "Do not overlook the details.",
+      "examplePt": "Não deixe passar os detalhes."
+    },
+    {
+      "en": "pause",
+      "pt": "fazer uma pausa, hesitar",
+      "ipa": "/pɔz/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "She paused before answering.",
+      "examplePt": "Ela fez uma pausa antes de responder."
+    },
+    {
+      "en": "insist",
+      "pt": "insistir",
+      "ipa": "/ɪnˈsɪst/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "He insisted on paying.",
+      "examplePt": "Ele insistiu em pagar."
+    },
+    {
+      "en": "identify",
+      "pt": "identificar",
+      "ipa": "/aɪˈdentɪfaɪ/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "Identify the main idea.",
+      "examplePt": "Identifique a ideia principal."
+    },
+    {
+      "en": "admiration",
+      "pt": "admiração",
+      "ipa": "/ˌædməˈreɪʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "I have great admiration for her work.",
+      "examplePt": "Tenho grande admiração pelo trabalho dela."
+    },
+    {
+      "en": "no sooner",
+      "pt": "mal, assim que (com than)",
+      "ipa": "/noʊ ˈsunər/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "No sooner had we left than it rained.",
+      "examplePt": "Mal tínhamos saído quando choveu."
+    },
+    {
+      "en": "at no point",
+      "pt": "em nenhum momento",
+      "ipa": "/æt noʊ pɔɪnt/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "At no point did he give up.",
+      "examplePt": "Em nenhum momento ele desistiu."
+    },
+    {
+      "en": "under no circumstances",
+      "pt": "sob nenhuma circunstância",
+      "ipa": "/ˈʌndər noʊ ˈsɜrkəmstænsɪz/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Under no circumstances should you open that door.",
+      "examplePt": "Sob nenhuma circunstância você deve abrir aquela porta."
+    },
+    {
+      "en": "in no way",
+      "pt": "de forma alguma",
+      "ipa": "/ɪn noʊ weɪ/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "In no way is he responsible.",
+      "examplePt": "De forma alguma ele é responsável."
+    },
+    {
+      "en": "on no account",
+      "pt": "de jeito nenhum",
+      "ipa": "/ɑn noʊ əˈkaʊnt/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "On no account should you tell her.",
+      "examplePt": "De jeito nenhum você deve contar a ela."
+    },
+    {
+      "en": "only after",
+      "pt": "só depois de",
+      "ipa": "/ˈoʊnli ˈæftər/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Only after lunch did we talk.",
+      "examplePt": "Só depois do almoço é que conversamos."
+    },
+    {
+      "en": "never before",
+      "pt": "nunca antes",
+      "ipa": "/ˈnevər bɪˈfɔr/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Never before had I seen snow.",
+      "examplePt": "Nunca antes eu tinha visto neve."
+    },
+    {
+      "en": "underline",
+      "pt": "sublinhar; enfatizar",
+      "ipa": "/ˌʌndərˈlaɪn/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Underline the key words.",
+      "examplePt": "Sublinhe as palavras-chave."
+    },
+    {
+      "en": "draw attention to",
+      "pt": "chamar atenção para",
+      "ipa": "/drɔ əˈtenʃən tə/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Draw attention to the deadline.",
+      "examplePt": "Chame atenção para o prazo."
+    },
+    {
+      "en": "second thoughts",
+      "pt": "dúvidas, reconsideração",
+      "ipa": "/ˈsekənd θɔts/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I have second thoughts about it.",
+      "examplePt": "Estou com dúvidas sobre isso."
+    }
+  ],
+  "dialogue": {
+    "title": "A apresentação da Ana",
+    "setting": "Depois da apresentação do projeto, Ana conversa com Maya e Tom no escritório.",
+    "lines": [
+      {
+        "speaker": "Maya",
+        "en": "Never have I seen you speak with such certainty, Ana.",
+        "pt": "Nunca vi você falar com tanta certeza, Ana."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Thank you. Previously, I always read every word from my notes.",
+        "pt": "Obrigada. Antes, eu sempre lia cada palavra das minhas anotações."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Rarely does a presentation feel like pure imagination.",
+        "pt": "Raramente uma apresentação parece pura imaginação."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Only when I saw your faces did I stop shaking.",
+        "pt": "Só quando vi o rosto de vocês é que parei de tremer."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Not only did you explain the project, but you also answered every question.",
+        "pt": "Você não só explicou o projeto, como também respondeu a todas as perguntas."
+      },
+      {
+        "speaker": "Tom",
+        "en": "At no point did you look nervous. My hunch was right: you were ready.",
+        "pt": "Em nenhum momento você pareceu nervosa. Meu palpite estava certo: você estava pronta."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Hardly ever can I sleep before a big deadline, so I prepared early.",
+        "pt": "Quase nunca consigo dormir antes de um prazo importante, então me preparei cedo."
+      },
+      {
+        "speaker": "Maya",
+        "en": "No sooner had you finished than everyone started clapping.",
+        "pt": "Mal você tinha terminado quando todo mundo começou a aplaudir."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Our manager asked me to reconsider the schedule because of your idea.",
+        "pt": "Nossa gerente me pediu para reconsiderar a agenda por causa da sua ideia."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Only then did I realize how much the team trusts this plan.",
+        "pt": "Só então percebi o quanto a equipe confia neste plano."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Never before have we had a leader like you. Coffee to celebrate?",
+        "pt": "Nunca antes tivemos uma líder como você. Um café para comemorar?"
+      }
+    ]
+  }
+}

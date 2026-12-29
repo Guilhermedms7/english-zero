@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Lightbulb, Mic, PartyPopper } from 'lucide-react';
 import { MODULES, moduleById } from '../data/curriculum';
-import { AudioBtn, ChoiceExercise, PracticeExercise, ProgressBar, RevealTranslation } from '../components/ui';
+import { AudioBtn, ChoiceExercise, PracticeExercise, ProgressBar, RevealTranslation, SpeakPractice } from '../components/ui';
 import { lessonPractice, type Practice } from '../lib/exercises';
 import { useProgress } from '../context/ProgressContext';
 import { speak } from '../services/speech';
@@ -144,7 +144,7 @@ export default function LessonPage() {
             <h2 className="mt-3 font-display text-2xl font-bold">Agora é sua voz</h2>
             <p className="mx-auto mt-2 max-w-md text-sm text-ink-500 dark:text-ink-300">
               Ouça a frase devagar e depois no ritmo normal. Repita em voz alta imitando o ritmo —
-              não há correção automática de fala aqui; a comparação honesta é com o modelo.
+              e, se o navegador deixar, toque em “Falar e conferir” para receber um score da sua fala.
             </p>
             <p className="mt-6 text-2xl font-extrabold">{shadow.en}</p>
             <div className="mt-2 flex justify-center"><RevealTranslation pt={shadow.pt} /></div>
@@ -152,6 +152,7 @@ export default function LessonPage() {
               <button type="button" className="btn-soft" onClick={() => speak(shadow.en, { voice: progress.settings.voice, slow: true })}>Ouvir devagar</button>
               <button type="button" className="btn-primary" onClick={() => speak(shadow.en, { voice: progress.settings.voice, rate: progress.settings.rate })}>Ouvir normal</button>
             </div>
+            <SpeakPractice target={shadow.en} />
           </div>
         )}
 

@@ -13,18 +13,18 @@
         "speaker": "Ms. Carter"
       },
       {
-        "en": "Good morning. I'm from Brazil, and I want to work in a school.",
-        "pt": "Bom dia. Eu sou do Brasil e quero trabalhar em uma escola.",
+        "en": "Good morning. I'm from Brazil, and I want to work in a school. My mother is a teacher too.",
+        "pt": "Bom dia. Eu sou do Brasil e quero trabalhar em uma escola. Minha mãe também é professora.",
         "speaker": "Ana"
       },
       {
-        "en": "Why do you want this position?",
-        "pt": "Por que você quer esta vaga?",
+        "en": "Why do you want this position? Do you have experience with children?",
+        "pt": "Por que você quer esta vaga? Você tem experiência com crianças?",
         "speaker": "Ms. Carter"
       },
       {
-        "en": "I enjoy working with children, and I'm good at organizing projects.",
-        "pt": "Eu gosto de trabalhar com crianças e sou boa em organizar projetos.",
+        "en": "Yes. I enjoy working with children, and I'm good at organizing projects for my class.",
+        "pt": "Sim. Eu gosto de trabalhar com crianças e sou boa em organizar projetos para a minha turma.",
         "speaker": "Ana"
       },
       {
@@ -33,8 +33,8 @@
         "speaker": "Ms. Carter"
       },
       {
-        "en": "I'm organized, responsible and punctual. I also need to improve my English, so I keep practicing every day.",
-        "pt": "Eu sou organizada, responsável e pontual. Também preciso melhorar meu inglês, então continuo praticando todos os dias.",
+        "en": "I'm organized, responsible and punctual. When a project is hard, I never give up.",
+        "pt": "Eu sou organizada, responsável e pontual. Quando um projeto é difícil, eu nunca desisto.",
         "speaker": "Ana"
       },
       {
@@ -43,8 +43,8 @@
         "speaker": "Ms. Carter"
       },
       {
-        "en": "Yes, I am available on weekends.",
-        "pt": "Sim, eu estou disponível nos fins de semana.",
+        "en": "Yes, I am available on weekends. I also need to improve my English, so I keep practicing every day.",
+        "pt": "Sim, eu estou disponível nos fins de semana. Também preciso melhorar meu inglês, então continuo praticando todos os dias.",
         "speaker": "Ana"
       },
       {
@@ -63,8 +63,8 @@
         "speaker": "Ms. Carter"
       },
       {
-        "en": "Thank you so much! I hope to do a great job.",
-        "pt": "Muito obrigada! Eu espero fazer um ótimo trabalho.",
+        "en": "Thank you so much! I hope to do a great job and help the children learn.",
+        "pt": "Muito obrigada! Eu espero fazer um ótimo trabalho e ajudar as crianças a aprender.",
         "speaker": "Ana"
       }
     ],
@@ -219,8 +219,8 @@
           "pt": "Eu sou bom/boa em resolver problemas."
         },
         {
-          "en": "He is interested in learning English.",
-          "pt": "Ele tem interesse em aprender inglês."
+          "en": "Don't give up. Keep practicing English every day.",
+          "pt": "Não desista. Continue praticando inglês todos os dias."
         },
         {
           "en": "Are you good at working in a team?",
@@ -231,7 +231,7 @@
       "theory": [
         "Outros verbos pedem o segundo verbo com -ing: enjoy working with people (gostar de trabalhar com pessoas), finish writing the e-mail (terminar de escrever o e-mail) e keep practicing (continuar praticando). Você já conhece esse padrão com like, love e hate desde o A1; agora ele cresce com enjoy, finish e keep.",
         "Para falar de habilidades, use be good at + -ing: I'm good at organizing projects (sou bom/boa em organizar projetos). O contrário é be bad at: He's bad at remembering names. E para interesses: I'm interested in learning new things. Depois de preposição (at, in, of, about), o verbo sempre ganha -ing.",
-        "Resumo rápido para não confundir: want, need, decide, plan, learn e hope pedem to; enjoy, finish e keep pedem -ing. Alguns verbos aceitam os dois com sentidos parecidos neste nível, como like e love, que você já usa com -ing e agora também com to."
+        "Resumo rápido para não confundir: want, need, decide, plan, learn e hope pedem to; enjoy, finish e keep pedem -ing. Alguns verbos aceitam os dois com sentidos parecidos neste nível, como like e love, que você já usa com -ing e agora também com to. E um phrasal verb para guardar: give up (desistir) — Don't give up! Keep practicing (não desista! continue praticando). Depois de give up, o verbo também ganha -ing: give up smoking (parar de fumar)."
       ],
       "tip": {
         "text": "Viu uma preposição antes do verbo? Então o verbo ganha -ing: good at organizing, interested in learning, thank you for helping. Essa regra vale sempre e salva você em muitas frases.",
@@ -597,6 +597,16 @@
       "lesson": 3,
       "pos": "substantivo",
       "pt": "hora extra"
+    },
+    {
+      "en": "give up",
+      "exampleEn": "Don't give up! Keep practicing every day.",
+      "examplePt": "Não desista! Continue praticando todos os dias.",
+      "ipa": "/ɡɪv ʌp/",
+      "lesson": 2,
+      "note": "passado: gave up · give up + -ing = parar de fazer algo",
+      "pos": "verbo",
+      "pt": "desistir"
     }
   ]
 }

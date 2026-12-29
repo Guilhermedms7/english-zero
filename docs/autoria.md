@@ -1,14 +1,14 @@
 # english-zero — guia de autoria de conteúdo
 
-Curso para brasileiros aprenderem inglês do zero: **Seção 1 · A1** (módulos 1–20) e
-**Seção 2 · A2** (módulos 21–40). Teoria em PT-BR, inglês americano como padrão
+Curso para brasileiros aprenderem inglês do zero: **Seção 1 · A1** (módulos 1–20),
+**Seção 2 · A2** (21–40), **Seção 3 · B1** (41–60) e **Seção 4 · B2** (61–80). Teoria em PT-BR, inglês americano como padrão
 (com notas de variante britânica quando relevante). Personagem recorrente: **Ana**
 (brasileira que se muda para estudar/trabalhar), amigos **Tom** e **Maya**, professora
 **Ms. Carter**. Histórias coerentes, com desfecho.
 
 ## Formato de cada módulo
 
-Um arquivo JSON por módulo em `src/data/modules/`, nome `m01.json` … `m40.json`:
+Um arquivo JSON por módulo em `src/data/modules/`, nome `m01.json` … `m80.json`:
 
 ```json
 {
@@ -168,3 +168,61 @@ Um arquivo JSON por módulo em `src/data/modules/`, nome `m01.json` … `m40.jso
   (e-mail curto e historinha), fala (entrevista e foto) — sem alegar aval oficial.
 - **M40** projeto final: planejar uma viagem/apresentação usando A1+A2, revisão
   integradora, checklist can-do e formatura.
+
+## Seções B1 e B2 (expansão)
+
+**Seção 3 · B1** (módulos 41–60) e **Seção 4 · B2** (módulos 61–80), mesmo formato
+(3 lições + 1 diálogo, 28–34 itens, 4 checks/lição). A história continua: Ana é
+promovida, mora nos EUA, lidera projetos, viaja, faz planos de longo prazo e, no
+M80, vira mentora de uma brasileira recém-chegada. Inglês americano sempre.
+
+**Reciclagem deliberada (obrigatória no B1/B2):** cada diálogo reusa pelo menos
+8 itens de vocabulário de módulos anteriores (A1/A2/B1) usados naturalmente;
+exemplos das lições também reusam vocabulário antigo. Vocabulário novo nunca
+duplica item de nenhum módulo anterior (conferir com script global).
+
+### Progressão B1 (cumulativa sobre A1+A2)
+
+- **M41** present perfect continuous (have been doing; for/since; how long) — Ana promovida.
+- **M42** past perfect (had done) × past simple; narrativa com flashback.
+- **M43** reported speech: afirmações (said/told, backshift, mudanças de tempo/lugar).
+- **M44** passive voice presente/passado (is made, was built; by + agente).
+- **M45** second conditional (if + past, would); conselhos imaginários.
+- **M46** relative clauses: who/which/that/whose/where; defining × non-defining (vírgulas).
+- **M47** modals of deduction: must/might/may/can't be; certeza e especulação.
+- **M48** used to × would (hábitos do passado); be used to/get used to (reconhecimento guiado).
+- **M49** phrasal verbs expandidos (put off, bring up, get over, run out of, look after…).
+- **M50** gerund × infinitive avançado: stop/remember/forget/try/regret + -ing × to.
+- **M51** comparativos avançados: the more…, the better; much/far + comparativo; as…as reforçado.
+- **M52** future continuous (will be doing) e future perfect introdutório (will have done).
+- **M53** reuniões e trabalho em equipe: sugestões, concordar/discordar com educação, prazos.
+- **M54** saúde e estilo de vida: sintomas detalhados, hábitos, quantidades e conselhos.
+- **M55** viagem com problemas: reclamações educadas, perguntas indiretas (Do you know where…?).
+- **M56** dinheiro e moradia: banco, aluguel, contas, orçamento doméstico.
+- **M57** notícias e mídia: reported speech em manchetes, verbos say/tell/ask/claim.
+- **M58** meio ambiente e clima: causa/efeito (because of, due to, as a result), soluções.
+- **M59** relacionamentos e sentimentos: so/such, padrões com adjetivo, empatia.
+- **M60** simulado B1 + projeto: apresentação no trabalho e revisão integradora.
+
+### Progressão B2 (cumulativa sobre B1)
+
+- **M61** third conditional (if + had done, would have done); arrependimentos.
+- **M62** mixed conditionals; wish/if only (presente e passado).
+- **M63** passive avançada: is being done, has been done, modais na passiva, get passive (reconhecimento).
+- **M64** reported speech avançado: perguntas, ordens/pedidos, exceções do backshift.
+- **M65** modals perfeitos: must have, should have, could have, might have (dedução/arrependimento).
+- **M66** inversion introdutória: Never/Rarely/Seldom + auxiliar; Only when/then.
+- **M67** cleft sentences: What I need is…; It was Ana who…; ênfase.
+- **M68** linking words formais: however, nevertheless, furthermore, whereas, in contrast, consequently.
+- **M69** collocations: make/take/do/have + substantivo; adjetivos fortes (strong coffee, heavy rain).
+- **M70** phrasal verbs B2: come up with, put up with, look forward to, get away with, break down…
+- **M71** registro formal × informal: e-mails, hedging (tend to, somewhat), polidez estratégica.
+- **M72** liderança e negociação: apresentações, persuadir, compromissos, feedback.
+- **M73** ciência e tecnologia: causa/efeito formal, processos na passiva, dados e gráficos em palavras.
+- **M74** sociedade e cultura: argumentar, ensaio de opinião (estrutura), prós e contras.
+- **M75** notícias de crime e lei: passiva de reporte (is said to, is believed to), vocabulário jornalístico.
+- **M76** artes e entretenimento: resenhas, adjetivos graduáveis × extremos, recomendações.
+- **M77** dinheiro e investimento: risco, juros, condicionais em finanças, planos de aposentadoria.
+- **M78** viver fora: choque cultural, expressões idiomáticas comuns, identidade e pertencimento.
+- **M79** simulado B2: leitura, escuta, escrita argumentativa curta e fala — sem aval oficial.
+- **M80** projeto final e formatura B2: Ana mentora uma recém-chegada; revisão A1–B2 e próximos passos.

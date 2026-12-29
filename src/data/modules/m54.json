@@ -1,0 +1,602 @@
+{
+  "id": "m54",
+  "section": "B1",
+  "number": 54,
+  "title": "Saúde e estilo de vida",
+  "subtitle": "Sintomas detalhados, hábitos e conselhos com quantidades",
+  "goal": "Descrever sintomas com detalhe e falar de hábitos, comida e exercício com precisão.",
+  "canDo": [
+    "Descrevo sintomas como swollen, itchy e stiff",
+    "Falo de nutrição, porções e rotina de exercício",
+    "Dou conselhos com avoid, limit e regularly"
+  ],
+  "icon": "🥗",
+  "lessons": [
+    {
+      "title": "Sintomas com detalhe",
+      "focus": "symptom, swollen, itchy, stiff, exhausted",
+      "theory": [
+        "No consultório, detalhe ajuda: symptom é sintoma. Descreva o que sente: My ankle is swollen (meu tornozelo está inchado), my skin is itchy (minha pele está coçando), my neck is stiff (meu pescoço está duro/rígido), my tooth hurts (meu dente dói), my ear is ringing (meu ouvido está zumbindo). Um rash é uma erupção na pele, geralmente vermelha.",
+        "Medidas que o médico pede: blood pressure (pressão arterial). E um sintoma clássico de gripe: a sore throat (dor de garganta). O heart (coração) e a respiração: breathe é respirar; It's hard to breathe = está difícil respirar.",
+        "Cansaço também tem níveis: tired (cansado) e exhausted (exausto, bem mais forte). Combine com os tempos que você conhece: I have been feeling exhausted since Monday. E lembre: I have a headache, mas I feel dizzy — em geral, have para dor/doença (have a headache, have a fever) e feel para sensação (feel dizzy, feel tired)."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "“Estou com febre” é I have a fever (nos EUA, evite “I have a temperature”, mais britânico). E “pressão alta” é high blood pressure — não “high pressure” sozinho, que soa como pressão de pneu."
+      },
+      "examples": [
+        {
+          "en": "My ankle and foot are swollen, and it hurts when I walk.",
+          "pt": "Meu tornozelo e meu pé estão inchados, e dói quando ando."
+        },
+        {
+          "en": "Her skin is itchy, and she has a rash on her elbow.",
+          "pt": "A pele dela está coçando, e ela tem uma erupção no cotovelo."
+        },
+        {
+          "en": "At the clinic, the doctor checked my blood pressure and asked about my symptoms.",
+          "pt": "Na clínica, o médico mediu minha pressão arterial e perguntou sobre meus sintomas."
+        },
+        {
+          "en": "I have been feeling exhausted and in pain since Monday.",
+          "pt": "Estou me sentindo exausta e com dor desde segunda."
+        },
+        {
+          "en": "My neck is stiff and my forehead hurts because I slept badly.",
+          "pt": "Meu pescoço está duro e minha testa dói porque dormi mal."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "“My eyes are itchy” significa que os olhos estão…",
+          "options": [
+            "inchados",
+            "coçando",
+            "vermelhos de sono"
+          ],
+          "answer": 1,
+          "explanation": "Itchy = que coça, com coceira."
+        },
+        {
+          "prompt": "Complete: “The nurse will check your ___.”",
+          "options": [
+            "sore throat",
+            "rash",
+            "blood pressure"
+          ],
+          "answer": 2,
+          "explanation": "Check your blood pressure = medir sua pressão arterial."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Meu tornozelo está coçando.",
+            "Meu tornozelo está quebrado.",
+            "Meu tornozelo está inchado."
+          ],
+          "answer": 2,
+          "explanation": "Swollen = inchado.",
+          "audio": "My ankle is swollen."
+        },
+        {
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "I have exhausted since Monday.",
+            "I have been feeling exhausted since Monday.",
+            "I am exhaust since Monday."
+          ],
+          "answer": 1,
+          "explanation": "Sensação que continua desde segunda: present perfect continuous com since."
+        }
+      ]
+    },
+    {
+      "title": "Comida e rotina que sustentam",
+      "focus": "nutrition, balanced, portion, stretch, posture",
+      "theory": [
+        "Nutrition é nutrição. Uma refeição balanced (equilibrada) mistura protein (proteína), fiber (fibra), vitaminas (vitamins) e água. Junk food é comida pouco saudável, cheia de açúcar, sal, butter (manteiga) ou gordura — tasty (gostosa), mas melhor em porções pequenas: portion é porção.",
+        "Exercício também tem vocabulário próprio: stretch é alongar, stamina é resistência física e posture é postura. A routine (rotina) boa mistura os três: The more you stretch, the less stiff you feel. Repare no comparativo avançado trabalhando pela sua saúde.",
+        "Quantidades do A2 continuam úteis: a little sugar, a few vegetables, plenty of water. E comparações honestas: Homemade food is usually much healthier than junk food. Healthier é o comparativo de healthy (troca o y por i)."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "Healthy → healthier → the healthiest. Adjetivos terminados em -y trocam o y por i: happy → happier, busy → busier, healthy → healthier."
+      },
+      "examples": [
+        {
+          "en": "A balanced vegetarian meal has protein, fiber and vegetables.",
+          "pt": "Uma refeição vegetariana equilibrada tem proteína, fibra e vegetais."
+        },
+        {
+          "en": "I eat junk food, like a cookie, only in small portions.",
+          "pt": "Como comida pouco saudável, como um biscoito, só em porções pequenas."
+        },
+        {
+          "en": "Stretch every muscle for five minutes after your workout.",
+          "pt": "Alongue cada músculo por cinco minutos depois do treino."
+        },
+        {
+          "en": "Good posture protects your back, neck and waist.",
+          "pt": "Uma boa postura protege suas costas, seu pescoço e sua cintura."
+        },
+        {
+          "en": "My morning routine starts with the alarm clock, exercise and a healthy breakfast.",
+          "pt": "Minha rotina da manhã começa com o despertador, exercício e um café da manhã saudável."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual refeição é balanced?",
+          "options": [
+            "Só pizza e refrigerante",
+            "Proteína, fibra, vegetais e água",
+            "Só chocolate"
+          ],
+          "answer": 1,
+          "explanation": "Balanced = equilibrada: mistura proteína, fibra, vegetais e água."
+        },
+        {
+          "prompt": "Complete: “Homemade food is usually much ___ than junk food.”",
+          "options": [
+            "healthiest",
+            "more healthyer",
+            "healthier"
+          ],
+          "answer": 2,
+          "explanation": "Comparativo de healthy é healthier, reforçado por much."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "Sleep for five minutes after your workout.",
+            "Stretch for five minutes before your workout only.",
+            "Stretch for five minutes after your workout."
+          ],
+          "answer": 2,
+          "explanation": "Você ouviu stretch (alongue-se) depois do treino.",
+          "audio": "Stretch for five minutes after your workout."
+        },
+        {
+          "prompt": "“Small portions” são…",
+          "options": [
+            "porções pequenas",
+            "pratos caros",
+            "refeições rápidas"
+          ],
+          "answer": 0,
+          "explanation": "Portion = porção; small portions = porções pequenas."
+        }
+      ]
+    },
+    {
+      "title": "Conselhos que cabem na vida real",
+      "focus": "avoid, limit, reduce, regularly, fit",
+      "theory": [
+        "Conselho de saúde usa should, have to e imperativos — e verbos de ajuste: reduce (reduzir), avoid (evitar) e limit (limitar): Reduce sugar and salt. · Add more vegetables to your plate and eat less junk food. Calorie é a caloria, a unidade de energia dos alimentos: This snack has 200 calories.",
+        "Frequência com precisão: regularly (regularmente), daily (diariamente, todo dia). At least marca o mínimo: Exercise at least three times a week. E o objetivo de muita gente: stay fit (manter-se em forma) e cuidar da saúde mental: mental health, stress (estresse) e mood (humor) andam juntos.",
+        "Junte tudo em planos reais: By December, I will have reduced junk food in my diet, and I will be exercising regularly. Future perfect para a meta, future continuous para a cena — e um conselho honesto: small changes, over time, beat big promises."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "Less reduz sem verbo novo: eat less junk food, drink less coffee, spend less time on the phone. Combine com reduce/limit para conselhos completos."
+      },
+      "examples": [
+        {
+          "en": "You should reduce sugar and salty food.",
+          "pt": "Você deveria reduzir o açúcar e a comida salgada."
+        },
+        {
+          "en": "Avoid fried junk food during the week.",
+          "pt": "Evite comida pouco saudável frita durante a semana."
+        },
+        {
+          "en": "Limit your portions and fill half your bowl with vegetables.",
+          "pt": "Limite suas porções e encha metade da sua tigela com vegetais."
+        },
+        {
+          "en": "Go swimming regularly to stay fit and reduce stress.",
+          "pt": "Nade regularmente para se manter em forma e reduzir o estresse."
+        },
+        {
+          "en": "A regular bedtime improves your mood and your mental health.",
+          "pt": "Um horário regular de dormir melhora seu humor e sua saúde mental."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "O que é uma calorie?",
+          "options": [
+            "Uma unidade de energia dos alimentos",
+            "Um tipo de vitamina",
+            "Uma refeição pequena"
+          ],
+          "answer": 0,
+          "explanation": "Calorie mede a energia dos alimentos: This snack has 200 calories."
+        },
+        {
+          "prompt": "“Exercise regularly” significa exercitar-se…",
+          "options": [
+            "só uma vez",
+            "regularmente, com frequência constante",
+            "sem regras"
+          ],
+          "answer": 1,
+          "explanation": "Regularly = regularmente; não tem relação com “sem regras”."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Você deveria evitar comida pouco saudável durante a semana.",
+            "Você deveria comer mais comida pouco saudável.",
+            "Você deveria evitar vegetais durante a semana."
+          ],
+          "answer": 0,
+          "explanation": "Avoid junk food: evitar comida pouco saudável.",
+          "audio": "You should avoid junk food during the week."
+        },
+        {
+          "prompt": "Qual plano usa o future perfect corretamente?",
+          "options": [
+            "By December, I will have reduced sugar in my food.",
+            "By December, I will be reduce sugar in my food.",
+            "By December, I reduced sugar yesterday."
+          ],
+          "answer": 0,
+          "explanation": "Meta concluída até dezembro: will have reduced."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "symptom",
+      "pt": "sintoma",
+      "ipa": "/ˈsɪmptəm/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Fever is a common symptom of the flu.",
+      "examplePt": "Febre é um sintoma comum da gripe."
+    },
+    {
+      "en": "sore throat",
+      "pt": "dor de garganta",
+      "ipa": "/sɔːr θroʊt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I have a sore throat and a cough.",
+      "examplePt": "Estou com dor de garganta e tosse."
+    },
+    {
+      "en": "blood pressure",
+      "pt": "pressão arterial",
+      "ipa": "/blʌd ˈprɛʃər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "His blood pressure is high.",
+      "examplePt": "A pressão arterial dele está alta."
+    },
+    {
+      "en": "heart",
+      "pt": "coração",
+      "ipa": "/hɑːrt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Exercise is good for your heart.",
+      "examplePt": "Exercício faz bem para o coração."
+    },
+    {
+      "en": "joint",
+      "pt": "articulação",
+      "ipa": "/dʒɔɪnt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "My knee joint hurts when I run.",
+      "examplePt": "A articulação do meu joelho dói quando corro."
+    },
+    {
+      "en": "breathe",
+      "pt": "respirar",
+      "ipa": "/brið/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Breathe slowly and relax.",
+      "examplePt": "Respire devagar e relaxe."
+    },
+    {
+      "en": "swollen",
+      "pt": "inchado",
+      "ipa": "/ˈswoʊlən/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "My foot is swollen today.",
+      "examplePt": "Meu pé está inchado hoje."
+    },
+    {
+      "en": "itchy",
+      "pt": "que coça, com coceira",
+      "ipa": "/ˈɪtʃi/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "My eyes are itchy in the spring.",
+      "examplePt": "Meus olhos coçam na primavera."
+    },
+    {
+      "en": "rash",
+      "pt": "erupção na pele",
+      "ipa": "/ræʃ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "He has a rash on his arm.",
+      "examplePt": "Ele tem uma erupção no braço."
+    },
+    {
+      "en": "stiff",
+      "pt": "duro, rígido",
+      "ipa": "/stɪf/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "My neck is stiff this morning.",
+      "examplePt": "Meu pescoço está duro esta manhã."
+    },
+    {
+      "en": "nauseous",
+      "pt": "enjoado, com náusea",
+      "ipa": "/ˈnɔːʃəs/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "I feel nauseous after lunch.",
+      "examplePt": "Sinto enjoo depois do almoço."
+    },
+    {
+      "en": "meditation",
+      "pt": "meditação",
+      "ipa": "/ˌmɛdɪˈteɪʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Meditation is part of her morning routine.",
+      "examplePt": "A meditação faz parte da rotina da manhã dela."
+    },
+    {
+      "en": "nutrition",
+      "pt": "nutrição",
+      "ipa": "/nuˈtrɪʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Good nutrition gives you energy.",
+      "examplePt": "Uma boa nutrição dá energia."
+    },
+    {
+      "en": "protein",
+      "pt": "proteína",
+      "ipa": "/ˈproʊtin/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Eggs have a lot of protein.",
+      "examplePt": "Ovos têm muita proteína."
+    },
+    {
+      "en": "vitamin",
+      "pt": "vitamina",
+      "ipa": "/ˈvaɪtəmɪn/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Oranges have vitamin C.",
+      "examplePt": "Laranjas têm vitamina C."
+    },
+    {
+      "en": "fiber",
+      "pt": "fibra",
+      "ipa": "/ˈfaɪbər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Vegetables are rich in fiber.",
+      "examplePt": "Vegetais são ricos em fibra."
+    },
+    {
+      "en": "balanced",
+      "pt": "equilibrado",
+      "ipa": "/ˈbælənst/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "She eats a balanced diet.",
+      "examplePt": "Ela segue uma dieta equilibrada."
+    },
+    {
+      "en": "junk food",
+      "pt": "comida pouco saudável, besteira",
+      "ipa": "/dʒʌŋk fud/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Junk food is cheap but unhealthy.",
+      "examplePt": "Comida pouco saudável é barata, mas pouco saudável."
+    },
+    {
+      "en": "stretch",
+      "pt": "alongar, alongar-se",
+      "ipa": "/strɛtʃ/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "Stretch before you run.",
+      "examplePt": "Alongue-se antes de correr."
+    },
+    {
+      "en": "stamina",
+      "pt": "resistência física",
+      "ipa": "/ˈstæmɪnə/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Running builds stamina over time.",
+      "examplePt": "Correr desenvolve resistência física com o tempo."
+    },
+    {
+      "en": "posture",
+      "pt": "postura",
+      "ipa": "/ˈpɑːstʃər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Sit with good posture.",
+      "examplePt": "Sente-se com boa postura."
+    },
+    {
+      "en": "portion",
+      "pt": "porção",
+      "ipa": "/ˈpɔːrʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "A small portion is enough.",
+      "examplePt": "Uma porção pequena é suficiente."
+    },
+    {
+      "en": "stress",
+      "pt": "estresse",
+      "ipa": "/strɛs/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Work stress affects my sleep.",
+      "examplePt": "O estresse do trabalho afeta meu sono."
+    },
+    {
+      "en": "mood",
+      "pt": "humor",
+      "ipa": "/mud/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Music improves my mood.",
+      "examplePt": "Música melhora meu humor."
+    },
+    {
+      "en": "mental",
+      "pt": "mental",
+      "ipa": "/ˈmɛntəl/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "Mental health is as important as physical health.",
+      "examplePt": "Saúde mental é tão importante quanto saúde física."
+    },
+    {
+      "en": "calorie",
+      "pt": "caloria",
+      "ipa": "/ˈkæləri/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "This snack has 200 calories.",
+      "examplePt": "Este lanche tem 200 calorias."
+    },
+    {
+      "en": "healthy eating",
+      "pt": "alimentação saudável",
+      "ipa": "/ˈhɛlθi ˈitɪŋ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Healthy eating gives you more energy.",
+      "examplePt": "Alimentação saudável dá mais energia."
+    },
+    {
+      "en": "limit",
+      "pt": "limitar; limite",
+      "ipa": "/ˈlɪmɪt/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Limit your time on the phone at night.",
+      "examplePt": "Limite seu tempo no celular à noite."
+    },
+    {
+      "en": "appetite",
+      "pt": "apetite",
+      "ipa": "/ˈæpətaɪt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Exercise improves my appetite.",
+      "examplePt": "Exercício melhora meu apetite."
+    },
+    {
+      "en": "weight loss",
+      "pt": "perda de peso",
+      "ipa": "/weɪt lɔːs/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Healthy weight loss takes time.",
+      "examplePt": "Perda de peso saudável leva tempo."
+    },
+    {
+      "en": "regularly",
+      "pt": "regularmente",
+      "ipa": "/ˈrɛɡjələrli/",
+      "pos": "advérbio",
+      "lesson": 3,
+      "exampleEn": "She exercises regularly.",
+      "examplePt": "Ela se exercita regularmente."
+    },
+    {
+      "en": "fit",
+      "pt": "em forma",
+      "ipa": "/fɪt/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "He stays fit with walks every day.",
+      "examplePt": "Ele se mantém em forma com caminhadas todos os dias.",
+      "note": "Stay fit / keep fit = manter-se em forma."
+    }
+  ],
+  "dialogue": {
+    "title": "No consultório",
+    "setting": "Ana vai a um checkup de rotina e conversa com a médica sobre cansaço e hábitos.",
+    "lines": [
+      {
+        "speaker": "Doctor",
+        "en": "Hello, Ana. How have you been feeling lately?",
+        "pt": "Olá, Ana. Como você tem se sentido ultimamente?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "I have been feeling exhausted since last month, my neck is often stiff, and I also have backache.",
+        "pt": "Tenho me sentido exausta desde o mês passado, meu pescoço está duro com frequência, e também tenho dor nas costas."
+      },
+      {
+        "speaker": "Doctor",
+        "en": "Let me check your blood pressure. You sneeze a lot — do you have a runny nose? Do you sleep well?",
+        "pt": "Deixe-me medir sua pressão arterial. Você espirra muito — está com o nariz escorrendo? Você dorme bem?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Not really. I work on my computer all day, my wrist hurts, and I sometimes have an earache.",
+        "pt": "Não muito. Trabalho no computador o dia todo, meu pulso dói, e às vezes tenho dor de ouvido."
+      },
+      {
+        "speaker": "Doctor",
+        "en": "Your blood pressure is fine and your chest sounds clear, but stress and poor posture can cause these symptoms.",
+        "pt": "Sua pressão arterial está boa e seu peito soa limpo, mas o estresse e a má postura podem causar esses sintomas."
+      },
+      {
+        "speaker": "Ana",
+        "en": "What should I do? I exercise at the gym twice a week and go hiking on Sundays.",
+        "pt": "O que devo fazer? Faço exercício na academia duas vezes por semana e faço trilhas aos domingos."
+      },
+      {
+        "speaker": "Doctor",
+        "en": "Good. Stretch regularly, drink less coffee, and eat a more balanced diet with protein, fiber and grilled fish.",
+        "pt": "Bom. Alongue-se regularmente, tome menos café e coma uma dieta mais equilibrada, com proteína, fibra e peixe grelhado."
+      },
+      {
+        "speaker": "Ana",
+        "en": "And junk food? I love spicy pizza on weekends, and I am not allergic to cheese.",
+        "pt": "E a comida pouco saudável? Adoro pizza apimentada nos fins de semana, e não sou alérgica a queijo."
+      },
+      {
+        "speaker": "Doctor",
+        "en": "Small portions are fine. The more balanced your routine is, the better your mood and energy will be while you recover.",
+        "pt": "Porções pequenas tudo bem. Quanto mais equilibrada for sua rotina, melhor serão seu humor e sua energia enquanto você se recupera."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Thank you, doctor. Do I need a prescription or a pill? By next month, I will have changed my routine.",
+        "pt": "Obrigada, doutora. Preciso de uma receita ou de um comprimido? Até o mês que vem, já terei mudado minha rotina."
+      },
+      {
+        "speaker": "Doctor",
+        "en": "No pill for now, and avoid a painkiller every day. Come back in three months, and take care of your mental health too.",
+        "pt": "Nenhum comprimido por enquanto, e evite analgésico todo dia. Volte em três meses e cuide da sua saúde mental também."
+      }
+    ]
+  }
+}

@@ -1,0 +1,607 @@
+{
+  "id": "m71",
+  "section": "B2",
+  "number": 71,
+  "title": "Formal ou informal? O registro certo",
+  "subtitle": "E-mails, hedging e polidez estratégica",
+  "goal": "Escolher o registro certo para cada pessoa e situação: escrever e-mails formais completos, suavizar afirmações com hedging e fazer pedidos difíceis com polidez estratégica.",
+  "canDo": [
+    "Escrevo um e-mail formal com abertura, objetivo claro e fecho adequado",
+    "Suavizo afirmações com tend to, somewhat, seem e apparently",
+    "Faço pedidos difíceis de forma indireta e educada",
+    "Reconheço quando o registro informal é o certo — e quando ele atrapalha"
+  ],
+  "icon": "✉️",
+  "lessons": [
+    {
+      "title": "O e-mail formal, peça por peça",
+      "focus": "Dear Ms. Carter, · concerning · Sincerely,",
+      "theory": [
+        "Registro (register) é o 'tom de roupa' da língua: a mesma mensagem pode ir de terno ou de camiseta. No registro formal, evitamos contrações demais, gírias e exclamações em excesso, e preferimos frases completas e vocabulário preciso. Gíria é slang: slang combina com amigos, não com a gerente. Antes de escrever, pergunte: quem é o recipient (destinatário)? Qual é a minha relação com essa pessoa? Um e-mail para a sua manager pede um tom; uma mensagem para o Tom, outro.",
+        "A estrutura do e-mail formal tem peças fixas. Antes da greeting, a subject line (linha de assunto) resume o tema: Subject: Meeting on Friday. A greeting (saudação) é Dear + título + sobrenome: Dear Ms. Carter, · Dear Mr. Lee, · Dear Dr. Santos. Na primeira frase, diga o objetivo: I am writing concerning… (Escrevo a respeito de…) ou I am writing to inquire about… (Escrevo para pedir informações sobre…). Concerning é uma versão formal de about (regarding, que você já conhece, faz o mesmo papel), e inquire é o equivalente formal de ask — no inglês americano, escreve-se inquire, com i. Para pedir algo, request funciona como substantivo e verbo: a request (uma solicitação), to request (solicitar). Um detalhe prático: a clear heading and careful spelling make the message easy to read (um título claro e a ortografia cuidadosa tornam a mensagem fácil de ler).",
+        "O fecho também tem fórmula: Thank you for your time. (Obrigado pelo seu tempo.) e depois Sincerely, (Atenciosamente,) ou Best regards, (Saudações, — regards são cumprimentos). Abaixo, o sender (remetente) assina o nome completo. Compare com o informal: Hi Tom, Thanks a lot! See you soon. — perfeito para um amigo, arriscado para uma chefe que você mal conhece. Registro não é certo ou errado: é adequado ou inadequado para a situação."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Nunca escreva Dear Mr. Tom: depois de Mr./Ms. vem o sobrenome, nunca o primeiro nome. E Ms. /mɪz/ é o título neutro para mulheres — não revela estado civil e é a escolha segura no trabalho. 'Prezado' não se traduz palavra por palavra: o Dear já faz esse papel."
+      },
+      "examples": [
+        {
+          "en": "Dear Ms. Carter, I am writing concerning the new job. I would like to apply for the part-time position.",
+          "pt": "Prezada Sra. Carter, escrevo a respeito da vaga de emprego. Gostaria de me candidatar à vaga de meio período."
+        },
+        {
+          "en": "I would like to inquire about the opening hours of the office and the training for new employees.",
+          "pt": "Gostaria de pedir informações sobre o horário de funcionamento do escritório e o treinamento para novos funcionários."
+        },
+        {
+          "en": "Could you please attach the price list and confirm my email address?",
+          "pt": "Você poderia, por favor, anexar a lista de preços e confirmar meu endereço de e-mail?"
+        },
+        {
+          "en": "Thank you for your time, and best wishes to your daughter. Sincerely, Ana",
+          "pt": "Obrigada pelo seu tempo, e votos de felicidade para sua filha. Atenciosamente, Ana"
+        },
+        {
+          "en": "Hi Tom, thanks a lot for your help yesterday! My husband and I are having a get-together on Saturday — come along if you can!",
+          "pt": "Oi, Tom, muito obrigada pela sua ajuda ontem! Meu marido e eu vamos fazer uma reuniãozinha no sábado — venha junto se puder!",
+          "note": "informal: saudação curta, exclamação e despedida de amigo"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual abertura é formal e adequada para a gerente, Ms. Lee?",
+          "options": [
+            "Hi Lee!",
+            "Dear Ms. Lee,",
+            "Hey Ms. Lee!!!"
+          ],
+          "answer": 1,
+          "explanation": "Dear + título (Ms.) + sobrenome é a saudação formal padrão. Hi e Hey são informais."
+        },
+        {
+          "prompt": "Complete: 'I am writing to ___ about the job.'",
+          "options": [
+            "inquire",
+            "inquiry",
+            "inquires to"
+          ],
+          "answer": 0,
+          "explanation": "Depois de to vem o verbo na forma base: to inquire about (pedir informações sobre). Inquiry é o substantivo."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Olá, Sr. Lee, obrigado pelo seu telefonema.",
+            "Prezado Sr. Lee, obrigado pela visita.",
+            "Prezado Sr. Lee, obrigado pelo seu e-mail."
+          ],
+          "answer": 2,
+          "explanation": "Dear Mr. Lee, thank you for your email. = Prezado Sr. Lee, obrigado pelo seu e-mail.",
+          "audio": "Dear Mr. Lee, thank you for your email."
+        },
+        {
+          "prompt": "Qual fecho combina com um e-mail formal?",
+          "options": [
+            "Thanks a bunch!",
+            "See ya!",
+            "Sincerely,"
+          ],
+          "answer": 2,
+          "explanation": "Sincerely, é o fecho formal clássico. Thanks a bunch e See ya são bem informais."
+        }
+      ]
+    },
+    {
+      "title": "Hedging: suavizar sem mentir",
+      "focus": "tend to · somewhat · seem · apparently",
+      "theory": [
+        "Hedging é a arte de colocar uma 'cerca' em volta do que você afirma, para não dizer mais do que você sabe. Compare: All students hate homework. (Todos os alunos odeiam lição de casa — absoluto e provavelmente falso) com Students tend to prefer free time. (Os alunos tendem a preferir tempo livre — tend to + verbo mostra uma tendência, não uma lei). No trabalho e na escrita acadêmica, hedging não é fraqueza: é precisão.",
+        "As ferramentas principais: tend to (tender a) · in general (em geral) · to some extent (até certo ponto) · somewhat (um tanto, de certa forma) e fairly (razoavelmente, bastante) antes de adjetivos · seem (parecer): The plan seems risky. E dois advérbios que brasileiros confundem: apparently (aparentemente, pelo que se vê ou ouviu dizer) × presumably (presumivelmente, pelo que se supõe logicamente). Apparently, the office is closed — eu vi a porta fechada. Presumably, he is at home — eu suponho, sem ter visto.",
+        "Quando os dados falam, use indicate (indicar, sugerir): The results indicate that customers are happier. Indicate é mais cauteloso que 'provar' — e ser cautious (cauteloso) com conclusões é sinal de maturidade em inglês. Pense numa escala de certeza: definitely (com certeza) > probably (provavelmente) > presumably (presumivelmente) > possibly/maybe (talvez). Escolha o degrau que a sua evidência realmente sustenta. Pense num anúncio: an advertisement may claim that a product is popular, but a cautious person checks the evidence (um anúncio pode afirmar que um produto é popular, mas uma pessoa cautelosa verifica a evidência)."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não traduza todo 'acho que' por I think repetido dez vezes. Varie: It seems that…, In general…, People tend to…. E somewhat não é resposta para 'como você está?': ele suaviza adjetivos — somewhat tired (um tanto cansado), somewhat difficult (um tanto difícil)."
+      },
+      "examples": [
+        {
+          "en": "Our customers tend to buy more on weekends, especially when shoes are for sale.",
+          "pt": "Nossos clientes tendem a comprar mais nos fins de semana, especialmente quando os sapatos estão em promoção."
+        },
+        {
+          "en": "The new plan seems somewhat risky, but our designer is creative and responsible.",
+          "pt": "O novo plano parece um tanto arriscado, mas nossa designer é criativa e responsável."
+        },
+        {
+          "en": "In general, the team works well together, and new colleagues tend to join our lunch group on Fridays.",
+          "pt": "Em geral, a equipe trabalha bem junta, e novos colegas tendem a se juntar ao nosso grupo de almoço às sextas-feiras."
+        },
+        {
+          "en": "The results indicate that customers are happier this year and read our magazine more often.",
+          "pt": "Os resultados indicam que os clientes estão mais felizes este ano e leem nossa revista com mais frequência."
+        },
+        {
+          "en": "Apparently, many employees will take a vacation in July, so the office may close early on Fridays.",
+          "pt": "Pelo visto, muitos funcionários vão tirar férias em julho, então o escritório pode fechar cedo às sextas-feiras.",
+          "note": "apparently = pelo que se vê/ouviu; presumably seria só uma suposição"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual frase suaviza a afirmação absoluta 'All students hate homework'?",
+          "options": [
+            "Students tend to prefer free time.",
+            "All students definitely hate homework.",
+            "Students never do homework."
+          ],
+          "answer": 0,
+          "explanation": "Tend to mostra tendência, não regra absoluta. Definitely e never deixam a frase ainda mais absoluta."
+        },
+        {
+          "prompt": "'The room is somewhat cold' significa que a sala está…",
+          "options": [
+            "muito fria",
+            "um tanto fria",
+            "nada fria"
+          ],
+          "answer": 1,
+          "explanation": "Somewhat suaviza o adjetivo: um tanto fria, de certa forma fria."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Em geral, as pessoas trabalham melhor à noite.",
+            "Em geral, as pessoas tendem a trabalhar melhor de manhã.",
+            "Todas as pessoas trabalham de manhã."
+          ],
+          "answer": 1,
+          "explanation": "In general, people tend to work better in the morning. = Em geral, as pessoas tendem a trabalhar melhor de manhã.",
+          "audio": "In general, people tend to work better in the morning."
+        },
+        {
+          "prompt": "Complete: '___, the meeting was canceled; I saw the email.'",
+          "options": [
+            "Presumably",
+            "Apparently",
+            "To some extent"
+          ],
+          "answer": 1,
+          "explanation": "Você viu o e-mail, ou seja, há evidência: apparently (pelo visto). Presumably seria uma suposição sem ver nada."
+        }
+      ]
+    },
+    {
+      "title": "Polidez estratégica: pedidos difíceis",
+      "focus": "I was wondering if… · apologize for · follow up",
+      "theory": [
+        "Quanto maior o pedido, mais indireta a frase. A fórmula de ouro é I was wondering if… (Eu estava me perguntando se… / Queria saber se…): I was wondering if you could check this document today. O passado was não é passado de verdade — é distância educada, como o nosso 'você poderia…?'. Outras fórmulas: Would it be possible to…? (Seria possível…?) e Would you mind + verbo-ing? (Você se importaria de…?): Would you mind sending the file?",
+        "Agradecer e se desculpar também têm fórmulas formais: I would appreciate it if you could reply by Friday. (Eu agradeceria se você pudesse responder até sexta — appreciate você já conhece) · I am grateful for your help. (Sou grata pela sua ajuda) · I apologize for the inconvenience. (Peço desculpas pelo transtorno — apologize for + substantivo ou verbo-ing). Tudo isso é courtesy (cortesia, educação no trato): pequenas fórmulas que protegem a relação. E dois verbos de e-mail profissional: clarify (esclarecer) e confirm (confirmar): Could you clarify this point? Please confirm the date.",
+        "Para retomar um assunto sem parecer cobrança agressiva, use follow up (acompanhar, retomar o contato): I am following up on my email from Monday. Para mudar uma data: reschedule (remarcar) + at your convenience (quando for conveniente para você). E as discussed (conforme conversado) conecta o e-mail a uma conversa anterior: As discussed, I will send the presentation tomorrow. Polidez estratégica não é enrolação: é conseguir o que você precisa sem criar atrito."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "'Please' sozinho não salva uma ordem: Send me the file, please ainda soa seco para um chefe. E evite I want em pedidos formais — troque por I would like ou I was wondering if…. No inglês americano, apologize e organize levam z."
+      },
+      "examples": [
+        {
+          "en": "I was wondering if you could check the attachment today and tell me if the heading is clear.",
+          "pt": "Queria saber se você poderia verificar o anexo hoje e me dizer se o título está claro."
+        },
+        {
+          "en": "I would appreciate it if you could reply by Friday, because the announcement goes out on Monday morning.",
+          "pt": "Eu agradeceria se você pudesse responder até sexta-feira, porque o anúncio sai na segunda de manhã."
+        },
+        {
+          "en": "I apologize for the inconvenience; the meeting had to move to half past three.",
+          "pt": "Peço desculpas pelo transtorno; a reunião precisou mudar para as três e meia.",
+          "note": "apologize for + substantivo"
+        },
+        {
+          "en": "As discussed recently, I will send the presentation tomorrow morning.",
+          "pt": "Conforme conversamos recentemente, enviarei a apresentação amanhã de manhã."
+        },
+        {
+          "en": "My diary is completely full this week. Could we reschedule our meeting at your convenience?",
+          "pt": "Minha agenda está completamente cheia esta semana. Podemos remarcar nossa reunião para quando for conveniente para você?"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual é o pedido mais polido para a sua gerente?",
+          "options": [
+            "Send me the document today.",
+            "I was wondering if you could send me the document today.",
+            "You must send me the document today."
+          ],
+          "answer": 1,
+          "explanation": "I was wondering if you could… é indireto e educado. As outras soam como ordem."
+        },
+        {
+          "prompt": "Complete: 'I apologize ___ the delay.'",
+          "options": [
+            "for",
+            "to",
+            "with"
+          ],
+          "answer": 0,
+          "explanation": "Apologize for + o motivo: apologize for the delay (pedir desculpas pelo atraso)."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Eu agradeceria se você pudesse cancelar a data.",
+            "Queria saber se você pode mudar a data.",
+            "Eu agradeceria se você pudesse confirmar a data."
+          ],
+          "answer": 2,
+          "explanation": "I would appreciate it if you could confirm the date. = Eu agradeceria se você pudesse confirmar a data.",
+          "audio": "I would appreciate it if you could confirm the date."
+        },
+        {
+          "prompt": "Num e-mail, 'I am following up on my message' significa…",
+          "options": [
+            "estou retomando o contato sobre a minha mensagem",
+            "estou desistindo da minha mensagem",
+            "estou seguindo você na rua"
+          ],
+          "answer": 0,
+          "explanation": "Follow up é acompanhar/retomar um assunto pendente, sem cobrar de forma agressiva."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "subject line",
+      "pt": "linha de assunto (do e-mail)",
+      "ipa": "/ˈsʌbdʒɪkt laɪn/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The subject line says 'Meeting on Friday'.",
+      "examplePt": "A linha de assunto diz 'Reunião na sexta-feira'.",
+      "note": "resume o tema do e-mail"
+    },
+    {
+      "en": "slang",
+      "pt": "gíria",
+      "ipa": "/slæŋ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Slang is fine with friends, not in a formal email.",
+      "examplePt": "Gíria tudo bem com amigos, não num e-mail formal."
+    },
+    {
+      "en": "greeting",
+      "pt": "saudação",
+      "ipa": "/ˈɡritɪŋ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Dear Ms. Lee is a formal greeting.",
+      "examplePt": "'Dear Ms. Lee' é uma saudação formal."
+    },
+    {
+      "en": "recipient",
+      "pt": "destinatário(a)",
+      "ipa": "/rɪˈsɪpiənt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Who is the recipient of this email?",
+      "examplePt": "Quem é o destinatário deste e-mail?"
+    },
+    {
+      "en": "sender",
+      "pt": "remetente",
+      "ipa": "/ˈsɛndɚ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The sender signed her full name.",
+      "examplePt": "A remetente assinou o nome completo."
+    },
+    {
+      "en": "concerning",
+      "pt": "a respeito de",
+      "ipa": "/kənˈsɝnɪŋ/",
+      "pos": "preposição",
+      "lesson": 1,
+      "exampleEn": "I am writing concerning the meeting.",
+      "examplePt": "Escrevo a respeito da reunião.",
+      "note": "versão formal de about; regarding faz o mesmo papel"
+    },
+    {
+      "en": "inquire",
+      "pt": "pedir informações, perguntar formalmente",
+      "ipa": "/ɪnˈkwaɪɚ/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "I would like to inquire about the course.",
+      "examplePt": "Gostaria de pedir informações sobre o curso.",
+      "note": "inquire about; grafia americana com i"
+    },
+    {
+      "en": "request",
+      "pt": "solicitação; solicitar",
+      "ipa": "/rɪˈkwɛst/",
+      "pos": "substantivo/verbo",
+      "lesson": 1,
+      "exampleEn": "She made a request for more time.",
+      "examplePt": "Ela fez uma solicitação de mais tempo."
+    },
+    {
+      "en": "sincerely",
+      "pt": "atenciosamente (fecho de e-mail)",
+      "ipa": "/sɪnˈsɪrli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "Thank you. Sincerely, Ana",
+      "examplePt": "Obrigada. Atenciosamente, Ana"
+    },
+    {
+      "en": "regards",
+      "pt": "saudações, cumprimentos",
+      "ipa": "/rɪˈɡɑrdz/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Best regards, Ana",
+      "examplePt": "Saudações, Ana",
+      "note": "quase sempre no plural, no fecho do e-mail"
+    },
+    {
+      "en": "tend to",
+      "pt": "tender a",
+      "ipa": "/tɛnd tə/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "People tend to work better in the morning.",
+      "examplePt": "As pessoas tendem a trabalhar melhor de manhã.",
+      "note": "tend to + verbo na forma base"
+    },
+    {
+      "en": "somewhat",
+      "pt": "um tanto, de certa forma",
+      "ipa": "/ˈsʌmwʌt/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "The plan is somewhat risky.",
+      "examplePt": "O plano é um tanto arriscado."
+    },
+    {
+      "en": "fairly",
+      "pt": "razoavelmente, bastante",
+      "ipa": "/ˈfɛrli/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "The test was fairly difficult.",
+      "examplePt": "A prova foi razoavelmente difícil."
+    },
+    {
+      "en": "presumably",
+      "pt": "presumivelmente",
+      "ipa": "/prɪˈzuməbli/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "Presumably, he is at home now.",
+      "examplePt": "Presumivelmente, ele está em casa agora.",
+      "note": "suposição lógica, sem evidência direta"
+    },
+    {
+      "en": "apparently",
+      "pt": "aparentemente, pelo visto",
+      "ipa": "/əˈpɛrəntli/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "Apparently, the office is closed today.",
+      "examplePt": "Pelo visto, o escritório está fechado hoje.",
+      "note": "pelo que se vê ou se ouviu dizer"
+    },
+    {
+      "en": "seem",
+      "pt": "parecer",
+      "ipa": "/sim/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "The team seems happy with the plan.",
+      "examplePt": "A equipe parece feliz com o plano.",
+      "note": "seem + adjetivo; it seems that…"
+    },
+    {
+      "en": "indicate",
+      "pt": "indicar, sugerir",
+      "ipa": "/ˈɪndɪkeɪt/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "The results indicate that the price is lower.",
+      "examplePt": "Os resultados indicam que o preço está mais baixo."
+    },
+    {
+      "en": "cautious",
+      "pt": "cauteloso",
+      "ipa": "/ˈkɔʃəs/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "Be cautious with absolute statements.",
+      "examplePt": "Seja cauteloso com afirmações absolutas."
+    },
+    {
+      "en": "in general",
+      "pt": "em geral",
+      "ipa": "/ɪn ˈdʒɛnərəl/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "In general, I like my job.",
+      "examplePt": "Em geral, eu gosto do meu trabalho."
+    },
+    {
+      "en": "to some extent",
+      "pt": "até certo ponto",
+      "ipa": "/tə sʌm ɪkˈstɛnt/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "To some extent, she is right.",
+      "examplePt": "Até certo ponto, ela está certa."
+    },
+    {
+      "en": "courtesy",
+      "pt": "cortesia, educação no trato",
+      "ipa": "/ˈkɝtəsi/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "A little courtesy makes a request easier to accept.",
+      "examplePt": "Um pouco de cortesia torna um pedido mais fácil de aceitar."
+    },
+    {
+      "en": "grateful",
+      "pt": "grato",
+      "ipa": "/ˈɡreɪtfəl/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "I am grateful for your help.",
+      "examplePt": "Sou grata pela sua ajuda.",
+      "note": "grateful for + substantivo"
+    },
+    {
+      "en": "apologize",
+      "pt": "pedir desculpas",
+      "ipa": "/əˈpɑlədʒaɪz/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "I apologize for the delay.",
+      "examplePt": "Peço desculpas pelo atraso.",
+      "note": "apologize for; grafia americana com z"
+    },
+    {
+      "en": "inconvenience",
+      "pt": "inconveniente, transtorno",
+      "ipa": "/ˌɪnkənˈvinjəns/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Sorry for the inconvenience.",
+      "examplePt": "Desculpe pelo transtorno."
+    },
+    {
+      "en": "clarify",
+      "pt": "esclarecer",
+      "ipa": "/ˈklærəfaɪ/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Could you clarify this point?",
+      "examplePt": "Você poderia esclarecer este ponto?"
+    },
+    {
+      "en": "confirm",
+      "pt": "confirmar",
+      "ipa": "/kənˈfɝm/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Please confirm the date of the meeting.",
+      "examplePt": "Por favor, confirme a data da reunião."
+    },
+    {
+      "en": "reschedule",
+      "pt": "remarcar",
+      "ipa": "/riˈskɛdʒəl/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Can we reschedule the meeting for Monday?",
+      "examplePt": "Podemos remarcar a reunião para segunda-feira?"
+    },
+    {
+      "en": "follow up",
+      "pt": "acompanhar, retomar o contato",
+      "ipa": "/ˈfɑloʊ ʌp/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "I am following up on my email from Monday.",
+      "examplePt": "Estou retomando o contato sobre meu e-mail de segunda-feira.",
+      "note": "follow up on + assunto"
+    },
+    {
+      "en": "at your convenience",
+      "pt": "quando for conveniente para você",
+      "ipa": "/ət jʊr kənˈvinjəns/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Please reply at your convenience.",
+      "examplePt": "Por favor, responda quando for conveniente para você."
+    },
+    {
+      "en": "I was wondering if",
+      "pt": "queria saber se (pedido polido)",
+      "ipa": "/aɪ wəz ˈwʌndərɪŋ ɪf/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "I was wondering if you could help me.",
+      "examplePt": "Queria saber se você poderia me ajudar."
+    },
+    {
+      "en": "as discussed",
+      "pt": "conforme conversado",
+      "ipa": "/æz dɪˈskʌst/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "As discussed, I will send the document tomorrow.",
+      "examplePt": "Conforme conversado, enviarei o documento amanhã."
+    }
+  ],
+  "dialogue": {
+    "title": "O e-mail que quase foi 'Hey boss'",
+    "setting": "No escritório, Ana pede a ajuda de Tom para revisar um e-mail importante para a gerente, Ms. Lee.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Tom, can you look at this email? My employer asked me to confirm my new shift before lunch.",
+        "pt": "Tom, você pode olhar este e-mail? Meu empregador me pediu para confirmar meu novo turno antes do almoço."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Sure. Hmm, 'Hey boss, I cannot work overtime on Friday' is too informal for Ms. Lee.",
+        "pt": "Claro. Hum, 'Hey boss, I cannot work overtime on Friday' é informal demais para a Sra. Lee."
+      },
+      {
+        "speaker": "Ana",
+        "en": "You're right. How about 'Dear Ms. Lee, I am writing concerning my full-time position and the presentation on Friday'?",
+        "pt": "Você tem razão. Que tal 'Prezada Sra. Lee, escrevo a respeito do meu cargo em tempo integral e da apresentação de sexta-feira'?"
+      },
+      {
+        "speaker": "Tom",
+        "en": "Much better. Mention the reminder you received, but use hedging. Don't say the schedule is impossible.",
+        "pt": "Muito melhor. Mencione o lembrete que você recebeu, mas use hedging. Não diga que o horário é impossível."
+      },
+      {
+        "speaker": "Ana",
+        "en": "'The team is somewhat busy this week, and I tend to need two days to achieve a careful result with documents like this.'",
+        "pt": "'A equipe está um tanto ocupada esta semana, e eu tendo a precisar de dois dias para alcançar um resultado cuidadoso com documentos como este.'"
+      },
+      {
+        "speaker": "Tom",
+        "en": "Good. Now make a polite request for permission, not an order.",
+        "pt": "Bom. Agora faça um pedido polido de permissão, não uma ordem."
+      },
+      {
+        "speaker": "Ana",
+        "en": "'I was wondering if I could leave early on Friday. I apologize for the inconvenience; my daughter has a doctor's appointment.'",
+        "pt": "'Queria saber se eu poderia sair mais cedo na sexta-feira. Peço desculpas pelo transtorno; minha filha tem uma consulta médica.'"
+      },
+      {
+        "speaker": "Tom",
+        "en": "Perfect. Add 'at your convenience', attach the timetable, and close with 'Sincerely, Ana.'",
+        "pt": "Perfeito. Acrescente 'quando for conveniente para você', anexe o horário e feche com 'Atenciosamente, Ana'."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Done! I also wrote 'as discussed' and checked every capital letter in her email address twice.",
+        "pt": "Pronto! Também escrevi 'conforme conversado' e verifiquei cada letra maiúscula do endereço de e-mail dela duas vezes."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Look, she already replied: 'Thank you for your email. Monday morning is fine. Please put the documents in the shared folder.'",
+        "pt": "Olha, ela já respondeu: 'Obrigada pelo seu e-mail. Segunda de manhã está ótimo. Por favor, coloque os documentos na pasta compartilhada.'"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Great! The meeting is on Monday now, so I can say yes to Maya's get-together on Saturday. Thank you for your help!",
+        "pt": "Ótimo! A reunião agora é na segunda, então posso dizer sim para a reuniãozinha da Maya no sábado. Obrigada pela ajuda!"
+      }
+    ]
+  }
+}

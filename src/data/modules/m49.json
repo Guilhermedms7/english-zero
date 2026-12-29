@@ -1,0 +1,641 @@
+{
+  "canDo": [
+    "Adio, organizo e concluo tarefas com phrasal verbs",
+    "Falo de relacionamentos e sentimentos com phrasal verbs",
+    "Sei quais phrasal verbs separam e onde vai o pronome",
+    "Entendo phrasal verbs pelo contexto, sem traduzir palavra por palavra"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Tom, we ran out of coffee. Can you go to the supermarket? And please put my backpack by the door.",
+        "pt": "Tom, ficamos sem café. Você pode ir ao supermercado? E, por favor, coloque minha mochila perto da porta.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Sure. But first, let's clean up the kitchen. It really needs work!",
+        "pt": "Claro. Mas primeiro, vamos limpar a cozinha. Ela está precisando!",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Good idea. And please put away the books on the table.",
+        "pt": "Boa ideia. E, por favor, guarde os livros que estão na mesa.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "By the way, Maya called and said: 'Can you look after my dog tonight?' She is going on vacation tomorrow.",
+        "pt": "Aliás, a Maya ligou e disse: 'Vocês podem cuidar do meu cachorro esta noite?' Ela vai sair de férias amanhã.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Of course. Her dog is so friendly, and he loves us. I can pick him up at six and drop him off on Sunday.",
+        "pt": "Claro. O cachorro dela é tão simpático, e ele nos adora. Posso buscá-lo às seis e levá-lo de volta no domingo.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "She also brought up the picnic tomorrow. Should we put it off? She wants to reserve a hostel for her trip instead.",
+        "pt": "Ela também levantou o piquenique de amanhã. Devemos adiá-lo? Ela quer reservar um hostel para a viagem dela, em vez disso.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "The weather might be bad. Let's put it off until next weekend. That arrangement is better for everyone.",
+        "pt": "O tempo pode estar ruim. Vamos adiá-lo para o próximo fim de semana. Esse arranjo é melhor para todo mundo.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "OK. I will call Maya now and tell her.",
+        "pt": "Está bem. Vou ligar para a Maya agora e contar para ela.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Wait — turn down the music first. I can't hear you well.",
+        "pt": "Espera — abaixa a música primeiro. Não consigo te ouvir bem.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Sorry! I will call Maya now and tell her about the picnic.",
+        "pt": "Desculpa! Vou ligar para a Maya agora e contar sobre o piquenique.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Great. After the supermarket, we can clean up together and relax.",
+        "pt": "Ótimo. Depois do supermercado, podemos limpar tudo juntos e relaxar.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Deal! Coffee first, then the kitchen.",
+        "pt": "Combinado! Primeiro o café, depois a cozinha.",
+        "speaker": "Tom"
+      }
+    ],
+    "setting": "Ana e Tom tentam organizar o sábado, mas os planos mudam várias vezes.",
+    "title": "Um sábado que saiu do plano"
+  },
+  "goal": "Usar phrasal verbs comuns para falar de tarefas, pessoas e sentimentos, sabendo onde colocar o objeto e o pronome.",
+  "icon": "🧩",
+  "id": "m49",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Com pronome, o separável coloca o pronome no meio: put it off.",
+          "options": [
+            "it off",
+            "off it",
+            "off to it"
+          ],
+          "prompt": "Complete: “Don't put ___ again.”"
+        },
+        {
+          "answer": 1,
+          "explanation": "Run out of = ficar sem (acabar o estoque).",
+          "options": [
+            "Corremos com o leite",
+            "Ficamos sem leite",
+            "Compramos leite correndo"
+          ],
+          "prompt": "“We ran out of milk” significa:"
+        },
+        {
+          "answer": 2,
+          "audio": "Can you look after my cat this weekend?",
+          "explanation": "Você ouviu look after: cuidar de alguém ou algo.",
+          "options": [
+            "Você pode olhar meu gato?",
+            "Você pode procurar meu gato?",
+            "Você pode cuidar do meu gato?"
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 0,
+          "explanation": "Look after é inseparável: o objeto vem depois das duas partes.",
+          "options": [
+            "Look after the baby, please.",
+            "Look the baby after, please.",
+            "Look after to the baby, please."
+          ],
+          "prompt": "Qual frase está correta?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We had to put off the meeting until Friday to make a reservation for the bigger room.",
+          "pt": "Tivemos que adiar a reunião para sexta-feira para fazer uma reserva da sala maior."
+        },
+        {
+          "en": "Don't put it off again. Call her today and print your boarding pass.",
+          "pt": "Não adie isso de novo. Ligue para ela hoje e imprima seu cartão de embarque."
+        },
+        {
+          "en": "We ran out of milk, so I went to the supermarket to buy butter and honey too.",
+          "pt": "Ficamos sem leite, então fui ao supermercado comprar manteiga e mel também."
+        },
+        {
+          "en": "Can you look after my cat this weekend? My sister is allergic, so he can't stay at her house.",
+          "pt": "Você pode cuidar do meu gato neste fim de semana? Minha irmã é alérgica, então ele não pode ficar na casa dela."
+        },
+        {
+          "en": "Please clean up the kitchen after dinner. Wash the fork and put the napkin in the wash.",
+          "pt": "Por favor, limpe a cozinha depois do jantar. Lave o garfo e coloque o guardanapo para lavar."
+        },
+        {
+          "en": "She brought up an important topic at lunch. The food was vegetarian, but a little salty.",
+          "pt": "Ela levantou um tema importante no almoço. A comida era vegetariana, mas um pouco salgada."
+        }
+      ],
+      "focus": "phrasal verbs separáveis × inseparáveis",
+      "theory": [
+        "Phrasal verbs são verbos combinados com uma partícula (up, off, out, down…) que muda o sentido: put é “colocar”, mas put off é “adiar”. Você já conhece vários (turn on, look for, get up). Neste módulo, o salto é de quantidade e de precisão: aprender cada um como um bloco, com seu objeto típico — put off a meeting, run out of milk, look after the children.",
+        "A grande dúvida é a posição do objeto. Nos separáveis, o objeto pode ir antes ou depois da partícula: “clean up the kitchen” ou “clean the kitchen up” — as duas estão certas. Mas com pronome (it, them, him), ele vai obrigatoriamente no meio: “clean it up”, nunca “clean up it”. O mesmo vale para put it off, turn it down, hang it up.",
+        "Já os inseparáveis não separam nunca: look after the baby (não “look the baby after”), run out of coffee, get over a cold. E os de três partes (run out of, get in touch, stay in touch) também ficam juntinhos. Estratégia: ao aprender um phrasal verb novo, anote um exemplo com pronome; ele revela se o verbo separa ou não."
+      ],
+      "tip": {
+        "text": "Pronome no meio é a regra de ouro dos separáveis: put it off, clean it up, turn it down. Se você ouvir “look after it”, o verbo é inseparável — o pronome fica depois de tudo.",
+        "title": "Macete do pronome"
+      },
+      "title": "Tarefas e casa: put off, clean up, run out of"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Make friends = fazer amigos (passado: made friends).",
+          "options": [
+            "A Ana encontrou amigos antigos no emprego",
+            "A Ana fez amigos no novo emprego",
+            "A Ana trabalhou com amigos"
+          ],
+          "prompt": "“Ana made friends at her new job” significa:"
+        },
+        {
+          "answer": 2,
+          "explanation": "Make up, nesse contexto, é fazer as pazes.",
+          "options": [
+            "made down",
+            "put off",
+            "made up"
+          ],
+          "prompt": "Complete: “They argued, but they ___ the next day.”"
+        },
+        {
+          "answer": 0,
+          "audio": "Let's stay in touch after the course.",
+          "explanation": "Você ouviu stay in touch: manter contato.",
+          "options": [
+            "Let's stay in touch.",
+            "Let's stay in town.",
+            "Let's stay in bed."
+          ],
+          "prompt": "Ouça e escolha a frase que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Hit it off = dar-se bem logo de cara.",
+          "options": [
+            "brigaram na primeira reunião",
+            "se deram bem logo de cara",
+            "chegaram atrasados à reunião"
+          ],
+          "prompt": "“They hit it off at their first meeting” significa que eles:"
+        }
+      ],
+      "examples": [
+        {
+          "en": "It took me a week to get over the flu. Hot tea with a sour flavor helped a lot.",
+          "pt": "Levei uma semana para me recuperar da gripe. Chá quente com um sabor azedo ajudou muito."
+        },
+        {
+          "en": "Ana made friends at her new job when she decided to join the lunch group.",
+          "pt": "A Ana fez amigos no novo emprego dela quando decidiu entrar para o grupo do almoço."
+        },
+        {
+          "en": "They argued yesterday, but they made up today and left a big tip at the restaurant.",
+          "pt": "Eles discutiram ontem, mas fizeram as pazes hoje e deixaram uma gorjeta grande no restaurante."
+        },
+        {
+          "en": "Cheer up! Your friends are coming for dinner, and I am making fried chicken.",
+          "pt": "Anime-se! Seus amigos vêm para o jantar, e estou fazendo frango frito."
+        },
+        {
+          "en": "Calm down and tell me what happened. Was the departure late, or was the arrival the problem?",
+          "pt": "Acalme-se e me conte o que aconteceu. A partida atrasou, ou o problema foi a chegada?"
+        },
+        {
+          "en": "Let's stay in touch after the course, even when you travel overseas.",
+          "pt": "Vamos manter contato depois do curso, mesmo quando você viajar para o exterior."
+        }
+      ],
+      "focus": "phrasal verbs de relacionamento",
+      "theory": [
+        "Phrasal verbs também são a linguagem dos relacionamentos. Get over é superar algo difícil — uma doença, uma decepção, um término: “It took her months to get over the flu”. Make friends é fazer amigos: “Ana made friends at her new job”. E quando há conflito, make up é fazer as pazes: “They argued, but they made up the next day”.",
+        "Para o humor, cheer up é animar alguém (ou animar-se): “Cheer up! Tomorrow is Friday.” Calm down é acalmar-se: “Calm down and tell me what happened.” Repare que esses dois funcionam sem objeto quando falam da própria pessoa: “She calmed down”. Com objeto, o pronome vai no meio: “cheer her up”, “calm him down”.",
+        "Para manter contato, use get in touch (entrar em contato) e stay in touch (manter contato, sinônimo do keep in touch que você já viu). E hit it off é dar-se bem logo de cara: “Ana and Maya hit it off at their first meeting”. São verbos que aparecem em toda conversa real sobre pessoas."
+      ],
+      "tip": {
+        "text": "Não traduza palavra por palavra: get over não é “pegar por cima”. Aprenda cada phrasal verb como um bloco com um exemplo seu.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Pessoas e sentimentos: get over, make up, cheer up"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Hand in = entregar (trabalho, documento).",
+          "options": [
+            "Segure seu relatório até sexta",
+            "Leia seu relatório na sexta",
+            "Entregue seu relatório até sexta"
+          ],
+          "prompt": "“Hand in your report by Friday” significa:"
+        },
+        {
+          "answer": 2,
+          "explanation": "Work on = trabalhar em algo.",
+          "options": [
+            "looking after",
+            "running out of",
+            "working on"
+          ],
+          "prompt": "Complete: “Ana is ___ a new project.”"
+        },
+        {
+          "answer": 1,
+          "audio": "Try out the new app this week.",
+          "explanation": "Você ouviu try out: testar algo.",
+          "options": [
+            "Compre o novo aplicativo esta semana.",
+            "Teste o novo aplicativo esta semana.",
+            "Apague o novo aplicativo esta semana."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Wrap up = concluir, encerrar.",
+          "options": [
+            "Vamos começar a reunião às cinco",
+            "Vamos adiar a reunião para as cinco",
+            "Vamos encerrar a reunião às cinco"
+          ],
+          "prompt": "“Let's wrap up the meeting at five” significa:"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Please hand in your homework by Monday, with a copy of your license for the school trip.",
+          "pt": "Por favor, entregue sua lição de casa até segunda-feira, com uma cópia da sua carteira de motorista para a viagem da escola."
+        },
+        {
+          "en": "Fill out this form with your name and address, and choose a single room or a double room.",
+          "pt": "Preencha este formulário com seu nome e endereço, e escolha um quarto de solteiro ou um quarto de casal."
+        },
+        {
+          "en": "Ana is working on a new project this month about the law: every rider needs a helmet, and every driver needs a seat belt.",
+          "pt": "A Ana está trabalhando num projeto novo este mês sobre a lei: todo motociclista precisa de capacete, e todo motorista precisa de cinto de segurança."
+        },
+        {
+          "en": "Let's wrap up the meeting at five. My passenger is waiting in the parking lot.",
+          "pt": "Vamos encerrar a reunião às cinco. Meu passageiro está esperando no estacionamento."
+        },
+        {
+          "en": "Think it over tonight and tell me tomorrow. Is it allowed, or is it forbidden?",
+          "pt": "Pense bem esta noite e me conte amanhã. É permitido, ou é proibido?"
+        },
+        {
+          "en": "Try out the new app this week. It reminds you to slow down and tells you when to check out of the hotel.",
+          "pt": "Teste o novo aplicativo esta semana. Ele lembra você de diminuir a velocidade e avisa quando fazer o check-out do hotel."
+        }
+      ],
+      "focus": "phrasal verbs de tarefas e resultados",
+      "theory": [
+        "No trabalho e nos estudos, alguns phrasal verbs aparecem toda semana. Hand in é entregar um trabalho ou documento: “Hand in your report by Friday”. Fill out é preencher um formulário: “Fill out this form, please”. Work on é trabalhar em algo: “Ana is working on a new project”. Try out é testar: “Try out the new app this week”.",
+        "Outros descrevem ritmo e conclusão: keep on e carry on significam continuar (“Keep on practicing”, “Carry on with your work”). Wrap up é concluir ou encerrar: “Let's wrap up the meeting at five”. E deal with é lidar com um problema ou pessoa: “I deal with customers every day”.",
+        "Para fechar, três verbos de pensamento e organização: think over é pensar bem antes de decidir (“Think it over tonight”), sum up é resumir (“Sum up your idea in a few words”) e add up é somar (“Add up the numbers on the list”). Com esses, mais os das lições anteriores, você cobre boa parte dos phrasal verbs mais frequentes do inglês falado."
+      ],
+      "tip": {
+        "text": "Agrupe por situação, não por partícula: tarefas (hand in, fill out, put off), pessoas (make friends, make up, stay in touch), casa (clean up, run out of, look after). Seu cérebro guarda o bloco junto com a cena.",
+        "title": "Macete de estudo"
+      },
+      "title": "Estudos e trabalho: hand in, work on, wrap up"
+    }
+  ],
+  "number": 49,
+  "section": "B1",
+  "subtitle": "Put off, bring up, get over e muito mais",
+  "title": "Phrasal verbs do dia a dia",
+  "vocab": [
+    {
+      "en": "put off",
+      "exampleEn": "Don't put off your homework again.",
+      "examplePt": "Não adie sua lição de casa de novo.",
+      "ipa": "/pʊt ɑf/",
+      "lesson": 1,
+      "note": "separável: put it off",
+      "pos": "verbo frasal",
+      "pt": "adiar"
+    },
+    {
+      "en": "bring up",
+      "exampleEn": "She brought up an important topic at lunch.",
+      "examplePt": "Ela levantou um tema importante no almoço.",
+      "ipa": "/brɪŋ ʌp/",
+      "lesson": 1,
+      "note": "passado: brought up; separável: bring it up",
+      "pos": "verbo frasal",
+      "pt": "levantar (um tema); criar (filhos)"
+    },
+    {
+      "en": "look after",
+      "exampleEn": "Can you look after my cat this weekend?",
+      "examplePt": "Você pode cuidar do meu gato neste fim de semana?",
+      "ipa": "/lʊk ˈæftər/",
+      "lesson": 1,
+      "note": "inseparável; nos Estados Unidos, take care of é ainda mais comum",
+      "pos": "verbo frasal",
+      "pt": "cuidar de"
+    },
+    {
+      "en": "run out of",
+      "exampleEn": "We ran out of milk this morning.",
+      "examplePt": "Ficamos sem leite esta manhã.",
+      "ipa": "/rʌn aʊt əv/",
+      "lesson": 1,
+      "note": "passado: ran out of; inseparável",
+      "pos": "verbo frasal",
+      "pt": "ficar sem, acabar"
+    },
+    {
+      "en": "clean up",
+      "exampleEn": "Please clean up the kitchen after dinner.",
+      "examplePt": "Por favor, limpe a cozinha depois do jantar.",
+      "ipa": "/klin ʌp/",
+      "lesson": 1,
+      "note": "separável: clean it up",
+      "pos": "verbo frasal",
+      "pt": "limpar, arrumar (tudo)"
+    },
+    {
+      "en": "put away",
+      "exampleEn": "Put away your clothes, please.",
+      "examplePt": "Guarde suas roupas, por favor.",
+      "ipa": "/pʊt əˈweɪ/",
+      "lesson": 1,
+      "note": "separável: put them away",
+      "pos": "verbo frasal",
+      "pt": "guardar (no lugar)"
+    },
+    {
+      "en": "take out",
+      "exampleEn": "She took out her keys from her bag.",
+      "examplePt": "Ela tirou as chaves da bolsa.",
+      "ipa": "/teɪk aʊt/",
+      "lesson": 1,
+      "note": "passado: took out; separável: take it out",
+      "pos": "verbo frasal",
+      "pt": "tirar (de dentro de algo)"
+    },
+    {
+      "en": "hang up",
+      "exampleEn": "She hung up and called me back.",
+      "examplePt": "Ela desligou e me ligou de volta.",
+      "ipa": "/hæŋ ʌp/",
+      "lesson": 1,
+      "note": "passado: hung up",
+      "pos": "verbo frasal",
+      "pt": "desligar (o telefone); pendurar"
+    },
+    {
+      "en": "turn down",
+      "exampleEn": "Please turn down the music a little.",
+      "examplePt": "Por favor, abaixe a música um pouco.",
+      "ipa": "/tɜrn daʊn/",
+      "lesson": 1,
+      "note": "separável: turn it down",
+      "pos": "verbo frasal",
+      "pt": "abaixar (volume); recusar"
+    },
+    {
+      "en": "turn up",
+      "exampleEn": "Turn up the TV; I can't hear the news.",
+      "examplePt": "Aumente a TV; não consigo ouvir as notícias.",
+      "ipa": "/tɜrn ʌp/",
+      "lesson": 1,
+      "note": "separável: turn it up",
+      "pos": "verbo frasal",
+      "pt": "aumentar (volume); aparecer"
+    },
+    {
+      "en": "get over",
+      "exampleEn": "It took me a week to get over the flu.",
+      "examplePt": "Levei uma semana para me recuperar da gripe.",
+      "ipa": "/ɡet ˈoʊvər/",
+      "lesson": 2,
+      "note": "passado: got over; inseparável",
+      "pos": "verbo frasal",
+      "pt": "superar, recuperar-se de"
+    },
+    {
+      "en": "make friends",
+      "exampleEn": "Ana made friends at her new job.",
+      "examplePt": "A Ana fez amigos no novo emprego dela.",
+      "ipa": "/meɪk frendz/",
+      "lesson": 2,
+      "note": "passado: made friends",
+      "pos": "expressão verbal",
+      "pt": "fazer amigos"
+    },
+    {
+      "en": "make up",
+      "exampleEn": "They argued, but they made up the next day.",
+      "examplePt": "Eles discutiram, mas fizeram as pazes no dia seguinte.",
+      "ipa": "/meɪk ʌp/",
+      "lesson": 2,
+      "note": "passado: made up",
+      "pos": "verbo frasal",
+      "pt": "fazer as pazes; inventar"
+    },
+    {
+      "en": "cheer up",
+      "exampleEn": "Cheer up! Tomorrow is Friday.",
+      "examplePt": "Anime-se! Amanhã é sexta-feira.",
+      "ipa": "/tʃɪr ʌp/",
+      "lesson": 2,
+      "note": "separável com objeto: cheer her up",
+      "pos": "verbo frasal",
+      "pt": "animar(-se)"
+    },
+    {
+      "en": "calm down",
+      "exampleEn": "Calm down and tell me what happened.",
+      "examplePt": "Acalme-se e me conte o que aconteceu.",
+      "ipa": "/kɑm daʊn/",
+      "lesson": 2,
+      "note": "separável com objeto: calm him down",
+      "pos": "verbo frasal",
+      "pt": "acalmar(-se)"
+    },
+    {
+      "en": "get in touch",
+      "exampleEn": "Get in touch with me when you arrive.",
+      "examplePt": "Entre em contato comigo quando você chegar.",
+      "ipa": "/ɡet ɪn tʌtʃ/",
+      "lesson": 2,
+      "note": "passado: got in touch; inseparável",
+      "pos": "verbo frasal",
+      "pt": "entrar em contato"
+    },
+    {
+      "en": "stay in touch",
+      "exampleEn": "Let's stay in touch after the course.",
+      "examplePt": "Vamos manter contato depois do curso.",
+      "ipa": "/steɪ ɪn tʌtʃ/",
+      "lesson": 2,
+      "note": "inseparável",
+      "pos": "verbo frasal",
+      "pt": "manter contato"
+    },
+    {
+      "en": "hit it off",
+      "exampleEn": "Ana and Maya hit it off at their first meeting.",
+      "examplePt": "A Ana e a Maya se deram bem logo de cara na primeira reunião delas.",
+      "ipa": "/hɪt ɪt ɑf/",
+      "lesson": 2,
+      "note": "passado: hit it off",
+      "pos": "verbo frasal",
+      "pt": "dar-se bem logo de cara"
+    },
+    {
+      "en": "fall behind",
+      "exampleEn": "Don't fall behind with your homework.",
+      "examplePt": "Não fique para trás com sua lição de casa.",
+      "ipa": "/fɔl bɪˈhaɪnd/",
+      "lesson": 2,
+      "note": "passado: fell behind",
+      "pos": "verbo frasal",
+      "pt": "ficar para trás, atrasar-se"
+    },
+    {
+      "en": "catch up",
+      "exampleEn": "I need to catch up on my emails today.",
+      "examplePt": "Preciso pôr meus e-mails em dia hoje.",
+      "ipa": "/kætʃ ʌp/",
+      "lesson": 2,
+      "note": "passado: caught up",
+      "pos": "verbo frasal",
+      "pt": "alcançar; pôr em dia"
+    },
+    {
+      "en": "hand in",
+      "exampleEn": "Hand in your report by Friday.",
+      "examplePt": "Entregue seu relatório até sexta-feira.",
+      "ipa": "/hænd ɪn/",
+      "lesson": 3,
+      "note": "separável: hand it in; nos Estados Unidos, turn in também é muito comum",
+      "pos": "verbo frasal",
+      "pt": "entregar (trabalho, documento)"
+    },
+    {
+      "en": "fill out",
+      "exampleEn": "Fill out this form with your address.",
+      "examplePt": "Preencha este formulário com seu endereço.",
+      "ipa": "/fɪl aʊt/",
+      "lesson": 3,
+      "note": "separável: fill it out",
+      "pos": "verbo frasal",
+      "pt": "preencher (formulário)"
+    },
+    {
+      "en": "work on",
+      "exampleEn": "Ana is working on a new project.",
+      "examplePt": "A Ana está trabalhando em um novo projeto.",
+      "ipa": "/wɜrk ɑn/",
+      "lesson": 3,
+      "note": "inseparável",
+      "pos": "verbo frasal",
+      "pt": "trabalhar em"
+    },
+    {
+      "en": "try out",
+      "exampleEn": "Try out the new app this week.",
+      "examplePt": "Teste o novo aplicativo esta semana.",
+      "ipa": "/traɪ aʊt/",
+      "lesson": 3,
+      "note": "separável: try it out",
+      "pos": "verbo frasal",
+      "pt": "testar, experimentar"
+    },
+    {
+      "en": "keep on",
+      "exampleEn": "Keep on practicing and you will improve.",
+      "examplePt": "Continue praticando e você vai melhorar.",
+      "ipa": "/kip ɑn/",
+      "lesson": 3,
+      "note": "passado: kept on; seguido de verbo com -ing",
+      "pos": "verbo frasal",
+      "pt": "continuar (fazendo)"
+    },
+    {
+      "en": "carry on",
+      "exampleEn": "Carry on with your work; I will wait.",
+      "examplePt": "Continue com seu trabalho; eu espero.",
+      "ipa": "/ˈkæri ɑn/",
+      "lesson": 3,
+      "note": "nos Estados Unidos, keep going é mais comum no dia a dia",
+      "pos": "verbo frasal",
+      "pt": "continuar, seguir em frente"
+    },
+    {
+      "en": "wrap up",
+      "exampleEn": "Let's wrap up the meeting at five.",
+      "examplePt": "Vamos encerrar a reunião às cinco.",
+      "ipa": "/ræp ʌp/",
+      "lesson": 3,
+      "note": "separável: wrap it up",
+      "pos": "verbo frasal",
+      "pt": "concluir, encerrar"
+    },
+    {
+      "en": "think over",
+      "exampleEn": "Think it over tonight and tell me tomorrow.",
+      "examplePt": "Pense bem esta noite e me conte amanhã.",
+      "ipa": "/θɪŋk ˈoʊvər/",
+      "lesson": 3,
+      "note": "passado: thought over; separável: think it over",
+      "pos": "verbo frasal",
+      "pt": "pensar bem (antes de decidir)"
+    },
+    {
+      "en": "sum up",
+      "exampleEn": "Sum up your idea in a few words.",
+      "examplePt": "Resuma sua ideia em poucas palavras.",
+      "ipa": "/sʌm ʌp/",
+      "lesson": 3,
+      "note": "separável: sum it up",
+      "pos": "verbo frasal",
+      "pt": "resumir"
+    },
+    {
+      "en": "add up",
+      "exampleEn": "Add up the numbers on the list.",
+      "examplePt": "Some os números da lista.",
+      "ipa": "/æd ʌp/",
+      "lesson": 3,
+      "note": "separável: add them up",
+      "pos": "verbo frasal",
+      "pt": "somar"
+    },
+    {
+      "en": "deal with",
+      "exampleEn": "I deal with customers every day.",
+      "examplePt": "Lido com clientes todos os dias.",
+      "ipa": "/dil wɪð/",
+      "lesson": 3,
+      "note": "passado: dealt with; inseparável",
+      "pos": "verbo frasal",
+      "pt": "lidar com"
+    }
+  ]
+}

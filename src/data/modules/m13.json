@@ -133,8 +133,8 @@
       "focus": "I'm a teacher · He works in an office",
       "theory": [
         "A pergunta para profissão é: What do you do? (O que você faz? / Qual é sua profissão?). A resposta usa be + a/an + profissão: I'm a teacher. (Sou professora.) · He's an engineer. (Ele é engenheiro.) · She's a nurse. (Ela é enfermeira.) · They're students. (Eles são estudantes.) O a/an nunca some: \"I am engineer\" está errado.",
-        "Profissões deste módulo: teacher (professor/a), student (estudante), engineer (engenheiro/a), nurse (enfermeiro/a), cook (cozinheiro/a), waiter (garçom/garçonete), singer (cantor/a), actor (ator/atriz), farmer (fazendeiro/a), police officer (policial), firefighter (bombeiro/a), writer (escritor/a), programmer (programador/a), designer (designer), manager (gerente) e driver (motorista). Quase todas servem para homem e mulher, sem mudar a palavra. E ainda: artist (artista), scientist (cientista), lawyer (advogado/a), baker (padeiro/a) e mechanic (mecânico/a).",
-        "Para o local de trabalho: work in an office (trabalhar num escritório), work in a hospital (num hospital), work at a school (numa escola), work for a company (para uma empresa). E repare na diferença: job é o emprego/cargo (I have a new job. = Tenho um emprego novo.), e work é o verbo trabalhar ou o trabalho em geral (I work every day. = Trabalho todo dia.)."
+        "Profissões deste módulo: teacher (professor/a), student (estudante), engineer (engenheiro/a), nurse (enfermeiro/a), cook (cozinheiro/a), waiter (garçom/garçonete), singer (cantor/a), actor (ator/atriz), farmer (fazendeiro/a), police officer (policial), firefighter (bombeiro/a), writer (escritor/a), programmer (programador/a), designer (designer), manager (gerente) e driver (motorista). Quase todas servem para homem e mulher, sem mudar a palavra. E ainda: artist (artista), lawyer (advogado/a), baker (padeiro/a) e mechanic (mecânico/a).",
+        "Para o local de trabalho: work in an office (trabalhar num escritório), work in a hospital (num hospital), work at a school (numa escola), work for a company (para uma empresa). E repare na diferença: job é o emprego/cargo (I have a new job. = Tenho um emprego novo.), e work é o verbo trabalhar ou o trabalho em geral (I work every day. = Trabalho todo dia.). E uma palavra que você vai usar o curso inteiro: word (palavra) — a new word (uma palavra nova), English words (palavras em inglês)."
       ],
       "tip": {
         "text": "Em português dizemos \"sou professor\", sem artigo. Em inglês, o a/an é obrigatório antes da profissão: I'm a teacher, she's an engineer. Esquecer esse a é um dos erros mais comuns de brasileiros — e dos mais fáceis de corrigir.",
@@ -341,12 +341,13 @@
       "pt": "empresa"
     },
     {
-      "en": "scientist",
-      "pt": "cientista",
-      "ipa": "/ˈsaɪəntɪst/",
+      "en": "word",
+      "pt": "palavra",
+      "ipa": "/wɜrd/",
       "pos": "substantivo",
-      "exampleEn": "He's a scientist.",
-      "examplePt": "Ele é cientista.",
+      "exampleEn": "It's a new word.",
+      "examplePt": "É uma palavra nova.",
+      "note": "a new word = uma palavra nova; words = palavras",
       "lesson": 1
     },
     {

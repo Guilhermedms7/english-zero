@@ -7,54 +7,59 @@
   "dialogue": {
     "lines": [
       {
+        "speaker": "Server",
         "en": "Good evening! Are you ready to order?",
-        "pt": "Boa noite! Vocês já podem pedir?",
-        "speaker": "Server"
+        "pt": "Boa noite! Vocês já podem pedir?"
       },
       {
-        "en": "Yes, please. I'd like the grilled fish with vegetables.",
-        "pt": "Sim, por favor. Gostaria do peixe grelhado com legumes.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Yes, please. I'd like the grilled fish with vegetables and rice.",
+        "pt": "Sim, por favor. Gostaria do peixe grelhado com legumes e arroz."
       },
       {
-        "en": "And I'd like the chicken. Is it spicy?",
-        "pt": "E eu gostaria do frango. É apimentado?",
-        "speaker": "Maya"
+        "speaker": "Maya",
+        "en": "And I'd like the chicken with salad. Is it spicy?",
+        "pt": "E eu gostaria do frango com salada. É apimentado?"
       },
       {
+        "speaker": "Server",
         "en": "A little spicy, but not too much. Anything to drink?",
-        "pt": "Um pouco apimentado, mas não muito. Algo para beber?",
-        "speaker": "Server"
+        "pt": "Um pouco apimentado, mas não muito. Algo para beber?"
       },
       {
-        "en": "A glass of orange juice, please.",
-        "pt": "Um copo de suco de laranja, por favor.",
-        "speaker": "Maya"
+        "speaker": "Maya",
+        "en": "A glass of orange juice, please. And some bread with butter.",
+        "pt": "Um copo de suco de laranja, por favor. E um pouco de pão com manteiga."
       },
       {
+        "speaker": "Ana",
         "en": "Just water for me, please. I prefer water to juice.",
-        "pt": "Só água para mim, por favor. Prefiro água a suco.",
-        "speaker": "Ana"
+        "pt": "Só água para mim, por favor. Prefiro água a suco."
       },
       {
-        "en": "Of course. Your food will be ready in fifteen minutes.",
-        "pt": "Claro. A comida de vocês fica pronta em quinze minutos.",
-        "speaker": "Server"
+        "speaker": "Server",
+        "en": "Of course. Your meal will be ready in fifteen minutes.",
+        "pt": "Claro. A refeição de vocês estará pronta em quinze minutos."
       },
       {
+        "speaker": "Maya",
         "en": "This chicken is delicious! How is your fish?",
-        "pt": "Este frango está delicioso! Como está seu peixe?",
-        "speaker": "Maya"
+        "pt": "Este frango está delicioso! Como está seu peixe?"
       },
       {
-        "en": "Fresh and perfect. Could we have the check, please?",
-        "pt": "Fresco e perfeito. Podemos pedir a conta, por favor?",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Fresh and perfect. For dessert, I'd like ice cream and a cookie.",
+        "pt": "Fresco e perfeito. De sobremesa, gostaria de sorvete e um biscoito."
       },
       {
+        "speaker": "Maya",
+        "en": "And the check, please. We have to study tonight.",
+        "pt": "E a conta, por favor. Temos que estudar hoje à noite."
+      },
+      {
+        "speaker": "Server",
         "en": "Certainly. Thank you, and have a good evening!",
-        "pt": "Certamente. Obrigado e tenham uma boa noite!",
-        "speaker": "Server"
+        "pt": "Certamente. Obrigado e tenham uma boa noite!"
       }
     ],
     "setting": "Ana e Maya jantam num restaurante pequeno perto da escola.",
@@ -133,7 +138,7 @@
       "focus": "appetizer / main course / dessert · sabores",
       "theory": [
         "Um cardápio (menu) típico tem três partes: appetizers ou starters (entradas), main courses (pratos principais) e desserts (sobremesas). Bebidas ficam em drinks ou beverages. Nos Estados Unidos, a conta se chama check (no Reino Unido, bill) — e a gorjeta (tip) costuma ser de 15% a 20%, porque faz parte do salário de quem atende.",
-        "Para descrever sabores: sweet (doce), salty (salgado), sour (azedo), bitter (amargo) e spicy (apimentado). E para dizer como a comida foi preparada: fried (frito), grilled (grelhado), baked (assado no forno), boiled (cozido em água) e raw (cru). Fresh é 'fresco' — fresh fish, fresh bread.",
+        "Para descrever sabores: sweet (doce), salty (salgado), sour (azedo), bitter (amargo) e spicy (apimentado). E para dizer como a comida foi preparada: fried (frito), grilled (grelhado), baked (assado no forno) e boiled (cozido em água). Fresh é 'fresco' — fresh fish, fresh bread. Com o pão vem butter (manteiga): bread with butter. E de sobremesa, ice cream (sorvete) e cookies (biscoitos) são clássicos americanos.",
         "Para perguntar sobre um prato antes de pedir: What's in this dish? (O que vai neste prato?) · Is it spicy? (É apimentado?) · Does it have meat? Se você tem alergia, diga com clareza: I'm allergic to peanuts. (Sou alérgico a amendoim.) E vegetariano: I'm vegetarian. Do you have any vegetarian dishes?"
       ],
       "tip": {
@@ -282,15 +287,15 @@
           "pt": "Prove. Precisa de mais sal?"
         },
         {
-          "en": "This homemade cake tastes delicious.",
-          "pt": "Este bolo caseiro está delicioso."
+          "en": "This chocolate cake tastes delicious.",
+          "pt": "Este bolo de chocolate está delicioso."
         }
       ],
       "focus": "imperativos na cozinha · ingredientes e utensílios",
       "theory": [
         "Receitas usam o imperativo, que você já conhece das direções: verbos curtos no começo da frase. Add the eggs. (Adicione os ovos.) · Mix everything. (Misture tudo.) · Pour the milk slowly. (Despeje o leite devagar.) · Cook for ten minutes. (Cozinhe por dez minutos.) A ordem dos passos vem com first, then, after that e finally.",
         "Os utensílios da mesa e da cozinha: plate (prato), bowl (tigela), fork (garfo), knife (faca — plural knives), spoon (colher) e napkin (guardanapo). Os ingredientes são os ingredients, e a receita é a recipe — atenção à pronúncia: recipe soa como 'ré-se-pi', com o e final pronunciado.",
-        "Para provar e opinar: taste é o verbo 'provar' e também 'ter gosto de': Taste the soup. · It tastes great! (Está ótimo!) Flavor é o sabor: a strawberry flavor (sabor de morango). Para elogiar quem cozinhou: This is delicious! · You're a great cook. E homemade significa 'feito em casa': homemade bread, homemade cake."
+        "Para provar e opinar: taste é o verbo 'provar' e também 'ter gosto de': Taste the soup. · It tastes great! (Está ótimo!) Flavor é o sabor: a strawberry flavor (sabor de morango). Para elogiar quem cozinhou: This is delicious! · You're a great cook. E meal é a refeição — breakfast, lunch e dinner são meals: a good meal, after meals (depois das refeições)."
       ],
       "tip": {
         "text": "Recipe não rima com 'type': pronuncia-se /ˈresəpi/, três sílabas. E vegetable também engana: são três sílabas, /ˈvedʒtəbl/, não quatro.",
@@ -522,13 +527,14 @@
       "pt": "cozido (em água)"
     },
     {
-      "en": "raw",
-      "exampleEn": "Some people eat raw fish.",
-      "examplePt": "Algumas pessoas comem peixe cru.",
-      "ipa": "/rɔ/",
+      "en": "meal",
+      "pt": "refeição",
+      "ipa": "/mil/",
+      "pos": "substantivo",
       "lesson": 3,
-      "pos": "adjetivo",
-      "pt": "cru"
+      "exampleEn": "We had a good meal at the restaurant.",
+      "examplePt": "Fizemos uma boa refeição no restaurante.",
+      "note": "Breakfast, lunch e dinner são meals."
     },
     {
       "en": "tasty",
@@ -587,13 +593,31 @@
       "note": "Grafia britânica: flavour."
     },
     {
-      "en": "homemade",
-      "exampleEn": "Homemade soup is the best.",
-      "examplePt": "Sopa caseira é a melhor.",
-      "ipa": "/ˌhoʊmˈmeɪd/",
-      "lesson": 3,
-      "pos": "adjetivo",
-      "pt": "caseiro, feito em casa"
+      "en": "ice cream",
+      "pt": "sorvete",
+      "ipa": "/ˈaɪs krim/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I'd like chocolate ice cream for dessert.",
+      "examplePt": "Gostaria de sorvete de chocolate de sobremesa."
+    },
+    {
+      "en": "butter",
+      "pt": "manteiga",
+      "ipa": "/ˈbʌtər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I'd like some bread with butter, please.",
+      "examplePt": "Gostaria de um pouco de pão com manteiga, por favor."
+    },
+    {
+      "en": "cookie",
+      "pt": "biscoito (doce)",
+      "ipa": "/ˈkʊki/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "She ate a chocolate cookie after lunch.",
+      "examplePt": "Ela comeu um biscoito de chocolate depois do almoço."
     }
   ]
 }

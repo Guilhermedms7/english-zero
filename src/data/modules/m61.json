@@ -1,0 +1,595 @@
+{
+  "id": "m61",
+  "section": "B2",
+  "number": 61,
+  "title": "E se tivesse sido diferente?",
+  "subtitle": "Third conditional: arrependimentos e caminhos não tomados",
+  "goal": "Falar de um passado imaginário diferente do real e das consequências que ele teria tido.",
+  "canDo": [
+    "Formo o third conditional com had + particípio e would have + particípio",
+    "Expresso arrependimento e alívio sobre decisões passadas",
+    "Comparo o que aconteceu com o que poderia ter acontecido",
+    "Uso contrações naturais como I'd have e wouldn't have"
+  ],
+  "icon": "🔀",
+  "lessons": [
+    {
+      "title": "A fórmula do passado imaginário",
+      "focus": "if + had done, would have done",
+      "theory": [
+        "Você já conhece o second conditional (M45): If I had more time, I would travel more — uma hipótese sobre o presente. O third conditional olha para trás: ele imagina um passado diferente do que realmente aconteceu. A fórmula é: If + sujeito + had + particípio passado, sujeito + would have + particípio passado. Por exemplo: If Ana had left earlier, she would have caught the train. Na realidade, ela não saiu mais cedo e perdeu o trem.",
+        "Repare que as duas metades falam do passado, mas as duas imaginam um passado diferente do fato: a parte com if apresenta a condição imaginária (had left) e a outra, o resultado imaginário (would have caught). É a estrutura clássica para arrependimento, alívio e para imaginar caminhos não tomados: If we had taken that job offer, we would have moved to Chicago.",
+        "A ordem das metades pode inverter sem mudar o sentido: She would have caught the train if she had left earlier. Nesse caso, não usamos vírgula entre as partes. O particípio é a mesma forma do present perfect e do past perfect que você já estudou: done, gone, seen, taken, written."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Em português dizemos 'se eu tivesse ido, eu teria visto'. Em inglês, o would nunca entra na parte do if: diga If I had gone, I would have seen it — nunca 'If I would have gone'. O had fica na condição; o would have, no resultado."
+      },
+      "examples": [
+        {
+          "en": "If Ana had studied math and science at college, she might have become a programmer.",
+          "pt": "Se a Ana tivesse estudado matemática e ciências na faculdade, ela poderia ter se tornado programadora."
+        },
+        {
+          "en": "If Tom had chosen history instead of geography, he would have become a writer, not a designer.",
+          "pt": "Se o Tom tivesse escolhido história em vez de geografia, ele teria se tornado escritor, não designer."
+        },
+        {
+          "en": "If the baker had arrived earlier, the waiter would have served fresh bread at breakfast.",
+          "pt": "Se o padeiro tivesse chegado mais cedo, o garçom teria servido pão fresco no café da manhã."
+        },
+        {
+          "en": "If a police officer had closed the street, the firefighter would have reached the building faster.",
+          "pt": "Se um policial tivesse fechado a rua, o bombeiro teria chegado ao prédio mais rápido."
+        },
+        {
+          "en": "If the mechanic had checked the car, we would have driven to the desert.",
+          "pt": "Se o mecânico tivesse verificado o carro, teríamos dirigido até o deserto."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: If Maya ___ the email, she would have replied yesterday.",
+          "options": [
+            "sends",
+            "had seen",
+            "would see"
+          ],
+          "answer": 1,
+          "explanation": "A condição imaginária no passado usa had + particípio: had seen."
+        },
+        {
+          "prompt": "Qual frase expressa um passado imaginário?",
+          "options": [
+            "If I have time, I will call you.",
+            "If I had time, I would call you.",
+            "If I had had time, I would have called you."
+          ],
+          "answer": 2,
+          "explanation": "Third conditional: had had na condição e would have called no resultado; as outras são first e second conditional."
+        },
+        {
+          "prompt": "Ouça e escolha o significado da frase.",
+          "options": [
+            "Se eu tivesse saído mais cedo, teria pego o trem.",
+            "Se eu sair mais cedo, pego o trem.",
+            "Eu saí mais cedo e peguei o trem."
+          ],
+          "answer": 0,
+          "explanation": "Had left e would have caught indicam um passado que não aconteceu.",
+          "audio": "If I had left earlier, I would have caught the train."
+        },
+        {
+          "prompt": "Complete: They would have won if they ___ harder.",
+          "options": [
+            "would practice",
+            "practice",
+            "had practiced"
+          ],
+          "answer": 2,
+          "explanation": "Depois de if, no third conditional, usamos had + particípio: had practiced."
+        }
+      ]
+    },
+    {
+      "title": "Negativas, perguntas e contrações",
+      "focus": "hadn't done · wouldn't have done · would you have…?",
+      "theory": [
+        "A negativa segue o mesmo desenho: If + hadn't + particípio, wouldn't have + particípio. If I hadn't missed the bus, I wouldn't have been late. Também podemos misturar: condição negativa com resultado afirmativo (If you hadn't helped me, I would have failed) ou o contrário. O sentido depende do que você quer imaginar.",
+        "Nas perguntas, o would vai para a frente: Would you have accepted the job? What would you have done? Repare que a parte com if continua igual: What would you have done if you had known the truth? Essas perguntas são ótimas para conversas sobre decisões importantes da vida.",
+        "Na fala, as contrações são a norma: I'd have, you'd have, she'd have, we'd have, they'd have — e também would've, que soa quase como 'would of', mas nunca se escreve assim. O had também contrai: If I'd known… Cuidado: I'd pode ser I would ou I had; o contexto decide — antes de have, é would; antes de um particípio sem have, é had."
+      ],
+      "tip": {
+        "title": "Macete de escuta",
+        "text": "Would have vira um som rápido, algo como 'wud-uv'. Quando ouvir 'I would've called', entenda I would have called. Na escrita formal, prefira would have por extenso."
+      },
+      "examples": [
+        {
+          "en": "If I hadn't missed the bus, I wouldn't have been late for the marathon.",
+          "pt": "Se eu não tivesse perdido o ônibus, eu não teria me atrasado para a maratona."
+        },
+        {
+          "en": "Would you have learned to ski if you had lived near the mountains?",
+          "pt": "Você teria aprendido a esquiar se tivesse morado perto das montanhas?"
+        },
+        {
+          "en": "What would you have done if your friends had invited you to surf and dive?",
+          "pt": "O que você teria feito se seus amigos tivessem convidado você para surfar e mergulhar?"
+        },
+        {
+          "en": "If we'd had a bigger tent, we'd have chosen to camp by the lake.",
+          "pt": "Se tivéssemos tido uma barraca maior, teríamos escolhido acampar perto do lago."
+        },
+        {
+          "en": "She wouldn't have agreed to perform if she hadn't practiced the song.",
+          "pt": "Ela não teria concordado em se apresentar se não tivesse praticado a música."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: If he hadn't forgotten his keys, he ___ locked out.",
+          "options": [
+            "wouldn't have been",
+            "won't be",
+            "isn't"
+          ],
+          "answer": 0,
+          "explanation": "Resultado imaginário negativo: wouldn't have + particípio (been)."
+        },
+        {
+          "prompt": "Qual é a pergunta correta?",
+          "options": [
+            "Did you would have gone?",
+            "Would you have gone if you had known?",
+            "Would you had gone if you have known?"
+          ],
+          "answer": 1,
+          "explanation": "Pergunta no third conditional: Would + sujeito + have + particípio."
+        },
+        {
+          "prompt": "Ouça e escolha a frase que você ouviu.",
+          "options": [
+            "I will call you.",
+            "I called you yesterday.",
+            "I would have called you if I had known."
+          ],
+          "answer": 2,
+          "explanation": "A contração would've corresponde a would have.",
+          "audio": "I would've called you if I had known."
+        },
+        {
+          "prompt": "Complete: If we'd left at seven, we ___ the traffic.",
+          "options": [
+            "would have avoided",
+            "had avoided",
+            "avoid"
+          ],
+          "answer": 0,
+          "explanation": "We'd na condição é we had; o resultado pede would have avoided."
+        }
+      ]
+    },
+    {
+      "title": "Arrependimento, alívio e lição aprendida",
+      "focus": "could have · might have · if it hadn't been for…",
+      "theory": [
+        "Nem todo resultado imaginário é certo. Com could have, falamos de uma possibilidade que existiu: We could have taken the earlier train (era possível, mas não pegamos). Com might have, o resultado é incerto: If we had taken that road, we might have arrived earlier — ou não. Would have apresenta o resultado como certo naquela hipótese.",
+        "Uma expressão muito útil é If it hadn't been for + pessoa/coisa, para agradecer ou culpar: If it hadn't been for Maya's help, I would have missed the deadline. Também usamos o third conditional para alívio: If the weather had been worse, the flight would have been canceled. Nem tudo é arrependimento: às vezes o caminho real foi o melhor.",
+        "Por fim, o tom importa. Falar do passado imaginário pode virar culpa sem fim; em inglês, expressões como in hindsight (pensando bem, depois) e lesson learned (lição aprendida) ajudam a fechar o assunto com maturidade: If I had known, I would have prepared more. Lesson learned! O arrependimento fica, mas sem ficar preso ao passado."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Could have não é 'poderia' genérico de presente: We could have left earlier fala de uma chance real no passado que não aproveitamos. Para possibilidade presente, use could sem have: We could leave now."
+      },
+      "examples": [
+        {
+          "en": "We could have decided to explore the old town, but we stayed at the hotel.",
+          "pt": "Poderíamos ter decidido explorar a cidade antiga, mas ficamos no hotel."
+        },
+        {
+          "en": "If we had taken that road, we might have had a chance to discover a hidden waterfall.",
+          "pt": "Se tivéssemos pegado aquela estrada, talvez tivéssemos tido a chance de descobrir uma cachoeira escondida."
+        },
+        {
+          "en": "If it hadn't been for our guide, that trip wouldn't have been so unforgettable.",
+          "pt": "Se não fosse pelo nosso guia, aquela viagem não teria sido tão inesquecível."
+        },
+        {
+          "en": "If I had called a lawyer earlier, I would have understood the contract.",
+          "pt": "Se eu tivesse ligado para um advogado mais cedo, eu teria entendido o contrato."
+        },
+        {
+          "en": "If the weather had been worse, the flight would have been canceled.",
+          "pt": "Se o tempo tivesse estado pior, o voo teria sido cancelado."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: You ___ told me earlier! I could have helped.",
+          "options": [
+            "can",
+            "will",
+            "could have"
+          ],
+          "answer": 2,
+          "explanation": "Could have + particípio fala de uma possibilidade passada não aproveitada."
+        },
+        {
+          "prompt": "Qual frase expressa incerteza sobre o resultado imaginário?",
+          "options": [
+            "If we had left earlier, we might have arrived at nine.",
+            "If we leave earlier, we will arrive at nine.",
+            "If we had left earlier, we would have arrived at nine."
+          ],
+          "answer": 0,
+          "explanation": "Might have indica resultado possível, mas não certo."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Eu ajudei ela com o prazo.",
+            "Se não fosse pela ajuda dela, eu teria perdido o prazo.",
+            "Ela me ajudou a perder o prazo."
+          ],
+          "answer": 1,
+          "explanation": "If it hadn't been for… introduz aquilo que fez a diferença.",
+          "audio": "If it hadn't been for her help, I would have missed the deadline."
+        },
+        {
+          "prompt": "Complete: In ___, the decision was a mistake.",
+          "options": [
+            "public",
+            "hindsight",
+            "advance"
+          ],
+          "answer": 1,
+          "explanation": "In hindsight significa 'pensando bem, depois que aconteceu'."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "regret",
+      "pt": "arrependimento; arrepender-se",
+      "ipa": "/rɪˈɡrɛt/",
+      "pos": "substantivo/verbo",
+      "lesson": 1,
+      "exampleEn": "I regret that decision.",
+      "examplePt": "Eu me arrependo daquela decisão."
+    },
+    {
+      "en": "hindsight",
+      "pt": "visão retrospectiva (pensando bem depois)",
+      "ipa": "/ˈhaɪndsaɪt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "In hindsight, it was a good choice.",
+      "examplePt": "Pensando bem depois, foi uma boa escolha."
+    },
+    {
+      "en": "end result",
+      "pt": "resultado final",
+      "ipa": "/ɛnd rɪˈzʌlt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The end result was better than I expected.",
+      "examplePt": "O resultado final foi melhor do que eu esperava."
+    },
+    {
+      "en": "second chance",
+      "pt": "segunda chance",
+      "ipa": "/ˈsɛkənd tʃæns/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Not everyone gets a second chance.",
+      "examplePt": "Nem todo mundo tem uma segunda chance."
+    },
+    {
+      "en": "aftermath",
+      "pt": "consequências, rescaldo",
+      "ipa": "/ˈæftərˌmæθ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "In the aftermath of the storm, we cleaned the street.",
+      "examplePt": "Depois da tempestade, limpamos a rua."
+    },
+    {
+      "en": "crossroads",
+      "pt": "encruzilhada, momento de decisão",
+      "ipa": "/ˈkrɔsˌroʊdz/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "At eighteen, she was at a crossroads.",
+      "examplePt": "Aos dezoito anos, ela estava numa encruzilhada."
+    },
+    {
+      "en": "blame",
+      "pt": "culpar",
+      "ipa": "/bleɪm/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "Don't blame yourself for everything.",
+      "examplePt": "Não se culpe por tudo."
+    },
+    {
+      "en": "forgive",
+      "pt": "perdoar",
+      "ipa": "/fərˈɡɪv/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "She forgave him for the mistake.",
+      "examplePt": "Ela o perdoou pelo erro.",
+      "note": "passado: forgave; particípio: forgiven"
+    },
+    {
+      "en": "dwell on",
+      "pt": "ficar remoendo (algo)",
+      "ipa": "/dwɛl ɑn/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "Try not to dwell on the past.",
+      "examplePt": "Tente não ficar remoendo o passado."
+    },
+    {
+      "en": "move on",
+      "pt": "seguir em frente",
+      "ipa": "/muv ɑn/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "It's time to move on.",
+      "examplePt": "É hora de seguir em frente."
+    },
+    {
+      "en": "reminisce",
+      "pt": "relembrar com nostalgia",
+      "ipa": "/ˌrɛməˈnɪs/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "We reminisced about our school days.",
+      "examplePt": "Relembramos com nostalgia nossos tempos de escola."
+    },
+    {
+      "en": "on second thought",
+      "pt": "pensando bem",
+      "ipa": "/ɑn ˈsɛkənd θɔt/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "On second thought, let's stay home.",
+      "examplePt": "Pensando bem, vamos ficar em casa."
+    },
+    {
+      "en": "in retrospect",
+      "pt": "em retrospectiva",
+      "ipa": "/ɪn ˈrɛtrəspɛkt/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "In retrospect, the trip was perfect.",
+      "examplePt": "Em retrospectiva, a viagem foi perfeita."
+    },
+    {
+      "en": "reconsider",
+      "pt": "reconsiderar",
+      "ipa": "/ˌrikənˈsɪdər/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "She reconsidered the offer.",
+      "examplePt": "Ela reconsiderou a oferta."
+    },
+    {
+      "en": "reverse",
+      "pt": "reverter, inverter",
+      "ipa": "/rɪˈvɜrs/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "You can't reverse the past.",
+      "examplePt": "Você não pode reverter o passado."
+    },
+    {
+      "en": "undo",
+      "pt": "desfazer",
+      "ipa": "/ʌnˈdu/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "You can't undo that choice.",
+      "examplePt": "Você não pode desfazer aquela escolha.",
+      "note": "passado: undid; particípio: undone"
+    },
+    {
+      "en": "differently",
+      "pt": "de forma diferente",
+      "ipa": "/ˈdɪfərəntli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "I would do it differently today.",
+      "examplePt": "Eu faria isso de forma diferente hoje."
+    },
+    {
+      "en": "sequence of events",
+      "pt": "sequência de eventos",
+      "ipa": "/ˈsikwəns əv ɪˈvɛnts/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Tell me the sequence of events.",
+      "examplePt": "Conte-me a sequência de eventos."
+    },
+    {
+      "en": "scenario",
+      "pt": "cenário (situação imaginada)",
+      "ipa": "/səˈnɛrioʊ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "In the worst scenario, we start again.",
+      "examplePt": "No pior cenário, começamos de novo."
+    },
+    {
+      "en": "counterfactual",
+      "pt": "contrafactual (hipótese contrária ao fato)",
+      "ipa": "/ˌkaʊntərˈfæktʃuəl/",
+      "pos": "adjetivo/substantivo",
+      "lesson": 1,
+      "exampleEn": "It's a counterfactual: it never happened.",
+      "examplePt": "É um contrafactual: nunca aconteceu."
+    },
+    {
+      "en": "actual",
+      "pt": "real, de fato",
+      "ipa": "/ˈæktʃuəl/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "The actual result surprised us.",
+      "examplePt": "O resultado real nos surpreendeu."
+    },
+    {
+      "en": "reality",
+      "pt": "realidade",
+      "ipa": "/riˈæləti/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "In reality, things went well.",
+      "examplePt": "Na realidade, as coisas correram bem."
+    },
+    {
+      "en": "lesson learned",
+      "pt": "lição aprendida",
+      "ipa": "/ˈlɛsən lɜrnd/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Lesson learned: always check the date.",
+      "examplePt": "Lição aprendida: sempre confira a data."
+    },
+    {
+      "en": "maturity",
+      "pt": "maturidade",
+      "ipa": "/məˈtʃʊrəti/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Maturity means accepting some regrets.",
+      "examplePt": "Maturidade significa aceitar alguns arrependimentos."
+    },
+    {
+      "en": "come to terms with",
+      "pt": "aceitar, fazer as pazes com",
+      "ipa": "/kʌm tu tɜrmz wɪð/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "She came to terms with the decision.",
+      "examplePt": "Ela fez as pazes com a decisão."
+    },
+    {
+      "en": "closure",
+      "pt": "encerramento emocional, fechamento",
+      "ipa": "/ˈkloʊʒər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Talking about it gave her closure.",
+      "examplePt": "Falar sobre isso trouxe um encerramento para ela."
+    },
+    {
+      "en": "reflect on",
+      "pt": "refletir sobre",
+      "ipa": "/rɪˈflɛkt ɑn/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "Take time to reflect on your choices.",
+      "examplePt": "Reserve um tempo para refletir sobre suas escolhas."
+    },
+    {
+      "en": "take responsibility",
+      "pt": "assumir a responsabilidade",
+      "ipa": "/teɪk rɪˌspɑnsəˈbɪləti/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "He took responsibility for the error.",
+      "examplePt": "Ele assumiu a responsabilidade pelo erro."
+    },
+    {
+      "en": "miss out on",
+      "pt": "perder (uma oportunidade/experiência)",
+      "ipa": "/mɪs aʊt ɑn/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "I missed out on the trip.",
+      "examplePt": "Eu perdi a viagem."
+    },
+    {
+      "en": "what-if",
+      "pt": "e se… (pergunta hipotética)",
+      "ipa": "/wʌt ɪf/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Stop asking what-ifs.",
+      "examplePt": "Pare de ficar perguntando 'e se'."
+    },
+    {
+      "en": "second-guess",
+      "pt": "questionar depois, duvidar da própria decisão",
+      "ipa": "/ˌsɛkənd ˈɡɛs/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Don't second-guess yourself.",
+      "examplePt": "Não fique duvidando da sua decisão."
+    }
+  ],
+  "dialogue": {
+    "title": "O trem que Ana não pegou",
+    "setting": "Ana, Tom e Maya tomam café depois do trabalho e falam de decisões antigas.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Sometimes I think about that job offer in Chicago. If I had accepted it, my whole life would have changed.",
+        "pt": "Às vezes penso naquela oferta de emprego em Chicago. Se eu a tivesse aceitado, minha vida inteira teria mudado."
+      },
+      {
+        "speaker": "Tom",
+        "en": "But you had a good reason. You wanted to finish your course here, near your friends.",
+        "pt": "Mas você tinha um bom motivo. Você queria terminar seu curso aqui, perto dos seus amigos."
+      },
+      {
+        "speaker": "Maya",
+        "en": "And look at the result: you got a promotion, a great team, and you lead projects now.",
+        "pt": "E olhe o resultado: você conseguiu uma promoção, uma ótima equipe, e agora lidera projetos."
+      },
+      {
+        "speaker": "Ana",
+        "en": "True. If I had moved, I wouldn't have met my manager or learned so much about this company.",
+        "pt": "Verdade. Se eu tivesse me mudado, não teria conhecido minha gerente nem aprendido tanto sobre esta empresa."
+      },
+      {
+        "speaker": "Tom",
+        "en": "I have a regret too. If I had trained with you last year, I would have joined the trip to climb that mountain in Chile.",
+        "pt": "Eu também tenho um arrependimento. Se eu tivesse treinado com você no ano passado, eu teria ido à viagem para subir aquela montanha no Chile."
+      },
+      {
+        "speaker": "Maya",
+        "en": "We could have chosen to camp under the stars together! I chose a hotel instead, and I rarely think about that trip now.",
+        "pt": "Poderíamos ter escolhido acampar sob as estrelas juntos! Eu escolhi um hotel em vez disso, e raramente penso naquela viagem agora."
+      },
+      {
+        "speaker": "Ana",
+        "en": "In hindsight, every choice closes one door and opens another. That's just reality.",
+        "pt": "Pensando bem depois, toda escolha fecha uma porta e abre outra. Isso é simplesmente a realidade."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Would you have done anything differently, Maya?",
+        "pt": "Você teria feito algo de forma diferente, Maya?"
+      },
+      {
+        "speaker": "Maya",
+        "en": "If I hadn't been so afraid of mistakes, I would have spoken English much earlier.",
+        "pt": "Se eu não tivesse tido tanto medo de erros, eu teria falado inglês muito mais cedo."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Lesson learned for all of us: take the opportunity, check the schedule, and don't dwell on the past.",
+        "pt": "Lição aprendida para todos nós: aproveite a oportunidade, confira a agenda e não fique remoendo o passado."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Agreed. Coffee is on me — and this time, nobody is missing the train home.",
+        "pt": "Concordo. O café é por minha conta — e desta vez, ninguém vai perder o trem para casa."
+      }
+    ]
+  }
+}

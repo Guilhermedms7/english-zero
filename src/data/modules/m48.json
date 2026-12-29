@@ -1,0 +1,611 @@
+{
+  "canDo": [
+    "Conto hábitos antigos com used to",
+    "Uso would para ações repetidas em histórias",
+    "Digo ao que estou acostumado com be used to",
+    "Falo do processo de acostumar-se com get used to"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Look at this photo! You used to have long hair.",
+        "pt": "Olha esta foto! Você costumava ter cabelo comprido.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I did. And this is my brother. We would play in the backyard every afternoon, and our dog would shake water all over us.",
+        "pt": "Tinha. E este é meu irmão. Brincávamos no quintal todas as tardes, e nosso cachorro se sacudia e jogava água em todo mundo.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Did you use to ride a bicycle to school? And is that your grandfather in this picture?",
+        "pt": "Você costumava ir de bicicleta para a escola? E aquele é seu avô nesta foto?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Yes, and my grandmother would wait for us at the gate with cake. My grandfather is ninety now, and he still tells the best stories.",
+        "pt": "Sim, e minha avó esperava por nós no portão com bolo. Meu avô tem noventa anos agora, e ainda conta as melhores histórias.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I didn't use to like cake, but now I love it. Did your dog use to bite your shoes too?",
+        "pt": "Eu não costumava gostar de bolo, mas agora adoro. Seu cachorro costumava morder seus sapatos também?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "When I was a child, we would watch cartoons on Saturday mornings. My family lived in England then, and my mom would say 'good night' very early.",
+        "pt": "Quando eu era criança, assistíamos a desenhos animados nas manhãs de sábado. Minha família morava na Inglaterra naquela época, e minha mãe dizia 'boa noite' bem cedo.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "We did too! And whenever it rained, we would play board games.",
+        "pt": "Nós também! E sempre que chovia, jogávamos jogos de tabuleiro.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Do you miss your hometown, Ana?",
+        "pt": "Você sente falta da sua cidade natal, Ana?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Sometimes. But I am used to living here now, and I love my job.",
+        "pt": "Às vezes. Mas estou acostumada a morar aqui agora, e adoro meu trabalho.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Was it hard to get used to the winter?",
+        "pt": "Foi difícil se acostumar com o inverno?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "At first, yes. It was freezing! But now I am used to it.",
+        "pt": "No começo, sim. Era congelante! Mas agora estou acostumada.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Then let's take a new photo for the album — the three of us, here and now.",
+        "pt": "Então vamos tirar uma foto nova para o álbum — nós três, aqui e agora.",
+        "speaker": "Maya"
+      }
+    ],
+    "setting": "Ana mostra um álbum de fotos da infância para Tom e Maya depois do jantar.",
+    "title": "Fotos antigas na casa da Ana"
+  },
+  "goal": "Falar de hábitos e estados do passado que mudaram com used to e would, e de estar acostumado com be/get used to.",
+  "icon": "🧒",
+  "id": "m48",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Hábito do passado que mudou: used to + verbo na forma base. Would precisaria de uma história já situada no passado.",
+          "options": [
+            "didn't use to",
+            "used to",
+            "would"
+          ],
+          "prompt": "Complete: “I ___ ride a bicycle to school, but now I drive.”"
+        },
+        {
+          "answer": 0,
+          "explanation": "Depois de did, escrevemos use to, sem d.",
+          "options": [
+            "Did you use to play soccer?",
+            "Did you used to play soccer?",
+            "Do you used to play soccer?"
+          ],
+          "prompt": "Qual é a pergunta correta?"
+        },
+        {
+          "answer": 2,
+          "audio": "I didn't use to like coffee.",
+          "explanation": "Você ouviu didn't use to: hábito/gosto do passado que mudou.",
+          "options": [
+            "Eu geralmente tomo café de manhã.",
+            "Eu não gosto de café hoje.",
+            "Eu não costumava gostar de café."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Usually descreve o presente; used to descreveria o passado.",
+          "options": [
+            "um hábito do passado",
+            "a rotina atual dela",
+            "um plano para amanhã"
+          ],
+          "prompt": "“She usually wakes up at seven” fala de:"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I used to ride a bicycle to school every day, on the straight road past the church.",
+          "pt": "Eu costumava ir de bicicleta para a escola todos os dias, pela rua reta que passava pela igreja."
+        },
+        {
+          "en": "Ana used to be shy and very tidy, but now she is outgoing and a little messy.",
+          "pt": "A Ana costumava ser tímida e muito organizada, mas agora é extrovertida e um pouco bagunceira."
+        },
+        {
+          "en": "We used to live in a small town far from the city, in the south of Brazil.",
+          "pt": "Nós costumávamos morar numa cidade pequena longe da cidade grande, no sul do Brasil."
+        },
+        {
+          "en": "I didn't use to like coffee, but now I drink it every morning at half past seven, with potato bread.",
+          "pt": "Eu não costumava gostar de café, mas agora tomo todas as manhãs às sete e meia, com pão de batata."
+        },
+        {
+          "en": "Did you use to play in the backyard after school and draw on the wall with a pencil?",
+          "pt": "Você costumava brincar no quintal depois da escola e desenhar na parede com um lápis?"
+        },
+        {
+          "en": "My grandfather used to tell stories every Sunday. In February, he told me about the day he lost his first tooth.",
+          "pt": "Meu avô costumava contar histórias todo domingo. Em fevereiro, ele me contou sobre o dia em que perdeu o primeiro dente."
+        }
+      ],
+      "focus": "used to + verbo · didn't use to · did you use to…?",
+      "theory": [
+        "Para falar de um hábito ou estado do passado que não é mais verdade, use used to + verbo na forma base: “I used to ride a bicycle to school” (eu costumava ir de bicicleta para a escola — hoje não vou mais). Funciona para ações repetidas e também para estados: “She used to be shy” (ela costumava ser tímida), “We used to live in a small town”. Essa ideia de “antes sim, agora não” vem embutida na estrutura.",
+        "Na negativa, o did assume o passado e o used perde o d: “I didn't use to like coffee” (eu não costumava gostar de café). Na pergunta, o mesmo: “Did you use to play soccer?” — resposta curta: “Yes, I did” / “No, I didn't”. Escrever “didn't used to” é um erro comum até entre nativos, mas na escrita cuidada a forma é use to depois de did/didn't.",
+        "Não confunda used to (passado) com usually (presente): “I usually wake up at seven” é minha rotina de hoje; “I used to wake up at seven” era a rotina de antes. E atenção: used to só fala do passado — para hábito presente, volte ao present simple com advérbios de frequência que você já conhece."
+      ],
+      "tip": {
+        "text": "“Costumava” = used to; “costuma/geralmente” (hoje) = usually. E depois de did/didn't, escreva use to, sem d: “Did you use to…?”",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Costumava: used to"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Ação repetida em história do passado: would + verbo na forma base.",
+          "options": [
+            "would",
+            "will",
+            "would to"
+          ],
+          "prompt": "Complete: “Every summer, we ___ visit my grandmother.”"
+        },
+        {
+          "answer": 2,
+          "explanation": "Estado (be) pede used to, não would.",
+          "options": [
+            "I would be shy when I was a child.",
+            "I would live in a small town as a child.",
+            "I used to be shy when I was a child."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 1,
+          "audio": "When I was a child, we would play in the playground until dark.",
+          "explanation": "Você ouviu would play: ação repetida no passado.",
+          "options": [
+            "We will play in the playground until dark.",
+            "We would play in the playground until dark.",
+            "We used play in the playground until dark."
+          ],
+          "prompt": "Ouça e escolha a frase que você ouviu."
+        },
+        {
+          "answer": 0,
+          "explanation": "Fato único do passado pede past simple: visited.",
+          "options": [
+            "Yesterday I visited Ana.",
+            "Yesterday I would visit Ana.",
+            "Yesterday I used to visit Ana once."
+          ],
+          "prompt": "Para um fato único ontem, o certo é:"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Every summer, we would visit my grandmother in her small town. In April, we would help her in the garden.",
+          "pt": "Todo verão, nós visitávamos minha avó na cidade pequena dela. Em abril, ajudávamos ela no jardim."
+        },
+        {
+          "en": "When I was a child, we would play in the playground opposite the school, between two big trees, until dark.",
+          "pt": "Quando eu era criança, brincávamos no parquinho em frente à escola, entre duas árvores grandes, até escurecer."
+        },
+        {
+          "en": "My father would read comic books with me on Saturdays, with a funny voice from his mouth, while I listened with one ear on the pillow.",
+          "pt": "Meu pai lia gibis comigo aos sábados, com uma voz engraçada saindo da boca dele, enquanto eu escutava com um ouvido no travesseiro."
+        },
+        {
+          "en": "Back then, Ana would walk to school with her brother, who lived in the north of the town and dreamed of a motorcycle.",
+          "pt": "Naquela época, a Ana ia a pé para a escola com o irmão dela, que morava no norte da cidade e sonhava com uma moto."
+        },
+        {
+          "en": "On cloudy, windy days, we would watch cartoons and drink hot chocolate.",
+          "pt": "Em dias nublados e com vento, assistíamos a desenhos animados e tomávamos chocolate quente."
+        },
+        {
+          "en": "I used to live near the beach, and we would swim every weekend, even in November, when the water was cool.",
+          "pt": "Eu morava perto da praia, e nadávamos todo fim de semana, até em novembro, quando a água estava fresquinha."
+        }
+      ],
+      "focus": "would + verbo · ações repetidas × estados",
+      "theory": [
+        "Em histórias sobre o passado, would + verbo também descreve ações repetidas, com um tom nostálgico: “Every summer, we would visit my grandmother. We would swim in the river and eat cake in the backyard.” Repare que primeiro situamos o passado (every summer, when I was a child) e depois would pinta as cenas que se repetiam.",
+        "A diferença crucial: would serve para ações repetidas, mas não para estados. “I would play soccer every day” está certo; “I would be shy” ou “We would live in a small town” estão errados nesse sentido — para estados (be, live, like, know, have), use used to. Na dúvida, used to funciona nos dois casos e é sempre seguro.",
+        "Também não use would para um fato único do passado: “Yesterday, I would visit Ana” não funciona; fato único pede past simple (“I visited Ana”). Resumindo: used to = hábitos e estados antigos; would = ações repetidas dentro de uma história já situada no passado; past simple = acontecimentos únicos."
+      ],
+      "tip": {
+        "text": "Se o verbo é estado (be, live, like, love, know, have), would não entra: diga “I used to live…”, “She used to be…”. Would é só para ações que se repetiam.",
+        "title": "Macete do estado"
+      },
+      "title": "Histórias com would"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Depois de be used to, o verbo leva -ing: waking up.",
+          "options": [
+            "wake up",
+            "woke up",
+            "waking up"
+          ],
+          "prompt": "Complete: “I am used to ___ early.”"
+        },
+        {
+          "answer": 1,
+          "explanation": "Get used to mostra o processo de acostumar-se.",
+          "options": [
+            "Eu costumava sentir frio por meses.",
+            "Levei meses para me acostumar com o frio.",
+            "Estou acostumado com o frio há meses."
+          ],
+          "prompt": "“It took me months to get used to the cold” significa:"
+        },
+        {
+          "answer": 0,
+          "audio": "Ana is used to waking up early for work.",
+          "explanation": "Você ouviu is used to waking up: estado de estar acostumada.",
+          "options": [
+            "A Ana está acostumada a acordar cedo.",
+            "A Ana costumava acordar cedo.",
+            "A Ana vai acordar cedo amanhã."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Used to + verbo na forma base = costumava, no passado.",
+          "options": [
+            "I am used to living here.",
+            "I am getting used to the schedule.",
+            "I used to live in Brazil."
+          ],
+          "prompt": "Qual frase fala de um hábito do passado que acabou?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I am used to the traffic in this city now. I still go to bed early, like I did when I was fourteen.",
+          "pt": "Estou acostumado ao trânsito desta cidade agora. Ainda vou para a cama cedo, como fazia quando tinha quatorze anos."
+        },
+        {
+          "en": "Ana is used to waking up early for work. She has done it since she was sixteen.",
+          "pt": "A Ana está acostumada a acordar cedo para o trabalho. Ela faz isso desde os dezesseis anos."
+        },
+        {
+          "en": "It took me months to get used to the freezing, snowy winter here.",
+          "pt": "Levei meses para me acostumar com o inverno congelante e com neve daqui."
+        },
+        {
+          "en": "Are you used to speaking English every day? My students who are eighteen learn very fast.",
+          "pt": "Você está acostumado a falar inglês todos os dias? Meus alunos que têm dezoito anos aprendem muito rápido."
+        },
+        {
+          "en": "At first the schedule was hard, but I got used to it.",
+          "pt": "No começo o horário era difícil, mas me acostumei."
+        },
+        {
+          "en": "She is getting used to her new schedule, with weekend trips to the zoo. She takes a picture of the animals every time.",
+          "pt": "Ela está se acostumando com o novo horário dela, com passeios de fim de semana ao zoológico. Ela tira uma foto dos animais toda vez."
+        }
+      ],
+      "focus": "be used to + substantivo/-ing · get used to",
+      "theory": [
+        "Cuidado: be used to é outra estrutura, com sentido de “estar acostumado a”. Depois dela vem substantivo ou verbo com -ing: “I am used to the noise” (estou acostumado ao barulho), “Ana is used to waking up early” (a Ana está acostumada a acordar cedo). Aqui used é adjetivo, e o to é preposição — por isso o verbo seguinte leva -ing, nunca a forma base.",
+        "Get used to mostra o processo, a transição: “It took me months to get used to the cold weather” (levei meses para me acostumar com o frio). Use be used to para o estado já alcançado e get used to para o caminho até lá: “At first, the commute was hard, but I got used to it” — no passado, got used to.",
+        "Compare os três usos lado a lado: “I used to live in Brazil” (eu morava/costumava morar — passado); “I am used to living here” (estou acostumado a morar aqui — presente); “I am getting used to the schedule” (estou me acostumando — processo). Dominar esse trio é um marco clássico do nível B1 e evita um dos erros mais comuns de brasileiros."
+      ],
+      "tip": {
+        "text": "“Estou acostumado a acordar cedo” = “I am used to waking up early” (com -ing!). “I am used to wake up” está errado, porque esse to é preposição.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Acostumado a: be/get used to"
+    }
+  ],
+  "number": 48,
+  "section": "B1",
+  "subtitle": "Hábitos do passado e costumes novos",
+  "title": "Quando eu era criança…",
+  "vocab": [
+    {
+      "en": "bedtime",
+      "exampleEn": "When we were children, our bedtime used to be eight o'clock.",
+      "examplePt": "Quando éramos crianças, nossa hora de dormir costumava ser às oito.",
+      "ipa": "/ˈbedtaɪm/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "hora de dormir"
+    },
+    {
+      "en": "youth",
+      "exampleEn": "In his youth, my father used to play soccer.",
+      "examplePt": "Na juventude, meu pai costumava jogar futebol.",
+      "ipa": "/juθ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "juventude"
+    },
+    {
+      "en": "playground",
+      "exampleEn": "We used to play in the playground after school.",
+      "examplePt": "Nós costumávamos brincar no parquinho depois da escola.",
+      "ipa": "/ˈpleɪɡraʊnd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "parquinho, playground"
+    },
+    {
+      "en": "backyard",
+      "exampleEn": "The children would run in the backyard all afternoon.",
+      "examplePt": "As crianças corriam no quintal a tarde toda.",
+      "ipa": "/ˌbækˈjɑrd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "quintal (dos fundos)"
+    },
+    {
+      "en": "bicycle",
+      "exampleEn": "I used to ride a bicycle to school.",
+      "examplePt": "Eu costumava ir de bicicleta para a escola.",
+      "ipa": "/ˈbaɪsɪkəl/",
+      "lesson": 1,
+      "note": "bike é a forma curta e mais comum no dia a dia",
+      "pos": "substantivo",
+      "pt": "bicicleta"
+    },
+    {
+      "en": "skateboard",
+      "exampleEn": "Tom used to ride a skateboard in the park.",
+      "examplePt": "O Tom costumava andar de skate no parque.",
+      "ipa": "/ˈskeɪtbɔrd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "skate"
+    },
+    {
+      "en": "cartoon",
+      "exampleEn": "We would watch cartoons on Saturday mornings.",
+      "examplePt": "Assistíamos a desenhos animados nas manhãs de sábado.",
+      "ipa": "/kɑrˈtun/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "desenho animado"
+    },
+    {
+      "en": "comic book",
+      "exampleEn": "My father would read comic books with me.",
+      "examplePt": "Meu pai lia gibis comigo.",
+      "ipa": "/ˈkɑmɪk bʊk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "gibi, história em quadrinhos"
+    },
+    {
+      "en": "board game",
+      "exampleEn": "Our family used to play board games on Sundays.",
+      "examplePt": "Nossa família costumava jogar jogos de tabuleiro aos domingos.",
+      "ipa": "/bɔrd ɡeɪm/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "jogo de tabuleiro"
+    },
+    {
+      "en": "photo album",
+      "exampleEn": "This photo album shows my family when I was a child.",
+      "examplePt": "Este álbum de fotos mostra minha família quando eu era criança.",
+      "ipa": "/ˈfoʊtoʊ ˈælbəm/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "álbum de fotos"
+    },
+    {
+      "en": "outlook",
+      "exampleEn": "Her outlook changed after she moved abroad.",
+      "examplePt": "A perspectiva dela mudou depois que ela se mudou para o exterior.",
+      "ipa": "/ˈaʊtlʊk/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "perspectiva, visão de vida"
+    },
+    {
+      "en": "back then",
+      "exampleEn": "Back then, we would walk everywhere.",
+      "examplePt": "Naquela época, íamos a pé para todo lugar.",
+      "ipa": "/bæk ðen/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "naquela época"
+    },
+    {
+      "en": "in those days",
+      "exampleEn": "In those days, life was slower.",
+      "examplePt": "Naqueles tempos, a vida era mais lenta.",
+      "ipa": "/ɪn ðoʊz deɪz/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "naqueles tempos"
+    },
+    {
+      "en": "whenever",
+      "exampleEn": "Whenever it rained, we would stay home.",
+      "examplePt": "Sempre que chovia, ficávamos em casa.",
+      "ipa": "/wenˈevər/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "sempre que, toda vez que"
+    },
+    {
+      "en": "daily",
+      "exampleEn": "Her daily schedule starts at six.",
+      "examplePt": "O horário diário dela começa às seis.",
+      "ipa": "/ˈdeɪli/",
+      "lesson": 2,
+      "pos": "adjetivo/advérbio",
+      "pt": "diário(a); diariamente"
+    },
+    {
+      "en": "weekly",
+      "exampleEn": "We have a weekly meeting on Mondays.",
+      "examplePt": "Temos uma reunião semanal às segundas.",
+      "ipa": "/ˈwikli/",
+      "lesson": 2,
+      "pos": "adjetivo/advérbio",
+      "pt": "semanal; semanalmente"
+    },
+    {
+      "en": "monthly",
+      "exampleEn": "The monthly report is ready.",
+      "examplePt": "O relatório mensal está pronto.",
+      "ipa": "/ˈmʌnθli/",
+      "lesson": 2,
+      "pos": "adjetivo/advérbio",
+      "pt": "mensal; mensalmente"
+    },
+    {
+      "en": "yearly",
+      "exampleEn": "Our yearly trip is in July.",
+      "examplePt": "Nossa viagem anual é em julho.",
+      "ipa": "/ˈjɪrli/",
+      "lesson": 2,
+      "pos": "adjetivo/advérbio",
+      "pt": "anual; anualmente"
+    },
+    {
+      "en": "pastime",
+      "exampleEn": "Reading comic books was a pastime we loved.",
+      "examplePt": "Ler gibis era um passatempo que adorávamos.",
+      "ipa": "/ˈpæstaɪm/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "passatempo"
+    },
+    {
+      "en": "downtime",
+      "exampleEn": "We used to spend our downtime in the backyard.",
+      "examplePt": "Costumávamos passar nosso tempo livre no quintal.",
+      "ipa": "/ˈdaʊntaɪm/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "tempo livre, tempo de descanso"
+    },
+    {
+      "en": "midnight",
+      "exampleEn": "We used to go to bed at midnight on Fridays.",
+      "examplePt": "Costumávamos ir para a cama à meia-noite às sextas.",
+      "ipa": "/ˈmɪdnaɪt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "meia-noite"
+    },
+    {
+      "en": "sunrise",
+      "exampleEn": "We would watch the sunrise at the beach in summer.",
+      "examplePt": "Assistíamos ao nascer do sol na praia no verão.",
+      "ipa": "/ˈsʌnraɪz/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "nascer do sol"
+    },
+    {
+      "en": "noon",
+      "exampleEn": "We used to have lunch at noon every day.",
+      "examplePt": "Costumávamos almoçar ao meio-dia todos os dias.",
+      "ipa": "/nun/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "meio-dia"
+    },
+    {
+      "en": "alarm clock",
+      "exampleEn": "My alarm clock rings at six every day.",
+      "examplePt": "Meu despertador toca às seis todos os dias.",
+      "ipa": "/əˈlɑrm klɑk/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "despertador"
+    },
+    {
+      "en": "commute",
+      "exampleEn": "Her commute takes forty minutes by train.",
+      "examplePt": "O trajeto dela leva quarenta minutos de trem.",
+      "ipa": "/kəˈmjut/",
+      "lesson": 3,
+      "pos": "substantivo/verbo",
+      "pt": "trajeto diário (casa–trabalho); deslocar-se"
+    },
+    {
+      "en": "crowded",
+      "exampleEn": "The subway is crowded in the morning.",
+      "examplePt": "O metrô fica lotado de manhã.",
+      "ipa": "/ˈkraʊdɪd/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "lotado(a), cheio de gente"
+    },
+    {
+      "en": "humid",
+      "exampleEn": "Summers here are hot and humid.",
+      "examplePt": "Os verões aqui são quentes e úmidos.",
+      "ipa": "/ˈhjumɪd/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "úmido(a)"
+    },
+    {
+      "en": "freezing",
+      "exampleEn": "It is freezing outside today.",
+      "examplePt": "Está congelante lá fora hoje.",
+      "ipa": "/ˈfrizɪŋ/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "congelante, gelado(a)"
+    },
+    {
+      "en": "uncomfortable",
+      "exampleEn": "These shoes are uncomfortable for long walks.",
+      "examplePt": "Estes sapatos são desconfortáveis para caminhadas longas.",
+      "ipa": "/ʌnˈkʌmftərbəl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "desconfortável"
+    },
+    {
+      "en": "accent",
+      "exampleEn": "She is getting used to the local accent.",
+      "examplePt": "Ela está se acostumando com o sotaque local.",
+      "ipa": "/ˈæksent/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "sotaque"
+    },
+    {
+      "en": "ritual",
+      "exampleEn": "Sunday lunch at grandmother's house is a family ritual.",
+      "examplePt": "O almoço de domingo na casa da avó é um ritual de família.",
+      "ipa": "/ˈrɪtʃuəl/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "ritual, costume repetido"
+    }
+  ]
+}

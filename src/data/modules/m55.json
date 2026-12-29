@@ -1,0 +1,593 @@
+{
+  "id": "m55",
+  "section": "B1",
+  "number": 55,
+  "title": "Viagem com problemas",
+  "subtitle": "Reclamações educadas e perguntas indiretas",
+  "goal": "Resolver problemas de viagem com educação: perguntar indiretamente e reclamar sem brigar.",
+  "canDo": [
+    "Faço perguntas indiretas com Do you know where…?",
+    "Reclamo com educação em hotel e serviços",
+    "Resolvo voo perdido, mala danificada e reserva errada"
+  ],
+  "icon": "🧳",
+  "lessons": [
+    {
+      "title": "Perguntas indiretas: o truque da ordem",
+      "focus": "Do you know where…? / Could you tell me…? / I wonder if…",
+      "theory": [
+        "Pergunta direta: Where is the station? Para soar mais educado, embuta a pergunta: Do you know where the station is? Repare na ordem depois de where: sujeito + verbo (the station is), sem inversão. É a regra de ouro: na parte embutida, a ordem é de frase afirmativa.",
+        "Outras aberturas úteis: Could you tell me what time the shuttle leaves? · I wonder if you can help me. (Queria saber se você pode me ajudar.) Para perguntas de sim/não, use if ou whether: Do you know if the hotel has Wi-Fi? · I wonder whether the platform has changed. E para embarcar e desembarcar: get on the bus (suba no ônibus), get off at the hotel (desça no hotel).",
+        "Erros clássicos: “Do you know where is the station?” (inversão indevida) e “Could you tell me where is it?” A forma certa: Do you know where the station is? · Could you tell me where it is? Depois da palavra de pergunta, a ordem é sujeito + verbo, como numa frase afirmativa."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Depois de Do you know/Could you tell me, some a inversão: Do you know where the hotel is? — nunca “where is the hotel” dentro da pergunta indireta."
+      },
+      "examples": [
+        {
+          "en": "Excuse me, do you know where the station in the west of the city is?",
+          "pt": "Com licença, você sabe onde fica a estação no oeste da cidade?"
+        },
+        {
+          "en": "Could you tell me what time the shuttle departure is?",
+          "pt": "Você poderia me dizer a que horas é a partida do traslado?"
+        },
+        {
+          "en": "I wonder if you can help me with my carry-on.",
+          "pt": "Queria saber se você pode me ajudar com minha bagagem de mão."
+        },
+        {
+          "en": "Do you know if the hotel gym is near reception?",
+          "pt": "Você sabe se a academia do hotel fica perto da recepção?"
+        },
+        {
+          "en": "Could you tell me where the information desk for a visitor is?",
+          "pt": "Você poderia me dizer onde fica o balcão de informações para um visitante?"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual pergunta indireta está correta?",
+          "options": [
+            "Do you know where the airport is?",
+            "Do you know where is the airport?",
+            "Do you know where does the airport is?"
+          ],
+          "answer": 0,
+          "explanation": "Na parte embutida, ordem afirmativa: where the airport is."
+        },
+        {
+          "prompt": "Complete: “I wonder ___ the flight is delayed.”",
+          "options": [
+            "where is",
+            "what",
+            "if"
+          ],
+          "answer": 2,
+          "explanation": "Pergunta de sim/não embutida usa if ou whether: I wonder if…"
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "Could you tell me the platform where is?",
+            "Could you tell me where is the platform?",
+            "Could you tell me where the platform is?"
+          ],
+          "answer": 2,
+          "explanation": "Você ouviu where the platform is, com ordem afirmativa.",
+          "audio": "Could you tell me where the platform is?"
+        },
+        {
+          "prompt": "“I wonder if you can help me” é uma forma…",
+          "options": [
+            "rude de mandar",
+            "educada de pedir ajuda",
+            "de dizer que você não precisa de ajuda"
+          ],
+          "answer": 1,
+          "explanation": "I wonder if… suaviza o pedido: queria saber se você pode…"
+        }
+      ]
+    },
+    {
+      "title": "Reclamar sem brigar",
+      "focus": "I'm afraid there's a problem… / Would it be possible to…?",
+      "theory": [
+        "Reclamação educada tem três passos: abrir suave, descrever o problema, pedir a solução. Abertura: I'm afraid there's a problem with my room. (Receio que haja um problema com meu quarto.) ou There seems to be a problem with the shower. Seems suaviza: parece que há…",
+        "Problemas típicos de hotel: The shower is leaking (o chuveiro está vazando), the air conditioning isn't working, the room is dirty, the Wi-Fi password doesn't work. Descreva o fato, sem acusar ninguém: fatos resolvem, acusações travam.",
+        "Pedido de solução: Would it be possible to change rooms? · Could housekeeping clean the room again? E quando a empresa erra, um bom apology (pedido de desculpas) vem com solução: We apologize for the problem. Apologize é o verbo; complaint é a reclamação formal."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "I'm afraid… aqui não é medo: é a almofada clássica para notícia ruim. I'm afraid the hotel is fully booked = infelizmente, o hotel está lotado."
+      },
+      "examples": [
+        {
+          "en": "I'm afraid there's a problem with my reservation and my room.",
+          "pt": "Receio que haja um problema com minha reserva e meu quarto."
+        },
+        {
+          "en": "There seems to be a problem with the air conditioning; is there a guarantee?",
+          "pt": "Parece que há um problema com o ar-condicionado; existe alguma garantia?"
+        },
+        {
+          "en": "The shower is leaking, water is coming from the roof, and the towels are dirty.",
+          "pt": "O chuveiro está vazando, está entrando água pelo telhado, e as toalhas estão sujas."
+        },
+        {
+          "en": "Would it be possible to change to a double room tonight?",
+          "pt": "Seria possível trocar para um quarto de casal hoje à noite?"
+        },
+        {
+          "en": "We apologize for the problem. Housekeeping will clean the room now, and we will offer a refund.",
+          "pt": "Pedimos desculpas pelo problema. A limpeza arrumará o quarto agora, e ofereceremos um reembolso."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual abertura de reclamação é educada?",
+          "options": [
+            "Your hotel is terrible!",
+            "I'm afraid there's a problem with my room.",
+            "Fix this now!"
+          ],
+          "answer": 1,
+          "explanation": "I'm afraid there's a problem… abre a reclamação com educação."
+        },
+        {
+          "prompt": "“The shower is leaking” significa que o chuveiro está…",
+          "options": [
+            "quebrado no chão",
+            "vazando",
+            "sem água quente para sempre"
+          ],
+          "answer": 1,
+          "explanation": "Leaking = vazando."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Seria possível trocar de quarto?",
+            "Posso comprar outro quarto?",
+            "O quarto é impossível de limpar?"
+          ],
+          "answer": 0,
+          "explanation": "Would it be possible to change rooms? = seria possível trocar de quarto?",
+          "audio": "Would it be possible to change rooms?"
+        },
+        {
+          "prompt": "Complete: “We ___ for the delay.”",
+          "options": [
+            "apologize",
+            "complaint",
+            "apology"
+          ],
+          "answer": 0,
+          "explanation": "Apologize é o verbo: We apologize for the delay."
+        }
+      ]
+    },
+    {
+      "title": "Quando o plano quebra",
+      "focus": "miss a flight, rebook, damaged luggage, stranded",
+      "theory": [
+        "Voo perdido: I missed my flight. (Perdi meu voo.) Miss aqui é perder transporte — e também sentir falta de alguém: I miss my family. No balcão, peça: Could you rebook me on the next flight? (Você pode me remarcar no próximo voo?) Uma flight attendant (comissária de bordo) pode ajudar quando o avião vai land (pousar) tarde; às vezes a companhia oferece um voucher para comida ou hotel.",
+        "Mala com problema: My suitcase is damaged (danificada) ou My bag is missing (minha mala sumiu/não chegou). Você registra o problema no balcão da companhia, perto do baggage claim (retirada de bagagem) e pede compensation (compensação) ou a troca do item: Can you replace my damaged suitcase?",
+        "E quando nada anda: We were stranded at the airport all night. (Ficamos presos no aeroporto a noite toda.) Um upgrade (melhora de categoria) pode aparecer como pedido de desculpas: They upgraded us to a bigger room. Educação + fatos + pedido claro: é a fórmula que resolve."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "“Perdi o voo” é I missed my flight — não “I lost my flight”. Lose é perder objeto (I lost my passport); miss é perder horário/transporte e sentir falta."
+      },
+      "examples": [
+        {
+          "en": "I'm afraid I missed my flight to Chicago, so my arrival will be late.",
+          "pt": "Receio ter perdido meu voo para Chicago, então minha chegada será tarde."
+        },
+        {
+          "en": "Could you rebook me on the next flight, with a window seat, please?",
+          "pt": "Você poderia me remarcar no próximo voo, com um assento na janela, por favor?"
+        },
+        {
+          "en": "My suitcase is damaged, and my checked bag is missing.",
+          "pt": "Minha mala está danificada, e minha bagagem despachada sumiu."
+        },
+        {
+          "en": "The airline gave us a voucher for dinner and a tip for the driver.",
+          "pt": "A companhia aérea nos deu um vale para o jantar e uma gorjeta para o motorista."
+        },
+        {
+          "en": "We were stranded at the terminal for six hours, with every other traveler.",
+          "pt": "Ficamos presos no terminal por seis horas, com todos os outros viajantes."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Como se diz “Perdi o ônibus”?",
+          "options": [
+            "I lost the bus.",
+            "I missed the bus.",
+            "I forgot the bus."
+          ],
+          "answer": 1,
+          "explanation": "Perder transporte é miss: I missed the bus."
+        },
+        {
+          "prompt": "Complete: “My bag is ___. It didn't arrive.”",
+          "options": [
+            "missing",
+            "leaking",
+            "dirty"
+          ],
+          "answer": 0,
+          "explanation": "Missing = sumida, que não chegou."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "Could you rebook me on the next flight?",
+            "Could you book me a new hotel?",
+            "Could you check my flight?"
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu rebook me on the next flight: remarcar no próximo voo.",
+          "audio": "Could you rebook me on the next flight?"
+        },
+        {
+          "prompt": "“They upgraded our room” significa que eles…",
+          "options": [
+            "cancelaram nosso quarto",
+            "melhoraram nosso quarto de categoria",
+            "limparam nosso quarto"
+          ],
+          "answer": 1,
+          "explanation": "Upgrade = melhorar de categoria, geralmente sem custo extra."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "lost and found",
+      "pt": "achados e perdidos",
+      "ipa": "/lɔːst ənd faʊnd/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Ask at the lost and found for your bag.",
+      "examplePt": "Pergunte nos achados e perdidos pela sua bolsa."
+    },
+    {
+      "en": "whether",
+      "pt": "se (em pergunta indireta)",
+      "ipa": "/ˈwɛðər/",
+      "pos": "conjunção",
+      "lesson": 1,
+      "exampleEn": "Do you know whether the shuttle is free?",
+      "examplePt": "Você sabe se o traslado é grátis?"
+    },
+    {
+      "en": "nearby",
+      "pt": "por perto, próximo",
+      "ipa": "/ˌnɪrˈbaɪ/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "Is there a pharmacy nearby?",
+      "examplePt": "Há uma farmácia por perto?"
+    },
+    {
+      "en": "located",
+      "pt": "localizado",
+      "ipa": "/ˈloʊkeɪtɪd/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "The hotel is located near the station.",
+      "examplePt": "O hotel fica localizado perto da estação."
+    },
+    {
+      "en": "platform",
+      "pt": "plataforma (trem/metrô)",
+      "ipa": "/ˈplætfɔːrm/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The train leaves from platform 3.",
+      "examplePt": "O trem sai da plataforma 3."
+    },
+    {
+      "en": "terminal",
+      "pt": "terminal",
+      "ipa": "/ˈtɜːrmənəl/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Our flight leaves from terminal 2.",
+      "examplePt": "Nosso voo sai do terminal 2."
+    },
+    {
+      "en": "shuttle",
+      "pt": "traslado, ônibus de traslado",
+      "ipa": "/ˈʃʌtəl/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The airport shuttle is free.",
+      "examplePt": "O traslado do aeroporto é grátis."
+    },
+    {
+      "en": "front desk",
+      "pt": "recepção (balcão do hotel)",
+      "ipa": "/frʌnt dɛsk/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Please ask at the front desk.",
+      "examplePt": "Por favor, pergunte na recepção."
+    },
+    {
+      "en": "key card",
+      "pt": "cartão-chave",
+      "ipa": "/ki kɑːrd/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Your key card opens the room door.",
+      "examplePt": "Seu cartão-chave abre a porta do quarto."
+    },
+    {
+      "en": "information desk",
+      "pt": "balcão de informações",
+      "ipa": "/ˌɪnfərˈmeɪʃən dɛsk/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The information desk is near the entrance.",
+      "examplePt": "O balcão de informações fica perto da entrada."
+    },
+    {
+      "en": "complaint",
+      "pt": "reclamação",
+      "ipa": "/kəmˈpleɪnt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "She made a complaint about the noise.",
+      "examplePt": "Ela fez uma reclamação sobre o barulho.",
+      "note": "Make a complaint = fazer uma reclamação."
+    },
+    {
+      "en": "hot water",
+      "pt": "água quente",
+      "ipa": "/hɑːt ˈwɔːtər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "There is no hot water in my room.",
+      "examplePt": "Não há água quente no meu quarto."
+    },
+    {
+      "en": "apology",
+      "pt": "pedido de desculpas",
+      "ipa": "/əˈpɑːlədʒi/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Thank you for your apology.",
+      "examplePt": "Agradeço pelo seu pedido de desculpas."
+    },
+    {
+      "en": "dirty",
+      "pt": "sujo",
+      "ipa": "/ˈdɜːrti/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "The towels in my room are dirty.",
+      "examplePt": "As toalhas do meu quarto estão sujas."
+    },
+    {
+      "en": "leaking",
+      "pt": "vazando",
+      "ipa": "/ˈlikɪŋ/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "The shower is leaking.",
+      "examplePt": "O chuveiro está vazando."
+    },
+    {
+      "en": "shower",
+      "pt": "chuveiro",
+      "ipa": "/ˈʃaʊər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The shower in my room is cold.",
+      "examplePt": "O chuveiro do meu quarto está frio."
+    },
+    {
+      "en": "air conditioning",
+      "pt": "ar-condicionado",
+      "ipa": "/ɛr kənˈdɪʃənɪŋ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The air conditioning is not working.",
+      "examplePt": "O ar-condicionado não está funcionando."
+    },
+    {
+      "en": "thin walls",
+      "pt": "paredes finas",
+      "ipa": "/θɪn wɔːlz/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The hotel has thin walls, so the room is noisy.",
+      "examplePt": "O hotel tem paredes finas, então o quarto é barulhento."
+    },
+    {
+      "en": "Wi-Fi",
+      "pt": "Wi-Fi",
+      "ipa": "/ˈwaɪfaɪ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Does the hotel have free Wi-Fi?",
+      "examplePt": "O hotel tem Wi-Fi grátis?"
+    },
+    {
+      "en": "housekeeping",
+      "pt": "serviço de limpeza (hotel)",
+      "ipa": "/ˈhaʊskipɪŋ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Housekeeping cleans the rooms every morning.",
+      "examplePt": "O serviço de limpeza arruma os quartos toda manhã."
+    },
+    {
+      "en": "room service",
+      "pt": "serviço de quarto",
+      "ipa": "/rum ˈsɜːrvɪs/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We ordered dinner from room service.",
+      "examplePt": "Pedimos o jantar pelo serviço de quarto."
+    },
+    {
+      "en": "layover",
+      "pt": "escala, espera entre voos",
+      "ipa": "/ˈleɪoʊvər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "We have a two-hour layover in Dallas.",
+      "examplePt": "Temos uma escala de duas horas em Dallas."
+    },
+    {
+      "en": "rebook",
+      "pt": "remarcar (reserva/voo)",
+      "ipa": "/riˈbʊk/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "They rebooked us on a later flight.",
+      "examplePt": "Eles nos remarcaram em um voo mais tarde."
+    },
+    {
+      "en": "voucher",
+      "pt": "vale, voucher",
+      "ipa": "/ˈvaʊtʃər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The airline gave us a meal voucher.",
+      "examplePt": "A companhia aérea nos deu um vale-refeição."
+    },
+    {
+      "en": "compensation",
+      "pt": "compensação",
+      "ipa": "/ˌkɑːmpənˈseɪʃən/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Passengers asked for compensation for the delay.",
+      "examplePt": "Os passageiros pediram compensação pelo atraso."
+    },
+    {
+      "en": "reroute",
+      "pt": "redirecionar, mudar a rota",
+      "ipa": "/riˈraʊt/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "The airline rerouted us through Chicago.",
+      "examplePt": "A companhia aérea nos redirecionou por Chicago."
+    },
+    {
+      "en": "cancellation",
+      "pt": "cancelamento",
+      "ipa": "/ˌkænsəˈleɪʃən/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The cancellation of our flight changed our plans.",
+      "examplePt": "O cancelamento do nosso voo mudou nossos planos."
+    },
+    {
+      "en": "damaged",
+      "pt": "danificado",
+      "ipa": "/ˈdæmɪdʒd/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "My suitcase arrived damaged.",
+      "examplePt": "Minha mala chegou danificada."
+    },
+    {
+      "en": "replace",
+      "pt": "substituir, trocar por outro",
+      "ipa": "/rɪˈpleɪs/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "The hotel replaced our dirty towels.",
+      "examplePt": "O hotel trocou nossas toalhas sujas."
+    },
+    {
+      "en": "upgrade",
+      "pt": "melhorar de categoria; upgrade",
+      "ipa": "/ʌpˈɡreɪd/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "They upgraded us to a bigger room.",
+      "examplePt": "Eles nos passaram para um quarto maior."
+    },
+    {
+      "en": "stranded",
+      "pt": "preso, sem transporte",
+      "ipa": "/ˈstrændɪd/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "We were stranded at the airport all night.",
+      "examplePt": "Ficamos presos no aeroporto a noite toda."
+    }
+  ],
+  "dialogue": {
+    "title": "Um quarto com problema",
+    "setting": "Ana chega a um hotel em Chicago para uma conferência de trabalho e encontra problemas no quarto.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Excuse me. I did reserve a quiet room, but I'm afraid there's a problem with it.",
+        "pt": "Com licença. Eu reservei um quarto silencioso, mas receio que haja um problema com ele."
+      },
+      {
+        "speaker": "Receptionist",
+        "en": "I'm sorry to hear that. What seems to be the problem?",
+        "pt": "Sinto muito ouvir isso. Qual parece ser o problema?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "The shower is leaking, the towels are dirty, and the air conditioning is out of order.",
+        "pt": "O chuveiro está vazando, as toalhas estão sujas, e o ar-condicionado está fora de funcionamento."
+      },
+      {
+        "speaker": "Receptionist",
+        "en": "I apologize for that. Would it be possible to wait ten minutes? Housekeeping will check the room and exchange the towels.",
+        "pt": "Peço desculpas por isso. Seria possível esperar dez minutos? A limpeza vai verificar o quarto e trocar as toalhas."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Of course. Could you also tell me what time breakfast starts and when I check out?",
+        "pt": "Claro. Você também poderia me dizer a que horas começa o café da manhã e quando faço o check-out?"
+      },
+      {
+        "speaker": "Receptionist",
+        "en": "Breakfast is from 6 to 10, and the restaurant, with coffee of a strong flavor, is near the elevator.",
+        "pt": "O café da manhã é das 6 às 10, e o restaurante, com um café de sabor forte, fica perto do elevador."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Thank you. Do you know if there is a pharmacy nearby? I have a headache, and I will need a receipt.",
+        "pt": "Obrigada. Você sabe se há uma farmácia por perto? Estou com dor de cabeça e vou precisar de um recibo."
+      },
+      {
+        "speaker": "Receptionist",
+        "en": "Yes, there is one across the street. And good news: we upgraded you to a bigger, quieter single room near the emergency exit.",
+        "pt": "Sim, há uma do outro lado da rua. E boa notícia: fizemos upgrade para um quarto individual maior e mais silencioso, perto da saída de emergência."
+      },
+      {
+        "speaker": "Ana",
+        "en": "That's wonderful! I wonder if the new room has a desk for my laptop, a place for my charger, and space to use my headphones.",
+        "pt": "Que maravilha! Queria saber se o quarto novo tem uma mesa para meu laptop, um lugar para meu carregador e espaço para usar meus fones de ouvido."
+      },
+      {
+        "speaker": "Receptionist",
+        "en": "It does, and the Wi-Fi password is on the desk. You can pick up your key card here and drop off your luggage with us. Enjoy your stay!",
+        "pt": "Tem sim, e a senha do Wi-Fi está na mesa. Você pode pegar seu cartão-chave aqui e deixar sua bagagem conosco. Aproveite sua estadia!"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Thank you so much. Luckily, this is much better than I expected.",
+        "pt": "Muito obrigada. Por sorte, isto é bem melhor do que eu esperava."
+      }
+    ]
+  }
+}

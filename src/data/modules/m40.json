@@ -12,13 +12,13 @@
         "speaker": "Ana"
       },
       {
-        "en": "Our destination is Lisbon. We are going to travel in July for ten days.",
-        "pt": "Nosso destino é Lisboa. Vamos viajar em julho por dez dias.",
+        "en": "Our destination is Lisbon. We are going to travel in July for ten days. The main idea is simple: travel and speak English every day.",
+        "pt": "Nosso destino é Lisboa. Vamos viajar em julho por dez dias. A ideia principal é simples: viajar e falar inglês todos os dias.",
         "speaker": "Ana"
       },
       {
-        "en": "First, we will visit the old town. Then we are going to take a train to the beach.",
-        "pt": "Primeiro, visitaremos a cidade velha. Depois, pegaremos um trem para a praia.",
+        "en": "First, we will visit the old town. Then we are going to take a train to the beach. I made a short video with photos of the beach and the museum.",
+        "pt": "Primeiro, visitaremos a cidade velha. Depois, pegaremos um trem para a praia. Eu fiz um vídeo curto com fotos da praia e do museu.",
         "speaker": "Ana"
       },
       {
@@ -37,23 +37,23 @@
         "speaker": "Tom"
       },
       {
-        "en": "I am so proud of you. Can I come on this adventure?",
-        "pt": "Estou tão orgulhosa de você. Posso ir nessa aventura?",
+        "en": "I am so proud of you. Can I come on this adventure with my camera?",
+        "pt": "Estou tão orgulhosa de você. Posso ir nessa aventura com minha câmera?",
         "speaker": "Maya"
       },
       {
-        "en": "Of course! You and Tom are in the itinerary already.",
-        "pt": "Claro! Você e o Tom já estão no roteiro.",
+        "en": "Of course! You and Tom are in the itinerary already. Our hotel is near a park, and breakfast is free.",
+        "pt": "Claro! Você e o Tom já estão no roteiro. Nosso hotel fica perto de um parque, e o café da manhã é grátis.",
         "speaker": "Ana"
       },
       {
-        "en": "Ana, here is your certificate. Keep practicing, and keep in touch.",
-        "pt": "Ana, aqui está seu certificado. Continue praticando e mantenha contato.",
+        "en": "Ana, here is your diploma and your certificate. Keep practicing, and keep in touch.",
+        "pt": "Ana, aqui estão seu diploma e seu certificado. Continue praticando e mantenha contato.",
         "speaker": "Ms. Carter"
       },
       {
-        "en": "Thank you, Ms. Carter. I started from zero, and now English is part of my life. This is just the beginning!",
-        "pt": "Obrigada, Ms. Carter. Comecei do zero, e agora o inglês faz parte da minha vida. Isso é só o começo!",
+        "en": "Thank you, Ms. Carter. My family and friends helped me every week. I started from zero, and now English is part of my life. This is just the beginning!",
+        "pt": "Obrigada, Ms. Carter. Minha família e meus amigos me ajudaram todas as semanas. Comecei do zero, e agora o inglês faz parte da minha vida. Isso é só o começo!",
         "speaker": "Ana"
       }
     ],
@@ -208,19 +208,19 @@
           "pt": "Obrigado por escutar. Alguma pergunta?"
         },
         {
-          "en": "This slide shows our budget.",
-          "pt": "Este slide mostra nosso orçamento."
+          "en": "This video shows our budget and the main idea.",
+          "pt": "Este vídeo mostra nosso orçamento e a ideia principal."
         },
         {
           "en": "She made a beautiful poster for the class.",
           "pt": "Ela fez um cartaz lindo para a turma."
         }
       ],
-      "focus": "introduction, conclusion, summary, outline",
+      "focus": "introduction, main idea, conclusion, video",
       "theory": [
-        "Uma apresentação curta e boa tem três partes: introduction (introdução: quem você é e qual é o tema), o meio com 3 ideias principais ligadas por conectores (first, then, after that), e conclusion (conclusão: sua opinião ou plano). Ferramentas: outline (roteiro da apresentação) · slide (slide) · handout (folha de apoio para a plateia) · summary (resumo no fim). Presentation, poster e audience você já conhece de módulos anteriores.",
+        "Uma apresentação curta e boa tem três partes: introduction (introdução: quem você é e qual é o tema), o meio com 3 ideias principais ligadas por conectores (first, then, after that), e conclusion (conclusão: sua opinião ou plano). Ferramentas: main idea (ideia principal) · video (vídeo) · summary (resumo no fim). Presentation, poster, audience e screen você já conhece de módulos anteriores.",
         "Frases de abertura prontas: 'Hello, everyone. My name is Ana, and today I am going to talk about my trip.' Para fechar: 'In conclusion, this trip is my dream because I love the sea. Thank you for listening. Any questions?'",
-        "Durante a apresentação, fale devagar e olhe para as pessoas, não só para os slides. Se esquecer uma palavra, descreva com palavras simples que você sabe: 'the thing you use to take photos' no lugar de camera. Isso também é saber inglês."
+        "Durante a apresentação, fale devagar e olhe para as pessoas, não só para a tela (screen). Se esquecer uma palavra, descreva com palavras simples que você sabe: 'the thing you use to take photos' no lugar de camera. Isso também é saber inglês."
       ],
       "tip": {
         "text": "Pratique em voz alta três vezes, não só lendo em silêncio. A boca também precisa aprender o caminho das frases.",
@@ -286,8 +286,8 @@
           "pt": "Quero continuar estudando no ano que vem."
         },
         {
-          "en": "This certificate is a big achievement for me.",
-          "pt": "Este certificado é uma grande conquista para mim."
+          "en": "This diploma is a big achievement for me.",
+          "pt": "Este diploma é uma grande conquista para mim."
         },
         {
           "en": "Keep in touch! Good luck with your dream.",
@@ -302,7 +302,7 @@
       "theory": [
         "Chegou a hora de olhar para trás. No A1, você aprendeu a se apresentar, falar da rotina, da família, da casa, de comida, compras, cidade, clima, saúde básica, hobbies, passado e planos. No A2, você passou a falar de experiências (present perfect), contar histórias, dar conselhos, comparar, resolver problemas em lojas e serviços, e se preparar para uma prova.",
         "Checklist honesta do iniciante completo: consigo me apresentar e conversar sobre temas familiares · entendo avisos, e-mails e textos curtos · escrevo mensagens e historinhas simples · falo do passado, de planos e de condições · resolvo situações de viagem, loja e saúde · descrevo pessoas, lugares e fotos. Se você marca a maioria, o A1+A2 está de pé.",
-        "E agora? Continue com revisão espaçada dos cartões, séries e músicas com legenda em inglês, e conversas curtas toda semana. O próximo nível, B1, aprofunda opiniões, histórias e planos — mas isso é outra seção, para quando você quiser. Palavras para guardar: progress (progresso) · achievement (conquista) · confidence (confiança) · pronunciation (pronúncia) · vocabulary (vocabulário) · grammar (gramática) · continue (continuar) · next step (próximo passo)."
+        "E agora? Continue com revisão espaçada dos cartões, séries e músicas com legenda em inglês, e conversas curtas toda semana. O próximo nível, B1, aprofunda opiniões, histórias e planos — mas isso é outra seção, para quando você quiser. Palavras para guardar: progress (progresso) · achievement (conquista) · diploma (diploma) · confidence (confiança) · pronunciation (pronúncia) · vocabulary (vocabulário) · grammar (gramática) · continue (continuar) · next step (próximo passo)."
       ],
       "tip": {
         "text": "Este curso te leva ao iniciante completo (A1+A2) com base sólida — não a 'fluência em 30 dias'. Quem promete isso está vendendo ilusão. Progresso de verdade é o que você construiu módulo a módulo.",
@@ -416,31 +416,31 @@
       "pt": "conclusão"
     },
     {
-      "en": "slide",
-      "exampleEn": "This slide shows a map.",
-      "examplePt": "Este slide mostra um mapa.",
-      "ipa": "/slaɪd/",
+      "en": "video",
+      "exampleEn": "This video shows our trip to the beach.",
+      "examplePt": "Este vídeo mostra nossa viagem à praia.",
+      "ipa": "/ˈvɪdioʊ/",
       "lesson": 2,
       "pos": "substantivo",
-      "pt": "slide"
+      "pt": "vídeo"
     },
     {
-      "en": "outline",
-      "exampleEn": "Make an outline before you present.",
-      "examplePt": "Faça um roteiro antes de apresentar.",
-      "ipa": "/ˈaʊtlaɪn/",
+      "en": "main idea",
+      "exampleEn": "The main idea is simple: travel and speak English.",
+      "examplePt": "A ideia principal é simples: viajar e falar inglês.",
+      "ipa": "/ˌmeɪn aɪˈdiə/",
       "lesson": 2,
       "pos": "substantivo",
-      "pt": "roteiro, esquema (da apresentação)"
+      "pt": "ideia principal"
     },
     {
-      "en": "handout",
-      "exampleEn": "Give a handout to the audience.",
-      "examplePt": "Entregue uma folha de apoio à plateia.",
-      "ipa": "/ˈhændaʊt/",
-      "lesson": 2,
+      "en": "diploma",
+      "exampleEn": "This diploma is a big achievement for me.",
+      "examplePt": "Este diploma é uma grande conquista para mim.",
+      "ipa": "/dɪˈploʊmə/",
+      "lesson": 3,
       "pos": "substantivo",
-      "pt": "folha de apoio (para a plateia)"
+      "pt": "diploma"
     },
     {
       "en": "show",

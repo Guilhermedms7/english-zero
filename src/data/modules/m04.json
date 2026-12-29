@@ -28,8 +28,8 @@
         "speaker": "Maya"
       },
       {
-        "en": "The kitchen is next to the living room.",
-        "pt": "A cozinha é ao lado da sala de estar.",
+        "en": "The kitchen is next to the living room. There is a fridge in the kitchen.",
+        "pt": "A cozinha é ao lado da sala de estar. Tem uma geladeira na cozinha.",
         "speaker": "Ana"
       },
       {
@@ -38,8 +38,8 @@
         "speaker": "Maya"
       },
       {
-        "en": "It's behind the kitchen. There is a bed and a desk.",
-        "pt": "É atrás da cozinha. Tem uma cama e uma escrivaninha.",
+        "en": "It's behind the kitchen. There is a bed and a chair.",
+        "pt": "É atrás da cozinha. Tem uma cama e uma cadeira.",
         "speaker": "Ana"
       },
       {
@@ -48,9 +48,19 @@
         "speaker": "Maya"
       },
       {
-        "en": "It's on the desk, next to the window.",
-        "pt": "Está sobre a escrivaninha, ao lado da janela.",
+        "en": "It's on the table, next to the window.",
+        "pt": "Está sobre a mesa, ao lado da janela.",
         "speaker": "Ana"
+      },
+      {
+        "speaker": "Maya",
+        "en": "And the bathroom?",
+        "pt": "E o banheiro?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "The toilet is in the bathroom, next to the bedroom.",
+        "pt": "O vaso sanitário fica no banheiro, ao lado do quarto."
       },
       {
         "speaker": "Maya",
@@ -132,13 +142,13 @@
           "pt": "Uma caneta, um lápis e uma bolsa/mochila."
         },
         {
-          "en": "The lamp and the clock.",
-          "pt": "A luminária e o relógio."
+          "en": "A fridge and a toilet.",
+          "pt": "Uma geladeira e um vaso sanitário."
         }
       ],
       "focus": "a / an / the + objetos",
       "theory": [
-        "Em português você diz 'uma mesa', 'um apartamento'. Em inglês, esse 'um/uma' é a ou an: a table (uma mesa) · a book (um livro) · a chair (uma cadeira). Use an quando a palavra seguinte começa com som de vogal: an apartment (um apartamento) · an uncle (um tio) · an hour (uma hora — o h é mudo, então o som é de vogal). O que manda é o som, não a letra: a university tem som de 'iu' no começo, então é a, não an.",
+        "Em português você diz 'uma mesa', 'um apartamento'. Em inglês, esse 'um/uma' é a ou an: a table (uma mesa) · a book (um livro) · a chair (uma cadeira). Use an quando a palavra seguinte começa com som de vogal: an apartment (um apartamento) · an uncle (um tio) · an hour (uma hora — o h é mudo, então o som é de vogal). O que manda é o som, não a letra: a university tem som de 'iu' no começo, então é a, não an. Objetos da casa desta lição incluem fridge (geladeira) e toilet (vaso sanitário): a fridge, a toilet.",
         "O a/an aparece quando você fala de uma coisa qualquer, pela primeira vez, ou diz a profissão de alguém: She's a teacher. (Ela é professora.) I'm a student. (Eu sou aluno.) Repare que em português a gente omite o artigo na profissão ('ela é professora'), mas em inglês ele é obrigatório.",
         "Já the é 'o/a/os/as' para uma coisa específica, que você e a outra pessoa já conhecem: the kitchen (a cozinha — a da nossa casa) · the book (o livro — aquele de que falamos). The não muda: the table, the tables, the kitchen. E nunca use a/an com plural: 'a books' não existe — plural vai sem artigo ou com the: books, the books."
       ],
@@ -245,11 +255,11 @@
         {
           "answer": 0,
           "audio": "Where is the key?",
-          "explanation": "Where is the key? pergunta por uma coisa: It's on the desk.",
+          "explanation": "Where is the key? pergunta por uma coisa: It's on the table.",
           "options": [
-            "It's on the desk.",
-            "They're on the desk.",
-            "She's on the desk."
+            "It's on the table.",
+            "They're on the table.",
+            "She's on the table."
           ],
           "prompt": "Ouça a pergunta e escolha a resposta certa."
         },
@@ -271,7 +281,7 @@
             "behind",
             "next to"
           ],
-          "prompt": "Complete: 'The lamp is ___ the bed.' (ao lado da cama)"
+          "prompt": "Complete: 'The chair is ___ the bed.' (ao lado da cama)"
         }
       ],
       "examples": [
@@ -284,8 +294,8 @@
           "pt": "Onde está a chave? — Está na bolsa."
         },
         {
-          "en": "The chair is next to the desk.",
-          "pt": "A cadeira está ao lado da escrivaninha."
+          "en": "The toilet is in the bathroom.",
+          "pt": "O vaso sanitário fica no banheiro."
         },
         {
           "en": "The bag is behind the door.",
@@ -302,8 +312,8 @@
       ],
       "focus": "in / on / under / next to / behind / in front of",
       "theory": [
-        "Para dizer onde algo está, o inglês usa preposições curtinhas: in (em/dentro de) · on (sobre, em cima de) · under (embaixo de) · next to (ao lado de) · behind (atrás de) · in front of (na frente de). Exemplos: The book is on the table. (O livro está sobre a mesa.) · The bag is under the chair. (A bolsa está embaixo da cadeira.) · The lamp is next to the bed. (A luminária está ao lado da cama.)",
-        "A pergunta é Where is…? para uma coisa e Where are…? para várias: Where is the key? — It's on the desk. (Onde está a chave? — Está sobre a escrivaninha.) Where are the books? — They're in the bag. (Onde estão os livros? — Estão na bolsa.) Repare no it's e no they're respondendo pela coisa.",
+        "Para dizer onde algo está, o inglês usa preposições curtinhas: in (em/dentro de) · on (sobre, em cima de) · under (embaixo de) · next to (ao lado de) · behind (atrás de) · in front of (na frente de). Exemplos: The book is on the table. (O livro está sobre a mesa.) · The bag is under the chair. (A bolsa está embaixo da cadeira.) · The chair is next to the bed. (A cadeira está ao lado da cama.)",
+        "A pergunta é Where is…? para uma coisa e Where are…? para várias: Where is the key? — It's on the table. (Onde está a chave? — Está sobre a mesa.) Where are the books? — They're in the bag. (Onde estão os livros? — Estão na bolsa.) Repare no it's e no they're respondendo pela coisa. E them (eles/elas, como objeto) vem depois de uma preposição: The books are for them. (Os livros são para eles.) They é sujeito; them é objeto.",
         "Para descrever a casa, junte tudo: My apartment is small. (Meu apartamento é pequeno.) · The house is big and new. (A casa é grande e nova.) Os adjetivos big (grande), small (pequeno) e new (novo) vêm antes do substantivo quando acompanham ele: a big house (uma casa grande), a small kitchen (uma cozinha pequena) — o contrário da ordem do português."
       ],
       "tip": {
@@ -338,8 +348,8 @@
     },
     {
       "en": "bed",
-      "exampleEn": "A bed and a lamp.",
-      "examplePt": "Uma cama e uma luminária.",
+      "exampleEn": "A bed and a chair.",
+      "examplePt": "Uma cama e uma cadeira.",
       "ipa": "/bed/",
       "lesson": 1,
       "pos": "substantivo",
@@ -355,22 +365,24 @@
       "pt": "sofá"
     },
     {
-      "en": "desk",
-      "exampleEn": "A desk and a chair.",
-      "examplePt": "Uma escrivaninha e uma cadeira.",
-      "ipa": "/desk/",
+      "en": "fridge",
+      "exampleEn": "The fridge is in the kitchen.",
+      "examplePt": "A geladeira fica na cozinha.",
+      "ipa": "/frɪdʒ/",
       "lesson": 1,
+      "note": "Forma curta de refrigerator.",
       "pos": "substantivo",
-      "pt": "escrivaninha, mesa de trabalho"
+      "pt": "geladeira"
     },
     {
-      "en": "lamp",
-      "exampleEn": "A lamp and a bed.",
-      "examplePt": "Uma luminária e uma cama.",
-      "ipa": "/læmp/",
+      "en": "toilet",
+      "exampleEn": "The toilet is in the bathroom.",
+      "examplePt": "O vaso sanitário fica no banheiro.",
+      "ipa": "/ˈtɔɪlət/",
       "lesson": 1,
+      "note": "Bathroom é o cômodo (banheiro); toilet é o vaso. Para pedir o banheiro fora de casa, restroom também é comum nos Estados Unidos.",
       "pos": "substantivo",
-      "pt": "luminária, abajur"
+      "pt": "vaso sanitário"
     },
     {
       "en": "book",
@@ -420,8 +432,8 @@
     },
     {
       "en": "computer",
-      "exampleEn": "A computer and a desk.",
-      "examplePt": "Um computador e uma escrivaninha.",
+      "exampleEn": "A computer and a table.",
+      "examplePt": "Um computador e uma mesa.",
       "ipa": "/kəmˈpjuːtər/",
       "lesson": 1,
       "pos": "substantivo",
@@ -429,8 +441,8 @@
     },
     {
       "en": "clock",
-      "exampleEn": "A clock and a lamp.",
-      "examplePt": "Um relógio e uma luminária.",
+      "exampleEn": "A clock and a book.",
+      "examplePt": "Um relógio e um livro.",
       "ipa": "/klɑːk/",
       "lesson": 1,
       "pos": "substantivo",
@@ -547,8 +559,8 @@
     },
     {
       "en": "on",
-      "exampleEn": "The pen is on the desk.",
-      "examplePt": "A caneta está sobre a escrivaninha.",
+      "exampleEn": "The pen is on the table.",
+      "examplePt": "A caneta está sobre a mesa.",
       "ipa": "/ɑːn/",
       "lesson": 3,
       "pos": "preposição",
@@ -565,8 +577,8 @@
     },
     {
       "en": "next to",
-      "exampleEn": "The lamp is next to the bed.",
-      "examplePt": "A luminária está ao lado da cama.",
+      "exampleEn": "The chair is next to the bed.",
+      "examplePt": "A cadeira está ao lado da cama.",
       "ipa": "/nekst tuː/",
       "lesson": 3,
       "pos": "preposição",
@@ -589,6 +601,16 @@
       "lesson": 3,
       "pos": "preposição",
       "pt": "na frente de"
+    },
+    {
+      "en": "them",
+      "exampleEn": "The books are for them.",
+      "examplePt": "Os livros são para eles.",
+      "ipa": "/ðem/",
+      "lesson": 3,
+      "note": "They é sujeito (They are happy); them vem depois: for them.",
+      "pos": "pronome objeto",
+      "pt": "eles, elas (depois de verbo ou preposição)"
     },
     {
       "en": "big",

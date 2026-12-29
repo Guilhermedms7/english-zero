@@ -1,0 +1,592 @@
+{
+  "canDo": [
+    "Uso had + particípio para o que já tinha acontecido",
+    "Comparo past perfect e past simple numa história",
+    "Conto uma lembrança com começo, flashback e desfecho"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "I still can't believe it! When I opened the door, everyone shouted 'Surprise!'",
+        "pt": "Ainda não consigo acreditar! Quando abri a porta, todo mundo gritou 'Surpresa!'",
+        "speaker": "Ana"
+      },
+      {
+        "en": "We had planned everything for a month. Tom had baked the cake earlier that day, and simultaneously I was calling everyone to arrive early.",
+        "pt": "Tínhamos planejado tudo por um mês. O Tom tinha assado o bolo mais cedo naquele dia e, simultaneamente, eu estava ligando para todo mundo chegar cedo.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "And just before you arrived, I was hiding behind the sofa with the flowers. Unfortunately, my leg had fallen asleep!",
+        "pt": "E logo antes de você chegar, eu estava escondido atrás do sofá com as flores. Infelizmente, minha perna tinha dormido!",
+        "speaker": "Tom"
+      },
+      {
+        "en": "By the time I arrived, you had turned off all the lights. I thought nobody was home!",
+        "pt": "Quando cheguei, vocês já tinham apagado todas as luzes. Achei que não havia ninguém em casa!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "It was difficult for a minute. You had left work earlier than usual, and the performance of our little band had not even started.",
+        "pt": "Foi difícil por um minuto. Você tinha saído do trabalho mais cedo que o normal, e a apresentação da nossa bandinha nem tinha começado.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Fortunately, Maya had seen your message, so we rushed to finish everything in time. The winner of our surprise contest is Maya, of course!",
+        "pt": "Felizmente, a Maya tinha visto sua mensagem, então corremos para terminar tudo a tempo. A vencedora do nosso concurso de surpresa é a Maya, claro!",
+        "speaker": "Tom"
+      },
+      {
+        "en": "What a relief! For a second, I thought I had forgotten my own birthday.",
+        "pt": "Que alívio! Por um segundo, achei que tinha esquecido meu próprio aniversário.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Never! In your school days in Brazil, did your family make surprise parties?",
+        "pt": "Nunca! Nos seus tempos de escola no Brasil, sua família fazia festas surpresa?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Sometimes. My mom always cooked my favorite food, and on weekends we went fishing, camping and hiking near my hometown.",
+        "pt": "Às vezes. Minha mãe sempre cozinhava minha comida favorita, e nos fins de semana íamos pescar, acampar e fazer trilhas perto da minha cidade natal.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Well, the surprise worked at last! Next year, we need a new plan — maybe a performer at the door?",
+        "pt": "Bom, a surpresa funcionou enfim! No ano que vem, precisamos de um plano novo — talvez um artista na porta?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "The ending was perfect. Thank you, my friends. I am not nostalgic tonight.",
+        "pt": "O desfecho foi perfeito. Obrigada, meus amigos. Não estou nostálgica hoje à noite.",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Na casa de Maya, depois da festa de aniversário surpresa de Ana. Os três relembram como tudo aconteceu.",
+    "title": "A festa surpresa"
+  },
+  "goal": "Contar histórias com flashback, mostrando o que já tinha acontecido antes de outro momento no passado.",
+  "icon": "⏪",
+  "id": "m42",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Ação anterior a outro passado: had + particípio (started).",
+          "options": [
+            "has / start",
+            "had / started",
+            "did / start"
+          ],
+          "prompt": "Complete: 'When we arrived, the movie ___ already ___.'"
+        },
+        {
+          "answer": 0,
+          "explanation": "Had eaten = tinha almoçado, antes de a reunião começar.",
+          "options": [
+            "I had eaten lunch before the meeting started.",
+            "I eat lunch before the meeting starts yesterday.",
+            "I had eat lunch before the meeting start."
+          ],
+          "prompt": "Qual frase mostra a ordem certa dos fatos?"
+        },
+        {
+          "answer": 0,
+          "audio": "When I arrived, she had already left.",
+          "explanation": "Had already left = já tinha saído antes da minha chegada.",
+          "options": [
+            "Quando cheguei, ela já tinha saído.",
+            "Quando cheguei, ela estava saindo amanhã.",
+            "Ela saiu porque eu cheguei cedo."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Simultaneously = simultaneamente, ao mesmo tempo.",
+          "options": [
+            "depois de tudo",
+            "simultaneamente",
+            "nunca mais"
+          ],
+          "prompt": "O que significa 'simultaneously'?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "When I arrived at the stadium, the race had already started, and the champion was far ahead.",
+          "pt": "Quando cheguei ao estádio, a corrida já tinha começado, e o campeão estava bem na frente."
+        },
+        {
+          "en": "By the time Ana got home, Tom had cooked dinner after the parade in their street.",
+          "pt": "Quando a Ana chegou em casa, o Tom já tinha cozinhado o jantar depois do desfile na rua deles."
+        },
+        {
+          "en": "She had never seen a dancer perform before that night at the theater.",
+          "pt": "Ela nunca tinha visto uma dançarina se apresentar antes daquela noite no teatro."
+        },
+        {
+          "en": "Simultaneously, Maya was waiting at the station, and a fan of the team was singing with the crowd.",
+          "pt": "Simultaneamente, a Maya estava esperando na estação, e um torcedor do time estava cantando com a multidão."
+        },
+        {
+          "en": "At last, the athlete arrived with her medal, and everyone heard the applause.",
+          "pt": "Enfim, a atleta chegou com a medalha dela, e todo mundo ouviu os aplausos."
+        }
+      ],
+      "focus": "flashback, earlier, by the time, simultaneously",
+      "theory": [
+        "Imagine uma história: Ana arrived at the party at eight. (A Ana chegou à festa às oito.) Mas antes disso, algo já tinha acontecido: She had baked a cake at home. (Ela tinha assado um bolo em casa.) Esse 'passado dentro do passado' é o past perfect: had + particípio, igual para todas as pessoas — I had, she had, they had.",
+        "O past simple conta o momento principal da história; o past perfect mostra o que aconteceu earlier (antes). When Tom arrived, the movie had already started. (Quando o Tom chegou, o filme já tinha começado.) By the time (quando / até o momento em que) é uma expressão perfeita para isso: By the time we got home, Maya had cooked dinner.",
+        "Simultaneously (simultaneamente) liga duas cenas ao mesmo tempo, e at last (enfim) fecha a espera: Simultaneously, Ana was looking for her keys. At last, she found them in her bag. Repare: o past continuous, que você já conhece, também ajuda a pintar o fundo da cena."
+      ],
+      "tip": {
+        "text": "Não traduza 'tinha' palavra por palavra em toda frase. Use had + particípio só quando importa mostrar que uma ação veio antes de outra no passado. Para uma sequência simples, o past simple basta: I woke up, ate breakfast and left.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "O passado dentro do passado"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Past perfect: had + particípio (seen).",
+          "options": [
+            "had / seen",
+            "has / see",
+            "did / saw"
+          ],
+          "prompt": "Complete: 'She ___ never ___ snow before that winter.'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Nostalgic = nostálgico, com saudade do passado.",
+          "options": [
+            "doente em casa",
+            "nostálgico, com saudade do passado",
+            "cansado de viajar"
+          ],
+          "prompt": "O que significa 'nostalgic'?"
+        },
+        {
+          "answer": 2,
+          "audio": "I had never lived abroad before.",
+          "explanation": "Had never lived = nunca tinha morado.",
+          "options": [
+            "I have never live abroad before.",
+            "I never lived abroad tomorrow.",
+            "I had never lived abroad before."
+          ],
+          "prompt": "Ouça e escolha a frase que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Pergunta com Had you…? pede Yes, I had. / No, I hadn't.",
+          "options": [
+            "Yes, I did met.",
+            "Yes, I had.",
+            "Yes, I have meet."
+          ],
+          "prompt": "Qual é a resposta curta correta para 'Had you met Tom before?'"
+        }
+      ],
+      "examples": [
+        {
+          "en": "As a young adult, Ana moved abroad after an unforgettable marathon in her hometown.",
+          "pt": "Como jovem adulta, a Ana se mudou para o exterior depois de uma maratona inesquecível na cidade natal dela."
+        },
+        {
+          "en": "She had never had a chance to camp in a tent or climb a real mountain before that trip.",
+          "pt": "Ela nunca tinha tido a chance de acampar numa barraca ou escalar uma montanha de verdade antes daquela viagem."
+        },
+        {
+          "en": "At first, she felt nostalgic and missed playing chess and piano with her brother.",
+          "pt": "No começo, ela se sentia nostálgica e sentia falta de jogar xadrez e tocar piano com o irmão."
+        },
+        {
+          "en": "Had you ever traveled by plane to explore a desert or dive in the sea before that trip?",
+          "pt": "Você já tinha viajado de avião para explorar um deserto ou mergulhar no mar antes daquela viagem?"
+        },
+        {
+          "en": "She felt settled after a few months, when she joined a swimming club and a drawing class.",
+          "pt": "Ela se sentiu adaptada depois de alguns meses, quando entrou para um clube de natação e uma aula de desenho."
+        }
+      ],
+      "focus": "school days, native country, young adult, nostalgic",
+      "theory": [
+        "Histórias com flashback adoram voltar aos school days (tempos de escola). Ana spent her school days in a small town in her native country (país natal), Brazil. As a young adult (jovem adulta), she moved to the United States. Before that, she had never lived abroad. (Antes disso, ela nunca tinha morado fora.) O past perfect marca essa experiência anterior.",
+        "A nostalgia (nostalgia) aparece nos domingos: At first, Ana felt nostalgic (nostálgica) every Sunday and thought about her family. Com o tempo, ela se sentiu settled (adaptada, estabelecida), e fez amigos — Tom e Maya, que você já conhece bem.",
+        "Para negar e perguntar no past perfect, use hadn't e Had you…?: She hadn't met Maya before that class. Had you ever traveled by plane before 2020? As respostas curtas são Yes, I had. / No, I hadn't."
+      ],
+      "tip": {
+        "text": "Had costuma encolher na fala: I'd, she'd, we'd + particípio. I'd never seen snow. Mas atenção: I'd também pode ser I would — o verbo seguinte resolve: I'd seen (particípio) × I'd like (verbo base).",
+        "title": "Macete de pronúncia"
+      },
+      "title": "Lembranças: tempos de escola e país natal"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Ela tinha deixado o passaporte em casa antes daquele momento: had left.",
+          "options": [
+            "has leave",
+            "had left",
+            "leaves"
+          ],
+          "prompt": "Complete: 'She was worried because she ___ her passport at home.'"
+        },
+        {
+          "answer": 0,
+          "explanation": "On time = pontual, no horário marcado. In time seria 'a tempo' de fazer outra coisa.",
+          "options": [
+            "on time",
+            "in time",
+            "just before"
+          ],
+          "prompt": "Complete: 'The train was not late. It arrived ___, at seven exactly.'"
+        },
+        {
+          "answer": 1,
+          "audio": "Fortunately, I had not lost my keys.",
+          "explanation": "Fortunately + had not lost = felizmente, eu não tinha perdido.",
+          "options": [
+            "Infelizmente, perdi as chaves ontem.",
+            "Felizmente, eu não tinha perdido as chaves.",
+            "Felizmente, vou perder as chaves."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Just before = logo antes, um pouquinho antes.",
+          "options": [
+            "muito depois",
+            "ao mesmo tempo",
+            "logo antes"
+          ],
+          "prompt": "O que significa 'just before'?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Fortunately, she had not lost her keys. Her coach had given her a second set before the race.",
+          "pt": "Felizmente, ela não tinha perdido as chaves. O treinador dela tinha lhe dado um segundo conjunto antes da corrida."
+        },
+        {
+          "en": "What a relief! Luckily, the passport was in her bag, and afterwards she could finally relax.",
+          "pt": "Que alívio! Por sorte, o passaporte estava na bolsa dela, e depois ela pôde finalmente relaxar."
+        },
+        {
+          "en": "We rushed to the airport and arrived in time. Eventually, the plane left after a short delay.",
+          "pt": "Corremos para o aeroporto e chegamos a tempo. Por fim, o avião partiu depois de um pequeno atraso."
+        },
+        {
+          "en": "The train left on time, at seven exactly, with the basketball team on board.",
+          "pt": "O trem saiu pontualmente, às sete em ponto, com o time de basquete a bordo."
+        },
+        {
+          "en": "Just before the party, Maya had discovered a small flower shop near her house.",
+          "pt": "Logo antes da festa, a Maya tinha descoberto uma floricultura pequena perto da casa dela."
+        }
+      ],
+      "focus": "fortunately, relief, on time, just before",
+      "theory": [
+        "Toda boa história tem um momento de tensão e um desfecho. Ana thought she had lost her passport. (A Ana achou que tinha perdido o passaporte.) Fortunately (felizmente), it was in her bag — que relief (alívio)! She felt peaceful (tranquila) de novo e chegou on time (na hora, pontual).",
+        "In time e on time são parecidos, mas não iguais: on time = pontual, no horário marcado (The train arrived on time); in time = a tempo, antes de ser tarde demais (We arrived in time for dinner). E rush é correr/estar com pressa: We rushed to the station because we had left home late.",
+        "Just before (logo antes) ajuda a ordenar a cena final: Just before the party, she had bought flowers. (Logo antes da festa, ela tinha comprado flores.) Junte tudo: past simple para os fatos, past perfect para o flashback, conectores que você já conhece — first, then, suddenly, finally — e a sua história ganha profundidade."
+      ],
+      "tip": {
+        "text": "Say sorry (pedir desculpas) e forgiveness (perdão) fecham muitos desfechos: He said sorry for the mistake. (Ele pediu desculpas pelo erro.)",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "O desfecho da história"
+    }
+  ],
+  "number": 42,
+  "section": "B1",
+  "subtitle": "Past perfect × past simple: o passado dentro do passado",
+  "title": "Antes disso… um flashback",
+  "vocab": [
+    {
+      "en": "flashback",
+      "exampleEn": "The story begins with a flashback.",
+      "examplePt": "A história começa com um flashback.",
+      "ipa": "/ˈflæʃˌbæk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "flashback; lembrança do passado"
+    },
+    {
+      "en": "earlier",
+      "exampleEn": "She had arrived earlier than us.",
+      "examplePt": "Ela tinha chegado antes de nós.",
+      "ipa": "/ˈɜrliər/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "mais cedo; antes"
+    },
+    {
+      "en": "previously",
+      "exampleEn": "Previously, Ana lived in Brazil.",
+      "examplePt": "Anteriormente, a Ana morava no Brasil.",
+      "ipa": "/ˈpriviəsli/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "anteriormente"
+    },
+    {
+      "en": "by the time",
+      "exampleEn": "By the time we arrived, it had rained.",
+      "examplePt": "Quando chegamos, já tinha chovido.",
+      "ipa": "/baɪ ðə taɪm/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "quando; até o momento em que"
+    },
+    {
+      "en": "simultaneously",
+      "exampleEn": "Simultaneously, Tom was cooking dinner.",
+      "examplePt": "Simultaneamente, o Tom estava cozinhando o jantar.",
+      "ipa": "/ˌsaɪməlˈteɪniəsli/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "simultaneamente"
+    },
+    {
+      "en": "at last",
+      "exampleEn": "At last, the bus arrived.",
+      "examplePt": "Enfim, o ônibus chegou.",
+      "ipa": "/æt læst/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "enfim; finalmente"
+    },
+    {
+      "en": "timeline",
+      "exampleEn": "The timeline of the story is clear.",
+      "examplePt": "A linha do tempo da história é clara.",
+      "ipa": "/ˈtaɪmˌlaɪn/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "linha do tempo"
+    },
+    {
+      "en": "ending",
+      "exampleEn": "The ending surprised everyone.",
+      "examplePt": "O desfecho surpreendeu todo mundo.",
+      "ipa": "/ˈendɪŋ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "final; desfecho"
+    },
+    {
+      "en": "look back",
+      "exampleEn": "When I look back, I smile.",
+      "examplePt": "Quando olho para trás, sorrio.",
+      "ipa": "/lʊk bæk/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "olhar para trás; relembrar"
+    },
+    {
+      "en": "pay attention",
+      "exampleEn": "Pay attention to the timeline.",
+      "examplePt": "Preste atenção à linha do tempo.",
+      "ipa": "/peɪ əˈtenʃən/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "prestar atenção"
+    },
+    {
+      "en": "school days",
+      "exampleEn": "Ana remembers her school days.",
+      "examplePt": "A Ana se lembra dos tempos de escola.",
+      "ipa": "/skul deɪz/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "tempos de escola"
+    },
+    {
+      "en": "high school",
+      "exampleEn": "In high school, she loved music.",
+      "examplePt": "No ensino médio, ela adorava música.",
+      "ipa": "/haɪ skul/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "ensino médio; escola de ensino médio"
+    },
+    {
+      "en": "native country",
+      "exampleEn": "Her native country is Brazil.",
+      "examplePt": "O país natal dela é o Brasil.",
+      "ipa": "/ˈneɪtɪv ˈkʌntri/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "país natal"
+    },
+    {
+      "en": "young adult",
+      "exampleEn": "As a young adult, she moved abroad.",
+      "examplePt": "Como jovem adulta, ela se mudou para o exterior.",
+      "ipa": "/jʌŋ əˈdʌlt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "jovem adulto"
+    },
+    {
+      "en": "move abroad",
+      "exampleEn": "Ana moved abroad two years ago.",
+      "examplePt": "A Ana se mudou para o exterior há dois anos.",
+      "ipa": "/muv əˈbrɔd/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "mudar-se para o exterior"
+    },
+    {
+      "en": "nostalgia",
+      "exampleEn": "Sunday brings nostalgia.",
+      "examplePt": "O domingo traz nostalgia.",
+      "ipa": "/nɑˈstældʒə/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "nostalgia; saudade do passado"
+    },
+    {
+      "en": "nostalgic",
+      "exampleEn": "At first, she felt nostalgic.",
+      "examplePt": "No começo, ela se sentia nostálgica.",
+      "ipa": "/nɑˈstældʒɪk/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "nostálgico"
+    },
+    {
+      "en": "settled",
+      "exampleEn": "She feels settled in her new city.",
+      "examplePt": "Ela se sente adaptada na cidade nova.",
+      "ipa": "/ˈsetəld/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "adaptado; estabelecido"
+    },
+    {
+      "en": "surprise",
+      "exampleEn": "The party was a big surprise.",
+      "examplePt": "A festa foi uma grande surpresa.",
+      "ipa": "/sərˈpraɪz/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "surpresa"
+    },
+    {
+      "en": "unexpected",
+      "exampleEn": "It was an unexpected visit.",
+      "examplePt": "Foi uma visita inesperada.",
+      "ipa": "/ˌʌnɪkˈspektɪd/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "inesperado"
+    },
+    {
+      "en": "fortunately",
+      "exampleEn": "Fortunately, nobody was hurt.",
+      "examplePt": "Felizmente, ninguém se machucou.",
+      "ipa": "/ˈfɔrtʃənətli/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "felizmente"
+    },
+    {
+      "en": "relief",
+      "exampleEn": "What a relief to be home!",
+      "examplePt": "Que alívio estar em casa!",
+      "ipa": "/rɪˈlif/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "alívio"
+    },
+    {
+      "en": "peaceful",
+      "exampleEn": "She felt peaceful after the exam.",
+      "examplePt": "Ela se sentiu tranquila depois da prova.",
+      "ipa": "/ˈpisfəl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "tranquilo; pacífico"
+    },
+    {
+      "en": "rush",
+      "exampleEn": "We rushed to the station.",
+      "examplePt": "Corremos para a estação.",
+      "ipa": "/rʌʃ/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "correr; estar com pressa"
+    },
+    {
+      "en": "on time",
+      "exampleEn": "The train arrived on time.",
+      "examplePt": "O trem chegou pontualmente.",
+      "ipa": "/ɑn taɪm/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "pontual; na hora marcada"
+    },
+    {
+      "en": "in time",
+      "exampleEn": "We arrived in time for dinner.",
+      "examplePt": "Chegamos a tempo do jantar.",
+      "ipa": "/ɪn taɪm/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "a tempo"
+    },
+    {
+      "en": "frankness",
+      "exampleEn": "She spoke with frankness.",
+      "examplePt": "Ela falou com franqueza.",
+      "ipa": "/ˈfræŋknəs/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "franqueza"
+    },
+    {
+      "en": "hidden",
+      "exampleEn": "The cake was hidden in the kitchen.",
+      "examplePt": "O bolo estava escondido na cozinha.",
+      "ipa": "/ˈhɪdən/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "escondido"
+    },
+    {
+      "en": "say sorry",
+      "exampleEn": "He said sorry for the mistake.",
+      "examplePt": "Ele pediu desculpas pelo erro.",
+      "ipa": "/seɪ ˈsɑri/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "pedir desculpas"
+    },
+    {
+      "en": "forgiveness",
+      "exampleEn": "Forgiveness made them friends again.",
+      "examplePt": "O perdão fez deles amigos de novo.",
+      "ipa": "/fərˈɡɪvnəs/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "perdão"
+    },
+    {
+      "en": "just before",
+      "exampleEn": "Just before dinner, she had called her mom.",
+      "examplePt": "Logo antes do jantar, ela tinha ligado para a mãe.",
+      "ipa": "/dʒʌst bɪˈfɔr/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "logo antes"
+    }
+  ]
+}

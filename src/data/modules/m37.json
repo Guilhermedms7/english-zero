@@ -17,13 +17,13 @@
         "speaker": "Cashier"
       },
       {
-        "en": "Yes, here it is. Can I exchange the jacket?",
-        "pt": "Sim, aqui está. Posso trocar a jaqueta?",
+        "en": "Yes, here it is. Can I exchange the jacket? Do you sell it in blue?",
+        "pt": "Sim, aqui está. Posso trocar a jaqueta? Vocês a vendem em azul?",
         "speaker": "Ana"
       },
       {
-        "en": "Of course. We have the same jacket in blue and black.",
-        "pt": "Claro. Temos a mesma jaqueta em azul e preto.",
+        "en": "Of course. We sell the same jacket in blue and black.",
+        "pt": "Claro. Nós vendemos a mesma jaqueta em azul e preto.",
         "speaker": "Cashier"
       },
       {
@@ -37,18 +37,18 @@
         "speaker": "Cashier"
       },
       {
-        "en": "This one is perfect. Is there a price difference?",
-        "pt": "Esta está perfeita. Há diferença de preço?",
+        "en": "This one is perfect. How much does it cost?",
+        "pt": "Esta está perfeita. Quanto ela custa?",
         "speaker": "Ana"
       },
       {
-        "en": "No, it is the same price. And today it is on sale, so here is a small refund too.",
-        "pt": "Não, é o mesmo preço. E hoje ela está em promoção, então aqui está um pequeno reembolso também.",
+        "en": "It costs the same price. And today it is on sale, so here is a small refund too.",
+        "pt": "Ela custa o mesmo preço. E hoje ela está em promoção, então aqui está um pequeno reembolso também.",
         "speaker": "Cashier"
       },
       {
-        "en": "What a nice surprise! Thank you for the great service.",
-        "pt": "Que surpresa boa! Obrigada pelo ótimo atendimento.",
+        "en": "What a nice surprise! Thank you for the great service. I love this store!",
+        "pt": "Que surpresa boa! Obrigada pelo ótimo atendimento. Eu amo esta loja!",
         "speaker": "Ana"
       },
       {
@@ -204,8 +204,8 @@
           "pt": "Fique com o troco, obrigado."
         },
         {
-          "en": "Excuse me, I think there is a mistake on the bill.",
-          "pt": "Com licença, acho que há um erro na conta."
+          "en": "Excuse me, how much does this jacket cost?",
+          "pt": "Com licença, quanto custa esta jaqueta?"
         },
         {
           "en": "It was a bargain: only five dollars.",
@@ -216,10 +216,10 @@
           "pt": "Vocês aceitam cartão de crédito?"
         }
       ],
-      "focus": "cash, credit card, debit card, discount, on sale",
+      "focus": "sell, cost, cash, credit card, discount, on sale",
       "theory": [
         "Formas de pagar: pay in cash (em dinheiro) · pay by card (no cartão) · credit card (cartão de crédito) · debit card (cartão de débito). Você já conhece change (mudar); como substantivo, também é o troco: Keep the change (fique com o troco). A conta de um serviço é bill; a nota de dinheiro também é bill no inglês americano (a ten-dollar bill), e moeda é coin.",
-        "Promoções: on sale (em promoção) · discount (desconto) · 20% off (20% de desconto) · bargain (pechincha, ótimo preço) · price tag (etiqueta de preço). Perguntas úteis: How much is it with the discount? · Is it on sale? · Can I pay by card?",
+        "Promoções: on sale (em promoção) · discount (desconto) · 20% off (20% de desconto) · bargain (pechincha, ótimo preço) · price tag (etiqueta de preço). Perguntas úteis: How much is it with the discount? · Is it on sale? · Can I pay by card? Dois verbos essenciais: sell (vender) e cost (custar) — They sell shoes here (eles vendem sapatos aqui). How much does it cost? (quanto custa?). O passado de sell é sold, e o de cost é cost, igual à forma base.",
         "Para reclamar sem brigar, use a estrutura educada: Excuse me, I think there is a mistake. The price tag says ten dollars, but I paid fifteen. Começar com Excuse me e I think amacia a reclamação e resolve quase tudo."
       ],
       "tip": {
@@ -598,6 +598,26 @@
       "lesson": 3,
       "pos": "substantivo",
       "pt": "serviço, atendimento"
+    },
+    {
+      "en": "sell",
+      "exampleEn": "They sell shoes and jackets here.",
+      "examplePt": "Eles vendem sapatos e jaquetas aqui.",
+      "ipa": "/sel/",
+      "lesson": 2,
+      "note": "passado: sold",
+      "pos": "verbo",
+      "pt": "vender"
+    },
+    {
+      "en": "cost",
+      "exampleEn": "How much does this jacket cost?",
+      "examplePt": "Quanto custa esta jaqueta?",
+      "ipa": "/kɔːst/",
+      "lesson": 2,
+      "note": "passado: cost (igual à forma base)",
+      "pos": "verbo",
+      "pt": "custar"
     }
   ]
 }

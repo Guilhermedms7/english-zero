@@ -1,0 +1,593 @@
+{
+  "canDo": [
+    "Digo há quanto tempo venho trabalhando ou estudando algo",
+    "Pergunto e respondo com how long e have been + -ing",
+    "Conto uma boa notícia no trabalho e parabenizo alguém"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "I have great news! Ms. Carter promoted me yesterday. Recently, I have been hoping for this promotion, and I got it!",
+        "pt": "Tenho uma ótima notícia! A Ms. Carter me promoveu ontem. Recentemente, eu vinha torcendo por essa promoção, e consegui!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Congratulations! It is well-earned! How long have you been working here?",
+        "pt": "Parabéns! É merecido! Há quanto tempo você vem trabalhando aqui?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I have been working in this department for two years, and I have been helping new colleagues since my first month.",
+        "pt": "Venho trabalhando neste departamento há dois anos e venho ajudando colegas novos desde o meu primeiro mês.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "And lately you have been running our meetings every Monday. I have been keeping a folder with your best ideas. You are a great team leader.",
+        "pt": "E ultimamente você vem conduzindo nossas reuniões toda segunda-feira. Venho guardando uma pasta com suas melhores ideias. Você é uma ótima líder de equipe.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Thank you! Currently, I am still learning my new role, but I am in charge of a small team now. Ms. Carter even gave me permission to choose our next project.",
+        "pt": "Obrigada! Atualmente, ainda estou aprendendo meu novo cargo, mas agora sou responsável por uma equipe pequena. A Ms. Carter até me deu permissão para escolher nosso próximo projeto.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Your workload is going to be bigger. Have you been sleeping well?",
+        "pt": "Sua carga de trabalho vai ser maior. Você vem dormindo bem?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Not really. I have been working nonstop this week, so I need a day off.",
+        "pt": "Não muito. Venho trabalhando sem parar esta semana, então preciso de um dia de folga.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Ana, your hard work and dedication throughout the year were easy for everyone to see. Well done!",
+        "pt": "Ana, seu trabalho duro e sua dedicação ao longo do ano foram fáceis de ver para todo mundo. Muito bem!",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "Thank you for your confidence, Ms. Carter, and thank you all for your cooperation. Little by little, I have been building my career here.",
+        "pt": "Obrigada pela confiança, Ms. Carter, e obrigada a todos pela cooperação. Pouco a pouco, venho construindo minha carreira aqui.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "This calls for a celebration! Dinner at my place tonight? I am going to make a spicy appetizer and a grilled main course.",
+        "pt": "Isso pede uma comemoração! Jantar na minha casa hoje à noite? Vou fazer uma entrada apimentada e um prato principal grelhado.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Yes, please! Your food is always so tasty. I have been dreaming about a free evening — and some ice cream and a cookie for dessert!",
+        "pt": "Sim, por favor! Sua comida é sempre tão saborosa. Venho sonhando com uma noite livre — e com um sorvete e um biscoito de sobremesa!",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Sexta-feira no escritório. Ana conta a novidade para Tom e Maya, e Ms. Carter passa para parabenizar.",
+    "title": "A promoção da Ana"
+  },
+  "goal": "Falar de ações que começaram no passado e continuam até agora, com for e since.",
+  "icon": "🚀",
+  "id": "m41",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Duração que continua até agora: has been working + since + ponto no tempo.",
+          "options": [
+            "have been working",
+            "has been working",
+            "has been work"
+          ],
+          "prompt": "Complete: 'Ana ___ in this office since 2023.'"
+        },
+        {
+          "answer": 0,
+          "audio": "I have been studying English for two years.",
+          "explanation": "Have been studying + for two years = venho estudando há dois anos.",
+          "options": [
+            "Venho estudando inglês há dois anos.",
+            "Estudei inglês dois anos atrás e parei.",
+            "Vou estudar inglês por dois anos."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "In charge of significa responsável por, no comando de.",
+          "options": [
+            "Quem saiu da equipe",
+            "Quem só visita a equipe",
+            "Quem é responsável pela equipe"
+          ],
+          "prompt": "Quem é 'in charge of the team'?"
+        },
+        {
+          "answer": 0,
+          "explanation": "How long + have you been + verbo com -ing.",
+          "options": [
+            "How long have you been working here?",
+            "How long do you work here?",
+            "How long you have been working here?"
+          ],
+          "prompt": "Qual pergunta está correta?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ms. Carter promoted Ana last week, after Ana decided to apply for the position.",
+          "pt": "A Ms. Carter promoveu a Ana na semana passada, depois que a Ana decidiu se candidatar ao cargo."
+        },
+        {
+          "en": "Ana got a promotion, and now she is responsible for a creative team.",
+          "pt": "A Ana conseguiu uma promoção e agora é responsável por uma equipe criativa."
+        },
+        {
+          "en": "I have been working full-time in this department since January, and my employer trusts my work.",
+          "pt": "Venho trabalhando em tempo integral neste departamento desde janeiro, e meu empregador confia no meu trabalho."
+        },
+        {
+          "en": "How long have you been working the night shift at the hospital?",
+          "pt": "Há quanto tempo você vem trabalhando no turno da noite no hospital?"
+        },
+        {
+          "en": "She has been running the team meetings every Monday and organizing training for part-time colleagues.",
+          "pt": "Ela vem conduzindo as reuniões da equipe toda segunda-feira e organizando o treinamento dos colegas de meio período."
+        }
+      ],
+      "focus": "promote, role, department, in charge of",
+      "theory": [
+        "Ana tem uma grande notícia: Ms. Carter promoted her! (A Ms. Carter a promoveu!) Repare que em inglês dizemos quem fez a ação: Ms. Carter promoted Ana. Ana agora tem um novo role (cargo/função), mais duties (funções e deveres) e comanda a equipe do department (departamento) dela. A palavra promotion (promoção), que você já conhece, continua útil: Ana got a promotion.",
+        "Para falar de algo que começou no passado e continua até agora, usamos o present perfect continuous: have/has + been + verbo com -ing. I have been working here since January. (Venho trabalhando aqui desde janeiro.) She has been running the team meetings for two months. (Ela vem conduzindo as reuniões da equipe há dois meses.) A forma curta é muito comum: I've been working · she's been directing · we've been studying.",
+        "A pergunta clássica é How long have you been working here? (Há quanto tempo você vem trabalhando aqui?) E a negativa troca have por haven't/hasn't: I haven't been sleeping well lately. (Não venho dormindo bem ultimamente.) Lately, palavra que você já conhece, combina muito bem com esse tempo verbal."
+      ],
+      "tip": {
+        "text": "Em português dizemos 'trabalho aqui há dois anos', no presente. Em inglês, duração até agora pede have been + -ing: I have been working here for two years. Nunca diga 'I work here for two years' para esse sentido.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Uma boa notícia no trabalho"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "June é um ponto no calendário, então usamos since.",
+          "options": [
+            "for",
+            "since",
+            "ago"
+          ],
+          "prompt": "Complete: 'She has been leading the team ___ June.'"
+        },
+        {
+          "answer": 2,
+          "explanation": "Two hours é uma duração, então usamos for.",
+          "options": [
+            "since",
+            "from",
+            "for"
+          ],
+          "prompt": "Complete: 'They have been waiting ___ two hours.'"
+        },
+        {
+          "answer": 0,
+          "audio": "I have known Tom for years.",
+          "explanation": "Know é verbo de estado: have known, sem -ing.",
+          "options": [
+            "I have known Tom for years.",
+            "I have been knowing Tom for years.",
+            "I know Tom yesterday."
+          ],
+          "prompt": "Ouça e escolha a frase que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Currently = atualmente, no momento.",
+          "options": [
+            "antigamente",
+            "atualmente",
+            "raramente"
+          ],
+          "prompt": "O que significa 'currently'?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ana has been working overtime nonstop for a whole month to achieve her goals.",
+          "pt": "A Ana vem trabalhando horas extras sem parar há um mês inteiro para alcançar os objetivos dela."
+        },
+        {
+          "en": "We have been planning this project since March, with a shared timetable and a reminder for every meeting.",
+          "pt": "Viemos planejando este projeto desde março, com uma grade de horários compartilhada e um lembrete para cada reunião."
+        },
+        {
+          "en": "Currently, Ana is still learning her new role, and she has to log in early every morning.",
+          "pt": "Atualmente, a Ana ainda está aprendendo o novo cargo, e ela precisa fazer login cedo toda manhã."
+        },
+        {
+          "en": "I have known Maya for five years, and she has been helping me find out how things work here.",
+          "pt": "Conheço a Maya há cinco anos, e ela vem me ajudando a descobrir como as coisas funcionam aqui."
+        },
+        {
+          "en": "Her workload is bigger now, but she can concentrate with her headphones on.",
+          "pt": "A carga de trabalho dela é maior agora, mas ela consegue se concentrar com os fones de ouvido."
+        }
+      ],
+      "focus": "workload, throughout, currently, still",
+      "theory": [
+        "For e since você já viu no A2, e agora eles brilham com o present perfect continuous. For + duração: for two years, for three months, for a whole week. Since + ponto de partida: since January, since Monday, since 2023. Ana has been working hard for a whole year, throughout the year (ao longo do ano). She has been helping new colleagues since her first day.",
+        "O novo cargo traz um workload (carga de trabalho) maior. Ana vem trabalhando nonstop (sem parar) e precisa se concentrar (concentrate): currently (atualmente), ela está organizando a agenda da equipe. Still (ainda) mostra que algo continua: She is still learning her new role. (Ela ainda está aprendendo o novo cargo.)",
+        "Nem todo verbo entra no continuous. Verbos de estado como know, like e want preferem o present perfect simples: I have known Tom for years. (Conheço o Tom há anos.) Compare: I have been studying English for years (ação em andamento) × I have known Maya for years (estado)."
+      ],
+      "tip": {
+        "text": "Pergunte: 'é um período ou um ponto?' Período (two years, a week) pede for. Ponto no calendário (January, Monday, 2023) pede since. For = duração, since = desde quando.",
+        "title": "Macete rápido"
+      },
+      "title": "For ou since? O esforço de Ana"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Resultado visível de ação que vem acontecendo: has been working.",
+          "options": [
+            "has been working",
+            "have been working",
+            "has been work"
+          ],
+          "prompt": "Complete: 'He looks tired. He ___ all day.'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Direct = dirigir, organizar pessoas e tarefas juntas.",
+          "options": [
+            "sair de uma equipe",
+            "dirigir uma equipe",
+            "visitar uma equipe"
+          ],
+          "prompt": "O que significa 'direct a project'?"
+        },
+        {
+          "answer": 1,
+          "audio": "Thank you for your cooperation and your confidence.",
+          "explanation": "Cooperation = cooperação; confidence = confiança.",
+          "options": [
+            "Obrigada pela desconfiança.",
+            "Obrigada pela cooperação e pela confiança.",
+            "Obrigada pelo almoço e pelo café."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Little by little = pouco a pouco, aos poucos.",
+          "options": [
+            "de uma vez só",
+            "sem esforço",
+            "pouco a pouco"
+          ],
+          "prompt": "O que significa 'little by little'?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Thank you for your cooperation. I am excited about this project, and I depend on all of you.",
+          "pt": "Obrigada pela cooperação de vocês. Estou animada com este projeto, e dependo de todos vocês."
+        },
+        {
+          "en": "Ana looks tired because she has been answering messages on her smartphone all day, and its battery is almost empty.",
+          "pt": "A Ana parece cansada porque vem respondendo mensagens no smartphone o dia todo, e a bateria dele está quase vazia."
+        },
+        {
+          "en": "A good team leader listens to comments and helps new colleagues set up a computer and a keyboard.",
+          "pt": "Uma boa líder de equipe escuta os comentários e ajuda os colegas novos a configurar um computador e um teclado."
+        },
+        {
+          "en": "She is going to oversee a bigger project next month, so she needs to download the old reports and upload the new ones.",
+          "pt": "Ela vai supervisionar um projeto maior no mês que vem, então precisa baixar os relatórios antigos e enviar os novos."
+        },
+        {
+          "en": "Little by little, Ana has been building her career. She is hardworking and independent.",
+          "pt": "Pouco a pouco, a Ana vem construindo a carreira dela. Ela é trabalhadora e independente."
+        }
+      ],
+      "focus": "success, cooperation, initiative, little by little",
+      "theory": [
+        "Uma promoção é um success (sucesso) que nasce de hard work (trabalho duro) e cooperation (cooperação). Ana agradece a cooperação da equipe e a confidence (confiança, palavra que você já conhece) da Ms. Carter. To direct (dirigir) bem uma equipe, ela ouve comments (comentários sobre o trabalho) e dá crédito ao trabalho dos colegas: She gives her team credit for good work. (Ela reconhece o mérito da equipe pelo bom trabalho.)",
+        "O present perfect continuous também mostra resultado visível de uma ação recente: Ana looks tired because she has been working all day. (A Ana parece cansada porque vem trabalhando o dia todo.) E para falar do futuro próximo com planos, você já sabe usar going to: She is going to oversee a bigger project next month.",
+        "Crescer na carreira é little by little (pouco a pouco). Ana has been improving her English and her confidence, and she has been taking initiative (tomando iniciativa) — e o bonus (bônus) chegou. E você? How long have you been studying English? Responda em voz alta com a sua história."
+      ],
+      "tip": {
+        "text": "Direct (dirigir) uma equipe é organizar pessoas e tarefas juntas: Ana directed the project yesterday. E oversee (supervisionar um projeto) é acompanhar tudo de perto: She oversees the whole project. (Ela supervisiona o projeto inteiro.)",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Reconhecimento e próximos passos"
+    }
+  ],
+  "number": 41,
+  "section": "B1",
+  "subtitle": "Present perfect continuous: há quanto tempo você vem fazendo algo",
+  "title": "Ana foi promovida!",
+  "vocab": [
+    {
+      "en": "promote",
+      "exampleEn": "Ms. Carter promoted Ana last week.",
+      "examplePt": "A Ms. Carter promoveu a Ana na semana passada.",
+      "ipa": "/prəˈmoʊt/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "promover"
+    },
+    {
+      "en": "team leader",
+      "exampleEn": "Ana is our new team leader.",
+      "examplePt": "A Ana é nossa nova líder de equipe.",
+      "ipa": "/tim ˈlidər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "líder de equipe"
+    },
+    {
+      "en": "role",
+      "exampleEn": "Ana has a new role at the company.",
+      "examplePt": "A Ana tem um novo cargo na empresa.",
+      "ipa": "/roʊl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "cargo; função"
+    },
+    {
+      "en": "department",
+      "exampleEn": "Our department has ten people.",
+      "examplePt": "Nosso departamento tem dez pessoas.",
+      "ipa": "/dɪˈpɑrtmənt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "departamento"
+    },
+    {
+      "en": "supervisor",
+      "exampleEn": "My supervisor is very fair.",
+      "examplePt": "Minha supervisora é muito justa.",
+      "ipa": "/ˈsupərˌvaɪzər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "supervisor(a)"
+    },
+    {
+      "en": "staff",
+      "exampleEn": "The staff meets every Monday.",
+      "examplePt": "A equipe se reúne toda segunda-feira.",
+      "ipa": "/stæf/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "equipe; funcionários"
+    },
+    {
+      "en": "duty",
+      "exampleEn": "Her new duties start on Monday.",
+      "examplePt": "As novas funções dela começam na segunda-feira.",
+      "ipa": "/ˈduti/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "dever; função"
+    },
+    {
+      "en": "title",
+      "exampleEn": "Her new title is team leader.",
+      "examplePt": "O novo cargo dela é líder de equipe.",
+      "ipa": "/ˈtaɪtəl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "título; cargo"
+    },
+    {
+      "en": "in charge of",
+      "exampleEn": "Ana is in charge of the new project.",
+      "examplePt": "A Ana é responsável pelo novo projeto.",
+      "ipa": "/ɪn tʃɑrdʒ əv/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "responsável por"
+    },
+    {
+      "en": "supervise",
+      "exampleEn": "Ana supervises a team of five people.",
+      "examplePt": "A Ana supervisiona uma equipe de cinco pessoas.",
+      "ipa": "/ˈsupərˌvaɪz/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "supervisionar"
+    },
+    {
+      "en": "well-earned",
+      "exampleEn": "This promotion is well-earned.",
+      "examplePt": "Esta promoção é merecida.",
+      "ipa": "/ˌwel ˈɜrnd/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "merecido"
+    },
+    {
+      "en": "hard work",
+      "exampleEn": "Hard work brings good results.",
+      "examplePt": "O trabalho duro traz bons resultados.",
+      "ipa": "/hɑrd wɜrk/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "trabalho duro"
+    },
+    {
+      "en": "dedication",
+      "exampleEn": "Thank you for your dedication.",
+      "examplePt": "Obrigado pela sua dedicação.",
+      "ipa": "/ˌdedɪˈkeɪʃən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "dedicação"
+    },
+    {
+      "en": "dedicated",
+      "exampleEn": "Ana is a dedicated worker.",
+      "examplePt": "A Ana é uma trabalhadora dedicada.",
+      "ipa": "/ˈdedɪˌkeɪtɪd/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "dedicado(a)"
+    },
+    {
+      "en": "workload",
+      "exampleEn": "My workload is bigger this month.",
+      "examplePt": "Minha carga de trabalho está maior este mês.",
+      "ipa": "/ˈwɜrkˌloʊd/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "carga de trabalho"
+    },
+    {
+      "en": "nonstop",
+      "exampleEn": "She has been working nonstop since Monday.",
+      "examplePt": "Ela vem trabalhando sem parar desde segunda-feira.",
+      "ipa": "/ˌnɑnˈstɑp/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "sem parar"
+    },
+    {
+      "en": "whole",
+      "exampleEn": "We worked the whole day.",
+      "examplePt": "Trabalhamos o dia inteiro.",
+      "ipa": "/hoʊl/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "inteiro; todo"
+    },
+    {
+      "en": "throughout",
+      "exampleEn": "She helped us throughout the year.",
+      "examplePt": "Ela nos ajudou ao longo do ano.",
+      "ipa": "/θruˈaʊt/",
+      "lesson": 2,
+      "pos": "preposição",
+      "pt": "durante todo; ao longo de"
+    },
+    {
+      "en": "currently",
+      "exampleEn": "Currently, Ana leads a small team.",
+      "examplePt": "Atualmente, a Ana lidera uma equipe pequena.",
+      "ipa": "/ˈkɜrəntli/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "atualmente"
+    },
+    {
+      "en": "still",
+      "exampleEn": "I am still learning English.",
+      "examplePt": "Ainda estou aprendendo inglês.",
+      "ipa": "/stɪl/",
+      "lesson": 2,
+      "pos": "advérbio",
+      "pt": "ainda"
+    },
+    {
+      "en": "concentrate",
+      "exampleEn": "I need to concentrate on this report.",
+      "examplePt": "Preciso me concentrar neste relatório.",
+      "ipa": "/ˈkɑnsənˌtreɪt/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "concentrar-se"
+    },
+    {
+      "en": "success",
+      "exampleEn": "The project was a big success.",
+      "examplePt": "O projeto foi um grande sucesso.",
+      "ipa": "/səkˈses/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "sucesso"
+    },
+    {
+      "en": "successful",
+      "exampleEn": "She is a successful leader.",
+      "examplePt": "Ela é uma líder bem-sucedida.",
+      "ipa": "/səkˈsesfəl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "bem-sucedido(a)"
+    },
+    {
+      "en": "cooperation",
+      "exampleEn": "Thank you for your cooperation.",
+      "examplePt": "Obrigada pela sua cooperação.",
+      "ipa": "/koʊˌɑpəˈreɪʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "cooperação"
+    },
+    {
+      "en": "initiative",
+      "exampleEn": "She often takes initiative at work.",
+      "examplePt": "Ela frequentemente toma iniciativa no trabalho.",
+      "ipa": "/ɪˈnɪʃətɪv/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "iniciativa"
+    },
+    {
+      "en": "direct",
+      "exampleEn": "Ana directs the new project.",
+      "examplePt": "A Ana dirige o novo projeto.",
+      "ipa": "/dəˈrekt/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "dirigir (equipe/projeto)"
+    },
+    {
+      "en": "oversee",
+      "exampleEn": "She oversees a team of five people.",
+      "examplePt": "Ela supervisiona uma equipe de cinco pessoas.",
+      "ipa": "/ˌoʊvərˈsi/",
+      "lesson": 3,
+      "note": "passado: oversaw",
+      "pos": "verbo",
+      "pt": "supervisionar (projeto/equipe)"
+    },
+    {
+      "en": "comments",
+      "exampleEn": "Can I share some comments about the project?",
+      "examplePt": "Posso compartilhar alguns comentários sobre o projeto?",
+      "ipa": "/ˈkɑmənts/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "comentários"
+    },
+    {
+      "en": "give credit",
+      "exampleEn": "Good team leaders give their teams credit for good work.",
+      "examplePt": "Bons líderes de equipe reconhecem o mérito do bom trabalho.",
+      "ipa": "/ɡɪv ˈkredɪt/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "reconhecer o mérito"
+    },
+    {
+      "en": "bonus",
+      "exampleEn": "She got a bonus this year.",
+      "examplePt": "Ela ganhou um bônus este ano.",
+      "ipa": "/ˈboʊnəs/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "bônus"
+    },
+    {
+      "en": "little by little",
+      "exampleEn": "Little by little, she is learning the job.",
+      "examplePt": "Pouco a pouco, ela está aprendendo o trabalho.",
+      "ipa": "/ˈlɪtəl baɪ ˈlɪtəl/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "pouco a pouco"
+    }
+  ]
+}

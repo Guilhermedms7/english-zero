@@ -12,8 +12,8 @@
         "speaker": "Ms. Carter"
       },
       {
-        "en": "It was amazing! On Saturday, we went to a street festival.",
-        "pt": "Foi incrível! No sábado, fomos a um festival de rua.",
+        "en": "It was amazing! On Saturday, we went to a street festival with my friends.",
+        "pt": "Foi incrível! No sábado, fomos a um festival de rua com meus amigos.",
         "speaker": "Ana"
       },
       {
@@ -22,8 +22,8 @@
         "speaker": "Ms. Carter"
       },
       {
-        "en": "First, we ate food from many countries. Then we watched a band on the stage.",
-        "pt": "Primeiro, comemos comida de muitos países. Depois, assistimos a uma banda no palco.",
+        "en": "First, we ate cake and fruit. Then we watched a band on the stage. I am a big fan of the band!",
+        "pt": "Primeiro, comemos bolo e frutas. Depois, assistimos a uma banda no palco. Eu sou muito fã da banda!",
         "speaker": "Ana"
       },
       {
@@ -52,8 +52,8 @@
         "speaker": "Ms. Carter"
       },
       {
-        "en": "In the end, our friend won a prize in the dance competition. It was the best day!",
-        "pt": "No fim, nosso amigo ganhou um prêmio na competição de dança. Foi o melhor dia!",
+        "en": "In the end, our friend won the dance competition. She is the champion now! It was the best day!",
+        "pt": "No fim, nossa amiga ganhou a competição de dança. Ela é a campeã agora! Foi o melhor dia!",
         "speaker": "Ana"
       }
     ],
@@ -126,8 +126,8 @@
           "pt": "Eu estava dormindo quando você ligou."
         },
         {
-          "en": "The band was playing and the dancers were smiling.",
-          "pt": "A banda estava tocando e os dançarinos estavam sorrindo."
+          "en": "The fans were singing when the band started.",
+          "pt": "Os fãs estavam cantando quando a banda começou."
         },
         {
           "en": "She was crossing the street when she saw the bus.",
@@ -136,7 +136,7 @@
       ],
       "focus": "past continuous de fundo + past simple",
       "theory": [
-        "Histórias no passado combinam duas camadas. O past continuous pinta o cenário, o que estava acontecendo: The sun was shining. A band was playing and people were dancing in the street. O past simple traz os acontecimentos que fazem a história andar: Suddenly, the music stopped.",
+        "Histórias no passado combinam duas camadas. O past continuous pinta o cenário, o que estava acontecendo: The sun was shining. A band was playing and people were dancing in the street. O past simple traz os acontecimentos que fazem a história andar: Suddenly, the music stopped. Palavra de evento: fan (fã, torcedor) — I am a big fan of this band (sou muito fã desta banda).",
         "A ligação clássica é when: I was walking home when I saw Ana (eu estava indo para casa quando vi a Ana). A ação longa em andamento fica no contínuo; a ação curta que interrompe fica no simples. Com while, as duas ações longas acontecem juntas: While Maya was cooking, Tom was setting the table.",
         "Para notícias, o mesmo padrão aparece: A man was crossing the street when the accident happened. Você não precisa escrever como jornalista — basta reconhecer cenário × acontecimento para entender o texto."
       ],
@@ -294,13 +294,13 @@
           "pt": "Houve um acidente perto da escola."
         },
         {
-          "en": "We celebrated Ana's birthday at a restaurant.",
-          "pt": "Comemoramos o aniversário da Ana em um restaurante."
+          "en": "The champion's fans were happy. She won a medal and a prize.",
+          "pt": "Os fãs da campeã estavam felizes. Ela ganhou uma medalha e um prêmio."
         }
       ],
       "focus": "performance, audience, headline, journalist, traffic jam",
       "theory": [
-        "Eventos têm vocabulário próprio: performance (apresentação, espetáculo) · applause (aplausos) · speech (discurso) · audience (plateia) · race (corrida) · winner (vencedor) · medal (medalha) · trophy (troféu) · athlete (atleta) · coach (treinador) · stadium (estádio). Festival, concert, stage, competition e prize você já conhece de módulos anteriores.",
+        "Eventos têm vocabulário próprio: performance (apresentação, espetáculo) · applause (aplausos) · speech (discurso) · audience (plateia) · race (corrida) · winner (vencedor) · medal (medalha) · champion (campeão, campeã) · athlete (atleta) · coach (treinador) · stadium (estádio). Festival, concert, stage, competition e prize você já conhece de módulos anteriores.",
         "Notícias simples usam: headline (manchete) · news (notícias) · journalist (jornalista) · rescue (resgatar; resgate) · traffic jam (engarrafamento). Accident e emergency você também já conhece. Para entender uma notícia, procure as respostas de Who? What? Where? When? — geralmente estão nas duas primeiras frases.",
         "Para contar um evento seu, use a estrutura: onde e quando (Last Saturday, we went to a street festival) + cenário (People were dancing and eating) + acontecimentos com conectores + opinião no fim (It was the best day of my year). Essa estrutura serve para prova oral, e-mail e conversa."
       ],
@@ -335,13 +335,14 @@
       "pt": "banda, grupo musical"
     },
     {
-      "en": "fireworks",
-      "exampleEn": "The fireworks were beautiful.",
-      "examplePt": "Os fogos de artifício foram lindos.",
-      "ipa": "/ˈfaɪərwɜrks/",
+      "en": "fan",
+      "exampleEn": "I am a big fan of this band.",
+      "examplePt": "Eu sou muito fã desta banda.",
+      "ipa": "/fæn/",
       "lesson": 1,
+      "note": "fan também é ventilador",
       "pos": "substantivo",
-      "pt": "fogos de artifício"
+      "pt": "fã; torcedor(a)"
     },
     {
       "en": "performer",
@@ -498,13 +499,13 @@
       "pt": "medalha"
     },
     {
-      "en": "trophy",
-      "exampleEn": "The team lifted the trophy.",
-      "examplePt": "O time levantou o troféu.",
-      "ipa": "/ˈtroʊfi/",
+      "en": "champion",
+      "exampleEn": "She is the champion of the race.",
+      "examplePt": "Ela é a campeã da corrida.",
+      "ipa": "/ˈtʃæmpiən/",
       "lesson": 3,
       "pos": "substantivo",
-      "pt": "troféu"
+      "pt": "campeão; campeã"
     },
     {
       "en": "athlete",

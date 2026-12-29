@@ -6,7 +6,7 @@ import { AudioBtn } from '../components/ui';
 
 export function VocabPage() {
   const [query, setQuery] = useState('');
-  const [section, setSection] = useState<'all' | 'A1' | 'A2'>('all');
+  const [section, setSection] = useState<'all' | 'A1' | 'A2' | 'B1' | 'B2'>('all');
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
     return ALL_VOCAB.filter((v) =>
@@ -26,7 +26,7 @@ export function VocabPage() {
           <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Buscar em inglês ou português…"
             className="w-full bg-transparent font-semibold outline-none" />
         </label>
-        {(['all', 'A1', 'A2'] as const).map((s) => (
+        {(['all', 'A1', 'A2', 'B1', 'B2'] as const).map((s) => (
           <button key={s} type="button" onClick={() => setSection(s)}
             className={`chip px-5 py-3 text-sm ${section === s ? 'bg-ink-900 text-white dark:bg-ink-100 dark:text-ink-900' : 'bg-ink-100 dark:bg-ink-800'}`}>
             {s === 'all' ? 'Tudo' : s}
@@ -58,11 +58,11 @@ export function GrammarPage() {
   return (
     <div className="mx-auto max-w-4xl px-4 pb-24 pt-6">
       <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500"><ArrowLeft size={16} /> Trilha</Link>
-      <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-extrabold"><BookOpenText className="text-coral-500" /> Gramática A1 + A2</h1>
+      <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-extrabold"><BookOpenText className="text-coral-500" /> Gramática A1–B2</h1>
       <p className="mt-2 text-ink-500 dark:text-ink-300">Todos os tópicos da trilha, na ordem em que são ensinados. Toque para reler a teoria e os exemplos.</p>
-      {(['A1', 'A2'] as const).map((section) => (
+      {(['A1', 'A2', 'B1', 'B2'] as const).map((section) => (
         <section key={section} className="mt-10">
-          <h2 className="font-display text-2xl font-extrabold">{section === 'A1' ? 'Seção 1 · A1' : 'Seção 2 · A2'}</h2>
+          <h2 className="font-display text-2xl font-extrabold">{{ A1: 'Seção 1 · A1', A2: 'Seção 2 · A2', B1: 'Seção 3 · B1', B2: 'Seção 4 · B2' }[section]}</h2>
           <div className="mt-4 space-y-3">
             {MODULES.filter((m) => m.section === section).map((mod) => (
               <div key={mod.id} className="card overflow-hidden">

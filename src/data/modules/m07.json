@@ -32,8 +32,8 @@
         "speaker": "Maya"
       },
       {
-        "en": "I love cooking. I cook rice and beans every Sunday.",
-        "pt": "Eu adoro cozinhar. Eu cozinho arroz e feijão todo domingo.",
+        "en": "I love cooking. I cook rice and beans for my mom and my brother every Sunday.",
+        "pt": "Eu adoro cozinhar. Eu cozinho arroz e feijão para a minha mãe e meu irmão todo domingo.",
         "speaker": "Ana"
       },
       {
@@ -103,7 +103,7 @@
           "options": [
             "hungry",
             "thirsty",
-            "tired"
+            "happy"
           ],
           "prompt": "Complete: I am ___. I want water."
         }
@@ -114,8 +114,8 @@
           "pt": "Eu como pão e queijo de manhã."
         },
         {
-          "en": "She drinks coffee every day.",
-          "pt": "Ela bebe café todos os dias."
+          "en": "My mother drinks coffee every day.",
+          "pt": "Minha mãe bebe café todos os dias."
         },
         {
           "en": "I am hungry. I want a sandwich.",
@@ -133,12 +133,12 @@
       ],
       "focus": "vocabulário de comida e bebida",
       "theory": [
-        "Comida e bebida são das primeiras coisas de que você precisa em outro país. Algumas palavras são quase iguais ao português (banana, chocolate, pizza, salad), mas a pronúncia muda: banana é /bəˈnænə/, com a sílaba forte no meio, e chocolate é /ˈtʃɑːklət/, com só duas sílabas na prática. Ouça cada palavra no cartão e repita em voz alta.",
+        "Comida e bebida são das primeiras coisas de que você precisa em outro país. Algumas palavras são quase iguais ao português (banana, chocolate, pizza, salad), mas a pronúncia muda: banana é /bəˈnænə/, com a sílaba forte no meio, e chocolate é /ˈtʃɑːklət/, com só duas sílabas na prática. Ouça cada palavra no cartão e repita em voz alta. A palavra geral é food (comida): I like Brazilian food. (Eu gosto de comida brasileira.)",
         "Repare que muitas comidas não levam a/an porque são incontáveis (não contamos 'um arroz, dois arrozes'): rice, bread, cheese, milk, water, coffee. Dizemos I like rice, I drink water — sem artigo. Já itens contáveis levam a/an no singular: an apple, an egg, a sandwich, a banana.",
-        "Para dizer que você está com fome ou sede, inglês usa o verbo be, não have: I am hungry (estou com fome) · I am thirsty (estou com sede). É o mesmo padrão de I am tired. Nada de 'I have hungry'."
+        "Para dizer que você está com fome ou sede, inglês usa o verbo be, não have: I am hungry (estou com fome) · I am thirsty (estou com sede). É o mesmo padrão de I am happy. Nada de 'I have hungry'."
       ],
       "tip": {
-        "text": "Não traduza 'estou com fome' palavra por palavra. Em inglês é I am hungry, com be. E cuidado com hot: para comida, hot pode ser 'quente' ou 'apimentado'; o contexto decide.",
+        "text": "Não traduza 'estou com fome' palavra por palavra. Em inglês é I am hungry, com be. E food (comida) é incontável: I like food, sem a/an.",
         "title": "Cuidado, brasileiro!"
       },
       "title": "Food and drinks: o básico da mesa"
@@ -184,7 +184,7 @@
             "washes",
             "washing"
           ],
-          "prompt": "Complete: She hates ___ clothes."
+          "prompt": "Complete: She hates ___ windows."
         }
       ],
       "examples": [
@@ -212,7 +212,7 @@
       "focus": "gostos com substantivo e com verbo em -ing",
       "theory": [
         "Para falar de gostos, três verbos resolvem quase tudo: like (gostar), love (amar/adorar) e hate (odiar). Depois deles pode vir um substantivo: I like pizza · She loves chocolate · They hate coffee. Lembre do -s com he/she/it: He likes rice, nunca 'He like rice'.",
-        "Depois de like/love/hate também pode vir outro verbo na forma -ing: I like cooking · She loves reading · He hates washing clothes. Essa forma -ing depois de verbo de gosto é muito comum e você vai vê-la de novo no módulo de hobbies.",
+        "Depois de like/love/hate também pode vir outro verbo na forma -ing: I like cooking · She loves reading · He hates washing windows. Essa forma -ing depois de verbo de gosto é muito comum e você vai vê-la de novo no módulo de hobbies.",
         "Para perguntar, use do/does: Do you like fish? — Yes, I do. / No, I don't. Does Tom like salad? — Yes, he does. E para intensificar, very much vai no fim: I like pizza very much. Não diga 'I like very much pizza'."
       ],
       "tip": {
@@ -435,11 +435,10 @@
     },
     {
       "en": "soup",
-      "exampleEn": "She makes soup on Sunday.",
+      "exampleEn": "She cooks soup on Sunday.",
       "examplePt": "Ela faz sopa no domingo.",
       "ipa": "/suːp/",
       "lesson": 1,
-      "note": "Make soup: fazer sopa.",
       "pos": "substantivo",
       "pt": "sopa"
     },
@@ -501,11 +500,10 @@
     },
     {
       "en": "cake",
-      "exampleEn": "We eat cake on her birthday.",
-      "examplePt": "Nós comemos bolo no aniversário dela.",
+      "exampleEn": "We eat cake at home on Sunday.",
+      "examplePt": "Nós comemos bolo em casa no domingo.",
       "ipa": "/keɪk/",
       "lesson": 3,
-      "note": "Birthday = aniversário.",
       "pos": "substantivo",
       "pt": "bolo"
     },
@@ -571,7 +569,6 @@
       "examplePt": "Eu não gosto de sal na minha comida.",
       "ipa": "/sɔːlt/",
       "lesson": 3,
-      "note": "Food = comida.",
       "pos": "substantivo",
       "pt": "sal"
     },
@@ -604,13 +601,24 @@
       "pt": "delicioso(a)"
     },
     {
-      "en": "sweet",
-      "exampleEn": "I like sweet tea.",
-      "examplePt": "Eu gosto de chá doce.",
-      "ipa": "/swiːt/",
+      "en": "food",
+      "exampleEn": "I like my mom's food.",
+      "examplePt": "Eu gosto da comida da minha mãe.",
+      "ipa": "/fuːd/",
       "lesson": 2,
-      "pos": "adjetivo",
-      "pt": "doce"
+      "note": "Incontável: I like food, sem a/an.",
+      "pos": "substantivo",
+      "pt": "comida"
+    },
+    {
+      "en": "like",
+      "exampleEn": "She likes tea.",
+      "examplePt": "Ela gosta de chá.",
+      "ipa": "/laɪk/",
+      "lesson": 2,
+      "note": "Com he/she/it: likes. I'd like = eu gostaria (pedido educado, lição 3).",
+      "pos": "verbo",
+      "pt": "gostar"
     }
   ]
 }

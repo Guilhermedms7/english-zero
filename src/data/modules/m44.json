@@ -1,0 +1,593 @@
+{
+  "canDo": [
+    "Uso is/are + particípio para processos e fatos",
+    "Uso was/were + particípio para fatos do passado",
+    "Digo quem fez algo com by + agente, quando importa"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Look at this bag! It was made by hand, and the fabric is so smooth. It is on sale today — a real bargain!",
+        "pt": "Olhem esta bolsa! Ela foi feita à mão, e o tecido é tão liso. Ela está em promoção hoje — uma pechincha de verdade!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "The label says it was made in a small town in Brazil. The quality is amazing. You can pay for it with a debit card.",
+        "pt": "A etiqueta diz que ela foi feita numa cidade pequena no Brasil. A qualidade é incrível. Você pode pagar com cartão de débito.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "And these wooden chairs? Were they made here too? They look perfect for my balcony.",
+        "pt": "E estas cadeiras de madeira? Elas também foram feitas aqui? São perfeitas para minha sacada.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Yes. The wood is cut and dried in a small factory west of the river.",
+        "pt": "Sim. A madeira é cortada e seca numa pequena fábrica a oeste do rio.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I love handmade things. My grandmother made cotton clothes when she was young — a skirt and socks for every grandchild.",
+        "pt": "Adoro coisas feitas à mão. Minha avó fazia roupas de algodão quando era jovem — uma saia e meias para cada neto.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "This metal box was designed by a local artist. I love its design. It is perfect for my glasses.",
+        "pt": "Esta caixa de metal foi projetada por um artista local. Adoro o design dela. É perfeita para meus óculos.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "How is paper made, exactly? I know it is made from trees, but I don't know all the steps.",
+        "pt": "Como o papel é feito, exatamente? Sei que é feito a partir de árvores, mas não conheço todas as etapas.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "The trees are cut, the wood is mixed with water and made into paper, and then the paper is dried by big machines.",
+        "pt": "As árvores são cortadas, a madeira é misturada com água e transformada em papel, e então o papel é seco por máquinas grandes.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Speaking of machines, my phone was assembled in another country, like most phones. At least the guarantee was printed in my language.",
+        "pt": "Falando em máquinas, meu celular foi montado em outro país, como a maioria dos celulares. Pelo menos a garantia foi impressa no meu idioma.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I am going to buy this clay plate for my roommate. It was made by a woman from my native country!",
+        "pt": "Vou comprar este prato de argila para minha colega de quarto. Ele foi feito por uma mulher do meu país natal!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Perfect gift. The cashier can wrap it in paper for you and give you a receipt. Then we can have coffee at home.",
+        "pt": "Presente perfeito. A caixa pode embrulhar em papel para você e te dar um recibo. Depois podemos tomar café em casa.",
+        "speaker": "Maya"
+      }
+    ],
+    "setting": "Ana, Tom e Maya visitam uma feira de artesanato no sábado e conversam sobre como os produtos são feitos.",
+    "title": "Na loja de artesanato"
+  },
+  "goal": "Descrever processos e objetos com a voz passiva no presente e no passado.",
+  "icon": "🏭",
+  "id": "m44",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Voz passiva: is + particípio (made).",
+          "options": [
+            "make",
+            "made",
+            "makes"
+          ],
+          "prompt": "Complete: 'This chair is ___ of wood.'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Fabric = tecido. Fábrica é factory.",
+          "options": [
+            "fábrica",
+            "tecido",
+            "ferramenta"
+          ],
+          "prompt": "O que significa 'fabric'?"
+        },
+        {
+          "answer": 0,
+          "audio": "Paper is made from trees.",
+          "explanation": "Paper is made from trees: made from + material transformado.",
+          "options": [
+            "O papel é feito a partir de árvores.",
+            "As árvores são feitas de papel.",
+            "O papel fica nas árvores."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Are made of = são feitos de, voz passiva.",
+          "options": [
+            "Workers make these shoes.",
+            "These shoes are made of leather.",
+            "I bought these shoes."
+          ],
+          "prompt": "Qual frase está na voz passiva?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "This table is made of wood. It is part of the furniture in our spacious dining room.",
+          "pt": "Esta mesa é feita de madeira. Ela faz parte da mobília da nossa sala de jantar espaçosa."
+        },
+        {
+          "en": "Paper is made from trees. This yellow paper was made for children's books.",
+          "pt": "O papel é feito a partir de árvores. Este papel amarelo foi feito para livros infantis."
+        },
+        {
+          "en": "These gray shoes are made of leather, and they look great with jeans.",
+          "pt": "Estes sapatos cinza são feitos de couro e ficam ótimos com jeans."
+        },
+        {
+          "en": "The bridge is made of steel. It was built to connect two small towns near the village.",
+          "pt": "A ponte é feita de aço. Ela foi construída para ligar duas cidadezinhas perto da vila."
+        },
+        {
+          "en": "This pink cotton shirt is made in Brazil.",
+          "pt": "Esta camisa rosa de algodão é feita no Brasil."
+        }
+      ],
+      "focus": "material, wood, cotton, leather, steel",
+      "theory": [
+        "Você já viu made in Brazil em etiquetas. Agora a estrutura completa: a voz passiva é be + particípio. This chair is made of wood. (Esta cadeira é feita de madeira.) These shoes are made of leather. (Estes sapatos são feitos de couro.) Usamos a passiva quando o objeto ou o processo importa mais que quem fez.",
+        "Made of mostra o material que ainda se reconhece no objeto: a table made of wood, a shirt made of cotton (algodão). Made from é para quando o material se transforma: Paper is made from trees. (O papel é feito a partir de árvores.) E made in mostra o lugar: made in Brazil, made in the United States.",
+        "Materiais úteis: wood (madeira) e wooden (de madeira), metal, paper (papel), cotton, leather, steel (aço), clay (argila) e fabric (tecido). Repare: material é substantivo — What material is this made of? (De que material isto é feito?)"
+      ],
+      "tip": {
+        "text": "Fabric não é 'fábrica'! Fabric = tecido. Fábrica = factory. É um falso amigo clássico: This fabric is soft. (Este tecido é macio.) The factory is big. (A fábrica é grande.)",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Is made of: materiais do dia a dia"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Passado da passiva com sujeito singular: was + particípio (built). Is seria presente e were, plural.",
+          "options": [
+            "is",
+            "was",
+            "were"
+          ],
+          "prompt": "Complete: 'The house ___ built in 1950.'"
+        },
+        {
+          "answer": 2,
+          "explanation": "By + agente: quem fez a ação.",
+          "options": [
+            "from",
+            "of",
+            "by"
+          ],
+          "prompt": "Complete: 'The bridge was designed ___ a famous engineer.'"
+        },
+        {
+          "answer": 0,
+          "audio": "When was this bridge built?",
+          "explanation": "Pergunta na passiva: When was + objeto + particípio?",
+          "options": [
+            "When was this bridge built?",
+            "When did this bridge build?",
+            "When is this bridge build yesterday?"
+          ],
+          "prompt": "Ouça e escolha a frase que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Depois de was vem o particípio: written.",
+          "options": [
+            "The letter was wrote yesterday.",
+            "The letter was written yesterday.",
+            "The letter was write yesterday."
+          ],
+          "prompt": "Qual frase está correta?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "This factory was built in 1990. The offices upstairs were added later, and the roof was repaired last year.",
+          "pt": "Esta fábrica foi construída em 1990. Os escritórios lá em cima foram acrescentados depois, e o telhado foi consertado no ano passado."
+        },
+        {
+          "en": "Coffee is produced in many countries, and shops sell it on almost every shelf.",
+          "pt": "O café é produzido em muitos países, e as lojas o vendem em quase toda prateleira."
+        },
+        {
+          "en": "The cars are assembled by machines and people in a factory with a huge garage.",
+          "pt": "Os carros são montados por máquinas e pessoas numa fábrica com uma garagem enorme."
+        },
+        {
+          "en": "When was this bridge built? The crosswalk near it was painted last summer.",
+          "pt": "Quando esta ponte foi construída? A faixa de pedestres perto dela foi pintada no verão passado."
+        },
+        {
+          "en": "The invention was created by a young engineer: a mirror that never gets dirty.",
+          "pt": "A invenção foi criada por um engenheiro jovem: um espelho que nunca fica sujo."
+        }
+      ],
+      "focus": "factory, machine, produce, assemble",
+      "theory": [
+        "No passado, a passiva usa was/were + particípio: The factory was built in 1990. (A fábrica foi construída em 1990.) The machines were made in Germany. (As máquinas foram feitas na Alemanha.) O particípio não muda; quem muda é o be: is/are no presente, was/were no passado.",
+        "Quando o agente importa, usamos by: The bridge was designed by a famous engineer. (A ponte foi projetada por um engenheiro famoso.) Mas na maioria das vezes o agente some, porque as etapas (steps) são a estrela: Coffee is produced in Brazil. Cars are assembled in big factories. (Os carros são montados em grandes fábricas.)",
+        "Perguntas na passiva seguem o be: When was this house built? Where are these phones made? E a negativa é simples: This bag isn't made of leather. (Esta bolsa não é feita de couro.)"
+      ],
+      "tip": {
+        "text": "Para montar a passiva, pergunte: 'o objeto recebe a ação?' Se sim: objeto + be (no tempo certo) + particípio. The letter was written yesterday. Nunca diga 'was wrote' — depois do be vem sempre o particípio: written, built, made, sent.",
+        "title": "Macete rápido"
+      },
+      "title": "Was built: passado na passiva"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Passado, sujeito singular: was + particípio (sent).",
+          "options": [
+            "is",
+            "were",
+            "was"
+          ],
+          "prompt": "Complete: 'The parcel ___ sent yesterday.'"
+        },
+        {
+          "answer": 2,
+          "explanation": "Handmade = feito à mão. Caseiro é homemade.",
+          "options": [
+            "feito em casa",
+            "feito à máquina",
+            "feito à mão"
+          ],
+          "prompt": "O que significa 'handmade'?"
+        },
+        {
+          "answer": 1,
+          "audio": "The label was printed in two languages.",
+          "explanation": "Was printed = foi impressa, voz passiva no passado.",
+          "options": [
+            "A etiqueta imprime dois idiomas.",
+            "A etiqueta foi impressa em dois idiomas.",
+            "Dois idiomas imprimiram a etiqueta ontem."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Freeze – froze – frozen.",
+          "options": [
+            "freezed",
+            "froze",
+            "frozen"
+          ],
+          "prompt": "Qual é o particípio de 'freeze'?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "This bag was made by hand. It is sold in a basket at the market, with a price tag written by the artist.",
+          "pt": "Esta bolsa foi feita à mão. Ela é vendida numa cesta no mercado, com uma etiqueta de preço escrita pela artista."
+        },
+        {
+          "en": "The carpet is cleaned, dried and checked before it is sold.",
+          "pt": "O tapete é limpo, seco e conferido antes de ser vendido."
+        },
+        {
+          "en": "The label was printed in two languages, and the discount was printed on it too.",
+          "pt": "A etiqueta foi impressa em dois idiomas, e o desconto também foi impresso nela."
+        },
+        {
+          "en": "The fruit is frozen in summer, and the delivery is made every Friday.",
+          "pt": "A fruta é congelada no verão, e a entrega é feita toda sexta-feira."
+        },
+        {
+          "en": "This purple curtain is made of a fabric that feels smooth and soft.",
+          "pt": "Esta cortina roxa é feita de um tecido que parece liso e macio."
+        }
+      ],
+      "focus": "handmade, quality, label, parcel",
+      "theory": [
+        "Produtos handmade (feitos à mão) têm um charme especial: This bag was made by hand in a small town. (Esta bolsa foi feita à mão numa cidade pequena.) Já os produtos de fábrica passam por etapas: os ingredientes são misturados (are mixed), aquecidos (are heated) e embalados (are packed) — pack você já conhece.",
+        "A label (etiqueta/rótulo) conta a história do produto: onde foi feito, de que material, como lavar. Quality (qualidade) aparece em toda propaganda: high quality, good quality. E parcel é o pacote enviado pelo correio (nos Estados Unidos, package é ainda mais comum no dia a dia): The parcel was sent yesterday. (O pacote foi enviado ontem.)",
+        "Na cozinha, a passiva também aparece em receitas e descrições: The soup is heated slowly. The fruit is frozen in summer and sold in winter. Freeze (congelar) é irregular: freeze – froze – frozen. E smooth (liso, suave) descreve texturas: a smooth fabric, a smooth sauce."
+      ],
+      "tip": {
+        "text": "Handmade (feito à mão) × homemade (caseiro, feito em casa): handmade bag, homemade cake. E atenção ao particípio de freeze: frozen — The lake was frozen. (O lago estava congelado.)",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Do processo à prateleira"
+    }
+  ],
+  "number": 44,
+  "section": "B1",
+  "subtitle": "Passive voice: is made, was built, feito por quem?",
+  "title": "Como as coisas são feitas",
+  "vocab": [
+    {
+      "en": "material",
+      "exampleEn": "What material is this bag made of?",
+      "examplePt": "De que material é esta bolsa?",
+      "ipa": "/məˈtɪriəl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "material"
+    },
+    {
+      "en": "wood",
+      "exampleEn": "The table is made of wood.",
+      "examplePt": "A mesa é feita de madeira.",
+      "ipa": "/wʊd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "madeira"
+    },
+    {
+      "en": "wooden",
+      "exampleEn": "She has a wooden chair.",
+      "examplePt": "Ela tem uma cadeira de madeira.",
+      "ipa": "/ˈwʊdən/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "de madeira"
+    },
+    {
+      "en": "metal",
+      "exampleEn": "This box is made of metal.",
+      "examplePt": "Esta caixa é feita de metal.",
+      "ipa": "/ˈmetəl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "metal"
+    },
+    {
+      "en": "paper",
+      "exampleEn": "Paper is made from trees.",
+      "examplePt": "O papel é feito a partir de árvores.",
+      "ipa": "/ˈpeɪpər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "papel"
+    },
+    {
+      "en": "cotton",
+      "exampleEn": "This shirt is made of cotton.",
+      "examplePt": "Esta camisa é feita de algodão.",
+      "ipa": "/ˈkɑtən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "algodão"
+    },
+    {
+      "en": "leather",
+      "exampleEn": "These shoes are made of leather.",
+      "examplePt": "Estes sapatos são feitos de couro.",
+      "ipa": "/ˈleðər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "couro"
+    },
+    {
+      "en": "steel",
+      "exampleEn": "The bridge is made of steel.",
+      "examplePt": "A ponte é feita de aço.",
+      "ipa": "/stil/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "aço"
+    },
+    {
+      "en": "clay",
+      "exampleEn": "The plate was made of clay.",
+      "examplePt": "O prato foi feito de argila.",
+      "ipa": "/kleɪ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "argila"
+    },
+    {
+      "en": "fabric",
+      "exampleEn": "This fabric is very soft.",
+      "examplePt": "Este tecido é muito macio.",
+      "ipa": "/ˈfæbrɪk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "tecido"
+    },
+    {
+      "en": "produce",
+      "exampleEn": "Brazil produces a lot of coffee.",
+      "examplePt": "O Brasil produz muito café.",
+      "ipa": "/prəˈdus/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "produzir"
+    },
+    {
+      "en": "production",
+      "exampleEn": "Production starts at six in the morning.",
+      "examplePt": "A produção começa às seis da manhã.",
+      "ipa": "/prəˈdʌkʃən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "produção"
+    },
+    {
+      "en": "manufacture",
+      "exampleEn": "They manufacture cars in this factory.",
+      "examplePt": "Eles fabricam carros nesta fábrica.",
+      "ipa": "/ˌmænjəˈfæktʃər/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "fabricar"
+    },
+    {
+      "en": "factory",
+      "exampleEn": "The factory was built in 1990.",
+      "examplePt": "A fábrica foi construída em 1990.",
+      "ipa": "/ˈfæktəri/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "fábrica"
+    },
+    {
+      "en": "machine",
+      "exampleEn": "This machine makes bottles.",
+      "examplePt": "Esta máquina faz garrafas.",
+      "ipa": "/məˈʃin/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "máquina"
+    },
+    {
+      "en": "step",
+      "exampleEn": "Each step takes one day.",
+      "examplePt": "Cada etapa leva um dia.",
+      "ipa": "/step/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "etapa; passo"
+    },
+    {
+      "en": "assemble",
+      "exampleEn": "Workers assemble the cars here.",
+      "examplePt": "Os trabalhadores montam os carros aqui.",
+      "ipa": "/əˈsembəl/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "montar"
+    },
+    {
+      "en": "create",
+      "exampleEn": "She created a new design.",
+      "examplePt": "Ela criou um design novo.",
+      "ipa": "/kriˈeɪt/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "criar"
+    },
+    {
+      "en": "invent",
+      "exampleEn": "Who invented the telephone?",
+      "examplePt": "Quem inventou o telefone?",
+      "ipa": "/ɪnˈvent/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "inventar"
+    },
+    {
+      "en": "invention",
+      "exampleEn": "It was an important invention.",
+      "examplePt": "Foi uma invenção importante.",
+      "ipa": "/ɪnˈvenʃən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "invenção"
+    },
+    {
+      "en": "handmade",
+      "exampleEn": "This bag is handmade.",
+      "examplePt": "Esta bolsa é feita à mão.",
+      "ipa": "/ˌhændˈmeɪd/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "feito à mão"
+    },
+    {
+      "en": "quality",
+      "exampleEn": "This is a high-quality fabric.",
+      "examplePt": "Este é um tecido de alta qualidade.",
+      "ipa": "/ˈkwɑləti/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "qualidade"
+    },
+    {
+      "en": "label",
+      "exampleEn": "Read the label before you wash it.",
+      "examplePt": "Leia a etiqueta antes de lavar.",
+      "ipa": "/ˈleɪbəl/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "etiqueta; rótulo"
+    },
+    {
+      "en": "parcel",
+      "exampleEn": "The parcel was sent yesterday.",
+      "examplePt": "O pacote foi enviado ontem.",
+      "ipa": "/ˈpɑrsəl/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "pacote (enviado)"
+    },
+    {
+      "en": "container",
+      "exampleEn": "Put the soup in a container.",
+      "examplePt": "Coloque a sopa num recipiente.",
+      "ipa": "/kənˈteɪnər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "recipiente"
+    },
+    {
+      "en": "wrap",
+      "exampleEn": "Wrap the gift in paper.",
+      "examplePt": "Embrulhe o presente em papel.",
+      "ipa": "/ræp/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "embrulhar"
+    },
+    {
+      "en": "mix",
+      "exampleEn": "Mix the eggs and the sugar.",
+      "examplePt": "Misture os ovos e o açúcar.",
+      "ipa": "/mɪks/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "misturar"
+    },
+    {
+      "en": "heat",
+      "exampleEn": "Heat the soup slowly.",
+      "examplePt": "Aqueça a sopa devagar.",
+      "ipa": "/hit/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "aquecer"
+    },
+    {
+      "en": "freeze",
+      "exampleEn": "We freeze fruit in summer.",
+      "examplePt": "Congelamos fruta no verão.",
+      "ipa": "/friz/",
+      "lesson": 3,
+      "note": "passado: froze; particípio: frozen",
+      "pos": "verbo",
+      "pt": "congelar"
+    },
+    {
+      "en": "dry",
+      "exampleEn": "Dry the clothes in the sun.",
+      "examplePt": "Seque as roupas no sol.",
+      "ipa": "/draɪ/",
+      "lesson": 3,
+      "pos": "adjetivo/verbo",
+      "pt": "secar; seco"
+    },
+    {
+      "en": "smooth",
+      "exampleEn": "This fabric feels smooth.",
+      "examplePt": "Este tecido parece liso.",
+      "ipa": "/smuð/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "liso; suave"
+    }
+  ]
+}

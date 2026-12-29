@@ -7,54 +7,54 @@
   "dialogue": {
     "lines": [
       {
+        "speaker": "Ana",
         "en": "Maya, what are the rules here?",
-        "pt": "Maya, quais são as regras aqui?",
-        "speaker": "Ana"
+        "pt": "Maya, quais são as regras aqui?"
       },
       {
+        "speaker": "Maya",
         "en": "We have to arrive at nine, and phones must be silent in class.",
-        "pt": "Nós temos que chegar às nove, e os celulares devem ficar no silencioso na aula.",
-        "speaker": "Maya"
+        "pt": "Temos que chegar às nove, e os telefones devem ficar silenciosos na aula."
       },
       {
+        "speaker": "Ana",
         "en": "Do we have to wear a uniform?",
-        "pt": "Nós temos que usar uniforme?",
-        "speaker": "Ana"
+        "pt": "Temos que usar uniforme?"
       },
       {
+        "speaker": "Maya",
         "en": "No, we don't have to. But we mustn't smoke inside the building.",
-        "pt": "Não, não precisamos. Mas não podemos fumar dentro do prédio.",
-        "speaker": "Maya"
+        "pt": "Não, não precisamos. Mas não podemos fumar dentro do prédio."
       },
       {
-        "en": "I had to get up at six today. I'm tired.",
-        "pt": "Eu tive que acordar às seis hoje. Estou cansada.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "I had to get up at six today. I'm tired and hungry.",
+        "pt": "Tive que acordar às seis hoje. Estou cansada e com fome."
       },
       {
-        "en": "You should sleep earlier. And you shouldn't drink coffee at night.",
-        "pt": "Você deveria dormir mais cedo. E não deveria tomar café à noite.",
-        "speaker": "Maya"
+        "speaker": "Maya",
+        "en": "You should sleep earlier and eat a good breakfast with fruit.",
+        "pt": "Você deveria dormir mais cedo e tomar um bom café da manhã com frutas."
       },
       {
-        "en": "You're right. What should I do about the exam?",
-        "pt": "Você tem razão. O que eu devo fazer sobre a prova?",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "You're right. What should I do about the exam on Friday?",
+        "pt": "Você tem razão. O que eu deveria fazer quanto à prova de sexta-feira?"
       },
       {
-        "en": "You should study a little every day. You don't need to hurry.",
-        "pt": "Você deveria estudar um pouco todos os dias. Você não precisa se apressar.",
-        "speaker": "Maya"
+        "speaker": "Maya",
+        "en": "You should study every day and drink water. You don't need to hurry.",
+        "pt": "Você deveria estudar todo dia e beber água. Não precisa se apressar."
       },
       {
-        "en": "Thank you for your advice!",
-        "pt": "Obrigada pelo seu conselho!",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Thank you for your advice! I should go to the gym by bike too.",
+        "pt": "Obrigada pelo conselho! Eu deveria ir à academia de bicicleta também."
       },
       {
-        "en": "Anytime. Oh, and we must respect Ms. Carter's rules — she is very polite, but she checks our homework every day.",
-        "pt": "Quando quiser. Ah, e nós devemos respeitar as regras da Ms. Carter — ela é muito educada, mas ela confere nossa lição de casa todos os dias.",
-        "speaker": "Maya"
+        "speaker": "Maya",
+        "en": "Anytime. Oh, and we must respect Ms. Carter's rules — she checks our homework every day.",
+        "pt": "Quando quiser. Ah, e devemos respeitar as regras da professora Carter — ela confere nossa lição de casa todo dia."
       }
     ],
     "setting": "Primeiro dia de Ana na nova turma. Maya explica as regras e dá conselhos.",
@@ -118,8 +118,8 @@
           "pt": "Ela tem que estudar hoje à noite."
         },
         {
-          "en": "You must stop at a red light.",
-          "pt": "Você deve parar no sinal vermelho."
+          "en": "You must stop at a red traffic light.",
+          "pt": "Você deve parar num semáforo vermelho."
         },
         {
           "en": "I had to get up early yesterday.",
@@ -266,8 +266,8 @@
       ],
       "examples": [
         {
-          "en": "You should rest today.",
-          "pt": "Você deveria descansar hoje."
+          "en": "You should rest and drink water today.",
+          "pt": "Você deveria descansar e beber água hoje."
         },
         {
           "en": "You shouldn't smoke.",

@@ -7,59 +7,59 @@
   "dialogue": {
     "lines": [
       {
+        "speaker": "Doctor",
         "en": "Hello, Ana. What's the problem?",
-        "pt": "Olá, Ana. Qual é o problema?",
-        "speaker": "Doctor"
+        "pt": "Olá, Ana. Qual é o problema?"
       },
       {
+        "speaker": "Ana",
         "en": "I've had a cough and a sore throat for three days.",
-        "pt": "Estou com tosse e dor de garganta há três dias.",
-        "speaker": "Ana"
+        "pt": "Estou com tosse e dor de garganta há três dias."
       },
       {
-        "en": "Do you have a fever?",
-        "pt": "Você está com febre?",
-        "speaker": "Doctor"
+        "speaker": "Doctor",
+        "en": "Do you have a fever or a headache?",
+        "pt": "Você está com febre ou dor de cabeça?"
       },
       {
-        "en": "Yes, since yesterday. And I feel dizzy sometimes.",
-        "pt": "Sim, desde ontem. E às vezes sinto tontura.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Yes, since yesterday. And I feel dizzy and tired sometimes.",
+        "pt": "Sim, desde ontem. E às vezes sinto tontura e cansaço."
       },
       {
-        "en": "You have the flu. You should rest and drink plenty of water.",
-        "pt": "Você está com gripe. Deveria descansar e beber bastante água.",
-        "speaker": "Doctor"
+        "speaker": "Doctor",
+        "en": "You have the flu. You should rest in bed and drink plenty of water and tea.",
+        "pt": "Você está com gripe. Deveria descansar na cama e beber bastante água e chá."
       },
       {
-        "en": "Do I need any medicine?",
-        "pt": "Preciso de algum remédio?",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Do I need any medicine? My mother wants to know.",
+        "pt": "Preciso de algum remédio? Minha mãe quer saber."
       },
       {
-        "en": "Take one pill twice a day, after meals.",
-        "pt": "Tome um comprimido duas vezes ao dia, depois das refeições.",
-        "speaker": "Doctor"
+        "speaker": "Doctor",
+        "en": "Take one pill twice a day, after meals, and eat soup and fruit.",
+        "pt": "Tome um comprimido duas vezes ao dia, depois das refeições, e coma sopa e frutas."
       },
       {
-        "en": "Can I go to class tomorrow?",
-        "pt": "Posso ir à aula amanhã?",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Can I go to class tomorrow? I have homework.",
+        "pt": "Posso ir à aula amanhã? Tenho lição de casa."
       },
       {
+        "speaker": "Doctor",
         "en": "You shouldn't. Stay home for two days and recover.",
-        "pt": "Você não deveria. Fique em casa por dois dias e se recupere.",
-        "speaker": "Doctor"
+        "pt": "Você não deveria. Fique em casa por dois dias e se recupere."
       },
       {
-        "en": "OK, doctor. Thank you very much.",
-        "pt": "Está bem, doutor. Muito obrigada.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "OK, doctor. Thank you very much. I'll call my sister.",
+        "pt": "Está bem, doutor. Muito obrigada. Vou ligar para minha irmã."
       },
       {
+        "speaker": "Doctor",
         "en": "Take care of yourself, Ana. Get well soon!",
-        "pt": "Cuide-se, Ana. Melhore logo!",
-        "speaker": "Doctor"
+        "pt": "Cuide-se, Ana. Melhore logo!"
       }
     ],
     "setting": "Ana está com tosse e febre e vai a uma clínica perto da escola.",
@@ -287,8 +287,8 @@
           "pt": "Você deveria fazer algum exercício todo dia."
         },
         {
-          "en": "A healthy diet gives you energy.",
-          "pt": "Uma alimentação saudável te dá energia."
+          "en": "Fruit and vegetables are good for your skin and bones.",
+          "pt": "Frutas e legumes fazem bem para a sua pele e os seus ossos."
         },
         {
           "en": "Take care of yourself and rest.",

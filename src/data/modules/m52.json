@@ -1,0 +1,602 @@
+{
+  "id": "m52",
+  "section": "B1",
+  "number": 52,
+  "title": "O futuro em andamento",
+  "subtitle": "Future continuous e future perfect: planos de longo prazo",
+  "goal": "Dizer o que estará acontecendo num momento futuro e o que já estará concluído até um prazo.",
+  "canDo": [
+    "Uso will be + -ing para ação em andamento no futuro",
+    "Uso will have + particípio com by + prazo",
+    "Falo de planos de longo prazo e marcos da vida"
+  ],
+  "icon": "🔭",
+  "lessons": [
+    {
+      "title": "Will be doing: no meio da ação",
+      "focus": "will be + verbo-ing; this time tomorrow",
+      "theory": [
+        "O future continuous mostra uma ação em andamento num momento do futuro: This time tomorrow, I will be flying to Chicago. (A esta hora amanhã, estarei voando para Chicago.) A fórmula é will be + verbo-ing, igual para todas as pessoas: I/you/she/we will be working.",
+        "Ele é perfeito para planos já marcados e para a rotina de um período futuro: At 9 tonight, we will be having dinner with Tom. · Next week, Ana will be leading a new project, and Tom will join (juntar-se a) the team; the arrangement (o combinado) is already made. Perguntas e negativas seguem o will: Will you be working on Saturday? · I won't be using the car tomorrow.",
+        "Compare com will simples: I will call you at 8 (decisão/promessa: ligo às 8) × At 8, I will be cooking dinner (às 8, estarei no meio do preparo). Marcadores típicos: this time tomorrow, at this time next week, all day, from 9 to 5."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "“Estarei trabalhando” não é “I will working”. O be é obrigatório: will be working. Pense em três peças: will + be + -ing."
+      },
+      "examples": [
+        {
+          "en": "This time tomorrow, I will be flying to Chicago, boarding pass in hand.",
+          "pt": "A esta hora amanhã, estarei voando para Chicago, com o cartão de embarque na mão."
+        },
+        {
+          "en": "At 9 tonight, we will be having dinner with Tom; he will host us at his place.",
+          "pt": "Hoje às 9 da noite, estaremos jantando com o Tom; ele vai nos receber na casa dele."
+        },
+        {
+          "en": "Next month, Ana will be leading a bigger team in her department.",
+          "pt": "No mês que vem, Ana estará liderando uma equipe maior no departamento dela."
+        },
+        {
+          "en": "Will you be using your motorcycle this weekend?",
+          "pt": "Você vai estar usando sua motocicleta neste fim de semana?"
+        },
+        {
+          "en": "I won't be working on Friday; I will be on vacation.",
+          "pt": "Não estarei trabalhando na sexta; estarei de férias."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: “This time next week, we ___ on the beach.”",
+          "options": [
+            "will be relax",
+            "will relaxing",
+            "will be relaxing"
+          ],
+          "answer": 2,
+          "explanation": "Future continuous = will be + verbo-ing: will be relaxing."
+        },
+        {
+          "prompt": "“At 8 tonight, I will be cooking” significa que às 8 eu…",
+          "options": [
+            "decidirei cozinhar",
+            "estarei no meio do preparo do jantar",
+            "já terei cozinhado"
+          ],
+          "answer": 1,
+          "explanation": "Will be cooking mostra a ação em andamento naquele momento futuro."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "She is studying all weekend.",
+            "She will study all weekend.",
+            "She will be studying all weekend."
+          ],
+          "answer": 2,
+          "explanation": "Você ouviu will be studying: ação em andamento durante o fim de semana.",
+          "audio": "She will be studying all weekend."
+        },
+        {
+          "prompt": "Qual pergunta está correta?",
+          "options": [
+            "Will you working tomorrow?",
+            "Do you will be working tomorrow?",
+            "Will you be working tomorrow?"
+          ],
+          "answer": 2,
+          "explanation": "Pergunta com will: Will you be working…? — sem do e com o be."
+        }
+      ]
+    },
+    {
+      "title": "Will have done: concluído até lá",
+      "focus": "will have + particípio; by + prazo",
+      "theory": [
+        "O future perfect olha para um prazo futuro e diz que algo já estará concluído até lá: By Friday, I will have finished the report. (Até sexta, eu já terei terminado o relatório.) A fórmula é will have + particípio passado — o mesmo particípio do present perfect: finished, done, written, graduated.",
+        "O marcador-chave é by (até, no máximo até): by tomorrow, by 2030, by the end of the year. By the time também funciona: By the time you arrive, we will have cooked dinner. (Quando você chegar, já teremos feito o jantar.) E by then resume um prazo já mencionado: The course ends in June; by then, she will have learned a lot.",
+        "Compare: I will finish the report on Friday (termino na sexta) × By Friday, I will have finished the report (na sexta, já estará pronto — talvez antes). Within marca o limite por dentro: within two weeks = dentro de duas semanas."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "By é a palavra-sinal do future perfect. Viu by + data/prazo e a ideia de “já estará pronto”? Use will have + particípio: By June, she will have graduated."
+      },
+      "examples": [
+        {
+          "en": "By Friday, I will have finished the report; please attach the attachment to your email.",
+          "pt": "Até sexta, eu já terei terminado o relatório; por favor, anexe o anexo ao seu e-mail."
+        },
+        {
+          "en": "By the time you arrive, we will have cooked dinner and an appetizer.",
+          "pt": "Quando você chegar, já teremos feito o jantar e uma entrada."
+        },
+        {
+          "en": "By 2030, the company will have expanded overseas to three new cities.",
+          "pt": "Até 2030, a empresa já terá se expandido para o exterior, para três novas cidades."
+        },
+        {
+          "en": "With strong motivation, she will have accomplished a lot within five years.",
+          "pt": "Com forte motivação, ela terá realizado muita coisa dentro de cinco anos."
+        },
+        {
+          "en": "Will you have launched the app for every tablet by next month?",
+          "pt": "Você já terá lançado o aplicativo para todos os tablets até o mês que vem?"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: “By June, Ana ___ her course.”",
+          "options": [
+            "will have finish",
+            "will be finish",
+            "will have finished"
+          ],
+          "answer": 2,
+          "explanation": "Will have + particípio: will have finished."
+        },
+        {
+          "prompt": "“By the time we get home, the movie will have started” quer dizer que…",
+          "options": [
+            "o filme vai começar quando chegarmos",
+            "o filme já terá começado quando chegarmos",
+            "o filme começa agora"
+          ],
+          "answer": 1,
+          "explanation": "By the time + future perfect: ao chegarmos, o filme já terá começado."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Até dezembro, eles já terão se mudado.",
+            "Em dezembro, eles estarão se mudando.",
+            "Eles se mudaram em dezembro passado."
+          ],
+          "answer": 0,
+          "explanation": "Will have moved com by December: mudança concluída até dezembro.",
+          "audio": "By December, they will have moved."
+        },
+        {
+          "prompt": "Qual frase usa by corretamente?",
+          "options": [
+            "I will have read the book by Sunday.",
+            "I will have read the book on by Sunday.",
+            "I will have read the book until Sunday."
+          ],
+          "answer": 0,
+          "explanation": "By + prazo: by Sunday (até domingo)."
+        }
+      ]
+    },
+    {
+      "title": "Planos de longo prazo",
+      "focus": "in five years, over time, in the long run",
+      "theory": [
+        "Para falar da vida daqui a anos, combine os dois futuros novos: In five years, I will be leading my own team, and I will have finished my course. O future continuous pinta a cena; o future perfect marca o que já estará concluído.",
+        "Expressões de horizonte longo: in the long run (a longo prazo), over time (com o tempo), plans for the future (planos para o futuro), a decade (uma década), a lifetime (uma vida inteira). Marcos da vida: graduate (formar-se), settle down (estabelecer-se) — nem todo plano precisa de um castle (castelo) ou de luxury (luxo), e um five-year plan (plano de cinco anos) para organizar o caminho.",
+        "Perguntas boas para conversar sobre o futuro: Where will you be living in ten years? · What will you have accomplished by then? Repare que intend e aim expressam intenção com firmeza: I intend to settle down near my family. · My aim is to lead a team one day."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "“Daqui a cinco anos” é in five years — não “after five years” nem “from here five years”. E “a longo prazo” é in the long run ou long-term (antes de substantivo)."
+      },
+      "examples": [
+        {
+          "en": "In ten years, I will be living in a bigger house in a quiet village.",
+          "pt": "Daqui a dez anos, estarei morando em uma casa maior, numa vila tranquila."
+        },
+        {
+          "en": "By the time she is 30, she will have settled down near her family and her grandchild.",
+          "pt": "Quando ela tiver 30 anos, já terá se estabelecido perto da família e do neto dela."
+        },
+        {
+          "en": "Over time, small habits become a healthy ritual.",
+          "pt": "Com o tempo, pequenos hábitos viram um ritual saudável."
+        },
+        {
+          "en": "My aim for the future is to settle down in a calm residence near my family.",
+          "pt": "Meu objetivo para o futuro é me estabelecer numa residência tranquila perto da minha família."
+        },
+        {
+          "en": "In the long run, becoming multilingual will open many doors.",
+          "pt": "A longo prazo, tornar-se multilíngue abrirá muitas portas."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Como se diz “Daqui a cinco anos, estarei morando no exterior”?",
+          "options": [
+            "After five years, I will be living abroad.",
+            "In five years, I will be living abroad.",
+            "From five years, I will be living abroad."
+          ],
+          "answer": 1,
+          "explanation": "Daqui a + período = in + período: in five years."
+        },
+        {
+          "prompt": "Complete: “By the time he is 30, he ___.”",
+          "options": [
+            "will have graduated",
+            "will be graduate",
+            "graduates yesterday"
+          ],
+          "answer": 0,
+          "explanation": "Concluído até os 30: will have graduated."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "What will you have accomplished by then?",
+            "What will you accomplish by then?",
+            "What have you accomplished by then?"
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu will you have accomplished: future perfect em pergunta.",
+          "audio": "What will you have accomplished by then?"
+        },
+        {
+          "prompt": "“Settle down” significa…",
+          "options": [
+            "sentar-se rapidamente",
+            "estabelecer-se, criar raízes",
+            "ficar mais barato"
+          ],
+          "answer": 1,
+          "explanation": "Settle down = estabelecer-se, geralmente com casa e família."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "this time tomorrow",
+      "pt": "a esta hora amanhã",
+      "ipa": "/ðɪs taɪm təˈmɑːroʊ/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "This time tomorrow, we will be traveling.",
+      "examplePt": "A esta hora amanhã, estaremos viajando."
+    },
+    {
+      "en": "upcoming",
+      "pt": "próximo, que está chegando",
+      "ipa": "/ˈʌpkʌmɪŋ/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "The upcoming trip is in July.",
+      "examplePt": "A próxima viagem é em julho."
+    },
+    {
+      "en": "ahead",
+      "pt": "à frente, pela frente",
+      "ipa": "/əˈhɛd/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "We have a busy week ahead.",
+      "examplePt": "Temos uma semana cheia pela frente."
+    },
+    {
+      "en": "temporary",
+      "pt": "temporário",
+      "ipa": "/ˈtɛmpəreri/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "This is a temporary job.",
+      "examplePt": "Este é um trabalho temporário."
+    },
+    {
+      "en": "permanent",
+      "pt": "permanente, fixo",
+      "ipa": "/ˈpɜːrmənənt/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "She got a permanent position.",
+      "examplePt": "Ela conseguiu um cargo fixo."
+    },
+    {
+      "en": "in the future",
+      "pt": "no futuro",
+      "ipa": "/ɪn ðə ˈfutʃər/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "In the future, I will be leading a team.",
+      "examplePt": "No futuro, estarei liderando uma equipe."
+    },
+    {
+      "en": "intention",
+      "pt": "intenção",
+      "ipa": "/ɪnˈtɛnʃən/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "My intention is to help the team.",
+      "examplePt": "Minha intenção é ajudar a equipe."
+    },
+    {
+      "en": "aim",
+      "pt": "objetivo; pretender",
+      "ipa": "/eɪm/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "My aim is to speak English well.",
+      "examplePt": "Meu objetivo é falar inglês bem.",
+      "note": "Também verbo: aim to do something."
+    },
+    {
+      "en": "ambition",
+      "pt": "ambição",
+      "ipa": "/æmˈbɪʃən/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Her ambition is to lead a company.",
+      "examplePt": "A ambição dela é liderar uma empresa."
+    },
+    {
+      "en": "ambitious",
+      "pt": "ambicioso",
+      "ipa": "/æmˈbɪʃəs/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "Ana is ambitious and hardworking.",
+      "examplePt": "Ana é ambiciosa e esforçada."
+    },
+    {
+      "en": "by then",
+      "pt": "até lá, até então",
+      "ipa": "/baɪ ðɛn/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "The course ends in June. By then, I will have learned a lot.",
+      "examplePt": "O curso termina em junho. Até lá, terei aprendido muito."
+    },
+    {
+      "en": "in advance",
+      "pt": "com antecedência",
+      "ipa": "/ɪn ədˈvæns/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Book your ticket in advance.",
+      "examplePt": "Reserve sua passagem com antecedência."
+    },
+    {
+      "en": "within",
+      "pt": "dentro de (prazo)",
+      "ipa": "/wɪˈðɪn/",
+      "pos": "preposição",
+      "lesson": 2,
+      "exampleEn": "I will reply within two days.",
+      "examplePt": "Responderei dentro de dois dias."
+    },
+    {
+      "en": "accomplish",
+      "pt": "realizar, concluir",
+      "ipa": "/əˈkʌmplɪʃ/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "She accomplished her goal last year.",
+      "examplePt": "Ela realizou seu objetivo no ano passado."
+    },
+    {
+      "en": "launch",
+      "pt": "lançar",
+      "ipa": "/lɔːntʃ/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "They will launch the app in May.",
+      "examplePt": "Eles lançarão o aplicativo em maio."
+    },
+    {
+      "en": "expand",
+      "pt": "expandir",
+      "ipa": "/ɪkˈspænd/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "The company plans to expand next year.",
+      "examplePt": "A empresa planeja expandir no ano que vem."
+    },
+    {
+      "en": "develop",
+      "pt": "desenvolver",
+      "ipa": "/dɪˈvɛləp/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "We develop software for small companies.",
+      "examplePt": "Desenvolvemos software para pequenas empresas."
+    },
+    {
+      "en": "development",
+      "pt": "desenvolvimento",
+      "ipa": "/dɪˈvɛləpmənt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The development of the project took a year.",
+      "examplePt": "O desenvolvimento do projeto levou um ano."
+    },
+    {
+      "en": "graduate",
+      "pt": "formar-se",
+      "ipa": "/ˈɡrædʒueɪt/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "He will graduate in December.",
+      "examplePt": "Ele se formará em dezembro."
+    },
+    {
+      "en": "program",
+      "pt": "programa, curso",
+      "ipa": "/ˈproʊɡræm/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "She is in a two-year program in engineering.",
+      "examplePt": "Ela está em um programa de dois anos em engenharia."
+    },
+    {
+      "en": "phase",
+      "pt": "fase",
+      "ipa": "/feɪz/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "This is a busy phase of my life.",
+      "examplePt": "Esta é uma fase cheia da minha vida."
+    },
+    {
+      "en": "from now on",
+      "pt": "de agora em diante",
+      "ipa": "/frəm naʊ ɑːn/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "From now on, I will study every day.",
+      "examplePt": "De agora em diante, estudarei todos os dias."
+    },
+    {
+      "en": "in the near future",
+      "pt": "num futuro próximo",
+      "ipa": "/ɪn ðə nɪr ˈfutʃər/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "We will move in the near future.",
+      "examplePt": "Nos mudaremos num futuro próximo."
+    },
+    {
+      "en": "in the long run",
+      "pt": "a longo prazo",
+      "ipa": "/ɪn ðə lɔːŋ rʌn/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "In the long run, practice makes a difference.",
+      "examplePt": "A longo prazo, a prática faz diferença."
+    },
+    {
+      "en": "over time",
+      "pt": "com o tempo",
+      "ipa": "/ˈoʊvər taɪm/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Over time, the city grew a lot.",
+      "examplePt": "Com o tempo, a cidade cresceu muito."
+    },
+    {
+      "en": "decade",
+      "pt": "década",
+      "ipa": "/ˈdɛkeɪd/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "She lived abroad for a decade.",
+      "examplePt": "Ela morou no exterior por uma década."
+    },
+    {
+      "en": "years from now",
+      "pt": "daqui a anos",
+      "ipa": "/jɪrz frəm naʊ/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Years from now, we will be living near the beach.",
+      "examplePt": "Daqui a anos, estaremos morando perto da praia."
+    },
+    {
+      "en": "lifetime",
+      "pt": "vida inteira",
+      "ipa": "/ˈlaɪftaɪm/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "It was the trip of a lifetime.",
+      "examplePt": "Foi a viagem de uma vida."
+    },
+    {
+      "en": "century",
+      "pt": "século",
+      "ipa": "/ˈsɛntʃəri/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The city grew a lot in the last century.",
+      "examplePt": "A cidade cresceu muito no século passado."
+    },
+    {
+      "en": "five-year plan",
+      "pt": "plano de cinco anos",
+      "ipa": "/ˈfaɪv jɪr plæn/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "My five-year plan includes a new house.",
+      "examplePt": "Meu plano de cinco anos inclui uma casa nova."
+    },
+    {
+      "en": "era",
+      "pt": "era, época",
+      "ipa": "/ˈɪrə/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "It is a new era for the company.",
+      "examplePt": "É uma nova era para a empresa."
+    },
+    {
+      "en": "settle down",
+      "pt": "estabelecer-se, criar raízes",
+      "ipa": "/ˈsɛtəl daʊn/",
+      "pos": "verbo frasal",
+      "lesson": 3,
+      "exampleEn": "They want to settle down near the beach.",
+      "examplePt": "Eles querem se estabelecer perto da praia."
+    }
+  ],
+  "dialogue": {
+    "title": "Daqui a dez anos",
+    "setting": "Ana e Tom conversam sobre o futuro depois do trabalho, com café e a agenda aberta.",
+    "lines": [
+      {
+        "speaker": "Tom",
+        "en": "Ana, where will you be living in ten years?",
+        "pt": "Ana, onde você estará morando daqui a dez anos?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Good question! I intend to settle down here, near my friends and my job, and volunteer at the local school.",
+        "pt": "Boa pergunta! Pretendo me estabelecer aqui, perto dos meus amigos e do meu trabalho, e ser voluntária na escola do bairro."
+      },
+      {
+        "speaker": "Tom",
+        "en": "And what will you have accomplished by then?",
+        "pt": "E o que você já terá realizado até lá?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "By then, I will have finished my course, and I will be a supervisor known for dedication, leading a bigger team.",
+        "pt": "Até lá, já terei terminado meu curso e serei uma supervisora conhecida pela dedicação, liderando uma equipe maior."
+      },
+      {
+        "speaker": "Tom",
+        "en": "That is ambitious! This time next year, I will be traveling with Maya, with just a backpack, staying in a hostel by the beach.",
+        "pt": "Isso é ambicioso! A esta hora no ano que vem, estarei viajando com a Maya, só com uma mochila, hospedado num albergue perto da praia."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Nice. By the time you come back, I will have launched our new project and made it successful.",
+        "pt": "Que legal. Quando você voltar, já terei lançado nosso novo projeto e feito dele um sucesso."
+      },
+      {
+        "speaker": "Tom",
+        "en": "In the long run, I want a house with a garden, big enough for a barbecue with every guest I love.",
+        "pt": "A longo prazo, quero uma casa com jardim, grande o bastante para um churrasco com todos os convidados que eu amo."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Little by little, we will get there. The more we plan, the better our future will be.",
+        "pt": "Pouco a pouco, a gente chega lá. Quanto mais planejarmos, melhor será nosso futuro."
+      },
+      {
+        "speaker": "Tom",
+        "en": "True. But tonight, I will be cooking dinner and try out a new recipe; you are invited.",
+        "pt": "Verdade. Mas hoje à noite estarei fazendo o jantar e vou testar uma receita nova; você está convidada."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Perfect. I will bring dessert with honey and coffee.",
+        "pt": "Perfeito. Levo uma sobremesa com mel e café."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Great. Hopefully, by 8 everything will be ready, unless the traffic is terrible.",
+        "pt": "Ótimo. Tomara que até as 8 tudo esteja pronto, a menos que o trânsito esteja terrível."
+      }
+    ]
+  }
+}
