@@ -130,17 +130,26 @@ export default function App() {
                 <LogoMark />
                 <span className="font-semibold tracking-tight text-[var(--ez-text)]">english-zero</span>
               </Link>
-              <p className="hidden text-[15px] font-semibold text-[var(--ez-text)] md:block">{pageTitle}</p>
+              <nav aria-label="Você está aqui" className="hidden items-center gap-2 text-[15px] md:flex">
+                <Link to="/" className="font-medium text-[var(--ez-muted)] transition-colors hover:text-[var(--ez-text)]">Início</Link>
+                <span aria-hidden className="text-[var(--ez-muted)]">/</span>
+                <span aria-current="page" className="font-semibold text-[var(--ez-text)]">{pathname === '/' ? 'Trilha' : pageTitle}</span>
+              </nav>
               <div className="ml-auto flex items-center gap-2 text-sm tabular-nums text-[var(--ez-muted)]"
                 aria-label={`Ofensiva de ${streak} dias, ${progress.xp} XP, meta de hoje ${todayXp} de ${progress.settings.dailyGoalXp} XP`}>
                 <span className="ez-pill ez-pill-streak" title="Ofensiva (dias seguidos)">
-                  <Flame size={15} strokeWidth={1.7} className="text-orange-300" aria-hidden /> {streak} {streak === 1 ? 'dia' : 'dias'}
+                  <Flame size={15} strokeWidth={1.7} className="text-amber-500" aria-hidden /> {streak} {streak === 1 ? 'dia' : 'dias'}
                 </span>
                 <span className="ez-pill" title="XP total">
-                  <Zap size={15} strokeWidth={1.7} className="text-grape-300" aria-hidden /> {progress.xp} XP
+                  <Zap size={15} strokeWidth={1.7} className="text-yellow-400" aria-hidden /> {progress.xp} XP
                 </span>
                 <span className="ez-pill" title="Meta diária">
-                  <span className="h-2 w-2 rounded-full bg-[var(--ez-accent)]" aria-hidden />
+                  <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden className="-rotate-90">
+                    <circle cx="8" cy="8" r="6" fill="none" stroke="var(--ez-track)" strokeWidth="2.5" />
+                    <circle cx="8" cy="8" r="6" fill="none" stroke="var(--ez-accent)" strokeWidth="2.5" strokeLinecap="round"
+                      strokeDasharray={2 * Math.PI * 6}
+                      strokeDashoffset={2 * Math.PI * 6 * (1 - Math.min(todayXp / progress.settings.dailyGoalXp, 1))} />
+                  </svg>
                   {todayXp}/{progress.settings.dailyGoalXp} XP
                 </span>
               </div>

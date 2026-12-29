@@ -59,17 +59,17 @@ input[type='range']:focus-visible { outline: 3px solid #a78bfa; outline-offset: 
    sóbrio só em ativos/progresso/CTA. Claro coerente como opção. */
 :root {
   --ez-bg: #f4f6fb; --ez-surface: #ffffff; --ez-surface-2: #eef1f7;
-  --ez-border: rgb(15 17 23 / .1); --ez-text: #14161c; --ez-muted: #5b6270;
+  --ez-border: rgb(15 17 23 / .12); --ez-text: #101218; --ez-muted: #454c5c;
   --ez-accent: #4f46e5; --ez-accent-hover: #4338ca; --ez-accent-soft: rgb(99 102 241 / .1);
-  --ez-accent-light: #4f46e5; --ez-icon: #6b7280; --ez-label: #374151;
+  --ez-accent-light: #4338ca; --ez-icon: #4b5563; --ez-label: #1f2430;
   --ez-track: #e3e6ec; --ez-inner: #eef1f7;
 }
 .dark {
-  --ez-bg: #0f1117; --ez-surface: #181b24; --ez-surface-2: #1c202b;
-  --ez-border: rgb(255 255 255 / .08); --ez-text: #f3f4f6; --ez-muted: #9ca3af;
+  --ez-bg: #0b0d13; --ez-surface: #161a24; --ez-surface-2: #181d29;
+  --ez-border: rgb(255 255 255 / .09); --ez-text: #ffffff; --ez-muted: #b6bcc9;
   --ez-accent: #6366f1; --ez-accent-hover: #7c7ff5; --ez-accent-soft: rgb(99 102 241 / .16);
-  --ez-accent-light: #a5b4fc; --ez-icon: #c3c9d4; --ez-label: #e5e7eb;
-  --ez-track: #262b38; --ez-inner: #10131b;
+  --ez-accent-light: #a5b4fc; --ez-icon: #d7dce6; --ez-label: #ffffff;
+  --ez-track: #232936; --ez-inner: #0f1219;
 }
 .ez-card { border-radius: 16px; background: var(--ez-surface); border: 1px solid var(--ez-border); }
 .ez-sidebar { background: var(--ez-surface); border-right: 1px solid var(--ez-border); }
@@ -92,7 +92,7 @@ input[type='range']:focus-visible { outline: 3px solid #a78bfa; outline-offset: 
 .ez-row-link { @apply flex items-center justify-between gap-3 py-3 transition-colors; color: var(--ez-text); }
 .ez-row-link:hover { color: var(--ez-accent); }
 .ez-progress { @apply h-1.5 overflow-hidden rounded-full; background: var(--ez-track); }
-.ez-progress-fill { @apply h-full rounded-full transition-[width] duration-500; background: var(--ez-accent); }
+.ez-progress-fill { @apply h-full rounded-full transition-[width] duration-500; background: linear-gradient(90deg, #6366f1, #8b5cf6); box-shadow: 0 0 10px rgb(99 102 241 / .55); }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--ez-accent); outline-offset: 2px; border-radius: 6px; }
 
 .ez-nav-group { @apply px-3.5 pb-1.5 text-[11px] font-semibold uppercase tracking-widest; color: var(--ez-muted); }
@@ -112,6 +112,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ez-accent); out
 /* Tema claro: mesmo acabamento editorial — cartões brancos com sombra suave,
    sidebar branca, pílulas claras (ofensiva em âmbar suave). */
 .ez-card { box-shadow: 0 1px 2px rgb(15 17 23 / .05), 0 4px 16px rgb(15 17 23 / .04); }
-.dark .ez-card { box-shadow: none; }
+.dark .ez-card { box-shadow: 0 10px 30px rgb(0 0 0 / .35), 0 0 0 1px rgb(99 102 241 / .04); }
 .ez-pill-streak { background: #fef3c7; border-color: #fde68a; color: #92400e; }
-.dark .ez-pill-streak { background: var(--ez-surface); border-color: var(--ez-border); color: var(--ez-muted); }
+.dark .ez-pill-streak { background: var(--ez-surface); border-color: var(--ez-border); color: var(--ez-text); }
+.ez-pill { color: var(--ez-text); font-weight: 600; }
+.ez-nav-item { color: var(--ez-muted); font-weight: 500; }
+::placeholder { color: var(--ez-muted); opacity: .85; }
