@@ -27,6 +27,12 @@ for (const file of fs.readdirSync(modulesDir).filter((f) => f.endsWith('.json'))
     texts.add(v.exampleEn.trim());
   }
   for (const line of mod.dialogue.lines) texts.add(line.en.trim());
+  if (mod.dialogue.choice) {
+    for (const opt of mod.dialogue.choice.options) {
+      texts.add(opt.en.trim());
+      texts.add(opt.replyEn.trim());
+    }
+  }
 }
 // Alfabeto e sons (nomes das letras e palavras de exemplo vivem em alphabet.ts)
 const alphabet = fs.readFileSync(path.join(root, 'src', 'data', 'alphabet.ts'), 'utf8');
@@ -35,6 +41,30 @@ for (const m of alphabet.matchAll(/\{ en: '([^']+)', pt:/g)) texts.add(m[1].trim
 for (const m of alphabet.matchAll(/a: '([^']+)', aPt:/g)) texts.add(m[1].trim());
 for (const m of alphabet.matchAll(/b: '([^']+)', bPt:/g)) texts.add(m[1].trim());
 for (const letter of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ') texts.add(letter);
+// Diagnóstico/provas de desbloqueio: áudios de escuta do banco de itens
+const diagnostic = fs.readFileSync(path.join(root, 'src', 'data', 'diagnostic.ts'), 'utf8');
+for (const m of diagnostic.matchAll(/audio: '([^']+)'/g)) texts.add(m[1].trim());
+// Leitura graduada: cada frase dos parágrafos + glossário
+const readingDir = path.join(root, 'src', 'data', 'reading');
+if (fs.existsSync(readingDir)) {
+  for (const file of fs.readdirSync(readingDir).filter((f) => f.endsWith('.json'))) {
+    for (const text of JSON.parse(fs.readFileSync(path.join(readingDir, file), 'utf8'))) {
+      for (const p of text.paragraphs) {
+        for (const sentence of p.en.match(/[^.!?]+[.!?]+["”']?|\S[^.!?]*$/g) ?? []) {
+          texts.add(sentence.trim());
+        }
+      }
+      for (const g of text.glossary) texts.add(g.en.trim());
+    }
+  }
+}
+// Projetos de seção: frases do texto-modelo
+const projects = fs.readFileSync(path.join(root, 'src', 'data', 'projects.ts'), 'utf8');
+for (const m of projects.matchAll(/modelEn: '([^']+)'/g)) {
+  for (const sentence of m[1].match(/[^.!?]+[.!?]+["”']?|\S[^.!?]*$/g) ?? []) {
+    texts.add(sentence.trim());
+  }
+}
 // Frase de teste de voz das Configurações (SettingsPage)
 texts.add('Hello! This is my voice.');
 texts.delete('');

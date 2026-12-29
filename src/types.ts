@@ -39,7 +39,16 @@ export interface CourseModule {
   icon: string;
   lessons: Lesson[];
   vocab: VocabItem[];
-  dialogue: { title: string; setting: string; lines: DialogueLine[] };
+  dialogue: {
+    title: string; setting: string; lines: DialogueLine[];
+    choice?: DialogueChoice;
+  };
+}
+export interface DialogueChoice {
+  /** índice da fala após a qual o aluno escolhe a resposta da Ana */
+  afterLine: number;
+  prompt: string;
+  options: { en: string; pt: string; replySpeaker: string; replyEn: string; replyPt: string }[];
 }
 export type ReviewGrade = 'again' | 'hard' | 'good' | 'easy';
 export interface SrsCard {
@@ -59,6 +68,13 @@ export interface Settings {
   dailyGoalXp: number;
   newCardsPerDay: number;
 }
+export interface Placement {
+  section: Section;
+  moduleId: string;
+  score: number;
+  total: number;
+  date: string;
+}
 export interface Progress {
   xp: number;
   completedLessons: string[];
@@ -69,6 +85,12 @@ export interface Progress {
   newCardsDay: string;
   newCardsCount: number;
   examBest: Record<string, number>;
+  placement: Placement | null;
+  sectionUnlocks: Section[];
+  moduleUnlocks: string[];
+  readingDone: string[];
+  projectsDone: string[];
+  speaking: { attempts: number; best: number };
   settings: Settings;
 }
 
@@ -88,4 +110,22 @@ export interface ModuleMeta {
   vocabCount: number;
   /** [palavra, lição em que é ensinada] */
   vocabRefs: [string, number][];
+}
+
+export interface ReadingQuestion {
+  kind: 'ideia principal' | 'detalhe' | 'inferência' | 'vocabulário';
+  prompt: string;
+  options: string[];
+  answer: number;
+  explanation: string;
+}
+export interface ReadingText {
+  id: string;
+  section: Section;
+  title: string;
+  genre: string;
+  minutes: number;
+  paragraphs: { en: string; pt: string }[];
+  glossary: { en: string; pt: string }[];
+  questions: ReadingQuestion[];
 }

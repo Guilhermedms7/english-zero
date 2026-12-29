@@ -1,4 +1,4 @@
-import type { Progress, Settings, SrsCard } from '../types';
+import type { Placement, Progress, Section, Settings, SrsCard } from '../types';
 import { todayISO } from './core';
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -10,6 +10,8 @@ export function emptyProgress(): Progress {
   return {
     xp: 0, completedLessons: [], completedDialogues: [], srs: {}, studyDays: [],
     xpByDay: {}, newCardsDay: todayISO(), newCardsCount: 0, examBest: {},
+    placement: null, sectionUnlocks: [], moduleUnlocks: [], readingDone: [], projectsDone: [],
+    speaking: { attempts: 0, best: 0 },
     settings: { ...DEFAULT_SETTINGS },
   };
 }
@@ -65,7 +67,22 @@ function normalizeSettings(v: unknown): Settings {
 const KNOWN_KEYS = [
   'xp', 'completedLessons', 'completedDialogues', 'srs', 'studyDays',
   'xpByDay', 'newCardsDay', 'newCardsCount', 'examBest', 'settings',
+  'placement', 'sectionUnlocks', 'moduleUnlocks', 'readingDone', 'projectsDone', 'speaking',
 ] as const;
+
+function normalizePlacement(v: unknown): Placement | null {
+  if (!isRecord(v)) return null;
+  const sections: Section[] = ['A1', 'A2', 'B1', 'B2'];
+  if (!sections.includes(v.section as Section)) return null;
+  if (typeof v.moduleId !== 'string' || !/^m\d+$/.test(v.moduleId)) return null;
+  return {
+    section: v.section as Section,
+    moduleId: v.moduleId,
+    score: Math.floor(num(v.score, 0, 0, 100)),
+    total: Math.floor(num(v.total, 0, 0, 100)),
+    date: typeof v.date === 'string' && v.date ? v.date : todayISO(),
+  };
+}
 
 /**
  * Normaliza qualquer valor (backup importado ou localStorage) num Progress
@@ -86,6 +103,16 @@ export function normalizeProgress(v: unknown): Progress | null {
     newCardsDay: typeof v.newCardsDay === 'string' && v.newCardsDay ? v.newCardsDay : todayISO(),
     newCardsCount: Math.floor(num(v.newCardsCount, 0)),
     examBest: numRecord(v.examBest, 100),
+    placement: normalizePlacement(v.placement),
+    sectionUnlocks: Array.isArray(v.sectionUnlocks)
+      ? [...new Set(v.sectionUnlocks.filter((x): x is Section => x === 'A1' || x === 'A2' || x === 'B1' || x === 'B2'))]
+      : [],
+    moduleUnlocks: strArray(v.moduleUnlocks),
+    readingDone: strArray(v.readingDone),
+    projectsDone: strArray(v.projectsDone),
+    speaking: isRecord(v.speaking)
+      ? { attempts: Math.floor(num(v.speaking.attempts, 0)), best: Math.floor(num(v.speaking.best, 0, 0, 100)) }
+      : { attempts: 0, best: 0 },
     settings: normalizeSettings(v.settings),
   };
 }

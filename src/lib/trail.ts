@@ -41,7 +41,13 @@ export interface NextStep { to: string; label: string; section: Section; moduleI
 
 /** Primeira lição/diálogo não concluído, na ordem da trilha (opcionalmente só numa seção). */
 export function nextStep(progress: Progress, onlySection?: Section): NextStep | null {
-  for (const mod of MODULE_META) {
+  // Com diagnóstico aplicado, o "continuar" começa do ponto sugerido —
+  // módulos anteriores ficam acessíveis para revisar, mas não são cobrados.
+  const startIdx = !onlySection && progress.placement
+    ? Math.max(0, MODULE_META.findIndex((m) => m.id === progress.placement!.moduleId))
+    : 0;
+  const ordered = [...MODULE_META.slice(startIdx), ...MODULE_META.slice(0, startIdx)];
+  for (const mod of ordered) {
     if (onlySection && mod.section !== onlySection) continue;
     for (let i = 0; i < mod.lessonTitles.length; i++) {
       if (!progress.completedLessons.includes(lessonKey(mod.id, i))) {

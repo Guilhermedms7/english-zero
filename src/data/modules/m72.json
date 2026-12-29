@@ -603,6 +603,26 @@
         "en": "Great. We have a plan, a fair deadline, a real consensus, and time for coffee before lunch!",
         "pt": "Ótimo. Temos um plano, um prazo justo, um consenso de verdade e tempo para um café antes do almoço!"
       }
-    ]
+    ],
+    "choice": {
+      "afterLine": 5,
+      "prompt": "Sua vez: como a Ana fecha o acordo?",
+      "options": [
+        {
+          "en": "That sounds like a fair compromise. Maya, can you delegate the photos to Tom?",
+          "pt": "Isso parece um acordo justo. Maya, você pode delegar as fotos para o Tom?",
+          "replySpeaker": "Maya",
+          "replyEn": "Yes, and Tom can help me with the last slide.",
+          "replyPt": "Sim, e o Tom pode me ajudar com o último slide."
+        },
+        {
+          "en": "I would rather keep Friday for everything. What do you need to make it possible?",
+          "pt": "Prefiro manter sexta para tudo. Do que você precisa para tornar isso possível?",
+          "replySpeaker": "Maya",
+          "replyEn": "If Tom helps me with the photos, Friday might work after all.",
+          "replyPt": "Se o Tom me ajudar com as fotos, sexta pode funcionar afinal."
+        }
+      ]
+    }
   }
 }

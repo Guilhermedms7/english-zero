@@ -1,0 +1,1050 @@
+[
+  {
+    "genre": "artigo",
+    "glossary": [
+      {
+        "en": "take control",
+        "pt": "tomar conta; assumir o controle"
+      },
+      {
+        "en": "behind schedule",
+        "pt": "atrasado em relação ao planejado"
+      },
+      {
+        "en": "headline",
+        "pt": "manchete"
+      },
+      {
+        "en": "viral",
+        "pt": "viral; que se espalha muito rápido"
+      },
+      {
+        "en": "fake news",
+        "pt": "notícias falsas"
+      },
+      {
+        "en": "misinformation",
+        "pt": "desinformação"
+      },
+      {
+        "en": "turn off",
+        "pt": "desligar"
+      },
+      {
+        "en": "overwhelmed",
+        "pt": "sobrecarregado"
+      }
+    ],
+    "id": "b1-1",
+    "minutes": 4,
+    "paragraphs": [
+      {
+        "en": "In my opinion, social media is useful, but it can also take control of our day. Many people check their phones before breakfast. They read the news, watch short videos, and answer messages in bed. By the time they get up, they already feel stressed and behind schedule. The day has not really started, but their minds are already tired.",
+        "pt": "Na minha opinião, as redes sociais são úteis, mas também podem tomar conta do nosso dia. Muitas pessoas olham o celular antes do café da manhã. Elas leem as notícias, assistem a vídeos curtos e respondem a mensagens na cama. Quando se levantam, já se sentem estressadas e atrasadas. O dia ainda nem começou de verdade, mas a mente delas já está cansada."
+      },
+      {
+        "en": "The problem is not information. The problem is too much information, all day and all night. A headline says that something bad has happened. Another post says the opposite. Before we verify the facts, the story has become viral, and everyone is angry or afraid. We form opinions quickly, but we do not always understand what is true.",
+        "pt": "O problema não é a informação. O problema é informação demais, o dia todo e a noite toda. Uma manchete diz que algo ruim aconteceu. Outra publicação diz o contrário. Antes de verificarmos os fatos, a história já viralizou, e todo mundo está com raiva ou com medo. Formamos opiniões rápido, mas nem sempre entendemos o que é verdade."
+      },
+      {
+        "en": "Fake news is dangerous because it often looks true. A photo can be old, and a video can come from another country. If we shared every surprising post, we would help misinformation spread faster. Responsible readers check who published a story. They also compare different reports before they form an opinion or pass the story on.",
+        "pt": "Notícias falsas são perigosas porque muitas vezes parecem verdadeiras. Uma foto pode ser antiga, e um vídeo pode vir de outro país. Se compartilhássemos toda publicação surpreendente, ajudaríamos a desinformação a se espalhar mais rápido. Leitores responsáveis verificam quem publicou uma história. Eles também comparam reportagens diferentes antes de formar uma opinião ou repassar a história."
+      },
+      {
+        "en": "I used to look at my phone during every coffee break. Then I decided to change my habit. Now my notifications are turned off, and I read the news only twice a day. I still know the main news, but I have more time for work, exercise, and friends. I also sleep better because my phone stays in the kitchen at night.",
+        "pt": "Eu costumava olhar o celular em toda pausa para o café. Então decidi mudar meu hábito. Agora minhas notificações ficam desligadas, e eu leio as notícias apenas duas vezes por dia. Continuo sabendo das principais notícias, mas tenho mais tempo para trabalho, exercício e amigos. Também durmo melhor porque meu celular fica na cozinha à noite."
+      },
+      {
+        "en": "These tools should help us live better, not make us anxious. If a story makes you feel overwhelmed, take a break and check it later. A calm reader is usually a better reader. Reading less news does not give less understanding. Sometimes, it gives more time, more attention, and more life.",
+        "pt": "Essas ferramentas deveriam nos ajudar a viver melhor, não nos deixar ansiosos. Se uma história faz você se sentir sobrecarregado, faça uma pausa e verifique depois. Um leitor calmo geralmente é um leitor melhor. Ler menos notícias não dá menos compreensão. Às vezes, dá mais tempo, mais atenção e mais vida."
+      }
+    ],
+    "questions": [
+      {
+        "answer": 1,
+        "explanation": "O texto defende equilíbrio, não abandono total: “Reading less news does not give less understanding. Sometimes, it gives more time, more attention, and more life.”",
+        "kind": "ideia principal",
+        "options": [
+          "As pessoas deveriam parar de usar tecnologia para sempre.",
+          "Consumir menos notícias, com mais calma, pode melhorar a vida.",
+          "As redes sociais são a melhor fonte de notícias verdadeiras."
+        ],
+        "prompt": "Qual é a ideia principal do artigo?"
+      },
+      {
+        "answer": 0,
+        "explanation": "Ele afirma: “Now my notifications are turned off, and I read the news only twice a day.”",
+        "kind": "detalhe",
+        "options": [
+          "Desligou as notificações e lê notícias só duas vezes por dia.",
+          "Apagou todas as contas de redes sociais.",
+          "Passou a ler notícias durante toda a pausa do café."
+        ],
+        "prompt": "O que o autor mudou no próprio hábito?"
+      },
+      {
+        "answer": 2,
+        "explanation": "Antes de se levantar, elas já leem notícias e respondem mensagens; por isso, “their minds are already tired”.",
+        "kind": "inferência",
+        "options": [
+          "Porque elas trabalham durante a noite.",
+          "Porque o café da manhã delas é muito pesado.",
+          "Porque começam o dia consumindo notícias e mensagens estressantes."
+        ],
+        "prompt": "Por que o autor diz que as pessoas já acordam cansadas?"
+      },
+      {
+        "answer": 0,
+        "explanation": "“Verify” é verificar/confirmar, como em “Before we verify the facts, the story has become viral”.",
+        "kind": "vocabulário",
+        "options": [
+          "confirmar se os fatos são verdadeiros",
+          "publicar os fatos rapidamente",
+          "esquecer os fatos"
+        ],
+        "prompt": "No texto, “verify the facts” significa:"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto diz: “Responsible readers check who published a story. They also compare different reports…”",
+        "kind": "inferência",
+        "options": [
+          "Compartilha primeiro e pergunta depois.",
+          "Verifica quem publicou e compara reportagens diferentes.",
+          "Acredita apenas em vídeos surpreendentes."
+        ],
+        "prompt": "O que um leitor responsável faz, segundo o artigo?"
+      },
+      {
+        "answer": 2,
+        "explanation": "Ele dorme melhor “because my phone stays in the kitchen at night”.",
+        "kind": "detalhe",
+        "options": [
+          "No quarto, ao lado da cama.",
+          "No escritório.",
+          "Na cozinha."
+        ],
+        "prompt": "Onde o celular do autor fica durante a noite?"
+      }
+    ],
+    "section": "B1",
+    "title": "Less News, More Life"
+  },
+  {
+    "genre": "entrevista",
+    "glossary": [
+      {
+        "en": "promoted",
+        "pt": "promovida (a um cargo melhor)"
+      },
+      {
+        "en": "team leader",
+        "pt": "líder de equipe"
+      },
+      {
+        "en": "assign",
+        "pt": "distribuir; atribuir (tarefas)"
+      },
+      {
+        "en": "give credit",
+        "pt": "dar crédito; reconhecer o trabalho de alguém"
+      },
+      {
+        "en": "coworker",
+        "pt": "colega de trabalho"
+      },
+      {
+        "en": "abroad",
+        "pt": "no exterior"
+      },
+      {
+        "en": "give up",
+        "pt": "desistir"
+      },
+      {
+        "en": "keep going",
+        "pt": "continuar; seguir em frente"
+      }
+    ],
+    "id": "b1-2",
+    "minutes": 4,
+    "paragraphs": [
+      {
+        "en": "Ana moved from Brazil to the United States three years ago. She started at our company as a part-time employee and worked in a small office downtown. Last month, she was promoted to team leader. In this interview, she talks about work, confidence, and life in a new country. Her story shows that slow progress is still progress.",
+        "pt": "Ana se mudou do Brasil para os Estados Unidos há três anos. Ela começou na nossa empresa como funcionária de meio período e trabalhava em um escritório pequeno no centro. No mês passado, foi promovida a líder de equipe. Nesta entrevista, ela fala sobre trabalho, confiança e vida em um país novo. A história dela mostra que um progresso lento ainda é progresso."
+      },
+      {
+        "en": "Interviewer: Ana, what were you doing before the promotion? Ana: I had been working with the same team for two years. I organized reports, helped new employees, and solved problems with clients. My supervisor told me that I was ready to supervise the team. At first, I was surprised, but I accepted the challenge.",
+        "pt": "Entrevistador: Ana, o que você fazia antes da promoção? Ana: Eu vinha trabalhando com a mesma equipe havia dois anos. Eu organizava relatórios, ajudava funcionários novos e resolvia problemas com clientes. Minha supervisora me disse que eu estava pronta para supervisionar a equipe. No início, fiquei surpresa, mas aceitei o desafio."
+      },
+      {
+        "en": "Interviewer: Was the change easy? Ana: Not at first. I used to do every task myself because I wanted everything to be perfect. Now I assign work, facilitate meetings, and give credit to other people. I have learned that a good leader does not work by herself. A good leader listens, believes in the team, and helps people grow.",
+        "pt": "Entrevistador: A mudança foi fácil? Ana: Não no início. Eu costumava fazer todas as tarefas sozinha porque queria que tudo ficasse perfeito. Agora distribuo o trabalho, facilito reuniões e dou crédito às outras pessoas. Aprendi que uma boa líder não trabalha sozinha. Uma boa líder escuta, acredita na equipe e ajuda as pessoas a crescer."
+      },
+      {
+        "en": "Interviewer: What was the hardest part of living abroad? Ana: At first, I was afraid of making mistakes in English. I avoided phone calls and asked coworkers to speak for me. Then I joined a conversation group at the library. Little by little, I became more confident. I still make mistakes, but they do not stop me anymore.",
+        "pt": "Entrevistador: Qual foi a parte mais difícil de morar no exterior? Ana: No início, eu tinha medo de cometer erros em inglês. Eu evitava ligações e pedia aos colegas que falassem por mim. Depois entrei para um grupo de conversação na biblioteca. Pouco a pouco, fiquei mais confiante. Ainda cometo erros, mas eles não me impedem mais."
+      },
+      {
+        "en": "Interviewer: What advice would you give to a new employee? Ana: Ask questions, keep learning, and do not give up after a bad day. If you waited to feel perfect, you would never start. Nobody knows everything in the first week. Success usually comes to people who keep going, even when they feel nervous or uncertain.",
+        "pt": "Entrevistador: Que conselho você daria a um funcionário novo? Ana: Faça perguntas, continue aprendendo e não desista depois de um dia ruim. Se você esperasse se sentir perfeito, nunca começaria. Ninguém sabe tudo na primeira semana. O sucesso geralmente vem para quem continua, mesmo quando se sente nervoso ou inseguro."
+      }
+    ],
+    "questions": [
+      {
+        "answer": 0,
+        "explanation": "Ana “talks about work, confidence, and life in a new country” depois de ser promovida a team leader.",
+        "kind": "ideia principal",
+        "options": [
+          "A promoção de Ana e o que ela aprendeu trabalhando e vivendo nos EUA.",
+          "Como abrir uma empresa no Brasil.",
+          "As regras de uma biblioteca americana."
+        ],
+        "prompt": "Qual é o tema central da entrevista?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto diz: “She started at our company as a part-time employee…”",
+        "kind": "detalhe",
+        "options": [
+          "Como supervisora da equipe.",
+          "Como funcionária de meio período.",
+          "Como cliente da empresa."
+        ],
+        "prompt": "Como Ana começou na empresa?"
+      },
+      {
+        "answer": 2,
+        "explanation": "Antes ela fazia “every task myself”; agora ela distribui o trabalho e conclui que “a good leader does not work by herself”.",
+        "kind": "inferência",
+        "options": [
+          "Ela passou a fazer tudo sozinha para evitar erros.",
+          "Ela parou de participar de reuniões.",
+          "Ela aprendeu a distribuir tarefas e confiar na equipe."
+        ],
+        "prompt": "O que mudou na forma de Ana trabalhar depois da promoção?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ela conta: “Then I joined a conversation group at the library. Little by little, I became more confident.”",
+        "kind": "detalhe",
+        "options": [
+          "Evitar ligações telefônicas.",
+          "Entrar para um grupo de conversação na biblioteca.",
+          "Pedir aos colegas que falassem por ela."
+        ],
+        "prompt": "O que ajudou Ana a ficar mais confiante em inglês?"
+      },
+      {
+        "answer": 0,
+        "explanation": "Ana aconselha: “do not give up after a bad day”, ou seja, não desista depois de um dia ruim.",
+        "kind": "vocabulário",
+        "options": [
+          "desistir",
+          "levantar-se",
+          "entregar um relatório"
+        ],
+        "prompt": "“Give up”, no conselho de Ana, significa:"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ela afirma: “If you waited to feel perfect, you would never start.”",
+        "kind": "inferência",
+        "options": [
+          "Porque a perfeição é exigida na primeira semana.",
+          "Porque quem espera perfeição pode nunca começar.",
+          "Porque funcionários novos não podem fazer perguntas."
+        ],
+        "prompt": "Por que Ana diz que ninguém deveria esperar se sentir perfeito?"
+      }
+    ],
+    "section": "B1",
+    "title": "An Interview with Ana, Our New Team Leader"
+  },
+  {
+    "genre": "notícia",
+    "glossary": [
+      {
+        "en": "solar panel",
+        "pt": "painel solar"
+      },
+      {
+        "en": "renewable energy",
+        "pt": "energia renovável"
+      },
+      {
+        "en": "pollution",
+        "pt": "poluição"
+      },
+      {
+        "en": "roof",
+        "pt": "telhado"
+      },
+      {
+        "en": "monthly payment",
+        "pt": "pagamento mensal"
+      },
+      {
+        "en": "bill",
+        "pt": "conta (a pagar)"
+      },
+      {
+        "en": "emission",
+        "pt": "emissão (de gases)"
+      },
+      {
+        "en": "successful",
+        "pt": "bem-sucedido"
+      }
+    ],
+    "id": "b1-3",
+    "minutes": 4,
+    "paragraphs": [
+      {
+        "en": "People who live on Maple Street received good news this week. Solar panels will be put on the roofs of twenty houses. The project follows a city plan to reduce pollution and use more renewable energy. Work begins next Monday and should finish in six weeks. If everything is fine, families will use clean energy before the summer.",
+        "pt": "As pessoas que moram na Maple Street receberam uma boa notícia esta semana. Painéis solares serão colocados nos telhados de vinte casas. O projeto segue um plano da cidade para reduzir a poluição e usar mais energia renovável. O trabalho começa na próxima segunda-feira e deve terminar em seis semanas. Se tudo estiver bem, as famílias usarão energia limpa antes do verão."
+      },
+      {
+        "en": "The street was chosen because it receives sun for most of the day. Engineers studied the roofs for three months. They found that most houses were strong enough for the panels. Two old roofs will be repaired before the work starts. The panels themselves are made of strong glass and metal, and they should last for many years.",
+        "pt": "A rua foi escolhida porque recebe sol durante a maior parte do dia. Engenheiros estudaram os telhados por três meses. Eles descobriram que a maioria das casas era forte o suficiente para os painéis. Dois telhados velhos serão consertados antes do início do trabalho. Os painéis em si são feitos de vidro e metal resistentes e devem durar muitos anos."
+      },
+      {
+        "en": "Families will pay less for energy, but the change is not free. The city will pay half the cost, and each family will pay the other half over five years. “Our monthly payment must cost less than our old bill,” one mother said. “If it is not, many families cannot join the project.”",
+        "pt": "As famílias pagarão menos pela energia, mas a mudança não é gratuita. A cidade pagará metade do custo, e cada família pagará a outra metade ao longo de cinco anos. “Nosso pagamento mensal precisa custar menos que nossa conta antiga”, disse uma mãe. “Se não for, muitas famílias não poderão participar do projeto.”"
+      },
+      {
+        "en": "Not everyone is happy. Some neighbors worry that the panels will change how their old street looks. Others ask what will happen on cloudy days or during a storm. The company says the houses will still receive energy from the city when they need it. It also promised to answer questions at a public meeting on Thursday evening.",
+        "pt": "Nem todo mundo está feliz. Alguns vizinhos se preocupam que os painéis mudem a aparência da rua antiga deles. Outros perguntam o que acontecerá em dias nublados ou durante uma tempestade. A empresa diz que as casas continuarão recebendo energia da cidade quando precisarem. Ela também prometeu responder a perguntas em uma reunião pública na quinta-feira à noite."
+      },
+      {
+        "en": "If the project is successful, more streets will join it next year. City leaders hope to cut emissions and protect local species. For Ana, who lives on Maple Street, the message is short. “Clean energy is not only for the future,” she said. “It can start here, on our own roofs, and it can help our neighbors too.”",
+        "pt": "Se o projeto for bem-sucedido, mais ruas participarão dele no ano que vem. Os líderes da cidade esperam reduzir as emissões e proteger as espécies locais. Para Ana, que mora na Maple Street, a mensagem é curta. “Energia limpa não é só para o futuro”, ela disse. “Ela pode começar aqui, nos nossos próprios telhados, e também pode ajudar nossos vizinhos.”"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 0,
+        "explanation": "A notícia abre com: “Solar panels will be put on the roofs of twenty houses.”",
+        "kind": "ideia principal",
+        "options": [
+          "Uma rua vai receber painéis solares em vinte casas.",
+          "Uma tempestade destruiu os telhados de uma rua.",
+          "A cidade proibiu o uso de energia solar."
+        ],
+        "prompt": "Qual é a notícia principal do texto?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto explica: “The street was chosen because it receives sun for most of the day.”",
+        "kind": "detalhe",
+        "options": [
+          "Porque é a rua mais antiga da cidade.",
+          "Porque recebe sol durante a maior parte do dia.",
+          "Porque nenhuma família mora lá."
+        ],
+        "prompt": "Por que a Maple Street foi escolhida?"
+      },
+      {
+        "answer": 2,
+        "explanation": "Segundo a notícia: “The city will pay half the cost, and each family will pay the other half over five years.”",
+        "kind": "detalhe",
+        "options": [
+          "As famílias pagarão tudo em um mês.",
+          "A empresa pagará tudo sozinha.",
+          "A cidade pagará metade, e cada família pagará a outra metade em cinco anos."
+        ],
+        "prompt": "Como o custo dos painéis será dividido?"
+      },
+      {
+        "answer": 0,
+        "explanation": "Ela diz que o pagamento precisa ser menor que a conta antiga; “If it is not, many families cannot join the project.”",
+        "kind": "inferência",
+        "options": [
+          "Porque, se ele for alto, muitas famílias não poderão participar.",
+          "Porque ela quer pagar a conta antiga duas vezes.",
+          "Porque ela não gosta de reuniões públicas."
+        ],
+        "prompt": "Por que a mãe citada está preocupada com o pagamento mensal?"
+      },
+      {
+        "answer": 0,
+        "explanation": "No contexto dos painéis solares, “renewable energy” é a energia renovável que reduz a poluição.",
+        "kind": "vocabulário",
+        "options": [
+          "vem de fontes que não se acabam, como o sol",
+          "só funciona durante tempestades",
+          "é produzida apenas em fábricas"
+        ],
+        "prompt": "“Renewable energy” é energia que:"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto afirma: “If the project is successful, more streets will join it next year.”",
+        "kind": "inferência",
+        "options": [
+          "Os painéis serão retirados no verão.",
+          "Outras ruas poderão participar no ano seguinte.",
+          "As famílias deixarão de receber energia da cidade."
+        ],
+        "prompt": "O que pode acontecer se o projeto der certo?"
+      }
+    ],
+    "section": "B1",
+    "title": "Solar Panels Come to Maple Street"
+  },
+  {
+    "genre": "história",
+    "glossary": [
+      {
+        "en": "carry-on bag",
+        "pt": "mala de mão"
+      },
+      {
+        "en": "checked bag",
+        "pt": "mala despachada"
+      },
+      {
+        "en": "delayed",
+        "pt": "atrasado"
+      },
+      {
+        "en": "canceled",
+        "pt": "cancelado"
+      },
+      {
+        "en": "voucher",
+        "pt": "vale; voucher"
+      },
+      {
+        "en": "stranded",
+        "pt": "preso/abandonado em um lugar, sem poder sair"
+      },
+      {
+        "en": "rebook",
+        "pt": "remarcar (um voo)"
+      },
+      {
+        "en": "baggage claim",
+        "pt": "esteira/área de retirada de bagagens"
+      }
+    ],
+    "id": "b1-4",
+    "minutes": 5,
+    "paragraphs": [
+      {
+        "en": "Ana had been planning her trip to Chicago for months. Her cousin, who had moved there last year, was waiting for her with a big dinner. Ana packed a small carry-on bag and one checked bag. She arrived at the airport early, passed security quickly, and bought a coffee. Everything was perfect, but the weather outside was getting worse.",
+        "pt": "Ana vinha planejando sua viagem para Chicago havia meses. A prima dela, que tinha se mudado para lá no ano anterior, estava esperando por ela com um jantar caprichado. Ana arrumou uma mala de mão pequena e uma mala despachada. Ela chegou cedo ao aeroporto, passou rapidamente pela segurança e comprou um café. Tudo estava perfeito, mas o tempo lá fora estava piorando."
+      },
+      {
+        "en": "First, the departure board said that her flight was delayed. Then dark clouds came over the sky, and thunder shook the windows. An employee told the passengers that the plane could not take off during the storm. Two hours later, the flight was canceled. Ana called her cousin and said that she would arrive the next morning.",
+        "pt": "Primeiro, o painel de partidas dizia que o voo dela estava atrasado. Depois, nuvens escuras tomaram o céu, e o trovão fez as janelas tremerem. Uma funcionária disse aos passageiros que o avião não poderia decolar durante a tempestade. Duas horas depois, o voo foi cancelado. Ana ligou para a prima e disse que chegaria na manhã seguinte."
+      },
+      {
+        "en": "The company gave Ana a voucher for a hotel near the airport. But when she reached the front desk, the hotel had no rooms left. Her phone battery was almost empty, and her charger was in her checked bag. “I must have left my warm jacket in that bag too,” she thought. She felt stranded, tired, and a little afraid.",
+        "pt": "A empresa deu a Ana um voucher para um hotel perto do aeroporto. Mas, quando ela chegou à recepção, o hotel não tinha mais quartos. A bateria do celular dela estava quase vazia, e o carregador estava na mala despachada. “Devo ter deixado minha jaqueta quente naquela mala também”, ela pensou. Ela se sentiu abandonada, cansada e um pouco com medo."
+      },
+      {
+        "en": "A flight attendant who had seen Ana earlier came to help. She found a quiet corner with comfortable chairs and brought Ana a blanket and hot tea. She also rebooked Ana on the first flight in the morning. “You cannot control the storm,” she said, “but you can rest now.” Ana thanked her and finally fell asleep.",
+        "pt": "Uma comissária de bordo que tinha visto Ana antes veio ajudar. Ela encontrou um canto tranquilo com cadeiras confortáveis e trouxe para Ana um cobertor e chá quente. Ela também remarcou Ana no primeiro voo da manhã. “Você não pode controlar a tempestade”, ela disse, “mas pode descansar agora.” Ana agradeceu e finalmente pegou no sono."
+      },
+      {
+        "en": "The next morning, the sky was sunny and the plane took off on time. Her cousin was waiting at baggage claim with a sign and a smile. Ana's checked bag arrived one day later, but she did not mind. She had learned an important lesson: always keep your charger, medicine, and a warm jacket in your carry-on bag.",
+        "pt": "Na manhã seguinte, o céu estava ensolarado e o avião decolou no horário. A prima dela estava esperando na esteira de bagagens com uma placa e um sorriso. A mala despachada de Ana chegou um dia depois, mas ela não se importou. Ela tinha aprendido uma lição importante: sempre mantenha o carregador, o remédio e uma jaqueta quente na mala de mão."
+      }
+    ],
+    "questions": [
+      {
+        "answer": 0,
+        "explanation": "O voo “was canceled” por causa da tempestade, e Ana dorme no aeroporto até o voo da manhã.",
+        "kind": "ideia principal",
+        "options": [
+          "Uma tempestade cancela o voo de Ana, que precisa passar a noite no aeroporto.",
+          "Ana perde o passaporte e não pode viajar.",
+          "A prima de Ana cancela o jantar porque está doente."
+        ],
+        "prompt": "Qual é a ideia principal da história?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ao chegar à recepção, “the hotel had no rooms left”.",
+        "kind": "detalhe",
+        "options": [
+          "Porque ela perdeu o voucher.",
+          "Porque o hotel não tinha mais quartos.",
+          "Porque o hotel ficava muito longe do aeroporto."
+        ],
+        "prompt": "Por que Ana não conseguiu dormir no hotel?"
+      },
+      {
+        "answer": 1,
+        "explanation": "A bateria estava quase vazia e “her charger was in her checked bag”, junto com a jaqueta quente.",
+        "kind": "inferência",
+        "options": [
+          "Porque ela não conhecia a prima.",
+          "Porque o carregador e a jaqueta quente estavam na mala despachada.",
+          "Porque ela tinha esquecido o dinheiro em casa."
+        ],
+        "prompt": "Por que a situação de Ana era ainda mais difícil naquela noite?"
+      },
+      {
+        "answer": 0,
+        "explanation": "Sem voo e sem hotel, Ana “felt stranded, tired, and a little afraid”.",
+        "kind": "vocabulário",
+        "options": [
+          "está preso em um lugar, sem poder seguir viagem",
+          "está viajando de primeira classe",
+          "chegou ao destino mais cedo"
+        ],
+        "prompt": "“Stranded”, no texto, descreve alguém que:"
+      },
+      {
+        "answer": 2,
+        "explanation": "“A flight attendant who had seen Ana earlier came to help” e remarcou o voo dela.",
+        "kind": "detalhe",
+        "options": [
+          "A prima dela, por telefone.",
+          "Um motorista de táxi.",
+          "Uma comissária de bordo."
+        ],
+        "prompt": "Quem ajudou Ana durante a noite?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ela conclui: “always keep your charger, medicine, and a warm jacket in your carry-on bag”.",
+        "kind": "inferência",
+        "options": [
+          "Nunca viajar para Chicago no inverno.",
+          "Manter itens essenciais na mala de mão.",
+          "Sempre comprar café antes do voo."
+        ],
+        "prompt": "Qual lição Ana aprendeu com a experiência?"
+      }
+    ],
+    "section": "B1",
+    "title": "The Night Ana Slept at the Airport"
+  },
+  {
+    "genre": "e-mail",
+    "glossary": [
+      {
+        "en": "budget",
+        "pt": "orçamento"
+      },
+      {
+        "en": "income",
+        "pt": "renda"
+      },
+      {
+        "en": "expense",
+        "pt": "despesa; gasto"
+      },
+      {
+        "en": "utilities",
+        "pt": "contas da casa (água, luz etc.)"
+      },
+      {
+        "en": "cut down on",
+        "pt": "reduzir (o consumo de algo)"
+      },
+      {
+        "en": "savings account",
+        "pt": "conta poupança"
+      },
+      {
+        "en": "pay off",
+        "pt": "quitar (uma dívida)"
+      },
+      {
+        "en": "afford",
+        "pt": "ter dinheiro para pagar"
+      }
+    ],
+    "id": "b1-5",
+    "minutes": 4,
+    "paragraphs": [
+      {
+        "en": "Dear Paula, I have good news! Last month, I was promoted at work, and my salary is a little higher now. At first, I wanted to celebrate by buying new clothes and eating at expensive restaurants. Then I looked at my bank account and remembered my biggest dream: a long trip to Brazil to see our family.",
+        "pt": "Querida Paula, tenho uma boa notícia! No mês passado, fui promovida no trabalho, e meu salário está um pouco maior agora. No início, eu queria comemorar comprando roupas novas e comendo em restaurantes caros. Depois olhei minha conta bancária e lembrei do meu maior sonho: uma viagem longa ao Brasil para ver nossa família."
+      },
+      {
+        "en": "So I made an easy budget. I wrote down my income and all my monthly expenses: rent, utilities, food, and bus and taxi costs. I was surprised by how much I spent on small things. I used to pay for apps that I never used. I also bought coffee out almost every day. Little by little, those small costs became a big problem.",
+        "pt": "Então fiz um orçamento fácil. Anotei minha renda e todas as minhas despesas mensais: aluguel, contas da casa, comida e custos de ônibus e táxi. Fiquei surpresa com quanto eu gastava em coisas pequenas. Eu costumava pagar por aplicativos que nunca usava. Também comprava café fora quase todos os dias. Pouco a pouco, aqueles custos pequenos viraram um problema grande."
+      },
+      {
+        "en": "Now I cut down on restaurant meals and make coffee at home. On every paycheck, I transfer money to my savings account before I spend anything. I also paid off my credit card debt last week. That felt wonderful! I am not rich, but I finally have some money saved for an emergency, and that makes me feel calm.",
+        "pt": "Agora reduzi as refeições em restaurantes e faço café em casa. A cada salário, transfiro dinheiro para minha conta poupança antes de gastar qualquer coisa. Também quitei a dívida do meu cartão de crédito na semana passada. Isso foi maravilhoso! Não sou rica, mas finalmente tenho algum dinheiro guardado para uma emergência, e isso me deixa calma."
+      },
+      {
+        "en": "If I lost my job tomorrow, I would still be worried, of course. But I would have time to look for a new one. That is the main reason to save money. Money cannot buy a happy life, but it can buy time and choices. In six months, I can probably afford the plane ticket to Brazil without a credit card.",
+        "pt": "Se eu perdesse meu emprego amanhã, ainda ficaria preocupada, claro. Mas teria tempo para procurar um novo. Essa é a principal razão para economizar. Dinheiro não compra uma vida feliz, mas pode comprar tempo e escolhas. Em seis meses, provavelmente conseguirei pagar a passagem de avião para o Brasil sem cartão de crédito."
+      },
+      {
+        "en": "How are you and Mom doing? Please tell her that I miss her cooking and her hugs. Maybe we can have a video call on Sunday. I want to hear all your news, and I promise not to talk only about budgets! With love, Ana",
+        "pt": "Como você e a mamãe estão? Por favor, diga a ela que sinto falta da comida e dos abraços dela. Talvez possamos fazer uma videochamada no domingo. Quero ouvir todas as suas novidades, e prometo não falar só de orçamentos! Com amor, Ana"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 0,
+        "explanation": "Ana fez um orçamento para guardar dinheiro para “a long trip to Brazil to see our family”.",
+        "kind": "ideia principal",
+        "options": [
+          "Ela organizou o dinheiro para economizar e viajar ao Brasil.",
+          "Ela quer abrir um restaurante caro.",
+          "Ela perdeu o emprego e pede dinheiro à irmã."
+        ],
+        "prompt": "Qual é o assunto principal do e-mail de Ana?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ela pagava “for apps that I never used” e comprava café fora quase todo dia.",
+        "kind": "detalhe",
+        "options": [
+          "O aluguel e as contas da casa.",
+          "Aplicativos que ela não usava e café comprado fora.",
+          "A passagem de avião para o Brasil."
+        ],
+        "prompt": "Quais gastos pequenos surpreenderam Ana?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ela transfere “before I spend anything”, ou seja, economiza primeiro e gasta depois.",
+        "kind": "inferência",
+        "options": [
+          "Para gastar mais no fim do mês.",
+          "Para garantir que a economia aconteça antes dos gastos.",
+          "Porque o banco obriga todos os clientes a fazer isso."
+        ],
+        "prompt": "Por que Ana transfere dinheiro para a poupança logo que recebe o salário?"
+      },
+      {
+        "answer": 2,
+        "explanation": "“Pay off” é quitar: “I also paid off my credit card debt last week.”",
+        "kind": "vocabulário",
+        "options": [
+          "aumentou a dívida do cartão",
+          "cancelou o cartão de crédito",
+          "quitou a dívida do cartão de crédito"
+        ],
+        "prompt": "“Paid off my credit card debt” significa que Ana:"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ela escreve: “Money cannot buy a happy life, but it can buy time and choices.”",
+        "kind": "inferência",
+        "options": [
+          "Comprar roupas novas todo mês.",
+          "Ter tempo e escolhas em uma emergência.",
+          "Nunca mais precisar trabalhar."
+        ],
+        "prompt": "Para Ana, qual é o maior valor de ter dinheiro guardado?"
+      },
+      {
+        "answer": 0,
+        "explanation": "Ela diz: “In six months, I can probably afford the plane ticket to Brazil…”",
+        "kind": "detalhe",
+        "options": [
+          "Em seis meses.",
+          "Na semana que vem.",
+          "Em cinco anos."
+        ],
+        "prompt": "Em quanto tempo Ana espera poder comprar a passagem?"
+      }
+    ],
+    "section": "B1",
+    "title": "Saving for a Dream"
+  },
+  {
+    "genre": "resenha",
+    "glossary": [
+      {
+        "en": "take place",
+        "pt": "acontecer; se passar (uma história)"
+      },
+      {
+        "en": "retired",
+        "pt": "aposentado"
+      },
+      {
+        "en": "rehearse",
+        "pt": "ensaiar"
+      },
+      {
+        "en": "performance",
+        "pt": "atuação; apresentação"
+      },
+      {
+        "en": "scene",
+        "pt": "cena"
+      },
+      {
+        "en": "sunset",
+        "pt": "pôr do sol"
+      },
+      {
+        "en": "ending",
+        "pt": "final (de um filme/livro)"
+      },
+      {
+        "en": "suggest",
+        "pt": "sugerir; recomendar"
+      }
+    ],
+    "id": "b1-6",
+    "minutes": 4,
+    "paragraphs": [
+      {
+        "en": "The Last Train Home is a small movie, but it stayed in my mind for days. The story takes place in a quiet town where the old train station will soon be closed. Mr. Silva, a retired musician who has lived there all his life, decides to organize one last concert at the station.",
+        "pt": "The Last Train Home é um filme pequeno, mas ficou na minha mente por dias. A história se passa em uma cidade tranquila onde a antiga estação de trem será fechada em breve. O Sr. Silva, um músico aposentado que viveu lá a vida toda, decide organizar um último concerto na estação."
+      },
+      {
+        "en": "He is helped by Lia, a young singer who has just moved back to the town. At first, they disagree about everything. He loves old songs, and she prefers modern music. But while they rehearse together, they begin to understand each other. Their relationship is the main part of the movie, not the concert itself.",
+        "pt": "Ele recebe a ajuda de Lia, uma jovem cantora que acabou de voltar a morar na cidade. No início, eles discordam de tudo. Ele ama músicas antigas, e ela prefere música moderna. Mas, enquanto ensaiam juntos, eles começam a se entender. A relação deles é a parte principal do filme, não o concerto em si."
+      },
+      {
+        "en": "The performances are excellent in the quiet scenes. The actors do not shout or cry all the time. Instead, a look or a short quiet moment says everything. The music was made in the town, so every song feels warm and honest. Some scenes were filmed at sunset, and the town looks beautiful and a little sad.",
+        "pt": "As atuações são excelentes nas cenas silenciosas. Os atores não gritam nem choram o tempo todo. Em vez disso, um olhar ou um momento curto de silêncio diz tudo. A música foi feita na própria cidade, então cada canção parece calorosa e honesta. Algumas cenas foram filmadas no pôr do sol, e a cidade parece bonita e um pouco triste."
+      },
+      {
+        "en": "The movie is not perfect. One part is a little slow, and the ending is easy to guess. If you want fast action and surprising moments, you will probably feel bored. But if you enjoy stories about family, memory, and second chances, this film will touch you. It made me think of my own grandfather and his old guitar.",
+        "pt": "O filme não é perfeito. Uma parte é um pouco lenta, e o final é fácil de adivinhar. Se você quer ação rápida e momentos surpreendentes, provavelmente vai ficar entediado. Mas se você gosta de histórias sobre família, memória e segundas chances, este filme vai te emocionar. Ele me fez pensar no meu próprio avô e no violão velho dele."
+      },
+      {
+        "en": "In the end, the station is saved by the people of the town, but that is not the most important part. Mr. Silva and Lia learn that the past and the future can sing together. I strongly suggest this movie for a calm weekend night. Bring tissues, make some tea, and enjoy it with someone you love.",
+        "pt": "No final, a estação é salva pelas pessoas da cidade, mas essa não é a parte mais importante. O Sr. Silva e a Lia aprendem que o passado e o futuro podem cantar juntos. Eu recomendo muito este filme para uma noite tranquila de fim de semana. Traga lenços, faça um chá e aproveite com alguém que você ama."
+      }
+    ],
+    "questions": [
+      {
+        "answer": 1,
+        "explanation": "Ele reconhece que o meio é lento, mas conclui: “I strongly suggest this movie for a calm weekend night.”",
+        "kind": "ideia principal",
+        "options": [
+          "É um filme de ação rápido e cheio de surpresas.",
+          "É um filme simples e emocionante, apesar de alguns defeitos.",
+          "É um filme confuso que ninguém deveria assistir."
+        ],
+        "prompt": "Qual é a opinião geral do autor sobre o filme?"
+      },
+      {
+        "answer": 0,
+        "explanation": "A estação “will soon be closed”, então ele decide organizar “one last concert at the station”.",
+        "kind": "detalhe",
+        "options": [
+          "Porque a antiga estação de trem será fechada.",
+          "Porque ele quer ficar famoso na internet.",
+          "Porque Lia pediu um emprego na estação."
+        ],
+        "prompt": "Por que o Sr. Silva organiza um concerto?"
+      },
+      {
+        "answer": 0,
+        "explanation": "No final, eles aprendem que “the past and the future can sing together”.",
+        "kind": "inferência",
+        "options": [
+          "Um encontro entre o passado e o futuro.",
+          "Uma competição entre músicos rivais.",
+          "Um romance entre duas pessoas da mesma idade."
+        ],
+        "prompt": "O que a amizade entre o Sr. Silva e Lia representa no filme?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Enquanto ensaiam juntos — “while they rehearse together” — os dois começam a se entender.",
+        "kind": "vocabulário",
+        "options": [
+          "gravar um filme",
+          "ensaiar uma apresentação",
+          "fechar uma estação"
+        ],
+        "prompt": "“Rehearse”, no texto, significa:"
+      },
+      {
+        "answer": 2,
+        "explanation": "O autor escreve: “One part is a little slow, and the ending is easy to guess.”",
+        "kind": "detalhe",
+        "options": [
+          "A música é gravada em lugares reais.",
+          "Os atores gritam e choram o tempo todo.",
+          "O meio é um pouco lento e o final é fácil de adivinhar."
+        ],
+        "prompt": "Quais são os defeitos do filme, segundo a resenha?"
+      },
+      {
+        "answer": 0,
+        "explanation": "Ele indica o filme para quem gosta de “stories about family, memory, and second chances”.",
+        "kind": "inferência",
+        "options": [
+          "Para quem gosta de histórias calmas sobre família e memória.",
+          "Para quem só assiste a filmes de ação.",
+          "Para crianças que adoram barulho e correria."
+        ],
+        "prompt": "Para quem o autor recomenda o filme?"
+      }
+    ],
+    "section": "B1",
+    "title": "A Small Movie with a Big Heart"
+  },
+  {
+    "genre": "diário",
+    "glossary": [
+      {
+        "en": "overtime",
+        "pt": "horas extras"
+      },
+      {
+        "en": "checkup",
+        "pt": "check-up; exame de rotina"
+      },
+      {
+        "en": "blood pressure",
+        "pt": "pressão arterial"
+      },
+      {
+        "en": "balanced meal",
+        "pt": "refeição equilibrada"
+      },
+      {
+        "en": "stretch",
+        "pt": "alongar-se"
+      },
+      {
+        "en": "mood",
+        "pt": "humor"
+      },
+      {
+        "en": "concentrate",
+        "pt": "concentrar-se"
+      },
+      {
+        "en": "habit",
+        "pt": "hábito"
+      }
+    ],
+    "id": "b1-7",
+    "minutes": 4,
+    "paragraphs": [
+      {
+        "en": "Monday, March 3. Dear Diary, I am writing this in bed because I cannot sleep again. For the last two months, I have been working overtime almost every week. My new job is exciting, but my body is asking for help. I have had headaches, my back hurts, and I feel tired even after breakfast.",
+        "pt": "Segunda-feira, 3 de março. Querido diário, estou escrevendo isto na cama porque não consigo dormir de novo. Nos últimos dois meses, venho fazendo horas extras quase toda semana. Meu novo trabalho é empolgante, mas meu corpo está pedindo ajuda. Tenho tido dores de cabeça, minhas costas doem e me sinto cansada mesmo depois do café da manhã."
+      },
+      {
+        "en": "Wednesday, March 5. I finally went to the clinic for a checkup. The doctor looked at my blood pressure and asked about my habits. She said that I must be sleeping too little and looking at my phone too much at night. She did not give me strong medicine. Instead, she told me to rest, exercise, and eat balanced meals.",
+        "pt": "Quarta-feira, 5 de março. Finalmente fui à clínica fazer um check-up. A médica olhou minha pressão arterial e perguntou sobre meus hábitos. Ela disse que eu devo estar dormindo pouco demais e olhando muito o celular à noite. Ela não me deu remédio forte. Em vez disso, disse para eu descansar, fazer exercício e comer refeições equilibradas."
+      },
+      {
+        "en": "Friday, March 7. Today I tried her advice. I walked to work, stretched for ten minutes, and cooked vegetables, rice, and chicken for dinner. I used to drink coffee at five in the afternoon. Now I drink water or tea instead. My phone stayed in the kitchen after nine, and the quiet felt strange but peaceful.",
+        "pt": "Sexta-feira, 7 de março. Hoje segui o conselho dela. Fui a pé para o trabalho, me alonguei por dez minutos e cozinhei legumes, arroz e frango para o jantar. Eu costumava tomar café às cinco da tarde. Agora tomo água ou chá. Meu celular ficou na cozinha depois das nove, e o silêncio pareceu estranho, mas tranquilo."
+      },
+      {
+        "en": "Sunday, March 16. I have been sleeping better for a week now. My mood is lighter, and I can concentrate at work again. Exercise used to feel like another task on my list. Now my evening walk is my favorite part of the day. If I were healthier, I would have more energy for my friends too.",
+        "pt": "Domingo, 16 de março. Venho dormindo melhor há uma semana. Meu humor está mais leve, e consigo me concentrar no trabalho de novo. O exercício costumava parecer mais uma tarefa na minha lista. Agora minha caminhada da noite é minha parte favorita do dia. Se eu fosse mais saudável, teria mais energia para meus amigos também."
+      },
+      {
+        "en": "Monday, March 31. One month later, I understand something important. Rest is not a prize for finishing everything. Rest is part of the work, like sleep, food, and exercise. I still have busy days, but I protect my nights now. Dear Diary, thank you for listening. I am going to bed early tonight, and I am proud of it.",
+        "pt": "Segunda-feira, 31 de março. Um mês depois, entendo algo importante. Descanso não é um prêmio por terminar tudo. Descanso faz parte do trabalho, como sono, comida e exercício. Ainda tenho dias corridos, mas agora protejo minhas noites. Querido diário, obrigada por escutar. Vou dormir cedo esta noite, e tenho orgulho disso."
+      }
+    ],
+    "questions": [
+      {
+        "answer": 0,
+        "explanation": "Ela conclui: “Rest is not a prize for finishing everything. Rest is part of the work…”",
+        "kind": "ideia principal",
+        "options": [
+          "Ana aprende que descansar faz parte de uma vida saudável.",
+          "Ana decide trabalhar mais horas extras para ganhar mais.",
+          "Ana troca de emprego porque odeia o trabalho novo."
+        ],
+        "prompt": "Qual é a ideia principal do diário?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ela escreve: “I have had headaches, my back hurts, and I feel tired even after breakfast.”",
+        "kind": "detalhe",
+        "options": [
+          "Febre alta e tosse forte.",
+          "Dores de cabeça, dor nas costas e cansaço.",
+          "Dor de dente e dor de ouvido."
+        ],
+        "prompt": "Quais sintomas Ana tinha no início do diário?"
+      },
+      {
+        "answer": 2,
+        "explanation": "A médica disse que Ana dormia pouco e usava muito o celular; em vez de remédio, mandou descansar, se exercitar e comer melhor.",
+        "kind": "inferência",
+        "options": [
+          "Porque a clínica estava fechada.",
+          "Porque Ana não tinha dinheiro para remédios.",
+          "Porque o problema estava ligado aos hábitos de sono e rotina dela."
+        ],
+        "prompt": "Por que a médica não deu um remédio forte para Ana?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ela conta: “My phone stayed in the kitchen after nine, and the quiet felt strange but peaceful.”",
+        "kind": "detalhe",
+        "options": [
+          "Passou a tomar café às cinco da tarde.",
+          "Deixou o celular na cozinha depois das nove.",
+          "Começou a trabalhar até meia-noite."
+        ],
+        "prompt": "O que Ana mudou na rotina da noite?"
+      },
+      {
+        "answer": 0,
+        "explanation": "Ana vinha “working overtime almost every week”, ou seja, fazendo horas extras.",
+        "kind": "vocabulário",
+        "options": [
+          "horas extras de trabalho",
+          "tempo de férias",
+          "hora do almoço"
+        ],
+        "prompt": "“Overtime” significa:"
+      },
+      {
+        "answer": 1,
+        "explanation": "Antes era “another task on my list”; agora a caminhada é “my favorite part of the day”.",
+        "kind": "inferência",
+        "options": [
+          "Ela passou a odiar caminhar à noite.",
+          "O exercício deixou de parecer uma obrigação e virou um prazer.",
+          "Ela parou de se exercitar depois da consulta."
+        ],
+        "prompt": "Como a relação de Ana com o exercício mudou?"
+      }
+    ],
+    "section": "B1",
+    "title": "Dear Diary: Learning to Rest"
+  },
+  {
+    "genre": "história",
+    "glossary": [
+      {
+        "en": "neighbor",
+        "pt": "vizinho(a)"
+      },
+      {
+        "en": "next door",
+        "pt": "na porta ao lado; vizinho"
+      },
+      {
+        "en": "annoyed",
+        "pt": "irritado(a)"
+      },
+      {
+        "en": "talkative",
+        "pt": "falante"
+      },
+      {
+        "en": "lonely",
+        "pt": "solitário(a)"
+      },
+      {
+        "en": "boundary",
+        "pt": "limite (pessoal)"
+      },
+      {
+        "en": "patience",
+        "pt": "paciência"
+      },
+      {
+        "en": "empathy",
+        "pt": "empatia"
+      }
+    ],
+    "id": "b1-8",
+    "minutes": 5,
+    "paragraphs": [
+      {
+        "en": "When Ana moved into her new apartment, she wanted a quiet life. But Mrs. Lee, the neighbor next door, knocked on her door almost every day. She asked about the weather, the mail, and Ana's work. Ana smiled politely, but inside she felt annoyed. She thought Mrs. Lee was a curious and talkative old woman.",
+        "pt": "Quando Ana se mudou para o apartamento novo, ela queria uma vida tranquila. Mas a Sra. Lee, a vizinha da porta ao lado, batia na porta dela quase todos os dias. Ela perguntava sobre o tempo, a correspondência e o trabalho de Ana. Ana sorria educadamente, mas por dentro se sentia irritada. Ela achava que a Sra. Lee era uma senhora curiosa e falante."
+      },
+      {
+        "en": "One rainy evening, Ana came home late and found Mrs. Lee sitting on the stairs. The old woman had locked her keys inside her apartment. Her hands were cold, and she looked embarrassed. “I am sorry to be a problem,” she said. Ana made hot tea and called the building manager, who arrived with another key.",
+        "pt": "Em uma noite chuvosa, Ana chegou tarde em casa e encontrou a Sra. Lee sentada na escada. A senhora tinha trancado as chaves dentro do apartamento. As mãos dela estavam frias, e ela parecia envergonhada. “Desculpe ser um problema”, ela disse. Ana fez chá quente e ligou para o zelador do prédio, que chegou com outra chave."
+      },
+      {
+        "en": "While they waited, Mrs. Lee told Ana her story. She had lost her husband two years earlier, and her children lived in other cities. The apartment felt too quiet, most of all at dinner time. “I knock on your door because your voice makes the day feel happy,” she said. Suddenly, Ana understood: Mrs. Lee was not rude. She was lonely.",
+        "pt": "Enquanto esperavam, a Sra. Lee contou sua história para Ana. Ela tinha perdido o marido dois anos antes, e os filhos moravam em outras cidades. O apartamento parecia silencioso demais, principalmente na hora do jantar. “Eu bato na sua porta porque sua voz faz o dia parecer feliz”, ela disse. De repente, Ana entendeu: a Sra. Lee não era mal-educada. Ela estava solitária."
+      },
+      {
+        "en": "After that night, things changed slowly. Ana invited Mrs. Lee for soup on Sundays, and Mrs. Lee taught Ana how to cook rice and vegetables. They also set a kind boundary: if Ana was working, she put a small sign on her door. Mrs. Lee respected the sign, and Ana never felt annoyed again. Ana had learned patience.",
+        "pt": "Depois daquela noite, as coisas mudaram devagar. Ana convidava a Sra. Lee para tomar sopa aos domingos, e a Sra. Lee ensinou Ana a cozinhar arroz com legumes. Elas também criaram um limite gentil: se Ana estivesse trabalhando, colocava um aviso pequeno na porta. A Sra. Lee respeitava o aviso, e Ana nunca mais se sentiu irritada. Ana tinha aprendido a ter paciência."
+      },
+      {
+        "en": "Last month, Ana was sick with the flu and could not leave her bed. Mrs. Lee brought soup, medicine, and a warm blanket. “Now it is my turn,” she said with a smile. Ana realized that a neighbor can become family if we listen with empathy. Sometimes the person who knocks on our door is exactly the friend we need.",
+        "pt": "No mês passado, Ana ficou doente com gripe e não conseguia sair da cama. A Sra. Lee trouxe sopa, remédio e um cobertor quente. “Agora é a minha vez”, ela disse com um sorriso. Ana percebeu que uma vizinha pode virar família se escutarmos com empatia. Às vezes, a pessoa que bate na nossa porta é exatamente a amiga de que precisamos."
+      }
+    ],
+    "questions": [
+      {
+        "answer": 0,
+        "explanation": "Ana descobre que a vizinha era solitária, e no fim percebe que “a neighbor can become family”.",
+        "kind": "ideia principal",
+        "options": [
+          "Ana aprende a conhecer a vizinha e as duas se tornam amigas.",
+          "Ana se muda de apartamento para fugir da vizinha.",
+          "A Sra. Lee vende o apartamento e vai morar com os filhos."
+        ],
+        "prompt": "Qual é a ideia principal da história?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto diz: “The old woman had locked her keys inside her apartment.”",
+        "kind": "detalhe",
+        "options": [
+          "Porque estava esperando os filhos chegarem.",
+          "Porque tinha trancado as chaves dentro do apartamento.",
+          "Porque queria conversar sobre o tempo."
+        ],
+        "prompt": "Por que a Sra. Lee estava sentada na escada naquela noite?"
+      },
+      {
+        "answer": 2,
+        "explanation": "Ela explica: “I knock on your door because your voice makes the day feel happy.”",
+        "kind": "inferência",
+        "options": [
+          "Porque queria vender comida para Ana.",
+          "Porque estava com raiva do barulho do apartamento.",
+          "Porque se sentia solitária e gostava de ouvir a voz de Ana."
+        ],
+        "prompt": "Por que a Sra. Lee batia na porta de Ana todos os dias?"
+      },
+      {
+        "answer": 0,
+        "explanation": "Ana entende: “Mrs. Lee was not rude. She was lonely.”",
+        "kind": "vocabulário",
+        "options": [
+          "se sente sozinha",
+          "fala demais",
+          "mora sozinha por escolha e adora isso"
+        ],
+        "prompt": "“Lonely” descreve uma pessoa que:"
+      },
+      {
+        "answer": 0,
+        "explanation": "“If Ana was working, she put a small sign on her door”, e a Sra. Lee respeitava o aviso.",
+        "kind": "detalhe",
+        "options": [
+          "Ana colocava um aviso na porta quando estava trabalhando.",
+          "A Sra. Lee só podia visitar Ana uma vez por ano.",
+          "Ana trocou a fechadura do apartamento."
+        ],
+        "prompt": "Qual limite gentil as duas criaram?"
+      },
+      {
+        "answer": 1,
+        "explanation": "A Sra. Lee traz sopa e remédio e diz: “Now it is my turn.”",
+        "kind": "inferência",
+        "options": [
+          "Que a Sra. Lee ainda é apenas uma vizinha distante.",
+          "Que o cuidado virou mútuo: agora a Sra. Lee ajuda Ana.",
+          "Que Ana continua irritada com as visitas."
+        ],
+        "prompt": "O que a cena final, com Ana doente, mostra sobre a relação das duas?"
+      }
+    ],
+    "section": "B1",
+    "title": "The Neighbor Who Became a Friend"
+  }
+]

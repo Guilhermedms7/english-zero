@@ -1,0 +1,838 @@
+[
+  {
+    "genre": "história",
+    "glossary": [
+      {
+        "en": "island",
+        "pt": "ilha"
+      },
+      {
+        "en": "nervous",
+        "pt": "nervoso(a)"
+      },
+      {
+        "en": "passport",
+        "pt": "passaporte"
+      },
+      {
+        "en": "take off",
+        "pt": "decolar"
+      },
+      {
+        "en": "mountain",
+        "pt": "montanha"
+      },
+      {
+        "en": "promise",
+        "pt": "prometer"
+      }
+    ],
+    "id": "a2-1",
+    "minutes": 3,
+    "paragraphs": [
+      {
+        "en": "Last summer, Ana traveled to a small island with her friend Maya. It was her first trip by plane, and she felt nervous at the airport. She checked her passport and her ticket many times. When the plane took off, she looked out of the window and smiled.",
+        "pt": "No verão passado, Ana viajou para uma ilha pequena com a amiga Maya. Foi a primeira viagem dela de avião, e ela se sentiu nervosa no aeroporto. Ela conferiu o passaporte e a passagem muitas vezes. Quando o avião decolou, ela olhou pela janela e sorriu."
+      },
+      {
+        "en": "On the island, the weather was sunny and warm every day. Ana and Maya swam in the ocean in the morning and walked along the beach in the afternoon. One day, they climbed a small mountain and saw the town and the ocean. They took a lot of photos and ate fresh fish for dinner.",
+        "pt": "Na ilha, o tempo estava ensolarado e quente todos os dias. Ana e Maya nadavam no oceano de manhã e caminhavam pela praia à tarde. Um dia, elas subiram uma montanha pequena e viram a cidade e o oceano. Elas tiraram muitas fotos e comeram peixe fresco no jantar."
+      },
+      {
+        "en": "On the last day, it rained while they were eating lunch at a small restaurant. A friendly waiter gave them hot tea and told them stories about the island. Ana was sad to leave, but she promised to come back. She has already planned her next trip for next year.",
+        "pt": "No último dia, choveu enquanto elas almoçavam em um restaurante pequeno. Um garçom simpático deu chá quente a elas e contou histórias sobre a ilha. Ana ficou triste de ir embora, mas prometeu voltar. Ela já planejou a próxima viagem para o ano que vem."
+      }
+    ],
+    "questions": [
+      {
+        "answer": 0,
+        "explanation": "O texto conta a viagem de Ana: “It was her first trip by plane” e ela já planejou voltar.",
+        "kind": "ideia principal",
+        "options": [
+          "Ana fez sua primeira viagem de avião para uma ilha e gostou muito.",
+          "Ana trabalhou em um restaurante em uma ilha.",
+          "Ana perdeu o passaporte no aeroporto."
+        ],
+        "prompt": "Qual é a ideia principal do texto?"
+      },
+      {
+        "answer": 2,
+        "explanation": "O primeiro parágrafo diz: “Ana traveled to a small island with her friend Maya.”",
+        "kind": "detalhe",
+        "options": [
+          "Com o irmão dela.",
+          "Sozinha.",
+          "Com a amiga Maya."
+        ],
+        "prompt": "Com quem Ana viajou?"
+      },
+      {
+        "answer": 0,
+        "explanation": "O texto diz: “they climbed a small mountain and saw the town and the ocean.”",
+        "kind": "detalhe",
+        "options": [
+          "Elas subiram uma montanha pequena.",
+          "Elas ficaram no hotel o dia todo.",
+          "Elas foram a um museu."
+        ],
+        "prompt": "O que Ana e Maya fizeram um dia à tarde?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto diz: “Ana was sad to leave, but she promised to come back.”",
+        "kind": "inferência",
+        "options": [
+          "Ela não queria voltar nunca mais.",
+          "Ela ficou triste de ir embora e quer voltar.",
+          "Ela ficou com raiva do garçom."
+        ],
+        "prompt": "Como Ana provavelmente se sentiu no fim da viagem?"
+      },
+      {
+        "answer": 1,
+        "explanation": "“When the plane took off, she looked out of the window” — o avião decolou.",
+        "kind": "vocabulário",
+        "options": [
+          "pousou",
+          "decolou",
+          "atrasou"
+        ],
+        "prompt": "No texto, “took off” significa:"
+      }
+    ],
+    "section": "A2",
+    "title": "Ana's Trip to the Island"
+  },
+  {
+    "genre": "e-mail",
+    "glossary": [
+      {
+        "en": "apply for",
+        "pt": "candidatar-se a"
+      },
+      {
+        "en": "position",
+        "pt": "vaga, cargo"
+      },
+      {
+        "en": "experience",
+        "pt": "experiência"
+      },
+      {
+        "en": "available",
+        "pt": "disponível"
+      },
+      {
+        "en": "attach",
+        "pt": "anexar"
+      },
+      {
+        "en": "resume",
+        "pt": "currículo"
+      }
+    ],
+    "id": "a2-2",
+    "minutes": 3,
+    "paragraphs": [
+      {
+        "en": "Dear Ana, I am writing to apply for the position of designer at your company. I have worked as a designer for three years, and I have a lot of experience with websites and apps. I am creative, organized, and responsible, and I love working with other people.",
+        "pt": "Cara Ana, escrevo para me candidatar à vaga de designer na sua empresa. Trabalho como designer há três anos e tenho muita experiência com sites e aplicativos. Sou criativo, organizado e responsável, e adoro trabalhar com outras pessoas."
+      },
+      {
+        "en": "In my last job, I worked with a small team and helped make a new online store. Many customers used the store, and my boss was happy with our work. I also learned to use new software and to speak English in meetings with people from other places.",
+        "pt": "No meu último emprego, trabalhei com uma equipe pequena e ajudei a criar uma nova loja on-line. Muitos clientes usaram a loja, e meu chefe ficou feliz com o nosso trabalho. Também aprendi a usar novos programas e a falar inglês em reuniões com pessoas de outros lugares."
+      },
+      {
+        "en": "I would like to have an interview next week if possible. I am available on Tuesday or Thursday morning. I have attached my resume to this email, and I can send more information if you need it. Thank you for your time. Best wishes, Tom",
+        "pt": "Eu gostaria de fazer uma entrevista na semana que vem, se possível. Estou disponível na terça ou na quinta de manhã. Anexei meu currículo a este e-mail e posso enviar mais informações se você precisar. Obrigado pelo seu tempo. Atenciosamente, Tom"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 2,
+        "explanation": "Ele diz logo no início: “I am writing to apply for the position of designer.”",
+        "kind": "ideia principal",
+        "options": [
+          "Para pedir férias.",
+          "Para reclamar de um produto.",
+          "Para se candidatar a uma vaga de designer."
+        ],
+        "prompt": "Por que Tom escreveu o e-mail?"
+      },
+      {
+        "answer": 0,
+        "explanation": "O texto diz: “I have worked as a designer for three years.”",
+        "kind": "detalhe",
+        "options": [
+          "Há três anos.",
+          "Há três meses.",
+          "Há dez anos."
+        ],
+        "prompt": "Há quanto tempo Tom trabalha como designer?"
+      },
+      {
+        "answer": 0,
+        "explanation": "Ele conta: “I helped make a new online store.”",
+        "kind": "detalhe",
+        "options": [
+          "Ele ajudou a criar uma loja on-line.",
+          "Ele trabalhou em um hospital.",
+          "Ele ensinou inglês para crianças."
+        ],
+        "prompt": "O que Tom fez no último emprego?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ele pede: “I would like to have an interview next week if possible.”",
+        "kind": "inferência",
+        "options": [
+          "Ele espera começar a trabalhar amanhã.",
+          "Ele espera fazer uma entrevista na semana que vem.",
+          "Ele espera receber um presente da empresa."
+        ],
+        "prompt": "O que Tom espera que aconteça depois do e-mail?"
+      },
+      {
+        "answer": 1,
+        "explanation": "“I am available on Tuesday or Thursday morning” — ele está livre nesses dias.",
+        "kind": "vocabulário",
+        "options": [
+          "cansado",
+          "disponível",
+          "atrasado"
+        ],
+        "prompt": "No texto, “available” significa:"
+      }
+    ],
+    "section": "A2",
+    "title": "An Email About a New Job"
+  },
+  {
+    "genre": "anúncio",
+    "glossary": [
+      {
+        "en": "sale",
+        "pt": "liquidação, promoção"
+      },
+      {
+        "en": "discount",
+        "pt": "desconto"
+      },
+      {
+        "en": "sneakers",
+        "pt": "tênis"
+      },
+      {
+        "en": "cash",
+        "pt": "dinheiro (em espécie)"
+      },
+      {
+        "en": "exchange",
+        "pt": "trocar"
+      }
+    ],
+    "id": "a2-3",
+    "minutes": 2,
+    "paragraphs": [
+      {
+        "en": "City Store is having a big sale this weekend! From Friday to Sunday, you can buy clothes, shoes, and bags with a big discount. If you spend more than fifty dollars, you will get a free gift. Do not miss this special chance to save money!",
+        "pt": "A City Store está com uma grande liquidação neste fim de semana! De sexta a domingo, você pode comprar roupas, sapatos e bolsas com um grande desconto. Se gastar mais de cinquenta dólares, você ganha um presente grátis. Não perca esta chance especial de economizar dinheiro!"
+      },
+      {
+        "en": "Our new summer clothes are already in the store. We have red, blue, and green T-shirts, comfortable sneakers, and light jackets for men, women, and children. Everything is on sale, and many things cost less than twenty dollars. Come early because the best sizes sell quickly!",
+        "pt": "Nossas novas roupas de verão já estão na loja. Temos camisetas vermelhas, azuis e verdes, tênis confortáveis e jaquetas leves para homens, mulheres e crianças. Tudo está em promoção, e muitas coisas custam menos de vinte dólares. Venha cedo, porque os melhores tamanhos vendem rápido!"
+      },
+      {
+        "en": "The store is open from nine in the morning to nine at night. It is next to the bank, across from the park. You can pay with cash or a credit card. If the size is wrong, you can exchange it in thirty days. See you soon!",
+        "pt": "A loja fica aberta das nove da manhã às nove da noite. Ela fica ao lado do banco, em frente ao parque. Você pode pagar em dinheiro ou com cartão de crédito. Se o tamanho estiver errado, você pode trocar em até trinta dias. Até logo!"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 0,
+        "explanation": "O anúncio começa com: “City Store is having a big sale this weekend!”",
+        "kind": "ideia principal",
+        "options": [
+          "Convidar as pessoas para uma liquidação na loja.",
+          "Procurar novos funcionários para a loja.",
+          "Anunciar o fechamento da loja."
+        ],
+        "prompt": "Qual é o objetivo do anúncio?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto diz: “If you spend more than fifty dollars, you will get a free gift.”",
+        "kind": "detalhe",
+        "options": [
+          "Você paga mais caro.",
+          "Você ganha um presente grátis.",
+          "Você ganha um cartão de crédito."
+        ],
+        "prompt": "O que acontece se você gastar mais de cinquenta dólares?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O anúncio informa: “It is next to the bank, across from the park.”",
+        "kind": "detalhe",
+        "options": [
+          "Dentro do parque.",
+          "Ao lado do banco, em frente ao parque.",
+          "Perto do aeroporto."
+        ],
+        "prompt": "Onde fica a loja?"
+      },
+      {
+        "answer": 2,
+        "explanation": "O texto avisa: “Come early because the best sizes sell quickly!”",
+        "kind": "inferência",
+        "options": [
+          "Porque a loja fecha ao meio-dia.",
+          "Porque de manhã tudo é grátis.",
+          "Porque os melhores tamanhos podem acabar rápido."
+        ],
+        "prompt": "Por que o anúncio pede para chegar cedo?"
+      },
+      {
+        "answer": 0,
+        "explanation": "“If the size is wrong, you can exchange it” — você pode trocar o produto.",
+        "kind": "vocabulário",
+        "options": [
+          "trocar",
+          "quebrar",
+          "esconder"
+        ],
+        "prompt": "No texto, “exchange” significa:"
+      }
+    ],
+    "section": "A2",
+    "title": "Big Sale at City Store"
+  },
+  {
+    "genre": "entrevista",
+    "glossary": [
+      {
+        "en": "nurse",
+        "pt": "enfermeiro(a)"
+      },
+      {
+        "en": "healthy",
+        "pt": "saudável"
+      },
+      {
+        "en": "fever",
+        "pt": "febre"
+      },
+      {
+        "en": "patient",
+        "pt": "paciente"
+      },
+      {
+        "en": "colleague",
+        "pt": "colega de trabalho"
+      },
+      {
+        "en": "village",
+        "pt": "vilarejo"
+      }
+    ],
+    "id": "a2-4",
+    "minutes": 3,
+    "paragraphs": [
+      {
+        "en": "Journalist: Maya, how long have you worked at this hospital? Maya: I have worked here for five years. I help sick people every day, and I also teach new nurses. I love my job because I meet different people all the time.",
+        "pt": "Jornalista: Maya, há quanto tempo você trabalha neste hospital? Maya: Trabalho aqui há cinco anos. Ajudo pessoas doentes todos os dias e também ensino enfermeiros novos. Adoro meu trabalho porque conheço pessoas diferentes o tempo todo."
+      },
+      {
+        "en": "Journalist: What should people do to stay healthy? Maya: They should exercise every day, eat fresh food, and sleep well. If you feel sick, you should rest and drink a lot of water. You must see a doctor if you have a fever for many days.",
+        "pt": "Jornalista: O que as pessoas devem fazer para se manter saudáveis? Maya: Elas devem se exercitar todos os dias, comer comida fresca e dormir bem. Se você se sentir doente, deve descansar e beber muita água. Você precisa ver um médico se tiver febre por muitos dias."
+      },
+      {
+        "en": "Journalist: Is your job difficult? Maya: Sometimes it is hard, and I work at night. But my colleagues are friendly, and we help each other. When a patient feels better and smiles, I feel happy too. That is the best part of my day.",
+        "pt": "Jornalista: Seu trabalho é difícil? Maya: Às vezes é difícil, e eu trabalho à noite. Mas meus colegas são simpáticos e nós nos ajudamos. Quando um paciente se sente melhor e sorri, eu também me sinto feliz. Essa é a melhor parte do meu dia."
+      },
+      {
+        "en": "Journalist: What are you going to do in the future? Maya: I am going to study more and become a better nurse. I also want to help children in small villages, because they do not have a big hospital near their homes.",
+        "pt": "Jornalista: O que você vai fazer no futuro? Maya: Vou estudar mais e me tornar uma enfermeira melhor. Também quero ajudar crianças em vilarejos pequenos, porque elas não têm um hospital grande perto de casa."
+      }
+    ],
+    "questions": [
+      {
+        "answer": 0,
+        "explanation": "Maya fala do trabalho dela: “I help sick people every day” e dos planos para o futuro.",
+        "kind": "ideia principal",
+        "options": [
+          "Sobre o trabalho e os planos de uma enfermeira.",
+          "Sobre a história de um hospital famoso.",
+          "Sobre como construir um hospital novo."
+        ],
+        "prompt": "Sobre o que é a entrevista?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ela responde: “I have worked here for five years.”",
+        "kind": "detalhe",
+        "options": [
+          "Há um ano.",
+          "Há cinco anos.",
+          "Há quinze anos."
+        ],
+        "prompt": "Há quanto tempo Maya trabalha no hospital?"
+      },
+      {
+        "answer": 0,
+        "explanation": "Ela diz: “You must see a doctor if you have a fever for many days.”",
+        "kind": "detalhe",
+        "options": [
+          "Quando tiver febre por muitos dias.",
+          "Quando estiver com fome.",
+          "Quando quiser fazer exercício."
+        ],
+        "prompt": "Segundo Maya, quando você deve ver um médico?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ela diz “I love my job” e que ver um paciente sorrir é “the best part of my day.”",
+        "kind": "inferência",
+        "options": [
+          "Ela quer mudar de profissão logo.",
+          "Ela gosta do trabalho, mesmo quando é difícil.",
+          "Ela não gosta dos colegas dela."
+        ],
+        "prompt": "Como Maya se sente em relação ao trabalho dela?"
+      },
+      {
+        "answer": 2,
+        "explanation": "“What should people do to stay healthy?” — o que fazer para se manter saudável.",
+        "kind": "vocabulário",
+        "options": [
+          "doente",
+          "cansado",
+          "saudável"
+        ],
+        "prompt": "No texto, “healthy” significa:"
+      }
+    ],
+    "section": "A2",
+    "title": "An Interview with a Nurse"
+  },
+  {
+    "genre": "artigo",
+    "glossary": [
+      {
+        "en": "smartphone",
+        "pt": "celular inteligente"
+      },
+      {
+        "en": "download",
+        "pt": "baixar (da internet)"
+      },
+      {
+        "en": "useful",
+        "pt": "útil"
+      },
+      {
+        "en": "notification",
+        "pt": "notificação"
+      },
+      {
+        "en": "turn off",
+        "pt": "desligar"
+      },
+      {
+        "en": "progress",
+        "pt": "progresso"
+      }
+    ],
+    "id": "a2-5",
+    "minutes": 3,
+    "paragraphs": [
+      {
+        "en": "Many people use their phones for music, games, and messages. But a smartphone can also help you learn new things. You can download an app and study English for ten minutes every day, on the bus or at home. Small lessons every day can help you a lot.",
+        "pt": "Muitas pessoas usam o celular para música, jogos e mensagens. Mas um smartphone também pode ajudar você a aprender coisas novas. Você pode baixar um aplicativo e estudar inglês por dez minutos todos os dias, no ônibus ou em casa. Lições pequenas todos os dias podem ajudar muito você."
+      },
+      {
+        "en": "Learning apps are useful because they are always with you. You can listen to new words, say them again, and answer short questions. If you practice a little every day, you will remember more words. Some apps also send a notification every morning to help you remember your lesson.",
+        "pt": "Aplicativos de aprendizagem são úteis porque estão sempre com você. Você pode ouvir palavras novas, repeti-las e responder a perguntas curtas. Se praticar um pouco todos os dias, você vai lembrar de mais palavras. Alguns aplicativos também enviam uma notificação todas as manhãs para ajudar você a lembrar da lição."
+      },
+      {
+        "en": "But you should be careful with your phone. If you use it for many hours at night, you will not sleep well. Turn off notifications when you study or work. Technology is a good tool, but you must control it. Start today with one short lesson, and you will see progress soon.",
+        "pt": "Mas você deve ter cuidado com o celular. Se usá-lo por muitas horas à noite, você não vai dormir bem. Desligue as notificações quando estudar ou trabalhar. A tecnologia é uma boa ferramenta, mas você precisa controlá-la. Comece hoje com uma lição curta e você verá progresso em breve."
+      }
+    ],
+    "questions": [
+      {
+        "answer": 2,
+        "explanation": "O artigo diz que o smartphone “can also help you learn new things”, mas pede cuidado com o uso.",
+        "kind": "ideia principal",
+        "options": [
+          "Celulares só servem para jogos e música.",
+          "Ninguém deve usar celular à noite.",
+          "Um celular pode ajudar você a aprender, mas é preciso usá-lo com cuidado."
+        ],
+        "prompt": "Qual é a ideia principal do artigo?"
+      },
+      {
+        "answer": 0,
+        "explanation": "O texto sugere: “study English for ten minutes every day.”",
+        "kind": "detalhe",
+        "options": [
+          "Dez minutos.",
+          "Duas horas.",
+          "A noite toda."
+        ],
+        "prompt": "Por quanto tempo o artigo sugere estudar todos os dias?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto diz que elas ajudam: “to help you remember your lesson.”",
+        "kind": "detalhe",
+        "options": [
+          "Para vender produtos novos.",
+          "Para ajudar você a lembrar da lição.",
+          "Para acordar você de madrugada."
+        ],
+        "prompt": "Para que servem as notificações dos aplicativos, segundo o texto?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O autor afirma: “Technology is a good tool, but you must control it.”",
+        "kind": "inferência",
+        "options": [
+          "Ela é sempre ruim para as pessoas.",
+          "Ela é boa, mas a pessoa deve controlá-la.",
+          "Ela deve controlar a vida das pessoas."
+        ],
+        "prompt": "O que o autor pensa sobre tecnologia?"
+      },
+      {
+        "answer": 0,
+        "explanation": "“Learning apps are useful because they are always with you” — são úteis.",
+        "kind": "vocabulário",
+        "options": [
+          "útil",
+          "caro",
+          "barulhento"
+        ],
+        "prompt": "No texto, “useful” significa:"
+      }
+    ],
+    "section": "A2",
+    "title": "Your Phone Can Help You Learn"
+  },
+  {
+    "genre": "diário",
+    "glossary": [
+      {
+        "en": "diary",
+        "pt": "diário"
+      },
+      {
+        "en": "tent",
+        "pt": "barraca"
+      },
+      {
+        "en": "forest",
+        "pt": "floresta"
+      },
+      {
+        "en": "river",
+        "pt": "rio"
+      },
+      {
+        "en": "butterfly",
+        "pt": "borboleta"
+      },
+      {
+        "en": "collect",
+        "pt": "coletar, juntar"
+      }
+    ],
+    "id": "a2-6",
+    "minutes": 2,
+    "paragraphs": [
+      {
+        "en": "Dear Diary, today I arrived at the lake with my brother. We set up our tent near the trees and walked near the lake. The lake was quiet and beautiful, and we could hear birds in the trees. I felt relaxed for the first time in many weeks.",
+        "pt": "Querido diário, hoje cheguei ao lago com meu irmão. Montamos nossa barraca perto das árvores e caminhamos perto do lago. O lago estava calmo e bonito, e podíamos ouvir pássaros nas árvores. Eu me senti relaxado pela primeira vez em muitas semanas."
+      },
+      {
+        "en": "In the afternoon, we walked through the forest and found a small river. While we were walking, we saw a rabbit and many butterflies. My brother took photos of the animals, and I collected leaves for my science class. We also ate sandwiches under a big tree.",
+        "pt": "À tarde, caminhamos pela floresta e encontramos um rio pequeno. Enquanto caminhávamos, vimos um coelho e muitas borboletas. Meu irmão tirou fotos dos animais, e eu coletei folhas para a minha aula de ciências. Também comemos sanduíches embaixo de uma árvore grande."
+      },
+      {
+        "en": "At night, the sky was dark and full of stars. We cooked soup and ate bread and cheese outside the tent. It was cold, so we wore warm jackets and drank hot tea. Tomorrow, we are going to swim in the lake if the weather is sunny. I do not want to go home!",
+        "pt": "À noite, o céu estava escuro e cheio de estrelas. Cozinhamos sopa e comemos pão e queijo fora da barraca. Estava frio, então vestimos jaquetas quentes e bebemos chá quente. Amanhã, vamos nadar no lago se o tempo estiver ensolarado. Eu não quero ir para casa!"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 0,
+        "explanation": "Ele conta: “today I arrived at the lake with my brother. We set up our tent near the trees.”",
+        "kind": "ideia principal",
+        "options": [
+          "Sobre um dia de acampamento perto de um lago.",
+          "Sobre um dia difícil na escola.",
+          "Sobre uma viagem de avião com a família."
+        ],
+        "prompt": "Sobre o que Tom escreve no diário?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O diário diz: “we saw a rabbit and many butterflies.”",
+        "kind": "detalhe",
+        "options": [
+          "Um urso e um lobo.",
+          "Um coelho e muitas borboletas.",
+          "Um cavalo e uma vaca."
+        ],
+        "prompt": "O que Tom e o irmão viram na floresta?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ele escreve: “I collected leaves for my science class.”",
+        "kind": "detalhe",
+        "options": [
+          "Para fazer um chá.",
+          "Para a aula de ciências dele.",
+          "Para vender no mercado."
+        ],
+        "prompt": "Por que Tom coletou folhas?"
+      },
+      {
+        "answer": 2,
+        "explanation": "Ele diz “I felt relaxed” e termina com “I do not want to go home!”",
+        "kind": "inferência",
+        "options": [
+          "Ele está com medo dos animais.",
+          "Ele quer voltar para casa logo.",
+          "Ele está relaxado e não quer ir embora."
+        ],
+        "prompt": "Como Tom se sente no acampamento?"
+      },
+      {
+        "answer": 0,
+        "explanation": "“We set up our tent near the trees” — eles montaram a barraca.",
+        "kind": "vocabulário",
+        "options": [
+          "barraca",
+          "ponte",
+          "bolsa"
+        ],
+        "prompt": "No texto, “tent” significa:"
+      }
+    ],
+    "section": "A2",
+    "title": "Tom's Camping Diary"
+  },
+  {
+    "genre": "receita",
+    "glossary": [
+      {
+        "en": "stove",
+        "pt": "fogão"
+      },
+      {
+        "en": "olive oil",
+        "pt": "azeite de oliva"
+      },
+      {
+        "en": "garlic",
+        "pt": "alho"
+      },
+      {
+        "en": "chop",
+        "pt": "picar, cortar em pedaços"
+      },
+      {
+        "en": "boil",
+        "pt": "ferver"
+      },
+      {
+        "en": "serve",
+        "pt": "servir"
+      }
+    ],
+    "id": "a2-7",
+    "minutes": 2,
+    "paragraphs": [
+      {
+        "en": "This easy vegetable soup is healthy, cheap, and delicious. It is great for a cold day, and you need only thirty minutes to make it at home. Four people can eat this soup for lunch or dinner, so it is a good meal for the family.",
+        "pt": "Esta sopa de legumes fácil é saudável, barata e deliciosa. Ela é ótima para um dia frio, e você precisa de apenas trinta minutos para fazê-la em casa. Quatro pessoas podem comer esta sopa no almoço ou no jantar, então é uma boa refeição para a família."
+      },
+      {
+        "en": "You need two potatoes, three carrots, one onion, and some broccoli. You also need water, salt, olive oil, and a little garlic. If you want, you can put chicken or beans in the soup too. Fresh vegetables always make the soup taste better.",
+        "pt": "Você precisa de duas batatas, três cenouras, uma cebola e um pouco de brócolis. Também precisa de água, sal, azeite de oliva e um pouco de alho. Se quiser, pode colocar frango ou feijão na sopa também. Legumes frescos sempre deixam a sopa mais gostosa."
+      },
+      {
+        "en": "First, wash the vegetables and chop them into small pieces. Then, put olive oil in a big pot and cook the onion and garlic for two minutes. After that, put the vegetables and the water in the pot. Boil the soup for twenty minutes on the stove.",
+        "pt": "Primeiro, lave os legumes e corte-os em pedaços pequenos. Depois, coloque azeite de oliva em uma panela grande e cozinhe a cebola e o alho por dois minutos. Em seguida, coloque os legumes e a água na panela. Ferva a sopa por vinte minutos no fogão."
+      },
+      {
+        "en": "Finally, put salt in the soup and taste it. If it is very hot, wait a few minutes before you eat. Serve the soup in bowls with fresh bread. Enjoy your meal, and do not forget to share it with your family!",
+        "pt": "Por fim, coloque sal na sopa e prove. Se estiver muito quente, espere alguns minutos antes de comer. Sirva a sopa em tigelas com pão fresco. Bom apetite, e não se esqueça de compartilhá-la com a sua família!"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 2,
+        "explanation": "O texto começa apresentando a receita: “This easy vegetable soup is healthy, cheap, and delicious.”",
+        "kind": "ideia principal",
+        "options": [
+          "Vender legumes frescos no mercado.",
+          "Contar a história de um restaurante.",
+          "Ensinar a fazer uma sopa de legumes fácil."
+        ],
+        "prompt": "Qual é o objetivo do texto?"
+      },
+      {
+        "answer": 1,
+        "explanation": "A receita diz: “you need only thirty minutes to make it at home.”",
+        "kind": "detalhe",
+        "options": [
+          "Dez minutos.",
+          "Trinta minutos.",
+          "Duas horas."
+        ],
+        "prompt": "Quanto tempo leva para fazer a sopa?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O passo final do cozimento diz: “Boil the soup for twenty minutes on the stove.”",
+        "kind": "detalhe",
+        "options": [
+          "Dois minutos.",
+          "Vinte minutos.",
+          "Uma hora."
+        ],
+        "prompt": "Por quanto tempo a sopa deve ferver?"
+      },
+      {
+        "answer": 0,
+        "explanation": "O texto diz: “Four people can eat this soup for lunch or dinner.”",
+        "kind": "inferência",
+        "options": [
+          "Porque quatro pessoas podem comer a sopa.",
+          "Porque ela é muito cara.",
+          "Porque só crianças gostam dela."
+        ],
+        "prompt": "Por que a receita é boa para uma família?"
+      },
+      {
+        "answer": 1,
+        "explanation": "“Boil the soup for twenty minutes” — ferver a sopa por vinte minutos.",
+        "kind": "vocabulário",
+        "options": [
+          "assar",
+          "ferver",
+          "congelar"
+        ],
+        "prompt": "No texto, “boil” significa:"
+      }
+    ],
+    "section": "A2",
+    "title": "Easy Vegetable Soup"
+  },
+  {
+    "genre": "notícia curta",
+    "glossary": [
+      {
+        "en": "marathon",
+        "pt": "maratona"
+      },
+      {
+        "en": "race",
+        "pt": "corrida"
+      },
+      {
+        "en": "winner",
+        "pt": "vencedor(a)"
+      },
+      {
+        "en": "medal",
+        "pt": "medalha"
+      },
+      {
+        "en": "local",
+        "pt": "local, da cidade"
+      },
+      {
+        "en": "mayor",
+        "pt": "prefeito(a)"
+      }
+    ],
+    "id": "a2-8",
+    "minutes": 3,
+    "paragraphs": [
+      {
+        "en": "More than five hundred people ran in the town marathon last Sunday. The race started in the square at eight in the morning, and the weather was sunny and cool. People came from many cities to run, and families watched and took photos along the streets.",
+        "pt": "Mais de quinhentas pessoas correram na maratona da cidade no domingo passado. A corrida começou na praça às oito da manhã, e o tempo estava ensolarado e fresco. Pessoas vieram de muitas cidades para correr, e as famílias assistiram e tiraram fotos ao longo das ruas."
+      },
+      {
+        "en": "The winner was Maya Santos, a teacher from a small village near the town. She finished the race in two hours and thirty minutes and got a gold medal. Maya practiced every morning for six months before the race. She was tired, but very happy with the result.",
+        "pt": "A vencedora foi Maya Santos, uma professora de um vilarejo pequeno perto da cidade. Ela terminou a corrida em duas horas e trinta minutos e ganhou uma medalha de ouro. Maya treinou todas as manhãs por seis meses antes da corrida. Ela estava cansada, mas muito feliz com o resultado."
+      },
+      {
+        "en": "After the race, there was music and food in the park near the square. Children played games, and local stores gave free water and fruit to everyone. It was a safe and happy day, and no one was hurt. The mayor promised a bigger race next year, with more music and more prizes.",
+        "pt": "Depois da corrida, houve música e comida no parque perto da praça. As crianças brincaram, e as lojas locais deram água e frutas grátis para todo mundo. Foi um dia seguro e feliz, e ninguém se machucou. O prefeito prometeu uma corrida maior no ano que vem, com mais música e mais prêmios."
+      }
+    ],
+    "questions": [
+      {
+        "answer": 0,
+        "explanation": "A notícia começa com: “More than five hundred people ran in the town marathon last Sunday.”",
+        "kind": "ideia principal",
+        "options": [
+          "Uma maratona reuniu mais de quinhentas pessoas na cidade.",
+          "Um parque novo abriu na cidade.",
+          "Uma professora mudou-se para um vilarejo."
+        ],
+        "prompt": "Qual é a notícia principal do texto?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto diz: “The winner was Maya Santos, a teacher from a small village.”",
+        "kind": "detalhe",
+        "options": [
+          "Ana, uma enfermeira.",
+          "Maya Santos, uma professora.",
+          "Tom, um designer."
+        ],
+        "prompt": "Quem venceu a corrida?"
+      },
+      {
+        "answer": 1,
+        "explanation": "A notícia informa: “She finished the race in two hours and thirty minutes.”",
+        "kind": "detalhe",
+        "options": [
+          "Em uma hora e trinta minutos.",
+          "Em duas horas e trinta minutos.",
+          "Em três horas."
+        ],
+        "prompt": "Em quanto tempo Maya terminou a corrida?"
+      },
+      {
+        "answer": 2,
+        "explanation": "O texto conta que “Maya practiced every morning for six months before the race.”",
+        "kind": "inferência",
+        "options": [
+          "Porque ela começou antes dos outros.",
+          "Porque o tempo estava ruim.",
+          "Porque ela treinou todas as manhãs por seis meses."
+        ],
+        "prompt": "Por que Maya provavelmente venceu a corrida?"
+      },
+      {
+        "answer": 0,
+        "explanation": "“The winner was Maya Santos” — a vencedora foi Maya Santos.",
+        "kind": "vocabulário",
+        "options": [
+          "vencedor(a)",
+          "visitante",
+          "vizinho(a)"
+        ],
+        "prompt": "No texto, “winner” significa:"
+      }
+    ],
+    "section": "A2",
+    "title": "Town Marathon Brings People Together"
+  }
+]

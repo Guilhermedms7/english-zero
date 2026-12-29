@@ -1,0 +1,1114 @@
+[
+  {
+    "id": "b2-1",
+    "section": "B2",
+    "title": "The Quiet Power of a Good Mentor",
+    "genre": "artigo",
+    "minutes": 6,
+    "paragraphs": [
+      {
+        "en": "When Ana became a team leader, she believed that good leadership meant having every answer. She checked each report herself and rarely delegated important tasks. Consequently, her team waited for her decisions, and she often worked late. If she had asked for help earlier, she would not have felt so overwhelmed. That difficult first year, however, taught her a lesson she still repeats to newcomers.",
+        "pt": "Quando Ana se tornou líder de equipe, ela acreditava que uma boa liderança significava ter todas as respostas. Ela verificava cada relatório pessoalmente e raramente delegava tarefas importantes. Consequentemente, sua equipe esperava pelas decisões dela, e ela frequentemente trabalhava até tarde. Se ela tivesse pedido ajuda mais cedo, não teria se sentido tão sobrecarregada. Aquele primeiro ano difícil, porém, ensinou-lhe uma lição que ela ainda repete para os recém-chegados."
+      },
+      {
+        "en": "A mentor does not simply give orders or solve every problem for another person. Instead, a mentor offers guidance, asks useful questions, and helps someone think through a difficult situation. Ana now meets each newcomer every week to discuss priorities and objectives. She listens carefully before she gives feedback. In this way, people learn to make decisions and take responsibility for the outcome.",
+        "pt": "Um mentor não dá simplesmente ordens nem resolve todos os problemas por outra pessoa. Em vez disso, um mentor oferece orientação, faz perguntas úteis e ajuda alguém a pensar bem sobre uma situação difícil. Agora Ana se reúne com cada recém-chegado toda semana para discutir prioridades e objetivos. Ela escuta com atenção antes de dar feedback. Dessa forma, as pessoas aprendem a tomar decisões e a assumir responsabilidade pelo resultado."
+      },
+      {
+        "en": "Good feedback, Ana argues, must be constructive and specific. Saying 'this is weak' helps nobody, whereas pointing out one specific weakness gives a person something to improve. She also recognizes strengths and gives praise when people have earned it. If an employee had received only criticism, he might have given up. Balanced feedback, by contrast, can motivate people to keep going.",
+        "pt": "Um bom feedback, argumenta Ana, precisa ser construtivo e específico. Dizer 'isto está fraco' não ajuda ninguém, ao passo que apontar uma fraqueza clara dá a uma pessoa algo a melhorar. Ela também reconhece pontos fortes e elogia quando as pessoas mereceram. Se um funcionário tivesse recebido apenas críticas, ele poderia ter desistido. Um feedback equilibrado, em contraste, pode motivar as pessoas a continuar."
+      },
+      {
+        "en": "Ana sometimes wishes she had had a mentor when she started. 'I wish someone had told me that asking questions was not a sign of failure,' she says. If she were less patient today, her team would probably hide its mistakes. Because people feel safe, problems are reported early and can be sorted out before they become serious. Trust, she believes, is built little by little.",
+        "pt": "Às vezes Ana deseja ter tido um mentor quando começou. 'Eu queria que alguém tivesse me dito que fazer perguntas não era sinal de fracasso', ela diz. Se ela fosse menos paciente hoje, sua equipe provavelmente esconderia seus erros. Como as pessoas se sentem seguras, os problemas são relatados cedo e podem ser resolvidos antes de se tornarem graves. A confiança, ela acredita, é construída pouco a pouco."
+      },
+      {
+        "en": "It is often said that companies with mentorship programs keep their workers for longer. Whether or not that claim is true in every case, Ana has seen its effect in her own department. Newcomers reach their first milestones sooner, and experienced workers feel that their knowledge is valued. Moreover, mentors themselves learn patience, empathy, and better communication.",
+        "pt": "Diz-se frequentemente que empresas com programas de mentoria mantêm seus funcionários por mais tempo. Seja ou não essa afirmação verdadeira em todos os casos, Ana viu seu efeito no próprio departamento. Os recém-chegados alcançam seus primeiros marcos mais cedo, e os trabalhadores experientes sentem que seu conhecimento é valorizado. Além disso, os próprios mentores aprendem paciência, empatia e uma comunicação melhor."
+      },
+      {
+        "en": "Leadership, in other words, is not about being the strongest person in the room. It is about helping other people become stronger, one step at a time. Ana still sets high standards, and she still expects commitment and hard work. Nevertheless, she no longer tries to do everything alone. A good mentor, she says, does not create followers. A good mentor creates future leaders.",
+        "pt": "A liderança, em outras palavras, não é ser a pessoa mais forte da sala. É ajudar outras pessoas a se tornarem mais fortes, um passo de cada vez. Ana ainda estabelece padrões altos e ainda espera comprometimento e trabalho duro. Mesmo assim, ela não tenta mais fazer tudo sozinha. Um bom mentor, ela diz, não cria seguidores. Um bom mentor cria futuros líderes."
+      }
+    ],
+    "glossary": [
+      {
+        "en": "trust",
+        "pt": "confiança"
+      },
+      {
+        "en": "delegate",
+        "pt": "delegar"
+      },
+      {
+        "en": "overwhelmed",
+        "pt": "sobrecarregado(a)"
+      },
+      {
+        "en": "newcomer",
+        "pt": "recém-chegado(a)"
+      },
+      {
+        "en": "constructive feedback",
+        "pt": "feedback construtivo"
+      },
+      {
+        "en": "milestone",
+        "pt": "marco importante"
+      },
+      {
+        "en": "mentorship",
+        "pt": "mentoria"
+      },
+      {
+        "en": "follower",
+        "pt": "seguidor(a)"
+      },
+      {
+        "en": "alone",
+        "pt": "sozinho(a)"
+      }
+    ],
+    "questions": [
+      {
+        "kind": "ideia principal",
+        "prompt": "Qual é a ideia principal do texto?",
+        "options": [
+          "Um bom líder deve ter todas as respostas e controlar cada tarefa.",
+          "A mentoria ajuda as pessoas a crescer e a assumir responsabilidade.",
+          "Programas de mentoria só servem para funcionários novos."
+        ],
+        "answer": 1,
+        "explanation": "O texto conclui que liderar é 'helping other people become stronger', ou seja, ajudar os outros a crescer, e não controlar tudo."
+      },
+      {
+        "kind": "detalhe",
+        "prompt": "O que acontecia no primeiro ano de Ana como líder?",
+        "options": [
+          "A equipe esperava pelas decisões dela e ela trabalhava até tarde.",
+          "Os funcionários escondiam todos os erros dela.",
+          "Ela se reunia com cada recém-chegado toda semana."
+        ],
+        "answer": 0,
+        "explanation": "O primeiro parágrafo diz: 'her team waited for her decisions, and she often worked late'."
+      },
+      {
+        "kind": "inferência",
+        "prompt": "O que se pode inferir sobre a equipe atual de Ana?",
+        "options": [
+          "Ela tem medo de falar com a líder.",
+          "Ela só recebe elogios, nunca críticas.",
+          "Ela se sente segura para relatar problemas cedo."
+        ],
+        "answer": 2,
+        "explanation": "O texto afirma: 'Because people feel safe, problems are reported early', o que mostra segurança para falar dos problemas."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "No texto, 'overwhelmed' significa:",
+        "options": [
+          "sobrecarregada",
+          "entediada",
+          "orgulhosa"
+        ],
+        "answer": 0,
+        "explanation": "Ana trabalhava até tarde e fazia tudo sozinha; por isso, 'she would not have felt so overwhelmed' indica sobrecarga."
+      },
+      {
+        "kind": "inferência",
+        "prompt": "Por que Ana diz que um bom mentor não cria seguidores?",
+        "options": [
+          "Porque seguidores são proibidos na empresa dela.",
+          "Porque o objetivo é formar pessoas capazes de liderar no futuro.",
+          "Porque mentores não devem conhecer suas equipes."
+        ],
+        "answer": 1,
+        "explanation": "A frase final completa a ideia: 'A good mentor creates future leaders', isto é, cria futuros líderes."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "A expressão 'little by little' significa:",
+        "options": [
+          "de repente",
+          "sem esforço",
+          "pouco a pouco"
+        ],
+        "answer": 2,
+        "explanation": "Em 'Trust, she believes, is built little by little', a confiança é construída gradualmente, pouco a pouco."
+      }
+    ]
+  },
+  {
+    "id": "b2-2",
+    "section": "B2",
+    "title": "Starting Again Abroad: An Interview with Ana",
+    "genre": "entrevista",
+    "minutes": 6,
+    "paragraphs": [
+      {
+        "en": "Interviewer: Ana, you moved abroad three years ago for a new job. What was the hardest part of the first months? Ana: The language was difficult, but the culture shock was harder. I understood the words, yet I often missed what people really meant. Small talk, personal space, and even silence followed rules that nobody had explained to me.",
+        "pt": "Entrevistador: Ana, você se mudou para o exterior há três anos por um novo emprego. Qual foi a parte mais difícil dos primeiros meses? Ana: A língua era difícil, mas o choque cultural foi mais duro. Eu entendia as palavras, mas frequentemente perdia o que as pessoas realmente queriam dizer. Conversas casuais, espaço pessoal e até o silêncio seguiam regras que ninguém tinha me explicado."
+      },
+      {
+        "en": "Interviewer: Can you give us an example? Ana: At work, people were polite but very direct. At first, I thought my manager was angry with me. In fact, she was simply saying what she thought. If I had known the local etiquette, I would not have worried so much. I also learned that a joke can break the ice, but only when the moment is right.",
+        "pt": "Entrevistador: Você pode nos dar um exemplo? Ana: No trabalho, as pessoas eram educadas, mas muito diretas. No início, achei que minha gerente estava brava comigo. Na verdade, ela estava apenas dizendo o que pensava. Se eu tivesse conhecido a etiqueta local, não teria me preocupado tanto. Também aprendi que uma piada pode quebrar o gelo, mas só quando o momento é certo."
+      },
+      {
+        "en": "Interviewer: Did you ever feel like an outsider? Ana: Almost every day, especially when everyone laughed and I had not understood the joke. I was homesick, and I missed speaking my mother tongue. Nevertheless, other newcomers were in the same boat. We helped one another, and slowly I began to get the hang of daily life.",
+        "pt": "Entrevistador: Você alguma vez se sentiu uma estranha? Ana: Quase todos os dias, especialmente quando todo mundo ria e eu não tinha entendido a piada. Eu estava com saudade de casa e sentia falta de falar minha língua materna. Mesmo assim, outros recém-chegados estavam no mesmo barco. Nós nos ajudávamos, e aos poucos comecei a pegar o jeito da vida diária."
+      },
+      {
+        "en": "Interviewer: What helped you adapt to the new way of life? Ana: I joined a volunteer group in my neighborhood and took a cooking class. Because I showed up every week, people began to recognize me. Belonging, I discovered, is rarely given all at once. It is built through small habits, shared meals, and keeping your promises.",
+        "pt": "Entrevistador: O que ajudou você a se adaptar ao novo modo de vida? Ana: Entrei para um grupo de voluntários no meu bairro e fiz uma aula de culinária. Como eu aparecia toda semana, as pessoas começaram a me reconhecer. O pertencimento, descobri, raramente é dado de uma só vez. Ele é construído por meio de pequenos hábitos, refeições compartilhadas e do cumprimento das promessas."
+      },
+      {
+        "en": "Interviewer: Do you still feel divided between two cultures? Ana: Sometimes. I wish I could be in two places at once, especially on family birthdays. However, living abroad has not taken away my roots. I code-switch between languages, cook food from home, and tell stories about my hometown. My identity has grown, not become weaker.",
+        "pt": "Entrevistador: Você ainda se sente dividida entre duas culturas? Ana: Às vezes. Eu queria poder estar em dois lugares ao mesmo tempo, especialmente nos aniversários da família. No entanto, morar fora não tirou minhas raízes. Eu alterno entre línguas, cozinho comida de casa e conto histórias sobre minha cidade natal. Minha identidade cresceu, não ficou mais fraca."
+      },
+      {
+        "en": "Interviewer: What advice would you give to someone who is about to move? Ana: Do not wait until you feel ready, because that day may never come. Learn the language, respect local customs, and ask questions freely. If you make an effort to fit in, most people will help you in return. One morning, you will wake up and realize that the new city feels like home.",
+        "pt": "Entrevistador: Que conselho você daria a alguém que está prestes a se mudar? Ana: Não espere até se sentir pronto, porque esse dia talvez nunca chegue. Aprenda a língua, respeite os costumes locais e faça perguntas livremente. Se você se esforçar para se encaixar, a maioria das pessoas vai ajudar você em troca. Uma manhã, você vai acordar e perceber que a nova cidade parece um lar."
+      }
+    ],
+    "glossary": [
+      {
+        "en": "culture shock",
+        "pt": "choque cultural"
+      },
+      {
+        "en": "small talk",
+        "pt": "conversa casual"
+      },
+      {
+        "en": "break the ice",
+        "pt": "quebrar o gelo"
+      },
+      {
+        "en": "homesick",
+        "pt": "com saudade de casa"
+      },
+      {
+        "en": "in the same boat",
+        "pt": "no mesmo barco / na mesma situação"
+      },
+      {
+        "en": "get the hang of",
+        "pt": "pegar o jeito de"
+      },
+      {
+        "en": "belonging",
+        "pt": "pertencimento"
+      },
+      {
+        "en": "mother tongue",
+        "pt": "língua materna"
+      },
+      {
+        "en": "fit in",
+        "pt": "encaixar-se, adaptar-se ao grupo"
+      },
+      {
+        "en": "divided",
+        "pt": "dividido(a) entre dois lugares/culturas"
+      }
+    ],
+    "questions": [
+      {
+        "kind": "ideia principal",
+        "prompt": "Qual é o tema central da entrevista?",
+        "options": [
+          "Como conseguir um emprego no exterior rapidamente.",
+          "Como Ana se adaptou a viver em outra cultura.",
+          "Por que Ana decidiu voltar para sua cidade natal."
+        ],
+        "answer": 1,
+        "explanation": "Ana fala do choque cultural e de como, aos poucos, a nova cidade passou a parecer um lar: 'the new city feels like home'."
+      },
+      {
+        "kind": "detalhe",
+        "prompt": "Por que Ana achou que sua gerente estava brava?",
+        "options": [
+          "Porque a gerente era educada, mas muito direta.",
+          "Porque a gerente nunca falava com ela.",
+          "Porque Ana chegou atrasada várias vezes."
+        ],
+        "answer": 0,
+        "explanation": "Ana explica: 'people were polite but very direct' e 'she was simply being clear'."
+      },
+      {
+        "kind": "inferência",
+        "prompt": "O que se pode inferir da frase sobre pertencer 'raramente ser dado de uma só vez'?",
+        "options": [
+          "O pertencimento depende apenas de documentos oficiais.",
+          "As pessoas do bairro rejeitaram Ana.",
+          "Sentir-se parte do lugar leva tempo e exige participação."
+        ],
+        "answer": 2,
+        "explanation": "Ela diz que o pertencimento 'is built through small habits, shared meals, and keeping your promises', ou seja, é construído aos poucos."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "No texto, 'in the same boat' significa:",
+        "options": [
+          "viajando de barco",
+          "na mesma situação difícil",
+          "morando na mesma casa"
+        ],
+        "answer": 1,
+        "explanation": "Os outros recém-chegados 'were in the same boat', isto é, enfrentavam as mesmas dificuldades que Ana."
+      },
+      {
+        "kind": "detalhe",
+        "prompt": "O que Ana fez para se adaptar ao novo lugar?",
+        "options": [
+          "Entrou para um grupo de voluntários e fez aula de culinária.",
+          "Parou de falar sua língua materna.",
+          "Mudou de emprego três vezes."
+        ],
+        "answer": 0,
+        "explanation": "Ela conta: 'I joined a volunteer group in my neighborhood and took a cooking class'."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "A palavra 'roots', no contexto da entrevista, refere-se a:",
+        "options": [
+          "raízes de plantas do jardim",
+          "origens e ligação com a cultura de casa",
+          "problemas de dinheiro"
+        ],
+        "answer": 1,
+        "explanation": "Ana afirma que morar fora 'has not taken away my roots' e cita a comida e as histórias de casa, ou seja, suas origens."
+      }
+    ]
+  },
+  {
+    "id": "b2-3",
+    "section": "B2",
+    "title": "Should City Centers Be Free of Cars?",
+    "genre": "ensaio de opinião",
+    "minutes": 7,
+    "paragraphs": [
+      {
+        "en": "In many large cities, downtown streets are full of heavy traffic, noise, and dirty air. For this reason, some governments want to ban private cars from city centers. People in favor of the idea say that such a change would make streets safer and healthier. People against it, on the other hand, argue that it would hurt businesses and limit people's freedom. Which side has the stronger argument?",
+        "pt": "Em muitas cidades grandes, as ruas do centro estão cheias de trânsito pesado, barulho e ar sujo. Por esse motivo, alguns governos querem proibir carros particulares nos centros das cidades. As pessoas a favor da ideia dizem que essa mudança tornaria as ruas mais seguras e saudáveis. As pessoas contra, por outro lado, argumentam que ela prejudicaria os negócios e limitaria a liberdade das pessoas. Qual lado tem o argumento mais forte?"
+      },
+      {
+        "en": "The advantages are easy to see. If fewer cars came into the center, pollution and emissions would fall, and people could walk or ride bikes in safety. Children and senior citizens would no longer have to cross dangerous streets full of traffic. Moreover, quieter streets with trees and benches would invite people to stay, talk, and enjoy public space instead of only passing through it.",
+        "pt": "As vantagens são fáceis de ver. Se menos carros viessem ao centro, a poluição e as emissões cairiam, e as pessoas poderiam andar ou pedalar em segurança. Crianças e idosos não teriam mais de atravessar ruas perigosas e cheias de trânsito. Além disso, ruas mais silenciosas, com árvores e bancos, convidariam as pessoas a ficar, conversar e aproveitar o espaço público, em vez de só passar por ele."
+      },
+      {
+        "en": "Nevertheless, the disadvantages must also be considered. Some workers live far from bus and subway lines, and they depend on their cars to reach their jobs. Store owners worry that customers will stop coming if parking is removed. Delivery drivers, ambulances, and firefighters must also come into the center quickly. A rule that forgets these needs could create new problems while solving old ones.",
+        "pt": "Mesmo assim, as desvantagens também precisam ser consideradas. Alguns trabalhadores moram longe das linhas de ônibus e metrô e dependem de seus carros para chegar ao trabalho. Donos de lojas temem que os clientes parem de vir se o estacionamento for removido. Motoristas de entrega, ambulâncias e bombeiros também precisam entrar no centro rapidamente. Uma regra que esquece essas necessidades poderia criar novos problemas enquanto resolve os antigos."
+      },
+      {
+        "en": "In my opinion, a total ban is less effective than a careful plan. Cars could be forbidden on a few central streets, whereas buses, bikes, and delivery drivers would still be allowed. The money saved from road repairs could be spent on better public transport. If the city had invested in buses earlier, fewer people would need to drive today.",
+        "pt": "Na minha opinião, uma proibição total é menos eficaz do que um plano cuidadoso. Os carros poderiam ser proibidos em algumas ruas centrais, ao passo que ônibus, bicicletas e motoristas de entrega continuariam permitidos. O dinheiro economizado com reparos nas ruas poderia ser gasto em um transporte público melhor. Se a cidade tivesse investido em ônibus mais cedo, menos pessoas precisariam dirigir hoje."
+      },
+      {
+        "en": "Some people may claim that any limit on cars goes against freedom. However, freedom also means breathing clean air and crossing the street without fear. A city center belongs to all its citizens, not only to those who own a car. When space is shared in a balanced way, everyone gains something, even drivers, who face less traffic on the roads that remain open.",
+        "pt": "Algumas pessoas podem afirmar que qualquer limite aos carros vai contra a liberdade. No entanto, liberdade também significa respirar ar limpo e atravessar a rua sem medo. Um centro de cidade pertence a todos os seus cidadãos, não apenas aos que possuem um carro. Quando o espaço é compartilhado de forma equilibrada, todos ganham algo, até os motoristas, que enfrentam menos trânsito nas ruas que permanecem abertas."
+      },
+      {
+        "en": "In conclusion, city centers should not be given over completely to cars, but change must be gradual and balanced. The pros and cons show that the real question is not cars or people. The real question is how a city can move everyone safely, cleanly, and with respect. A balanced plan, tested street by street, is far more convincing than an extreme rule.",
+        "pt": "Em conclusão, os centros das cidades não deveriam ser entregues completamente aos carros, mas a mudança precisa ser gradual e equilibrada. Os prós e contras mostram que a verdadeira questão não é carros ou pessoas. A verdadeira questão é como uma cidade pode deslocar todos com segurança, limpeza e respeito. Um plano equilibrado, testado rua por rua, é muito mais convincente do que uma regra extrema."
+      }
+    ],
+    "glossary": [
+      {
+        "en": "ban",
+        "pt": "proibir; proibição"
+      },
+      {
+        "en": "downtown",
+        "pt": "centro da cidade"
+      },
+      {
+        "en": "emission",
+        "pt": "emissão (de gases)"
+      },
+      {
+        "en": "senior citizen",
+        "pt": "idoso(a)"
+      },
+      {
+        "en": "public transport",
+        "pt": "transporte público"
+      },
+      {
+        "en": "gradual",
+        "pt": "gradual, aos poucos"
+      },
+      {
+        "en": "pros and cons",
+        "pt": "prós e contras"
+      },
+      {
+        "en": "bench",
+        "pt": "banco (de praça)"
+      }
+    ],
+    "questions": [
+      {
+        "kind": "ideia principal",
+        "prompt": "Qual é a posição defendida pelo autor do ensaio?",
+        "options": [
+          "Todos os carros devem ser proibidos imediatamente em toda a cidade.",
+          "Nenhuma mudança deve ser feita nas ruas do centro.",
+          "Um plano equilibrado e gradual é melhor do que uma proibição total."
+        ],
+        "answer": 2,
+        "explanation": "O autor afirma que 'a total ban is less effective than a careful plan' e defende um 'balanced plan'."
+      },
+      {
+        "kind": "detalhe",
+        "prompt": "Segundo o texto, quem poderia ser prejudicado por uma proibição total?",
+        "options": [
+          "Trabalhadores que moram longe de ônibus e metrô.",
+          "Crianças que atravessam ruas perigosas.",
+          "Pessoas que andam de bicicleta."
+        ],
+        "answer": 0,
+        "explanation": "O texto diz que alguns trabalhadores 'live far from bus and subway lines, and they depend on their cars'."
+      },
+      {
+        "kind": "inferência",
+        "prompt": "O que o autor quer dizer ao falar de liberdade no quinto parágrafo?",
+        "options": [
+          "Liberdade é apenas poder dirigir para onde quiser.",
+          "Liberdade também inclui ar limpo e segurança para pedestres.",
+          "Liberdade não deve existir nas cidades grandes."
+        ],
+        "answer": 1,
+        "explanation": "Ele escreve: 'freedom also means breathing clean air and crossing the street without fear'."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "No texto, 'ban' significa:",
+        "options": [
+          "permitir",
+          "proibir",
+          "construir"
+        ],
+        "answer": 1,
+        "explanation": "Em 'ban private cars from city centers', ban é proibir a entrada de carros particulares."
+      },
+      {
+        "kind": "inferência",
+        "prompt": "Por que o autor menciona ambulâncias e bombeiros?",
+        "options": [
+          "Para mostrar que alguns veículos precisam continuar entrando no centro.",
+          "Para dizer que eles causam o trânsito pesado.",
+          "Para defender que eles também sejam proibidos."
+        ],
+        "answer": 0,
+        "explanation": "Ele afirma que esses veículos 'must also be able to enter the center quickly', logo a regra precisa prever exceções."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "A expressão 'pros and cons' significa:",
+        "options": [
+          "ruas e praças",
+          "prós e contras",
+          "leis e regras"
+        ],
+        "answer": 1,
+        "explanation": "Em 'The pros and cons show...', a expressão resume as vantagens e desvantagens discutidas no ensaio."
+      }
+    ]
+  },
+  {
+    "id": "b2-4",
+    "section": "B2",
+    "title": "Museum Theft: Suspect Found Guilty After Long Trial",
+    "genre": "notícia",
+    "minutes": 6,
+    "paragraphs": [
+      {
+        "en": "A man has been found guilty of the theft of a famous painting from the city museum last year. The decision was announced by the court on Friday, after a trial that lasted almost three weeks. According to the police, the painting was taken during the night, when the building was closed. It has not been found yet, and the police believe it may have been sold abroad.",
+        "pt": "Um homem foi considerado culpado pelo roubo de uma pintura famosa do museu da cidade no ano passado. A decisão foi anunciada pelo tribunal na sexta-feira, após um julgamento que durou quase três semanas. Segundo a polícia, a pintura foi levada durante a noite, quando o prédio estava fechado. Ela ainda não foi encontrada, e a polícia acredita que pode ter sido vendida no exterior."
+      },
+      {
+        "en": "The suspect, a former museum worker, was arrested two months after the burglary. He is said to have used an old key that should have been returned when he left his job. A witness reported that she had seen him near the museum on the night of the crime. He denied the charge, however, and claimed that he had been at home with his family.",
+        "pt": "O suspeito, um ex-funcionário do museu, foi preso dois meses após o arrombamento. Diz-se que ele usou uma chave antiga que deveria ter sido devolvida quando ele saiu do emprego. Uma testemunha relatou que o tinha visto perto do museu na noite do crime. Ele negou a acusação, porém, e afirmou que estava em casa com sua família."
+      },
+      {
+        "en": "During the trial, the jury was shown video from a camera across the street. The pictures were not perfect, but a man in the suspect's coat could be seen carrying something large. It was also revealed that his bank account had received a large payment a week after the theft. The source of that money was never explained.",
+        "pt": "Durante o julgamento, foi exibido ao júri um vídeo de uma câmera do outro lado da rua. As imagens não eram perfeitas, mas um homem com o casaco do suspeito podia ser visto carregando algo grande. Também foi revelado que sua conta bancária havia recebido um grande pagamento uma semana após o roubo. A origem desse dinheiro nunca foi explicada."
+      },
+      {
+        "en": "The man's lawyer argued that the evidence was weak and that his client was innocent. 'No one saw his face, and no painting was found in his house,' she said. She also said that the police should have investigated other former workers as well. The judge replied that the jury had to consider all the evidence together, not each piece by itself.",
+        "pt": "A advogada do homem argumentou que as provas eram fracas e que seu cliente era inocente. 'Ninguém viu o rosto dele, e nenhuma pintura foi encontrada na casa dele', ela disse. Ela também disse que a polícia deveria ter investigado outros ex-funcionários também. O juiz respondeu que o júri tinha de considerar todas as provas juntas, não cada uma por si só."
+      },
+      {
+        "en": "In the end, the jury reached its decision in less than a day. The man was sentenced to six years in prison, although he may be released earlier for good behavior. The museum director said that security had been improved since the theft. New cameras have been installed, and every key is now checked by two workers at night.",
+        "pt": "No fim, o júri chegou à sua decisão em menos de um dia. O homem foi condenado a seis anos de prisão, embora possa ser liberado mais cedo por bom comportamento. A diretora do museu disse que a segurança foi melhorada desde o roubo. Novas câmeras foram instaladas, e cada chave agora é verificada por dois funcionários à noite."
+      },
+      {
+        "en": "For the city, the case is not completely closed. The painting, which is believed to be worth several million dollars, is still missing. 'We wish it would come back,' the director told reporters. 'If the man had understood how important this work is to our community, perhaps he would never have taken it.' Anyone with information is asked to contact the police.",
+        "pt": "Para a cidade, o caso não está completamente encerrado. A pintura, que se acredita valer vários milhões de dólares, continua desaparecida. 'Queríamos que ela voltasse', disse a diretora aos repórteres. 'Se o homem tivesse entendido como esta obra é importante para nossa comunidade, talvez nunca a tivesse levado.' Pede-se a qualquer pessoa com informações que entre em contato com a polícia."
+      }
+    ],
+    "glossary": [
+      {
+        "en": "guilty",
+        "pt": "culpado(a)"
+      },
+      {
+        "en": "trial",
+        "pt": "julgamento"
+      },
+      {
+        "en": "burglary",
+        "pt": "arrombamento, roubo com invasão"
+      },
+      {
+        "en": "charge",
+        "pt": "acusação formal"
+      },
+      {
+        "en": "jury",
+        "pt": "júri"
+      },
+      {
+        "en": "evidence",
+        "pt": "provas, evidências"
+      },
+      {
+        "en": "sentence (verb)",
+        "pt": "condenar a uma pena"
+      },
+      {
+        "en": "witness",
+        "pt": "testemunha"
+      }
+    ],
+    "questions": [
+      {
+        "kind": "ideia principal",
+        "prompt": "Qual é a notícia principal do texto?",
+        "options": [
+          "Um museu instalou câmeras novas.",
+          "Um ex-funcionário foi condenado pelo roubo de uma pintura famosa.",
+          "Uma pintura famosa foi encontrada no exterior."
+        ],
+        "answer": 1,
+        "explanation": "A abertura anuncia: 'A man has been found guilty of stealing a famous painting from the city museum'."
+      },
+      {
+        "kind": "detalhe",
+        "prompt": "Como o suspeito teria entrado no museu?",
+        "options": [
+          "Quebrando uma janela dos fundos.",
+          "Escondido dentro de uma caixa grande.",
+          "Usando uma chave antiga que deveria ter devolvido."
+        ],
+        "answer": 2,
+        "explanation": "O texto diz: 'He is said to have used an old key that should have been returned'."
+      },
+      {
+        "kind": "inferência",
+        "prompt": "Por que o pagamento na conta bancária foi importante para o caso?",
+        "options": [
+          "Porque sugeria que ele poderia ter vendido a pintura.",
+          "Porque provava que ele era inocente.",
+          "Porque pagou os custos do julgamento."
+        ],
+        "answer": 0,
+        "explanation": "O pagamento chegou 'a week after the theft' e sua origem 'was never explained', o que levantou suspeita de venda."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "No texto, 'evidence' significa:",
+        "options": [
+          "opiniões",
+          "provas",
+          "testemunhas"
+        ],
+        "answer": 1,
+        "explanation": "A advogada disse que 'the evidence was weak', referindo-se às provas apresentadas no julgamento."
+      },
+      {
+        "kind": "detalhe",
+        "prompt": "Qual foi a pena do homem condenado?",
+        "options": [
+          "Dois anos de prisão.",
+          "Seis anos de prisão.",
+          "Uma multa de vários milhões de dólares."
+        ],
+        "answer": 1,
+        "explanation": "O texto afirma: 'The man was sentenced to six years in prison'."
+      },
+      {
+        "kind": "inferência",
+        "prompt": "O que se pode concluir sobre a pintura roubada?",
+        "options": [
+          "Ela já voltou ao museu.",
+          "Ela foi destruída durante o roubo.",
+          "Ela continua desaparecida, apesar da condenação."
+        ],
+        "answer": 2,
+        "explanation": "O último parágrafo diz que a pintura 'is still missing' e que o caso 'is not completely closed'."
+      }
+    ]
+  },
+  {
+    "id": "b2-5",
+    "section": "B2",
+    "title": "The Last Lighthouse: A Small Film with a Big Heart",
+    "genre": "resenha",
+    "minutes": 6,
+    "paragraphs": [
+      {
+        "en": "Some films try to win the audience with loud action and expensive effects. The Last Lighthouse does the opposite. This quiet drama, directed by Maria Costa, tells the story of an old lighthouse keeper and the young woman who arrives to replace him. There are no villains and no explosions. Nevertheless, by the final scene, it is almost impossible not to cry.",
+        "pt": "Alguns filmes tentam conquistar o público com ação barulhenta e efeitos caros. The Last Lighthouse faz o oposto. Este drama silencioso, dirigido por Maria Costa, conta a história de um velho guardião de farol e da jovem que chega para substituí-lo. Não há vilões nem explosões. Mesmo assim, na cena final, é quase impossível não chorar."
+      },
+      {
+        "en": "The plot is simple, but it is never dull. For forty years, Elias has lived by himself by the sea, lighting the lamp every night for ships he will never meet. When Ana, a young engineer, comes to install an automatic system, he sees her as a danger. She, in turn, thinks he is a stubborn old man who refuses to accept change.",
+        "pt": "O enredo é simples, mas nunca é chato. Por quarenta anos, Elias viveu sozinho à beira-mar, acendendo a lâmpada todas as noites para navios que nunca conhecerá. Quando Ana, uma jovem engenheira, vem instalar um sistema automático, ele a vê como um perigo. Ela, por sua vez, acha que ele é um velho teimoso que se recusa a aceitar mudanças."
+      },
+      {
+        "en": "What makes the film gripping is the relationship between these two people. At first, their conversations are short and cold. Gradually, however, they begin to share meals, stories, and even jokes. The screenplay is full of small, honest details, and the actors never do too much. If the director had added a dramatic storm or a sudden accident, the story would have become predictable.",
+        "pt": "O que torna o filme envolvente é a relação entre essas duas pessoas. No início, as conversas deles são curtas e frias. Gradualmente, porém, eles começam a compartilhar refeições, histórias e até piadas. O roteiro é cheio de detalhes pequenos e honestos, e os atores nunca fazem demais. Se a diretora tivesse acrescentado uma tempestade dramática ou um acidente repentino, a história teria se tornado previsível."
+      },
+      {
+        "en": "The film is also stunning to look at. The sea changes color in almost every scene, and the soundtrack uses only a piano and the wind. Some viewers may find it slow, especially in the first half hour. In my view, being slow is the point. The movie asks us to pay attention to a way of life that is slowly being lost.",
+        "pt": "O filme também é deslumbrante de se ver. O mar muda de cor em quase todas as cenas, e a trilha sonora usa apenas um piano e o vento. Alguns espectadores podem achá-lo lento, especialmente na primeira meia hora. Na minha opinião, ser lento é justamente o ponto. O filme nos pede para prestar atenção a um modo de vida que está se perdendo aos poucos."
+      },
+      {
+        "en": "Is it a masterpiece? Perhaps not, but it is certainly underrated. It was shown in only a few theaters, and many people have never heard of it. That is sad, because its message about work, getting old, and respect feels deeply important today. Older workers are often treated as problems to be replaced, rather than as people whose knowledge still matters.",
+        "pt": "É uma obra-prima? Talvez não, mas certamente é subestimado. Foi exibido em apenas alguns cinemas, e muitas pessoas nunca ouviram falar dele. Isso é triste, porque sua mensagem sobre trabalho, envelhecer e respeito parece profundamente importante hoje. Trabalhadores mais velhos são frequentemente tratados como problemas a serem substituídos, e não como pessoas cujo conhecimento ainda importa."
+      },
+      {
+        "en": "In short, The Last Lighthouse is a moving, beautiful film that gives something back to patient viewers. It will not please viewers who want fast action, and its ending may seem too quiet for some. Even so, it is well worth watching. Watch it on a calm evening with someone you love. Few films say so much with so few words.",
+        "pt": "Em resumo, The Last Lighthouse é um filme emocionante e bonito, que retribui aos espectadores pacientes. Ele não agradará a espectadores que querem ação rápida, e seu final pode parecer silencioso demais para alguns. Mesmo assim, vale muito a pena assistir. Assista numa noite calma com alguém que você ama. Poucos filmes dizem tanto com tão poucas palavras."
+      }
+    ],
+    "glossary": [
+      {
+        "en": "lighthouse",
+        "pt": "farol"
+      },
+      {
+        "en": "villain",
+        "pt": "vilão"
+      },
+      {
+        "en": "explosion",
+        "pt": "explosão"
+      },
+      {
+        "en": "gripping",
+        "pt": "envolvente, que prende a atenção"
+      },
+      {
+        "en": "screenplay",
+        "pt": "roteiro (de filme)"
+      },
+      {
+        "en": "soundtrack",
+        "pt": "trilha sonora"
+      },
+      {
+        "en": "stunning",
+        "pt": "deslumbrante"
+      },
+      {
+        "en": "underrated",
+        "pt": "subestimado(a)"
+      }
+    ],
+    "questions": [
+      {
+        "kind": "ideia principal",
+        "prompt": "Qual é a avaliação geral do autor sobre o filme?",
+        "options": [
+          "É um filme emocionante e subestimado, que vale a pena ver.",
+          "É um filme de ação barulhento e caro.",
+          "É um filme previsível que ninguém deveria assistir."
+        ],
+        "answer": 0,
+        "explanation": "O autor o chama de 'a moving, beautifully acted film' e conclui que 'it is well worth watching'."
+      },
+      {
+        "kind": "detalhe",
+        "prompt": "Por que Ana chega ao farol na história?",
+        "options": [
+          "Para fugir de uma tempestade no mar.",
+          "Para instalar um sistema automático.",
+          "Para escrever um livro sobre Elias."
+        ],
+        "answer": 1,
+        "explanation": "O texto diz que Ana 'comes to install an automatic system'."
+      },
+      {
+        "kind": "inferência",
+        "prompt": "O que o autor sugere sobre trabalhadores mais velhos?",
+        "options": [
+          "Eles deveriam ser substituídos o mais rápido possível.",
+          "Eles não têm nada a ensinar aos mais jovens.",
+          "O conhecimento deles ainda tem valor e merece respeito."
+        ],
+        "answer": 2,
+        "explanation": "Ele critica tratar esses trabalhadores como 'problems to be replaced' em vez de pessoas 'whose knowledge still matters'."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "No texto, 'underrated' significa:",
+        "options": [
+          "subestimado, menos valorizado do que merece",
+          "muito famoso",
+          "proibido para menores"
+        ],
+        "answer": 0,
+        "explanation": "O filme foi exibido em poucos cinemas e poucos o conhecem, por isso o autor diz que 'it is certainly underrated'."
+      },
+      {
+        "kind": "detalhe",
+        "prompt": "O que a trilha sonora do filme usa?",
+        "options": [
+          "Uma grande orquestra.",
+          "Apenas piano e o som do vento.",
+          "Canções famosas de rock."
+        ],
+        "answer": 1,
+        "explanation": "O texto afirma: 'the soundtrack uses only a piano and the sound of the wind'."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "A palavra 'dull', no segundo parágrafo, significa:",
+        "options": [
+          "engraçado",
+          "curto",
+          "chato, sem interesse"
+        ],
+        "answer": 2,
+        "explanation": "Em 'The plot is simple, but it is never dull', o autor diz que o enredo nunca fica chato."
+      }
+    ]
+  },
+  {
+    "id": "b2-6",
+    "section": "B2",
+    "title": "Small Steps, Long Roads: How Investing Really Works",
+    "genre": "artigo",
+    "minutes": 7,
+    "paragraphs": [
+      {
+        "en": "Many people believe that investing is a way to get rich quick. Advertisements promise high profits in a few weeks, and social media is full of success stories. In reality, however, serious investing is usually slow and, at times, rather dull. The people who build wealth over a lifetime tend to follow a few simple principles with patience and care.",
+        "pt": "Muitas pessoas acreditam que investir é uma maneira de ficar rico rápido. Anúncios prometem lucros altos em poucas semanas, e as redes sociais estão cheias de histórias de sucesso. Na realidade, porém, investir a sério costuma ser lento e, às vezes, bem monótono. As pessoas que constroem riqueza ao longo da vida tendem a seguir alguns princípios simples com paciência e cuidado."
+      },
+      {
+        "en": "The first principle is to protect yourself before you try to grow your money. Financial advisors strongly recommend building an emergency fund first. If you lost your job tomorrow, that fund would pay your bills while you looked for new work. Without it, a single problem could make you sell your investments at the worst possible moment, turning a temporary loss into a permanent one.",
+        "pt": "O primeiro princípio é proteger-se antes de tentar fazer seu dinheiro crescer. Consultores financeiros recomendam fortemente construir primeiro um fundo de emergência. Se você perdesse o emprego amanhã, esse fundo pagaria suas contas enquanto você procurasse um novo trabalho. Sem ele, um único problema poderia fazer você vender seus investimentos no pior momento possível, transformando uma perda temporária em uma perda permanente."
+      },
+      {
+        "en": "The second principle is time. Thanks to compound interest, money that is invested early can grow far more than larger amounts invested late. A small monthly payment, repeated for thirty years, may become a comfortable nest egg. If a young worker had started saving at twenty-five instead of thirty-five, the difference could have been huge, even with exactly the same salary.",
+        "pt": "O segundo princípio é o tempo. Graças aos juros compostos, o dinheiro investido cedo pode crescer muito mais do que quantias maiores investidas tarde. Um pequeno pagamento mensal, repetido por trinta anos, pode se tornar uma reserva confortável. Se um jovem trabalhador tivesse começado a economizar aos vinte e cinco em vez de aos trinta e cinco, a diferença poderia ter sido enorme, mesmo com exatamente o mesmo salário."
+      },
+      {
+        "en": "The third principle is to diversify. Putting all your money into one stock is closer to a gamble than to an investment. A balanced portfolio, by contrast, spreads risk across different funds, bonds, and markets. When one part falls during a downturn, another part may remain steady. Diversification does not remove risk completely, but it makes a total loss far less likely.",
+        "pt": "O terceiro princípio é diversificar. Colocar todo o seu dinheiro em uma única ação está mais perto de uma aposta do que de um investimento. Uma carteira equilibrada, em contraste, espalha o risco por diferentes fundos, títulos e mercados. Quando uma parte cai durante uma crise, outra parte pode permanecer estável. A diversificação não elimina o risco completamente, mas torna uma perda total bem menos provável."
+      },
+      {
+        "en": "Finally, investors must learn to control their own behavior. Markets are volatile, and prices fluctuate from week to week. Being afraid often pushes people to sell when prices fall, whereas excitement makes them buy when prices rise. A written plan, reviewed once or twice a year, can prevent such mistakes. As Ana, a financial advisor, says, the market tests your patience more than your intelligence.",
+        "pt": "Por fim, os investidores precisam aprender a controlar o próprio comportamento. Os mercados são voláteis, e os preços flutuam de semana para semana. O medo frequentemente leva as pessoas a vender quando os preços caem, ao passo que a empolgação as faz comprar quando os preços sobem. Um plano escrito, revisado uma ou duas vezes por ano, pode evitar esses erros. Como diz Ana, uma consultora financeira, o mercado testa mais a sua paciência do que a sua inteligência."
+      },
+      {
+        "en": "None of this guarantees wealth, and anyone who promises guaranteed profits should not be trusted. Inflation, taxes, and bad luck can all reduce your earnings. Nevertheless, the main idea remains surprisingly simple: spend less than you earn, invest the difference regularly, and give it time. In the long run, small steps, repeated for years, usually do better than dramatic risks taken in a hurry.",
+        "pt": "Nada disso garante riqueza, e qualquer pessoa que promete lucros garantidos não deveria merecer confiança. Inflação, impostos e má sorte podem reduzir seus ganhos. Mesmo assim, a ideia principal continua surpreendentemente simples: gaste menos do que ganha, invista a diferença regularmente e dê tempo a ela. No longo prazo, passos pequenos, repetidos por anos, costumam ser melhores do que riscos dramáticos assumidos às pressas."
+      }
+    ],
+    "glossary": [
+      {
+        "en": "get rich quick",
+        "pt": "ficar rico rápido"
+      },
+      {
+        "en": "emergency fund",
+        "pt": "fundo de emergência"
+      },
+      {
+        "en": "compound interest",
+        "pt": "juros compostos"
+      },
+      {
+        "en": "nest egg",
+        "pt": "reserva de dinheiro guardada para o futuro"
+      },
+      {
+        "en": "diversify",
+        "pt": "diversificar"
+      },
+      {
+        "en": "portfolio",
+        "pt": "carteira de investimentos"
+      },
+      {
+        "en": "volatile",
+        "pt": "volátil, que muda muito"
+      },
+      {
+        "en": "downturn",
+        "pt": "queda, crise (econômica)"
+      },
+      {
+        "en": "advisor",
+        "pt": "consultor(a)"
+      }
+    ],
+    "questions": [
+      {
+        "kind": "ideia principal",
+        "prompt": "Qual é a ideia principal do artigo?",
+        "options": [
+          "Investir bem é um processo lento, baseado em princípios simples.",
+          "É fácil ficar rico em poucas semanas investindo.",
+          "Somente especialistas devem guardar dinheiro."
+        ],
+        "answer": 0,
+        "explanation": "O texto afirma que investir a sério 'is usually slow' e apresenta princípios simples seguidos 'with patience and discipline'."
+      },
+      {
+        "kind": "detalhe",
+        "prompt": "Para que serve o fundo de emergência, segundo o texto?",
+        "options": [
+          "Para comprar ações quando os preços sobem.",
+          "Para pagar as contas se a pessoa perder o emprego.",
+          "Para evitar pagar impostos sobre lucros."
+        ],
+        "answer": 1,
+        "explanation": "O fundo 'would pay your bills while you looked for new work' em caso de perda do emprego."
+      },
+      {
+        "kind": "inferência",
+        "prompt": "Por que começar a investir cedo faz tanta diferença?",
+        "options": [
+          "Porque jovens pagam menos impostos.",
+          "Porque os salários são maiores aos vinte e cinco anos.",
+          "Porque os juros compostos têm mais tempo para fazer o dinheiro crescer."
+        ],
+        "answer": 2,
+        "explanation": "O texto explica que, 'thanks to compound interest', o dinheiro investido cedo cresce muito mais ao longo do tempo."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "No texto, 'gamble' significa:",
+        "options": [
+          "aposta arriscada",
+          "plano seguro",
+          "pagamento mensal"
+        ],
+        "answer": 0,
+        "explanation": "Colocar tudo em uma ação 'is closer to a gamble than to an investment', ou seja, parece mais uma aposta."
+      },
+      {
+        "kind": "inferência",
+        "prompt": "O que se pode inferir sobre promessas de lucro garantido?",
+        "options": [
+          "Elas são comuns entre bons consultores.",
+          "Elas devem ser vistas com desconfiança.",
+          "Elas funcionam apenas para jovens trabalhadores."
+        ],
+        "answer": 1,
+        "explanation": "O autor alerta: 'anyone who promises guaranteed profits should not be trusted'."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "A expressão 'in the long run' significa:",
+        "options": [
+          "no longo prazo",
+          "correndo depressa",
+          "no último ano"
+        ],
+        "answer": 0,
+        "explanation": "Em 'In the long run, small steps... usually beat dramatic risks', fala-se do resultado ao longo de muitos anos."
+      }
+    ]
+  },
+  {
+    "id": "b2-7",
+    "section": "B2",
+    "title": "A Proposal Worth Discussing",
+    "genre": "e-mail formal",
+    "minutes": 6,
+    "paragraphs": [
+      {
+        "en": "Subject: Proposal for a New Training Program. Dear Ms. Parker, I am writing concerning the training program that we discussed last week. As you know, our company is planning to train forty new employees before the end of the year. We were pleased with the quality of your courses, and we would like to continue working with your team.",
+        "pt": "Assunto: Proposta para um novo programa de treinamento. Prezada Sra. Parker, escrevo a respeito do programa de treinamento que discutimos na semana passada. Como a senhora sabe, nossa empresa planeja treinar quarenta novos funcionários antes do fim do ano. Ficamos satisfeitos com a qualidade dos seus cursos e gostaríamos de continuar trabalhando com a sua equipe."
+      },
+      {
+        "en": "However, I must be honest about one difficulty. The price in your first proposal is higher than our budget allows. If we accepted those terms, we would have to reduce the number of training hours. That would be a serious drawback, because our new employees need the full program. I was wondering if we could find a compromise that works for both sides.",
+        "pt": "No entanto, preciso ser honesta sobre uma dificuldade. O preço da sua primeira proposta é mais alto do que nosso orçamento permite. Se aceitássemos essas condições, teríamos de reduzir o número de horas de treinamento. Isso seria uma desvantagem séria, porque nossos novos funcionários precisam do programa completo. Eu gostaria de saber se poderíamos encontrar um acordo que funcione para os dois lados."
+      },
+      {
+        "en": "Our counteroffer is as follows. We can sign a contract for two years instead of one, and we can pay the first part immediately. In return, we would ask for a discount of fifteen percent on the total price. We would also need the classes to take place online, since many employees work from home on Fridays. The final schedule could be confirmed at your convenience.",
+        "pt": "Nossa contraproposta é a seguinte. Podemos assinar um contrato de dois anos em vez de um, e podemos pagar a primeira parte imediatamente. Em troca, pediríamos um desconto de quinze por cento sobre o preço total. Também precisaríamos que as aulas acontecessem online, já que muitos funcionários trabalham de casa às sextas-feiras. O cronograma final poderia ser confirmado quando for conveniente para a senhora."
+      },
+      {
+        "en": "This arrangement would bring clear benefits to your company as well. A two-year contract gives you a steady income and a long-term client. Moreover, our employees have already recommended your courses to other departments. If the program is successful, it is highly likely that more teams will join next year. In other words, a smaller price now could lead to much larger business later.",
+        "pt": "Esse acordo também traria benefícios claros para a sua empresa. Um contrato de dois anos oferece uma renda estável e um cliente de longo prazo. Além disso, nossos funcionários já recomendaram seus cursos a outros departamentos. Se o programa for bem-sucedido, é muito provável que mais equipes participem no ano que vem. Em outras palavras, um preço menor agora poderia levar a negócios muito maiores depois."
+      },
+      {
+        "en": "I would be grateful if you could clarify two more points. First, are the course materials included in the price, or is there another payment for them? Second, if an employee misses a class, can it be rescheduled without another fee? Your answers to these questions will help me present the proposal to our director with confidence.",
+        "pt": "Ficaria grata se a senhora pudesse esclarecer mais dois pontos. Primeiro, os materiais do curso estão incluídos no preço ou há outro pagamento por eles? Segundo, se um funcionário perder uma aula, ela pode ser remarcada sem outra taxa? Suas respostas a essas perguntas me ajudarão a apresentar a proposta ao nosso diretor com confiança."
+      },
+      {
+        "en": "Thank you very much for your time and for considering our request. I apologize for any inconvenience, and I hope we can reach an agreement before the end of the month. Please feel free to follow up by email or to suggest a short meeting this week. I look forward to hearing from you. Kind regards, Ana Silva, Training Manager.",
+        "pt": "Muito obrigada pelo seu tempo e por considerar nosso pedido. Peço desculpas por qualquer inconveniente e espero que possamos chegar a um acordo antes do fim do mês. Fique à vontade para responder por e-mail ou sugerir uma reunião curta esta semana. Aguardo seu retorno. Atenciosamente, Ana Silva, Gerente de Treinamento."
+      }
+    ],
+    "glossary": [
+      {
+        "en": "concerning",
+        "pt": "a respeito de, sobre"
+      },
+      {
+        "en": "terms",
+        "pt": "condições (de um acordo)"
+      },
+      {
+        "en": "compromise",
+        "pt": "acordo em que os dois lados cedem um pouco"
+      },
+      {
+        "en": "counteroffer",
+        "pt": "contraproposta"
+      },
+      {
+        "en": "drawback",
+        "pt": "desvantagem"
+      },
+      {
+        "en": "at your convenience",
+        "pt": "quando for conveniente para você"
+      },
+      {
+        "en": "clarify",
+        "pt": "esclarecer"
+      },
+      {
+        "en": "reschedule",
+        "pt": "remarcar"
+      },
+      {
+        "en": "follow up",
+        "pt": "dar continuidade, responder/acompanhar"
+      },
+      {
+        "en": "kind regards",
+        "pt": "atenciosamente (despedida formal)"
+      }
+    ],
+    "questions": [
+      {
+        "kind": "ideia principal",
+        "prompt": "Qual é o objetivo principal do e-mail de Ana?",
+        "options": [
+          "Cancelar o programa de treinamento da empresa.",
+          "Negociar condições melhores para um programa de treinamento.",
+          "Pedir um emprego na empresa da Sra. Parker."
+        ],
+        "answer": 1,
+        "explanation": "Ana apresenta uma contraproposta e espera 'find a compromise that works for both sides'."
+      },
+      {
+        "kind": "detalhe",
+        "prompt": "O que Ana oferece em troca do desconto de quinze por cento?",
+        "options": [
+          "Um contrato de dois anos e pagamento imediato da primeira parte.",
+          "Aulas presenciais todos os dias da semana.",
+          "Um número menor de funcionários no curso."
+        ],
+        "answer": 0,
+        "explanation": "Ela escreve: 'We can sign a contract for two years instead of one, and we can pay the first part immediately'."
+      },
+      {
+        "kind": "inferência",
+        "prompt": "Por que Ana menciona que funcionários já recomendaram os cursos?",
+        "options": [
+          "Para reclamar da qualidade das aulas.",
+          "Para mostrar que o acordo pode gerar mais negócios no futuro.",
+          "Para pedir que os cursos sejam cancelados."
+        ],
+        "answer": 1,
+        "explanation": "Ela argumenta que um preço menor agora 'could lead to much larger business later'."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "No e-mail, 'counteroffer' significa:",
+        "options": [
+          "contraproposta",
+          "contrato assinado",
+          "desconto garantido"
+        ],
+        "answer": 0,
+        "explanation": "Em 'Our counteroffer is as follows', Ana apresenta a proposta alternativa da empresa dela."
+      },
+      {
+        "kind": "detalhe",
+        "prompt": "Quais são os dois pontos que Ana pede para esclarecer?",
+        "options": [
+          "O endereço da empresa e o nome do diretor.",
+          "Se os materiais estão incluídos e se aulas perdidas podem ser remarcadas.",
+          "O preço do aluguel e o horário do almoço."
+        ],
+        "answer": 1,
+        "explanation": "Ela pergunta se os materiais estão incluídos no preço e se uma aula perdida 'can be rescheduled without an extra fee'."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "A expressão 'I look forward to hearing from you' é usada para:",
+        "options": [
+          "dizer que não quer mais contato",
+          "pedir desculpas por um erro",
+          "encerrar o e-mail aguardando uma resposta"
+        ],
+        "answer": 2,
+        "explanation": "É uma fórmula formal de encerramento: Ana aguarda a resposta da Sra. Parker antes de assinar 'Kind regards'."
+      }
+    ]
+  },
+  {
+    "id": "b2-8",
+    "section": "B2",
+    "title": "The Garden That Measured the Rain",
+    "genre": "história",
+    "minutes": 7,
+    "paragraphs": [
+      {
+        "en": "When the community garden behind the library began to dry out, everyone blamed the summer heat. The tomatoes were small, the soil was hard, and the water bill kept rising. Ana, who volunteered there on Saturdays, was not convinced. 'Before we blame the weather,' she said, 'we should measure what is actually happening.'",
+        "pt": "Quando a horta comunitária atrás da biblioteca começou a secar, todo mundo culpou o calor do verão. Os tomates estavam pequenos, o solo estava duro e a conta de água não parava de subir. Ana, que era voluntária lá aos sábados, não estava convencida. 'Antes de culparmos o tempo', ela disse, 'deveríamos medir o que está realmente acontecendo.'"
+      },
+      {
+        "en": "With two teenagers from the neighborhood, she planned a simple experiment. They placed containers in different parts of the garden to collect rain, and they measured the soil every morning for a month. The teenagers recorded the data in a notebook and later analyzed it on a computer. At first, the results seemed to show nothing strange.",
+        "pt": "Com dois adolescentes do bairro, ela planejou um experimento simples. Eles colocaram recipientes em diferentes partes da horta para coletar chuva e mediram o solo todas as manhãs durante um mês. Os adolescentes registraram os dados em um caderno e depois os analisaram em um computador. No início, os resultados pareciam não mostrar nada estranho."
+      },
+      {
+        "en": "Then a strong trend appeared. One corner of the garden received far less water than the others, even on rainy days. The average there was roughly half of what the rest of the garden received. The teenagers observed the area carefully and soon found the cause. A new building across the street was stopping the rain whenever the wind blew from the east.",
+        "pt": "Então uma tendência forte apareceu. Um canto da horta recebia bem menos água do que os outros, mesmo em dias de chuva. A média ali era aproximadamente metade do que o resto da horta recebia. Os adolescentes observaram a área com cuidado e logo encontraram a causa. Um prédio novo do outro lado da rua estava impedindo a chuva sempre que o vento soprava do leste."
+      },
+      {
+        "en": "There was another surprise. The people in the garden had been watering every plant in exactly the same way, although some plants needed much less water than others. If they had known this earlier, they would not have wasted so much water. Ana wished she had started measuring years before. Evidence, she told the teenagers, is more useful than a strong opinion.",
+        "pt": "Houve outra surpresa. As pessoas da horta vinham regando todas as plantas exatamente do mesmo jeito, embora algumas plantas precisassem de bem menos água do que outras. Se eles tivessem sabido disso mais cedo, não teriam desperdiçado tanta água. Ana desejou ter começado a medir anos antes. Evidências, ela disse aos adolescentes, são mais úteis do que uma opinião forte."
+      },
+      {
+        "en": "The group presented its findings at a neighborhood meeting, using charts that the teenagers had made themselves. Some older members were skeptical at first. Nevertheless, the data were significant, and the proposed changes were cheap. The driest corner was given plants that love the sun, and a simple system was installed to save rain from the library roof.",
+        "pt": "O grupo apresentou suas descobertas em uma reunião do bairro, usando gráficos que os próprios adolescentes tinham feito. Alguns membros mais velhos ficaram céticos no início. Mesmo assim, os dados eram significativos, e as mudanças propostas eram baratas. O canto mais seco recebeu plantas que amam o sol, e um sistema simples foi instalado para guardar a chuva do telhado da biblioteca."
+      },
+      {
+        "en": "By the end of the summer, the garden was green again, and the water bill had fallen by almost a third. More importantly, the two teenagers had learned how research really works. It does not always begin in a laboratory with expensive machines. Sometimes it begins with a question, a notebook, and the patience to observe the world carefully, one measurement at a time.",
+        "pt": "No fim do verão, a horta estava verde de novo, e a conta de água tinha caído quase um terço. Mais importante ainda, os dois adolescentes tinham aprendido como a pesquisa realmente funciona. Ela nem sempre começa em um laboratório com máquinas caras. Às vezes começa com uma pergunta, um caderno e a paciência de observar o mundo com cuidado, uma medição de cada vez."
+      }
+    ],
+    "glossary": [
+      {
+        "en": "soil",
+        "pt": "solo, terra"
+      },
+      {
+        "en": "experiment",
+        "pt": "experimento"
+      },
+      {
+        "en": "data",
+        "pt": "dados"
+      },
+      {
+        "en": "trend",
+        "pt": "tendência"
+      },
+      {
+        "en": "average",
+        "pt": "média"
+      },
+      {
+        "en": "roughly",
+        "pt": "aproximadamente"
+      },
+      {
+        "en": "evidence",
+        "pt": "evidências, provas"
+      },
+      {
+        "en": "findings",
+        "pt": "descobertas, resultados de uma pesquisa"
+      },
+      {
+        "en": "skeptical",
+        "pt": "cético(a)"
+      },
+      {
+        "en": "measurement",
+        "pt": "medição"
+      }
+    ],
+    "questions": [
+      {
+        "kind": "ideia principal",
+        "prompt": "Qual é a ideia principal da história?",
+        "options": [
+          "Hortas comunitárias sempre gastam muita água.",
+          "Medir e observar com cuidado ajuda a resolver problemas reais.",
+          "Adolescentes não se interessam por ciência."
+        ],
+        "answer": 1,
+        "explanation": "Ana propõe medir antes de culpar o tempo, e o experimento revela as causas do problema da horta."
+      },
+      {
+        "kind": "detalhe",
+        "prompt": "Por que um canto da horta recebia menos água da chuva?",
+        "options": [
+          "Porque um prédio novo bloqueava a chuva quando o vento vinha do leste.",
+          "Porque ninguém regava aquele canto.",
+          "Porque o solo daquele canto era feito de pedra."
+        ],
+        "answer": 0,
+        "explanation": "O texto diz que o prédio 'was blocking the rain whenever the wind blew from the east'."
+      },
+      {
+        "kind": "inferência",
+        "prompt": "O que se pode inferir sobre os jardineiros mais velhos na reunião?",
+        "options": [
+          "Eles aceitaram os dados imediatamente, sem perguntas.",
+          "Eles ficaram céticos no início, mas as evidências os convenceram.",
+          "Eles proibiram qualquer mudança na horta."
+        ],
+        "answer": 1,
+        "explanation": "Eles estavam 'skeptical at first', mas 'the data were significant' e as mudanças foram adotadas."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "No texto, 'trend' significa:",
+        "options": [
+          "tendência, padrão que aparece nos dados",
+          "tempestade forte",
+          "ferramenta de jardim"
+        ],
+        "answer": 0,
+        "explanation": "Em 'a clear trend appeared', os dados mostraram um padrão: um canto recebia bem menos água."
+      },
+      {
+        "kind": "detalhe",
+        "prompt": "O que aconteceu com a conta de água no fim do verão?",
+        "options": [
+          "Ela subiu quase um terço.",
+          "Ela continuou exatamente igual.",
+          "Ela caiu quase um terço."
+        ],
+        "answer": 2,
+        "explanation": "O texto afirma: 'the water bill had fallen by almost a third'."
+      },
+      {
+        "kind": "vocabulário",
+        "prompt": "A palavra 'roughly', em 'roughly half', significa:",
+        "options": [
+          "exatamente",
+          "aproximadamente",
+          "raramente"
+        ],
+        "answer": 1,
+        "explanation": "A média daquele canto era 'roughly half' da do resto, ou seja, cerca de metade, aproximadamente."
+      }
+    ]
+  }
+]

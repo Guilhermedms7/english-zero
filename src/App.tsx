@@ -14,6 +14,9 @@ const VocabPage = lazy(() => import('./pages/LibraryPages').then((m) => ({ defau
 const GrammarPage = lazy(() => import('./pages/LibraryPages').then((m) => ({ default: m.GrammarPage })));
 const ExamPage = lazy(() => import('./pages/ExamPage'));
 const SettingsPage = lazy(() => import('./pages/SettingsPage'));
+const DiagnosticPage = lazy(() => import('./pages/DiagnosticPage'));
+const ReadingPage = lazy(() => import('./pages/ReadingPage'));
+const ProjectPage = lazy(() => import('./pages/ProjectPage'));
 import { useProgress } from './context/ProgressContext';
 import { Zap } from 'lucide-react';
 
@@ -71,6 +74,12 @@ export default function App() {
           <Route path="/gramatica" element={<GrammarPage />} />
           <Route path="/simulado" element={<ExamPage />} />
           <Route path="/configuracoes" element={<SettingsPage />} />
+          <Route path="/diagnostico" element={<DiagnosticPage />} />
+          <Route path="/desbloquear/:section" element={<DiagnosticPage />} />
+          <Route path="/desbloquear-modulo/:moduleId" element={<DiagnosticPage />} />
+          <Route path="/leitura" element={<ReadingPage />} />
+          <Route path="/leitura/:textId" element={<ReadingPage />} />
+          <Route path="/projeto/:section" element={<ProjectPage />} />
           <Route path="*" element={<TrailPage />} />
         </Routes>
         </Suspense>

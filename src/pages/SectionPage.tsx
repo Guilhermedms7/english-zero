@@ -96,6 +96,12 @@ export default function SectionPage() {
           )}
         </div>
         <p className="mt-3 text-xs text-ink-400">{mod.vocabCount} palavras novas · {mod.subtitle}</p>
+        {!unlocked && (
+          <Link to={`/desbloquear-modulo/${mod.id}`}
+            className="mt-3 inline-flex items-center gap-2 rounded-full bg-honey-100 px-4 py-2 text-sm font-bold text-ink-900 hover:bg-honey-200">
+            <Lock size={14} /> Fazer teste para desbloquear este módulo
+          </Link>
+        )}
       </article>
     );
   };
@@ -130,6 +136,25 @@ export default function SectionPage() {
           </Link>
         ) : null}
       </header>
+
+{section !== 'A1' && !progress.sectionUnlocks.includes(section) && !progress.settings.unlockAll && p.done === 0 && (
+        <div className="card mt-6 flex flex-wrap items-center justify-between gap-4 p-5">
+          <p className="max-w-xl text-sm">
+            <strong>Seção ainda bloqueada?</strong> Você pode ver todos os módulos abaixo.
+            Para abrir as lições direto, faça a prova do nível anterior (nota mínima de 85%).
+          </p>
+          <Link to={`/desbloquear/${section.toLowerCase()}`} className="btn-primary">
+            Fazer prova para desbloquear o {section}
+          </Link>
+        </div>
+      )}
+
+      <div className="mt-6 flex flex-wrap gap-3">
+        <Link to={`/leitura?secao=${section}`} className="btn-soft">Leitura e escuta do {section}</Link>
+        <Link to={`/projeto/${section.toLowerCase()}`} className="btn-soft">
+          Projeto da seção{progress.projectsDone.includes(section) ? ' · concluído ✓' : ''}
+        </Link>
+      </div>
 
       {/* Barra fixa: troca de seção (página) + busca nesta seção */}
       <div className="sticky top-16 z-20 -mx-4 mt-6 bg-white/90 px-4 py-3 backdrop-blur dark:bg-ink-950/90">
