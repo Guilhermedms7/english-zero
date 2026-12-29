@@ -67,7 +67,7 @@ export function ChoiceExercise({ prompt, audio, audioSequence, options, answer, 
   return (
     <div className="pop">
       <div className="flex items-start gap-3">
-        <p className="flex-1 text-lg font-bold">{prompt}</p>
+        <p className="flex-1 text-xl font-extrabold leading-snug">{prompt}</p>
         {audio && <span className="flex gap-2"><AudioBtn text={audio} /><AudioBtn text={audio} slow /></span>}
         {audioSequence && <span className="flex gap-2"><AudioBtn sequence={audioSequence} label="Ouvir a soletração" /><AudioBtn sequence={audioSequence} slow label="Ouvir a soletração devagar" /></span>}
       </div>
@@ -92,12 +92,12 @@ export function ChoiceExercise({ prompt, audio, audioSequence, options, answer, 
         })}
       </div>
       {errors === 1 && !solved && (
-        <p className="pop mt-4 flex items-center gap-2 rounded-2xl bg-coral-100 px-4 py-3 font-bold text-coral-700 dark:bg-coral-700/25 dark:text-coral-200">
+        <p className="pop -mx-4 mt-6 flex items-center gap-3 bg-coral-100 px-5 py-5 text-base font-extrabold text-coral-700 dark:bg-coral-700/25 dark:text-coral-200 sm:rounded-3xl">
           <Lightbulb size={18} /> Quase! Pense de novo — a resposta certa continua aí. Errar custa um pouquinho de XP, mas faz parte.
         </p>
       )}
       {solved && (
-        <p className="pop mt-4 flex items-start gap-2 rounded-2xl bg-leaf-100 px-4 py-3 font-bold text-leaf-800 dark:bg-leaf-800/40 dark:text-leaf-200">
+        <p className="pop -mx-4 mt-6 flex items-start gap-3 bg-leaf-100 px-5 py-5 text-base font-extrabold text-leaf-800 dark:bg-leaf-800/40 dark:text-leaf-200 sm:rounded-3xl">
           <Check className="mt-0.5 shrink-0 text-leaf-600" strokeWidth={3.5} />
           <span>{errors === 0 ? 'Perfeito! ' : 'Isso! '}{explanation}</span>
         </p>
@@ -129,7 +129,7 @@ function TypingExercise({ practice, onSolved }: { practice: Extract<Practice, { 
 
   return (
     <div className="pop">
-      <p className="text-lg font-bold">{practice.prompt}</p>
+      <p className="text-xl font-extrabold leading-snug">{practice.prompt}</p>
       <div className="mt-5 flex gap-3">
         <input
           value={value}
@@ -178,7 +178,7 @@ function BlocksExercise({ practice, onSolved }: { practice: Extract<Practice, { 
 
   return (
     <div className="pop">
-      <p className="text-lg font-bold">{practice.prompt}</p>
+      <p className="text-xl font-extrabold leading-snug">{practice.prompt}</p>
       <div className="mt-5 flex min-h-16 flex-wrap items-center gap-2 rounded-2xl border-b-2 border-ink-200 p-3 dark:border-ink-700">
         {chosen.length === 0 && <span className="px-2 text-sm text-ink-400">Toque nas palavras na ordem certa…</span>}
         {chosen.map((bi, pos) => (
@@ -213,7 +213,7 @@ function BlocksExercise({ practice, onSolved }: { practice: Extract<Practice, { 
   );
 }
 
-export function ProgressBar({ value, max, barClass = 'bg-leaf-400', trackClass = 'bg-ink-200 dark:bg-ink-800' }: { value: number; max: number; barClass?: string; trackClass?: string }) {
+export function ProgressBar({ value, max, barClass = 'bg-grape-500', trackClass = 'bg-ink-200 dark:bg-ink-800' }: { value: number; max: number; barClass?: string; trackClass?: string }) {
   const pct = max === 0 ? 0 : Math.min(100, Math.round((value / max) * 100));
   return (
     <div className={`h-4 overflow-hidden rounded-full ${trackClass}`} role="progressbar" aria-valuenow={pct}>

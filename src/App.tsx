@@ -42,36 +42,41 @@ export default function App() {
   const [moreOpen, setMoreOpen] = useState(false);
   const { pathname } = useLocation();
   const onTrail = pathname === '/' || pathname.startsWith('/trilha/');
+  const focused = pathname.startsWith('/licao/') || pathname.startsWith('/dialogo/');
   return (
     <div className="min-h-screen">
-      <header className="sticky top-0 z-40 border-b-2 border-ink-200 bg-white/95 backdrop-blur dark:border-ink-800 dark:bg-ink-950/95">
+      {!focused && (<header className="sticky top-0 z-40 border-b-2 border-ink-200 bg-white/95 backdrop-blur dark:border-ink-800 dark:bg-ink-950/95 md:pl-[84px]">
         <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3">
-          <NavLink to="/" className="font-display text-2xl font-black tracking-tight">
-            english<span className="text-leaf-500">-zero</span>
+          <NavLink to="/" className="shrink-0 whitespace-nowrap font-display text-2xl font-black tracking-tight">
+            english<span className="text-coral-500">-zero</span>
           </NavLink>
-          <nav className="ml-auto hidden items-center gap-1 md:flex">
-            {NAV.map(({ to, label }) => (
-              <NavLink key={to} to={to} end={to === '/'}
-                className={({ isActive }) => `rounded-2xl border-2 px-3.5 py-2 text-sm font-extrabold uppercase tracking-wide transition ${(to === '/' ? onTrail : isActive) ? 'border-sky2-300 bg-sky2-100 text-sky2-700 dark:border-sky2-700 dark:bg-sky2-700/30 dark:text-sky2-300' : 'border-transparent text-ink-400 hover:bg-ink-100 dark:text-ink-300 dark:hover:bg-ink-800'}`}>
-                {label}
-              </NavLink>
-            ))}
-          </nav>
-          <div className="ml-auto flex items-center gap-1.5 md:ml-2" aria-label="Seu progresso">
+          <div className="ml-auto flex items-center gap-1.5" aria-label="Seu progresso">
             <span className="chip px-2.5 py-2 text-base text-tang-500" title="Dias seguidos de estudo">
               <Flame size={20} fill="currentColor" /> {streak}
             </span>
             <span className="chip px-2.5 py-2 text-base text-honey-500" title="XP total">
               <Zap size={20} fill="currentColor" /> {progress.xp}
             </span>
-            <span className="chip hidden px-2.5 py-2 text-base text-leaf-600 sm:inline-flex" title="Meta de hoje">
+            <span className="chip hidden px-2.5 py-2 text-base text-grape-600 sm:inline-flex" title="Meta de hoje">
               <Target size={20} /> {todayXp}/{progress.settings.dailyGoalXp}
             </span>
           </div>
         </div>
-      </header>
+      </header>)}
 
-      <main className="pt-6">
+      {!focused && (
+        <nav aria-label="Navegação lateral" className="fixed inset-y-0 left-0 z-40 hidden w-[84px] flex-col items-center gap-1 border-r-2 border-ink-200 bg-white py-4 dark:border-ink-800 dark:bg-ink-950 md:flex">
+          <NavLink to="/" aria-label="english-zero — início" className="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-grape-600 font-display text-xl font-black text-white shadow-[0_4px_0_0_#4c1d95]">e<span className="text-coral-300">0</span></NavLink>
+          {NAV.map(({ to, label, icon: Icon }) => (
+            <NavLink key={to} to={to} end={to === '/'}
+              className={({ isActive }) => `flex w-[68px] flex-col items-center gap-1 rounded-2xl border-2 px-1 py-2.5 text-[10px] font-extrabold uppercase tracking-wide transition ${(to === '/' ? onTrail : isActive) ? 'border-grape-300 bg-grape-100 text-grape-700 dark:border-grape-700 dark:bg-grape-700/30 dark:text-grape-200' : 'border-transparent text-ink-400 hover:bg-ink-100 dark:text-ink-300 dark:hover:bg-ink-800'}`}>
+              <Icon size={26} strokeWidth={2.5} /> {label}
+            </NavLink>
+          ))}
+        </nav>
+      )}
+
+      <main className={focused ? '' : 'pt-5 md:pl-[84px]'}>
         <Suspense fallback={<div className="mx-auto max-w-2xl px-4 py-16 text-center"><p>Carregando…</p></div>}>
         <Routes>
           <Route path="/" element={<TrailPage />} />
@@ -96,33 +101,33 @@ export default function App() {
         </Suspense>
       </main>
 
-      {moreOpen && (
+      {!focused && moreOpen && (
         <div className="fixed inset-x-0 bottom-[68px] z-40 border-t-2 border-ink-200 bg-white backdrop-blur dark:border-ink-800 dark:bg-ink-900/95 md:hidden">
           <div className="grid grid-cols-4">
             {MOBILE_MORE.map(({ to, label, icon: Icon }) => (
               <NavLink key={to} to={to} onClick={() => setMoreOpen(false)}
-                className={({ isActive }) => `flex flex-col items-center gap-1 py-3 text-[11px] font-bold ${isActive ? 'text-sky2-600 dark:text-sky2-300' : 'text-ink-400'}`}>
-                <Icon size={20} /> {label}
+                className={({ isActive }) => `flex flex-col items-center gap-1 py-3 text-[11px] font-bold ${isActive ? 'text-grape-600 dark:text-grape-300' : 'text-ink-400'}`}>
+                <Icon size={24} strokeWidth={2.5} /> {label}
               </NavLink>
             ))}
           </div>
         </div>
       )}
-      <nav aria-label="Navegação principal" className="fixed inset-x-0 bottom-0 z-40 border-t-2 border-ink-200 bg-white backdrop-blur dark:border-ink-800 dark:bg-ink-900/95 md:hidden">
+      {!focused && (<nav aria-label="Navegação principal" className="fixed inset-x-0 bottom-0 z-40 border-t-2 border-ink-200 bg-white backdrop-blur dark:border-ink-800 dark:bg-ink-900/95 md:hidden">
         <div className="grid grid-cols-5">
           {MOBILE_MAIN.map(({ to, label, icon: Icon }) => (
             <NavLink key={to} to={to} end={to === '/'} onClick={() => setMoreOpen(false)}
-              className={({ isActive }) => `flex flex-col items-center gap-1 py-3 text-[11px] font-bold ${(to === '/' ? onTrail : isActive) ? 'text-sky2-600 dark:text-sky2-300' : 'text-ink-400'}`}>
-              <Icon size={20} /> {label}
+              className={({ isActive }) => `flex flex-col items-center gap-1 py-3 text-[11px] font-bold ${(to === '/' ? onTrail : isActive) ? 'text-grape-600 dark:text-grape-300' : 'text-ink-400'}`}>
+              <Icon size={24} strokeWidth={2.5} /> {label}
             </NavLink>
           ))}
           <button type="button" aria-expanded={moreOpen} aria-label="Mais destinos"
             onClick={() => setMoreOpen((v) => !v)}
-            className={`flex flex-col items-center gap-1 py-3 text-[11px] font-bold ${moreOpen || MOBILE_MORE.some(({ to }) => pathname === to) ? 'text-sky2-600 dark:text-sky2-300' : 'text-ink-400'}`}>
-            <Ellipsis size={20} /> Mais
+            className={`flex flex-col items-center gap-1 py-3 text-[11px] font-bold ${moreOpen || MOBILE_MORE.some(({ to }) => pathname === to) ? 'text-grape-600 dark:text-grape-300' : 'text-ink-400'}`}>
+            <Ellipsis size={24} strokeWidth={2.5} /> Mais
           </button>
         </div>
-      </nav>
+      </nav>)}
     </div>
   );
 }
