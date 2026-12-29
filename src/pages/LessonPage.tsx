@@ -186,7 +186,7 @@ export default function LessonPage() {
         )}
       </div>
 
-      <div className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-ink-200 bg-[#f1f0fb]/95 backdrop-blur dark:border-ink-800 dark:bg-ink-950/95">
+      <div className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-ink-200 bg-[#eef2ff]/95 backdrop-blur dark:border-ink-800 dark:bg-ink-950/95">
         <div className="mx-auto flex max-w-2xl items-center justify-between gap-3 px-4 py-4">
         <button type="button" className="btn-soft" disabled={stepIdx === 0} onClick={() => setStepIdx(stepIdx - 1)}>
           <ArrowLeft size={17} /> Voltar

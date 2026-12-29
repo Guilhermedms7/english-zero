@@ -49,7 +49,7 @@ function ReadingLibrary() {
         {SECTIONS.map(({ id }) => (
           <button key={id} type="button" aria-pressed={id === section}
             onClick={() => setParams({ secao: id })}
-            className={`chip px-4 py-2 text-sm ${id === section ? 'bg-grape-600 text-white shadow-[0_3px_0_0_#4c1d95]' : 'border-2 border-b-4 border-ink-200 bg-white text-ink-500 dark:border-ink-700 dark:bg-ink-900 dark:text-ink-300'}`}>
+            className={`chip px-4 py-2 text-sm ${id === section ? 'bg-grape-600 text-white shadow-[0_3px_0_0_#312e81]' : 'border-2 border-b-4 border-ink-200 bg-white text-ink-500 dark:border-ink-700 dark:bg-ink-900 dark:text-ink-300'}`}>
             {id}
           </button>
         ))}
