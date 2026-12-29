@@ -4,6 +4,8 @@ import { useProgress } from '../context/ProgressContext';
 import { skillMetrics } from '../lib/skills';
 import { ProgressBar } from './ui';
 
+const COLORS = ['text-coral-500', 'text-grape-500', 'text-sky2-500', 'text-tang-500', 'text-leaf-500', 'text-honey-500'];
+const BARS = ['bg-coral-400', 'bg-grape-400', 'bg-sky2-400', 'bg-tang-400', 'bg-leaf-400', 'bg-honey-400'];
 const ICONS: Record<string, typeof BookOpen> = {
   leitura: BookOpen, escuta: Headphones, escrita: PenLine,
   fala: Mic, vocabulario: Layers, gramatica: SpellCheck,
@@ -15,18 +17,18 @@ export default function SkillPanel() {
   const metrics = skillMetrics(progress);
   return (
     <section aria-label="Progresso por habilidade" className="mt-10">
-      <h2 className="font-display text-3xl font-extrabold">Progresso por habilidade</h2>
+      <h2 className="font-display text-3xl font-black">Progresso por habilidade</h2>
       <p className="mt-1 text-ink-500 dark:text-ink-300">
         O que cada número mede — e o que ele não mede. Sem dado, o painel mostra vazio, sem inventar.
       </p>
       <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {metrics.map((m) => {
+        {metrics.map((m, mi) => {
           const Icon = ICONS[m.id] ?? BookOpen;
           const empty = m.done === 0;
           return (
             <article key={m.id} className="card p-5">
-              <div className="flex items-center gap-2 font-bold">
-                <Icon size={18} className="text-coral-500" /> {m.label}
+              <div className="flex items-center gap-2 font-extrabold">
+                <Icon size={22} className={COLORS[mi % COLORS.length]} /> {m.label}
               </div>
               {empty ? (
                 <p className="mt-3 text-sm text-ink-500 dark:text-ink-300">{m.emptyHint}</p>
@@ -36,12 +38,12 @@ export default function SkillPanel() {
                     {m.done}{m.total > 0 && <span className="text-base text-ink-400"> / {m.total}</span>}
                     <span className="ml-2 text-sm font-bold text-ink-400">{m.unit}</span>
                   </p>
-                  {m.total > 0 && <div className="mt-2"><ProgressBar value={m.done} max={m.total} /></div>}
+                  {m.total > 0 && <div className="mt-2"><ProgressBar value={m.done} max={m.total} barClass={BARS[mi % BARS.length]} /></div>}
                 </>
               )}
               <p className="mt-3 text-xs leading-relaxed text-ink-400">{m.measures}</p>
               {m.id === 'leitura' && (
-                <Link to="/leitura" className="mt-3 inline-block text-sm font-bold text-coral-500 hover:underline">
+                <Link to="/leitura" className="mt-3 inline-block text-sm font-extrabold uppercase tracking-wide text-sky2-600 hover:underline dark:text-sky2-300">
                   Abrir biblioteca de leitura
                 </Link>
               )}
