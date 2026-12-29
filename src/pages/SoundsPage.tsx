@@ -18,17 +18,17 @@ export default function SoundsPage() {
 
   return (
     <div className="mx-auto max-w-5xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-sky2-600">
         <ArrowLeft size={16} /> Trilha
       </Link>
-      <h1 className="mt-3 font-display text-4xl font-extrabold">Sons que pegam o brasileiro</h1>
+      <h1 className="mt-3 font-display text-4xl font-black">Sons que pegam o brasileiro</h1>
       <p className="mt-2 max-w-2xl text-ink-500 dark:text-ink-300">
         Não é sobre “falar sem sotaque”: é sobre ser entendido. Estes são os sons que o português não tem
         (ou faz diferente) e que mais causam mal-entendido.
       </p>
 
       <section className="card mt-8 p-6 sm:p-8">
-        <h2 className="flex items-center gap-2 font-display text-2xl font-bold"><Ear className="text-coral-500" /> Ouça e diferencie</h2>
+        <h2 className="flex items-center gap-2 font-display text-2xl font-black"><Ear className="text-coral-500" /> Ouça e diferencie</h2>
         <p className="mt-1 text-sm text-ink-500 dark:text-ink-300">Par mínimo de: {quiz.group.title}</p>
         <div className="mt-5">
           <ChoiceExercise
@@ -48,7 +48,7 @@ export default function SoundsPage() {
         {SOUND_GROUPS.map((g) => (
           <article key={g.id} className="card p-6">
             <p className="chip bg-ink-900 text-white dark:bg-ink-100 dark:text-ink-900">{g.ipa}</p>
-            <h2 className="mt-3 font-display text-2xl font-bold">{g.title}</h2>
+            <h2 className="mt-3 font-display text-2xl font-black">{g.title}</h2>
             <p className="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-200">{g.explainPt}</p>
             <p className="mt-3 rounded-2xl bg-honey-100 p-3 text-sm font-medium text-ink-800">👄 {g.mouthTip}</p>
             <div className="mt-4 space-y-2">
