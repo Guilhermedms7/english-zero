@@ -2,25 +2,19 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 import type { Progress, ReviewGrade, Settings } from '../types';
 import { scheduleReview, todayISO } from '../lib/core';
 import { MODULES, lessonKey } from '../data/curriculum';
+import { DEFAULT_SETTINGS, emptyProgress, normalizeProgress } from '../lib/progress';
+
+export { DEFAULT_SETTINGS };
 
 const KEY = 'english-zero-progress-v1';
 
-export const DEFAULT_SETTINGS: Settings = {
-  theme: 'light', voice: 'en-US', rate: 1, showTranslation: false,
-  unlockAll: false, dailyGoalXp: 50, newCardsPerDay: 20,
-};
-const EMPTY: Progress = {
-  xp: 0, completedLessons: [], completedDialogues: [], srs: {}, studyDays: [],
-  xpByDay: {}, newCardsDay: todayISO(), newCardsCount: 0, examBest: {},
-  settings: DEFAULT_SETTINGS,
-};
+const EMPTY: Progress = emptyProgress();
 
 function load(): Progress {
   try {
     const raw = localStorage.getItem(KEY);
     if (!raw) return EMPTY;
-    const p = JSON.parse(raw) as Partial<Progress>;
-    return { ...EMPTY, ...p, settings: { ...DEFAULT_SETTINGS, ...(p.settings ?? {}) } };
+    return normalizeProgress(JSON.parse(raw)) ?? EMPTY;
   } catch { return EMPTY; }
 }
 
@@ -87,7 +81,7 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
       ...p, examBest: { ...p.examBest, [kind]: Math.max(p.examBest[kind] ?? 0, pct) },
     })),
     resetAll: () => setProgress({ ...EMPTY, settings: progress.settings }),
-    importProgress: (p) => setProgress({ ...EMPTY, ...p, settings: { ...DEFAULT_SETTINGS, ...p.settings } }),
+    importProgress: (p) => { const n = normalizeProgress(p); if (n) setProgress(n); },
     isLessonDone: (moduleId, lessonIdx) => progress.completedLessons.includes(lessonKey(moduleId, lessonIdx)),
     isModuleDone: (moduleId) => {
       const mod = MODULES.find((m) => m.id === moduleId);
