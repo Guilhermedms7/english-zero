@@ -406,7 +406,7 @@ export default function SectionPage() {
                 <div className="ez-progress mt-2" role="progressbar" aria-valuenow={p.done} aria-valuemin={0} aria-valuemax={p.total} aria-label="Progresso para concluir o curso">
                   <div className="ez-progress-fill" style={{ width: `${p.pct}%` }} />
                 </div>
-                <Link to="/simulados" className="ez-btn-quiet ez-btn-sm mt-5 w-full">Abrir simulados</Link>
+                <Link to="/simulado" className="ez-btn-quiet ez-btn-sm mt-5 w-full">Abrir simulados</Link>
               </>
             )}
           </section>
