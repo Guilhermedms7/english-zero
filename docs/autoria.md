@@ -226,3 +226,17 @@ duplica item de nenhum módulo anterior (conferir com script global).
 - **M78** viver fora: choque cultural, expressões idiomáticas comuns, identidade e pertencimento.
 - **M79** simulado B2: leitura, escuta, escrita argumentativa curta e fala — sem aval oficial.
 - **M80** projeto final e formatura B2: Ana mentora uma recém-chegada; revisão A1–B2 e próximos passos.
+
+## Expansão lexical (módulos 81–97)
+
+Criada em 2026-12-29 para o vocabulário cumulativo empatar com o Oxford 3000
+em **todos** os níveis (metas 900/1.700/2.400/3.000). Desenho menos
+disruptivo: módulos de expansão pertencem à seção do nível deles e aparecem
+ao fim dela na trilha (ordenação por seção + número em `curriculum.ts`), sem
+renumerar o curso nem quebrar o progresso salvo. São +8 módulos no A1
+(81–88), +6 no A2 (89–94) e +3 no B1 (95–97); o B2 já estava acima do
+incremento dele e não recebeu expansão. Cada módulo segue o formato padrão
+(3 lições + diálogo, 32 itens), só com gramática já ensinada naquele nível,
+e a história é Ana mentorando Beatriz, brasileira recém-chegada. Resultado:
+925 A1, 828 A2, 720 B1, 625 B2 = 3.098 itens únicos (cumulativo
+925/1.753/2.473/3.098). Os simulados continuam cobrindo os módulos 1–80.

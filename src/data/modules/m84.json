@@ -1,0 +1,599 @@
+{
+  "id": "m84",
+  "section": "A1",
+  "number": 84,
+  "title": "Comida, mercado e cozinha",
+  "subtitle": "Alimentos, utensílios e quantidades simples",
+  "goal": "Nomear alimentos do dia a dia, fazer compras simples no mercado e falar da cozinha com frases curtas.",
+  "canDo": [
+    "Peço e compro alimentos básicos no mercado",
+    "Descrevo meu café da manhã e meu almoço",
+    "Nomeio utensílios e quantidades simples na cozinha"
+  ],
+  "icon": "🍳",
+  "lessons": [
+    {
+      "title": "No café da manhã e no almoço",
+      "focus": "cereal · oatmeal · pancake · yogurt · bacon",
+      "theory": [
+        "Beatriz acabou de chegar e Ana mostra o café da manhã americano. Cereal é o cereal de caixa, comido com leite: I eat cereal with milk. Oatmeal é aveia cozida, quente e cremosa. Pancake é a panqueca grossa e fofinha do café da manhã, muitas vezes com mel ou frutas.",
+        "Yogurt é iogurte. Bacon é o bacon crocante, sausage é linguiça/salsicha de café da manhã e ham é presunto. No almoço, a salada ganha lettuce (alface), onion (cebola), garlic (alho) e carrot (cenoura). Repare: são substantivos simples, usados com I eat, I like, I want.",
+        "Para falar do que você come todo dia, use o present simple: I eat oatmeal every morning. She likes yogurt. He does not eat bacon. E para o momento: I am hungry (estou com fome) e I am thirsty (estou com sede)."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Garlic é alho, mas onion é cebola. E cuidado: pancake não é a panqueca fina brasileira de almoço; nos EUA ela é grossa, de café da manhã."
+      },
+      "examples": [
+        {
+          "en": "I eat cereal with milk every morning.",
+          "pt": "Eu como cereal com leite toda manhã."
+        },
+        {
+          "en": "Beatriz likes oatmeal with banana.",
+          "pt": "Beatriz gosta de aveia cozida com banana."
+        },
+        {
+          "en": "The pancake is hot and delicious.",
+          "pt": "A panqueca está quente e deliciosa."
+        },
+        {
+          "en": "Ana does not eat bacon, but she eats yogurt.",
+          "pt": "Ana não come bacon, mas come iogurte."
+        },
+        {
+          "en": "We want lettuce, onion, garlic, and carrots for the salad.",
+          "pt": "Queremos alface, cebola, alho e cenouras para a salada."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Como se diz 'aveia cozida' em inglês?",
+          "options": [
+            "oatmeal",
+            "cereal",
+            "yogurt"
+          ],
+          "answer": 0,
+          "explanation": "Oatmeal é a aveia cozida e quente; cereal é o de caixa, com leite frio."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "I eat ham and eggs.",
+            "I eat jam and eggs.",
+            "I eat ham and rice."
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu 'I eat ham and eggs' — ham é presunto.",
+          "audio": "I eat ham and eggs."
+        },
+        {
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "She like sausage.",
+            "She likes sausage.",
+            "She likes sausages every morning always."
+          ],
+          "answer": 1,
+          "explanation": "Com she, o verbo ganha -s: she likes."
+        },
+        {
+          "prompt": "Beatriz quer alho para o arroz. Ela pede:",
+          "options": [
+            "onion, please",
+            "lettuce, please",
+            "garlic, please"
+          ],
+          "answer": 2,
+          "explanation": "Garlic é alho; onion é cebola e lettuce é alface."
+        }
+      ]
+    },
+    {
+      "title": "Frutas, legumes e o mercado",
+      "focus": "cucumber · mushroom · lemon · grapes · broccoli",
+      "theory": [
+        "No mercado — o grocery store que você já conhece — Ana e Beatriz enchem o carrinho: cucumber (pepino), broccoli (brócolis), mushroom (cogumelo), lemon (limão — o amarelo), grapes (uvas), watermelon (melancia), pineapple (abacaxi) e avocado (abacate).",
+        "Dois itens muito americanos: peanut butter, a pasta de amendoim do sanduíche, e olive oil, o azeite de oliva. E uma fruta nova: peach é pêssego — Beatriz compra peaches doces para a sobremesa.",
+        "Para quantidades simples, use some em frases afirmativas e pedidos educados: I want some grapes. Can I have some olive oil, please? Para comparar preços, o comparativo simples resolve: The pineapple is bigger than the lemon."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Lemon é o limão amarelo (siciliano); o limão verde brasileiro é lime. E avocado nos EUA vai em salada e torrada salgada, não em vitamina doce."
+      },
+      "examples": [
+        {
+          "en": "The cucumber is fresh and cold.",
+          "pt": "O pepino está fresco e gelado."
+        },
+        {
+          "en": "Beatriz buys broccoli, mushrooms, and lemons at the grocery store.",
+          "pt": "Beatriz compra brócolis, cogumelos e limões no mercado."
+        },
+        {
+          "en": "I like grapes, but I love watermelon.",
+          "pt": "Eu gosto de uvas, mas amo melancia."
+        },
+        {
+          "en": "Can I have some peanut butter, please?",
+          "pt": "Posso pegar um pouco de pasta de amendoim, por favor?"
+        },
+        {
+          "en": "The peaches are next to the grapes.",
+          "pt": "Os pêssegos ficam ao lado das uvas."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'Brócolis' em inglês é:",
+          "options": [
+            "cucumber",
+            "broccoli",
+            "peach"
+          ],
+          "answer": 1,
+          "explanation": "Broccoli é brócolis; cucumber é pepino e peach é pêssego."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Eu quero um abacaxi.",
+            "Eu quero uma melancia.",
+            "Eu quero um abacate."
+          ],
+          "answer": 2,
+          "explanation": "Você ouviu 'I want an avocado' — avocado é abacate.",
+          "audio": "I want an avocado."
+        },
+        {
+          "prompt": "Qual é a frase correta para pedir com educação?",
+          "options": [
+            "Can I have some grapes, please?",
+            "Can I has some grapes, please?",
+            "I can have grapes please now?"
+          ],
+          "answer": 0,
+          "explanation": "Pedido educado: Can I have some... , please?"
+        },
+        {
+          "prompt": "'Pasta de amendoim' em inglês é:",
+          "options": [
+            "olive oil",
+            "peanut butter",
+            "mushroom"
+          ],
+          "answer": 1,
+          "explanation": "Peanut butter é pasta de amendoim; olive oil é azeite."
+        }
+      ]
+    },
+    {
+      "title": "Na cozinha: utensílios e quantidades",
+      "focus": "spoon · pan · pot · toaster · dozen · pound",
+      "theory": [
+        "Na cozinha de Ana, cada coisa tem nome: spoon é colher, pan é frigideira, pot é panela funda, toaster é torradeira, blender é liquidificador e freezer é o congelador. Beatriz anota tudo no caderno: The spoon is on the table. The pot is big.",
+        "Quantidades do mercado americano: a dozen eggs são doze ovos, e pound é libra, cerca de 450 gramas: a pound of carrots. Para cozinhar, dois verbos úteis: chop, picar, e boil, ferver/cozinhar na água: Chop the onion. Boil the water.",
+        "Com can, você fala do que sabe fazer: I can cook rice and beans. Beatriz ainda não sabe usar a torradeira nova: She cannot use the toaster, but she can use the blender."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Nos EUA, peso no mercado é em pound (lb), não em quilo. Um pound tem cerca de 450 g; peça 'a pound of...' para meio quilo, mais ou menos."
+      },
+      "examples": [
+        {
+          "en": "The spoon is next to the plate.",
+          "pt": "A colher está ao lado do prato."
+        },
+        {
+          "en": "Ana cooks eggs in the pan.",
+          "pt": "Ana cozinha ovos na frigideira."
+        },
+        {
+          "en": "We need a dozen eggs and a pound of carrots.",
+          "pt": "Precisamos de uma dúzia de ovos e uma libra de cenouras."
+        },
+        {
+          "en": "Chop the garlic and boil the water, please.",
+          "pt": "Pique o alho e ferva a água, por favor."
+        },
+        {
+          "en": "Beatriz can use the blender, but she cannot use the toaster.",
+          "pt": "Beatriz sabe usar o liquidificador, mas não sabe usar a torradeira."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual aparelho faz suco e vitamina?",
+          "options": [
+            "spoon",
+            "blender",
+            "pan"
+          ],
+          "answer": 1,
+          "explanation": "Blender é liquidificador; spoon é colher e pan é frigideira."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "We need a dozen eggs.",
+            "We need a pound of eggs.",
+            "We need some eggs."
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu 'a dozen eggs' — uma dúzia de ovos.",
+          "audio": "We need a dozen eggs."
+        },
+        {
+          "prompt": "'Pique a cebola' em inglês é:",
+          "options": [
+            "Boil the onion.",
+            "Chop the onion.",
+            "Wash the onion."
+          ],
+          "answer": 1,
+          "explanation": "Chop é picar; boil é ferver."
+        },
+        {
+          "prompt": "Onde a comida fica bem gelada, congelada?",
+          "options": [
+            "in the toaster",
+            "in the pot",
+            "in the freezer"
+          ],
+          "answer": 2,
+          "explanation": "Freezer é o congelador; toaster é torradeira e pot é panela."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "cereal",
+      "pt": "cereal (de caixa)",
+      "ipa": "/ˈsɪriəl/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I eat cereal with milk.",
+      "examplePt": "Eu como cereal com leite."
+    },
+    {
+      "en": "oatmeal",
+      "pt": "aveia cozida",
+      "ipa": "/ˈoʊtˌmil/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The oatmeal is hot.",
+      "examplePt": "A aveia cozida está quente."
+    },
+    {
+      "en": "pancake",
+      "pt": "panqueca (grossa, de café da manhã)",
+      "ipa": "/ˈpænˌkeɪk/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "She makes pancakes on Sunday.",
+      "examplePt": "Ela faz panquecas no domingo."
+    },
+    {
+      "en": "yogurt",
+      "pt": "iogurte",
+      "ipa": "/ˈjoʊɡərt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Beatriz likes yogurt with fruit.",
+      "examplePt": "Beatriz gosta de iogurte com fruta."
+    },
+    {
+      "en": "bacon",
+      "pt": "bacon",
+      "ipa": "/ˈbeɪkən/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Tom eats bacon and eggs.",
+      "examplePt": "Tom come bacon com ovos."
+    },
+    {
+      "en": "sausage",
+      "pt": "linguiça; salsicha de café da manhã",
+      "ipa": "/ˈsɔsɪdʒ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The sausage is spicy.",
+      "examplePt": "A linguiça é apimentada."
+    },
+    {
+      "en": "ham",
+      "pt": "presunto",
+      "ipa": "/hæm/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I want ham in my sandwich.",
+      "examplePt": "Quero presunto no meu sanduíche."
+    },
+    {
+      "en": "lettuce",
+      "pt": "alface",
+      "ipa": "/ˈlɛtɪs/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The lettuce is fresh.",
+      "examplePt": "A alface está fresca."
+    },
+    {
+      "en": "onion",
+      "pt": "cebola",
+      "ipa": "/ˈʌnjən/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Chop the onion, please.",
+      "examplePt": "Pique a cebola, por favor."
+    },
+    {
+      "en": "garlic",
+      "pt": "alho",
+      "ipa": "/ˈɡɑrlɪk/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Rice with garlic is delicious.",
+      "examplePt": "Arroz com alho é delicioso."
+    },
+    {
+      "en": "carrot",
+      "pt": "cenoura",
+      "ipa": "/ˈkærət/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The carrot is orange and sweet.",
+      "examplePt": "A cenoura é laranja e doce."
+    },
+    {
+      "en": "cucumber",
+      "pt": "pepino",
+      "ipa": "/ˈkjukʌmbər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "I put cucumber in the salad.",
+      "examplePt": "Coloco pepino na salada."
+    },
+    {
+      "en": "mushroom",
+      "pt": "cogumelo",
+      "ipa": "/ˈmʌʃrum/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "She cooks mushrooms in the pan.",
+      "examplePt": "Ela cozinha cogumelos na frigideira."
+    },
+    {
+      "en": "lemon",
+      "pt": "limão (amarelo)",
+      "ipa": "/ˈlɛmən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The lemon is sour.",
+      "examplePt": "O limão é azedo.",
+      "note": "O limão verde é lime."
+    },
+    {
+      "en": "grapes",
+      "pt": "uvas",
+      "ipa": "/ɡreɪps/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "These grapes are sweet.",
+      "examplePt": "Estas uvas são doces."
+    },
+    {
+      "en": "watermelon",
+      "pt": "melancia",
+      "ipa": "/ˈwɔtərˌmɛlən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The watermelon is big and cold.",
+      "examplePt": "A melancia é grande e gelada."
+    },
+    {
+      "en": "pineapple",
+      "pt": "abacaxi",
+      "ipa": "/ˈpaɪnˌæpəl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Pineapple juice is delicious.",
+      "examplePt": "Suco de abacaxi é delicioso."
+    },
+    {
+      "en": "avocado",
+      "pt": "abacate",
+      "ipa": "/ˌævəˈkɑdoʊ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Ana eats avocado on toast.",
+      "examplePt": "Ana come abacate na torrada."
+    },
+    {
+      "en": "peanut butter",
+      "pt": "pasta de amendoim",
+      "ipa": "/ˈpinʌt ˈbʌtər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Kids love peanut butter sandwiches.",
+      "examplePt": "Crianças amam sanduíches de pasta de amendoim."
+    },
+    {
+      "en": "olive oil",
+      "pt": "azeite de oliva",
+      "ipa": "/ˈɑlɪv ɔɪl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We cook with olive oil.",
+      "examplePt": "Cozinhamos com azeite de oliva."
+    },
+    {
+      "en": "broccoli",
+      "pt": "brócolis",
+      "ipa": "/ˈbrɑkəli/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We buy broccoli for dinner.",
+      "examplePt": "Compramos brócolis para o jantar.",
+      "note": "geralmente incontável: some broccoli"
+    },
+    {
+      "en": "peach",
+      "pt": "pêssego",
+      "ipa": "/pitʃ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The peach is sweet and soft.",
+      "examplePt": "O pêssego é doce e macio.",
+      "note": "plural: peaches"
+    },
+    {
+      "en": "spoon",
+      "pt": "colher",
+      "ipa": "/spun/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I eat soup with a spoon.",
+      "examplePt": "Como sopa com colher."
+    },
+    {
+      "en": "pan",
+      "pt": "frigideira",
+      "ipa": "/pæn/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The eggs are in the pan.",
+      "examplePt": "Os ovos estão na frigideira."
+    },
+    {
+      "en": "pot",
+      "pt": "panela (funda)",
+      "ipa": "/pɑt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The pot is on the stove.",
+      "examplePt": "A panela está no fogão."
+    },
+    {
+      "en": "toaster",
+      "pt": "torradeira",
+      "ipa": "/ˈtoʊstər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The bread is in the toaster.",
+      "examplePt": "O pão está na torradeira."
+    },
+    {
+      "en": "blender",
+      "pt": "liquidificador",
+      "ipa": "/ˈblɛndər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "She makes juice in the blender.",
+      "examplePt": "Ela faz suco no liquidificador."
+    },
+    {
+      "en": "freezer",
+      "pt": "congelador; freezer",
+      "ipa": "/ˈfrizər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The ice cream is in the freezer.",
+      "examplePt": "O sorvete está no congelador."
+    },
+    {
+      "en": "dozen",
+      "pt": "dúzia",
+      "ipa": "/ˈdʌzən/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "We need a dozen eggs.",
+      "examplePt": "Precisamos de uma dúzia de ovos."
+    },
+    {
+      "en": "pound",
+      "pt": "libra (cerca de 450 g)",
+      "ipa": "/paʊnd/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "A pound of carrots, please.",
+      "examplePt": "Uma libra de cenouras, por favor."
+    },
+    {
+      "en": "chop",
+      "pt": "picar",
+      "ipa": "/tʃɑp/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Chop the onion and the garlic.",
+      "examplePt": "Pique a cebola e o alho."
+    },
+    {
+      "en": "boil",
+      "pt": "ferver; cozinhar na água",
+      "ipa": "/bɔɪl/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Boil the water for tea.",
+      "examplePt": "Ferva a água para o chá."
+    }
+  ],
+  "dialogue": {
+    "title": "Primeira compra de Beatriz",
+    "setting": "Ana leva Beatriz ao mercado e, depois, cozinham juntas em casa.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Beatriz, are you hungry? We need food for breakfast and dinner.",
+        "pt": "Beatriz, você está com fome? Precisamos de comida para o café da manhã e o jantar."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Yes, I am hungry and thirsty. I want cereal, yogurt, and juice.",
+        "pt": "Sim, estou com fome e sede. Quero cereal, iogurte e suco."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Good. At the grocery store, we can buy rice, beans, and tomatoes too.",
+        "pt": "Ótimo. No mercado, podemos comprar arroz, feijão e tomates também."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "I can cook rice and beans. I need garlic and onion, please.",
+        "pt": "Eu sei cozinhar arroz e feijão. Preciso de alho e cebola, por favor."
+      },
+      {
+        "speaker": "Ana",
+        "en": "And a dozen eggs. The eggs are cheaper here than at the supermarket near school.",
+        "pt": "E uma dúzia de ovos. Os ovos são mais baratos aqui do que no supermercado perto da escola."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Look, watermelon! It is bigger than my bag.",
+        "pt": "Olha, melancia! Ela é maior que minha bolsa."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Ha! Buy grapes and lemons today. We can make a salad with lettuce and cucumber.",
+        "pt": "Ha! Compre uvas e limões hoje. Podemos fazer uma salada com alface e pepino."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "At home, I chop the onion and you boil the water, OK?",
+        "pt": "Em casa, eu pico a cebola e você ferve a água, tá?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Perfect. I cook the sausage in the pan, and you make the salad.",
+        "pt": "Perfeito. Eu cozinho a linguiça na frigideira e você faz a salada."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "This dinner is delicious. Thank you, Ana!",
+        "pt": "Este jantar está delicioso. Obrigada, Ana!"
+      }
+    ]
+  }
+}

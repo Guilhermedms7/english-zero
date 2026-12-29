@@ -21,9 +21,14 @@ ninguém é cobrado por nada que ainda não foi ensinado.
   modais perfeitos, inversion, cleft sentences, conectores formais, collocations,
   registro, negociação, ciência, argumentação, crime e lei, artes, investimento,
   simulado B2 e formatura — Ana vira mentora de uma recém-chegada.
-- **80 módulos, 240 lições, 80 diálogos, 2.554 palavras e expressões** (669 A1 + 636 A2 +
-  624 B1 + 625 B2), sem duplicações, com reciclagem deliberada de vocabulário antigo
-  nos diálogos e exemplos dos módulos seguintes.
+- **Expansão lexical** (módulos 81–97, ao fim da seção de cada nível): +8 módulos no
+  A1, +6 no A2 e +3 no B1 com as palavras de alta frequência que faltavam — Ana
+  mentorando Beatriz, recém-chegada — para o vocabulário cumulativo empatar com o
+  Oxford 3000 em todos os níveis.
+- **97 módulos, 291 lições, 97 diálogos, 3.098 palavras e expressões** (925 A1 + 828 A2 +
+  720 B1 + 625 B2; cumulativo 925 / 1.753 / 2.473 / 3.098 contra 900 / 1.700 / 2.400 /
+  3.000 do Oxford 3000), sem duplicações, com reciclagem deliberada de vocabulário
+  antigo nos diálogos e exemplos dos módulos seguintes.
 - **Trilha navegável**: barra fixa A1/A2/B1/B2 com progresso por seção, botão
   “continuar de onde parei”, seções recolhíveis e busca por módulo/tema — sem rolagem infinita.
 - Cada módulo: **3 lições** (teoria em PT-BR, dica para brasileiros, exemplos com áudio,
@@ -73,7 +78,7 @@ Depois, commite `public/audio/` e `src/data/audioManifest.json`.
 
 ## Estrutura
 
-- `src/data/modules/m01.json … m80.json` — todo o conteúdo do curso (veja
+- `src/data/modules/m01.json … m97.json` — todo o conteúdo do curso (veja
   [docs/autoria.md](docs/autoria.md) para o formato e as regras de qualidade).
 - `src/data/alphabet.ts` — alfabeto e sons.
 - `src/lib/exercises.ts` — prática gerada só com vocabulário já ensinado.

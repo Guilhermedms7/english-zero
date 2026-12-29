@@ -1,0 +1,607 @@
+{
+  "id": "m94",
+  "section": "A2",
+  "number": 94,
+  "title": "Saúde, comida e bem-estar",
+  "subtitle": "Sintomas, farmácia, alimentação e exercício",
+  "goal": "Falar de sintomas e cuidados, escolher comida e cuidar do corpo e da mente no dia a dia.",
+  "canDo": [
+    "Explico sintomas e entendo orientações simples de cuidado",
+    "Falo de comida, sabores e escolhas mais saudáveis",
+    "Descrevo hábitos de exercício, descanso e bem-estar"
+  ],
+  "icon": "🥗",
+  "lessons": [
+    {
+      "title": "Sintomas e cuidados",
+      "focus": "ill · allergy · treatment · vaccine",
+      "theory": [
+        "Beatriz acordou ill (doente) e Ana ajuda a explicar os sintomas. Algumas palavras do corpo que faltavam: blood (sangue), brain (cérebro), teeth (dentes — plural de tooth) e lung (pulmão). Escovar os dentes é brush your teeth, duas vezes ao dia. Uma disease (doença) pode deixar você ill por dias. O weight (peso) aparece na balança do médico: What is your weight?",
+        "Quem tem allergy (alergia) precisa avisar: I have an allergy to peanuts. O treatment (tratamento) pode ser medicine, descanso e água. A vaccine (vacina) ajuda a não ficar doente: She got a vaccine last week. Para um corte pequeno, um bandage (curativo, band-aid) resolve.",
+        "Com should e have to, você entende orientações: You should rest and drink water. · You have to take this medicine twice a day. E para dizer como se sente: I feel sick. · I feel better today."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Teeth é o plural de tooth: one tooth, two teeth. E 'estar doente' é be sick ou be ill — ill é um pouco mais formal, comum em mensagens de trabalho: I am ill today."
+      },
+      "examples": [
+        {
+          "en": "Beatriz feels ill today, so she is resting at home.",
+          "pt": "Beatriz se sente doente hoje, então está descansando em casa."
+        },
+        {
+          "en": "I have an allergy to peanuts, so I never eat them.",
+          "pt": "Tenho alergia a amendoim, então nunca como."
+        },
+        {
+          "en": "Smoking is bad for your lungs and your teeth.",
+          "pt": "Fumar faz mal para os seus pulmões e para os seus dentes."
+        },
+        {
+          "en": "The treatment is medicine, water, and rest.",
+          "pt": "O tratamento é remédio, água e descanso."
+        },
+        {
+          "en": "She got a vaccine at the clinic last week.",
+          "pt": "Ela tomou uma vacina na clínica semana passada."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'Teeth' é o plural de…",
+          "options": [
+            "lung",
+            "tooth",
+            "blood"
+          ],
+          "answer": 1,
+          "explanation": "One tooth, two teeth: dente, dentes."
+        },
+        {
+          "prompt": "Complete: 'I have an ___ to peanuts. I cannot eat them.'",
+          "options": [
+            "allergy",
+            "vaccine",
+            "bandage"
+          ],
+          "answer": 0,
+          "explanation": "Allergy é alergia: I have an allergy to…"
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "O tratamento é remédio, água e descanso.",
+            "O tratamento é só descanso.",
+            "Ela não precisa de tratamento."
+          ],
+          "answer": 0,
+          "explanation": "The treatment is medicine, water, and rest. = O tratamento é remédio, água e descanso.",
+          "audio": "The treatment is medicine, water, and rest."
+        },
+        {
+          "prompt": "Um 'bandage' serve para…",
+          "options": [
+            "medir o peso",
+            "cobrir um corte pequeno",
+            "escovar os dentes"
+          ],
+          "answer": 1,
+          "explanation": "Bandage é curativo para cortes pequenos."
+        }
+      ]
+    },
+    {
+      "title": "Comida e sabores",
+      "focus": "bean · sauce · cooked · sweet",
+      "theory": [
+        "Na cozinha de Ana, Beatriz aprende comida de verdade. Beans (feijão) com rice é o prato de todo dia no Brasil. Pasta (macarrão) com sauce (molho) e corn (milho) é o jantar de hoje, com pepper (pimentão) e oil (óleo, azeite) na panela. Beef é carne bovina e pork é carne de porco — palavras que aparecem em todo cardápio.",
+        "Para descrever a comida: cooked (cozido, preparado) × raw (cru): I never eat raw fish. Sweet é doce — o sabor do açúcar e das frutas. Compare com os sabores que você já conhece: salty, spicy, sour, bitter. Agora você descreve qualquer prato: The sauce is sweet and a little spicy.",
+        "Para pedir e escolher, use would like e prefer, que você já sabe: I would like the pasta with corn and pepper. · I prefer beef to pork. E para quantidades, some e a little: a little oil, some beans."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Pasta em inglês é macarrão, não 'pasta' de dente nem pasta de documentos. E beef/pork são os nomes da carne no prato; o animal é cow/pig."
+      },
+      "examples": [
+        {
+          "en": "Beatriz eats beans and rice for lunch every day.",
+          "pt": "Beatriz come feijão e arroz no almoço todo dia."
+        },
+        {
+          "en": "This pasta with corn and pepper sauce is delicious.",
+          "pt": "Este macarrão com molho de milho e pimentão está delicioso."
+        },
+        {
+          "en": "I never eat raw fish, but I love cooked vegetables.",
+          "pt": "Nunca como peixe cru, mas adoro legumes cozidos."
+        },
+        {
+          "en": "Do you prefer beef or pork for dinner?",
+          "pt": "Você prefere carne bovina ou carne de porco no jantar?"
+        },
+        {
+          "en": "The sauce is sweet because it has pepper and a little sugar.",
+          "pt": "O molho é doce porque tem pimentão e um pouco de açúcar."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'Beef' e 'pork' são, respectivamente…",
+          "options": [
+            "porco e boi",
+            "carne bovina e carne de porco",
+            "frango e peixe"
+          ],
+          "answer": 1,
+          "explanation": "Beef é carne bovina; pork é carne de porco."
+        },
+        {
+          "prompt": "Complete: 'I never eat ___ fish. I like it cooked.'",
+          "options": [
+            "sweet",
+            "raw",
+            "bean"
+          ],
+          "answer": 1,
+          "explanation": "Raw é cru; cooked é cozido/preparado."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Este macarrão com molho de milho e pimentão está delicioso.",
+            "Este macarrão está cru.",
+            "Não gosto de milho."
+          ],
+          "answer": 0,
+          "explanation": "This pasta with corn and pepper sauce is delicious. = Este macarrão com molho de milho e pimentão está delicioso.",
+          "audio": "This pasta with corn and pepper sauce is delicious."
+        },
+        {
+          "prompt": "'Beans and rice' é…",
+          "options": [
+            "feijão e arroz",
+            "milho e pimentão",
+            "carne e macarrão"
+          ],
+          "answer": 0,
+          "explanation": "Beans é feijão (quase sempre no plural) e rice é arroz."
+        }
+      ]
+    },
+    {
+      "title": "Bem-estar: corpo e mente",
+      "focus": "meditate · hunger · homemade · flour",
+      "theory": [
+        "Bem-estar é equilíbrio: comer bem, se exercitar e meditate (meditar) alguns minutos. Hunger é fome e thirst é sede — os substantivos de hungry e thirsty, que você já conhece: After exercise, hunger and thirst are normal. Comer até ficar full (satisfeito, cheio) sem exagerar é a meta: I am full, thank you.",
+        "Comida homemade (caseira, feita em casa) costuma ser mais saudável que fast food. No café da manhã, Ana come cherry (cereja), mango (manga) e grape (uva). Spinach (espinafre) entra no almoço, e flour (farinha) vira pão e bolo homemade durante a semana.",
+        "Para hábitos, o present simple com frequência resolve: I exercise three times a week. · She meditates for ten minutes after work. E com should, conselhos gentis: You should sleep eight hours. Pequenos hábitos, todo dia, vencem grandes promessas."
+      ],
+      "tip": {
+        "title": "Dica de bem-estar",
+        "text": "Full para pessoa é 'satisfeito' depois de comer: I am full. Não diga 'I am satisfied' para comida no dia a dia — soa estranho; full é a palavra natural."
+      },
+      "examples": [
+        {
+          "en": "After work, Beatriz meditates with calm music and tea.",
+          "pt": "Depois do trabalho, Beatriz medita com música calma e chá."
+        },
+        {
+          "en": "Homemade food is usually healthier than fast food.",
+          "pt": "Comida caseira costuma ser mais saudável que fast food."
+        },
+        {
+          "en": "Ana eats cherries, mango, and grapes for breakfast.",
+          "pt": "Ana come cerejas, manga e uvas no café da manhã."
+        },
+        {
+          "en": "I am full, thank you. The spinach soup was great.",
+          "pt": "Estou satisfeita, obrigada. A sopa de espinafre estava ótima."
+        },
+        {
+          "en": "Water helps with thirst, and beans and rice help with hunger.",
+          "pt": "Água ajuda na sede, e feijão com arroz ajuda na fome."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'Hunger' e 'thirst' são, respectivamente…",
+          "options": [
+            "sede e fome",
+            "fome e sede",
+            "cansaço e sono"
+          ],
+          "answer": 1,
+          "explanation": "Hunger é fome; thirst é sede."
+        },
+        {
+          "prompt": "Depois de comer bem, você diz…",
+          "options": [
+            "I am hungry.",
+            "I am full.",
+            "I am raw."
+          ],
+          "answer": 1,
+          "explanation": "I am full é 'estou satisfeito' depois de comer."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Comida caseira costuma ser mais saudável.",
+            "Fast food é sempre saudável.",
+            "Não como comida caseira."
+          ],
+          "answer": 0,
+          "explanation": "Homemade food is usually healthier. = Comida caseira costuma ser mais saudável.",
+          "audio": "Homemade food is usually healthier."
+        },
+        {
+          "prompt": "Complete: 'She eats ___ for breakfast. They are small red fruits.'",
+          "options": [
+            "cherries",
+            "beef",
+            "pork"
+          ],
+          "answer": 0,
+          "explanation": "Cherries são cerejas, frutas pequenas e vermelhas (singular: cherry)."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "ill",
+      "pt": "doente",
+      "ipa": "/ɪl/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "I am ill today, so I am at home.",
+      "examplePt": "Estou doente hoje, então estou em casa."
+    },
+    {
+      "en": "allergy",
+      "pt": "alergia",
+      "ipa": "/ˈælərdʒi/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "He has an allergy to milk.",
+      "examplePt": "Ele tem alergia a leite."
+    },
+    {
+      "en": "blood",
+      "pt": "sangue",
+      "ipa": "/blʌd/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The doctor checked my blood.",
+      "examplePt": "O médico examinou meu sangue."
+    },
+    {
+      "en": "brain",
+      "pt": "cérebro",
+      "ipa": "/breɪn/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Sleep is good for your brain.",
+      "examplePt": "Dormir é bom para o cérebro."
+    },
+    {
+      "en": "teeth",
+      "pt": "dentes",
+      "ipa": "/tiθ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Brush your teeth every morning.",
+      "examplePt": "Escove os dentes toda manhã.",
+      "note": "plural de tooth"
+    },
+    {
+      "en": "lung",
+      "pt": "pulmão",
+      "ipa": "/lʌŋ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Smoking is bad for your lungs.",
+      "examplePt": "Fumar faz mal para os seus pulmões.",
+      "note": "quase sempre no plural: lungs = pulmões"
+    },
+    {
+      "en": "weight",
+      "pt": "peso",
+      "ipa": "/weɪt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "What is your weight?",
+      "examplePt": "Qual é o seu peso?"
+    },
+    {
+      "en": "treatment",
+      "pt": "tratamento",
+      "ipa": "/ˈtritmənt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The treatment starts tomorrow.",
+      "examplePt": "O tratamento começa amanhã."
+    },
+    {
+      "en": "vaccine",
+      "pt": "vacina",
+      "ipa": "/vækˈsin/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "She got a vaccine last week.",
+      "examplePt": "Ela tomou uma vacina semana passada."
+    },
+    {
+      "en": "bandage",
+      "pt": "curativo",
+      "ipa": "/ˈbændɪdʒ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Put a bandage on the cut.",
+      "examplePt": "Coloque um curativo no corte."
+    },
+    {
+      "en": "disease",
+      "pt": "doença",
+      "ipa": "/dɪˈziz/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Washing your hands helps prevent disease.",
+      "examplePt": "Lavar as mãos ajuda a prevenir doenças.",
+      "note": "heart disease = doença do coração"
+    },
+    {
+      "en": "bean",
+      "pt": "feijão",
+      "ipa": "/bin/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Beans and rice are common in Brazil.",
+      "examplePt": "Feijão e arroz são comuns no Brasil.",
+      "note": "quase sempre no plural: beans"
+    },
+    {
+      "en": "oil",
+      "pt": "óleo, azeite",
+      "ipa": "/ɔɪl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Use a little oil in the pan.",
+      "examplePt": "Use um pouco de óleo na panela."
+    },
+    {
+      "en": "sauce",
+      "pt": "molho",
+      "ipa": "/sɔs/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "This sauce is sweet and spicy.",
+      "examplePt": "Este molho é doce e apimentado."
+    },
+    {
+      "en": "pasta",
+      "pt": "macarrão",
+      "ipa": "/ˈpɑstə/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We ate pasta for dinner.",
+      "examplePt": "Comemos macarrão no jantar."
+    },
+    {
+      "en": "cooked",
+      "pt": "cozido, preparado",
+      "ipa": "/kʊkt/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "I like cooked vegetables.",
+      "examplePt": "Gosto de legumes cozidos."
+    },
+    {
+      "en": "raw",
+      "pt": "cru",
+      "ipa": "/rɔ/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "He never eats raw fish.",
+      "examplePt": "Ele nunca come peixe cru."
+    },
+    {
+      "en": "sweet",
+      "pt": "doce",
+      "ipa": "/swit/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "Grapes are sweet.",
+      "examplePt": "Uvas são doces."
+    },
+    {
+      "en": "beef",
+      "pt": "carne bovina",
+      "ipa": "/bif/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Beef is expensive this month.",
+      "examplePt": "Carne bovina está cara este mês."
+    },
+    {
+      "en": "pork",
+      "pt": "carne de porco",
+      "ipa": "/pɔrk/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "She does not eat pork.",
+      "examplePt": "Ela não come carne de porco."
+    },
+    {
+      "en": "corn",
+      "pt": "milho",
+      "ipa": "/kɔrn/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We ate corn with butter.",
+      "examplePt": "Comemos milho com manteiga.",
+      "note": "corn on the cob = milho na espiga"
+    },
+    {
+      "en": "pepper",
+      "pt": "pimentão; pimenta",
+      "ipa": "/ˈpɛpər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Add a red pepper to the sauce.",
+      "examplePt": "Adicione um pimentão vermelho ao molho.",
+      "note": "bell pepper = pimentão; black pepper = pimenta-do-reino"
+    },
+    {
+      "en": "meditate",
+      "pt": "meditar",
+      "ipa": "/ˈmɛdɪteɪt/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "She meditates for ten minutes every morning.",
+      "examplePt": "Ela medita por dez minutos toda manhã.",
+      "note": "meditate on = refletir sobre"
+    },
+    {
+      "en": "full",
+      "pt": "satisfeito (depois de comer)",
+      "ipa": "/fʊl/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "I am full, thank you.",
+      "examplePt": "Estou satisfeita, obrigada."
+    },
+    {
+      "en": "hunger",
+      "pt": "fome",
+      "ipa": "/ˈhʌŋɡɚ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Hunger is normal after exercise.",
+      "examplePt": "Fome é normal depois de exercício."
+    },
+    {
+      "en": "thirst",
+      "pt": "sede",
+      "ipa": "/θɝst/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Water is the best answer to thirst.",
+      "examplePt": "Água é a melhor resposta para a sede."
+    },
+    {
+      "en": "homemade",
+      "pt": "caseiro, feito em casa",
+      "ipa": "/ˌhoʊmˈmeɪd/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "Homemade soup is my favorite.",
+      "examplePt": "Sopa caseira é minha favorita."
+    },
+    {
+      "en": "cherry",
+      "pt": "cereja",
+      "ipa": "/ˈtʃɛri/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "These cherries are sweet and fresh.",
+      "examplePt": "Estas cerejas estão doces e frescas.",
+      "note": "plural: cherries"
+    },
+    {
+      "en": "flour",
+      "pt": "farinha",
+      "ipa": "/flaʊər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "We need flour to make bread at home.",
+      "examplePt": "Precisamos de farinha para fazer pão em casa.",
+      "note": "pronúncia igual a flower (flor)"
+    },
+    {
+      "en": "spinach",
+      "pt": "espinafre",
+      "ipa": "/ˈspɪnɪtʃ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Spinach is good with rice and beans.",
+      "examplePt": "Espinafre fica bom com arroz e feijão.",
+      "note": "incontável: some spinach, sem -s no final"
+    },
+    {
+      "en": "mango",
+      "pt": "manga",
+      "ipa": "/ˈmæŋɡoʊ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Mango juice is popular in Brazil.",
+      "examplePt": "Suco de manga é popular no Brasil.",
+      "note": "plural: mangoes ou mangos"
+    },
+    {
+      "en": "grape",
+      "pt": "uva",
+      "ipa": "/ɡreɪp/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Grapes are sweet and healthy.",
+      "examplePt": "Uvas são doces e saudáveis."
+    }
+  ],
+  "dialogue": {
+    "title": "Um dia de cuidado",
+    "setting": "Beatriz acordou doente; Ana ajuda com o tratamento, a comida e o descanso.",
+    "lines": [
+      {
+        "speaker": "Beatriz",
+        "en": "Ana, I feel ill today. I have a headache and I am very tired.",
+        "pt": "Ana, me sinto doente hoje. Estou com dor de cabeça e muito cansada."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Rest at home. You should drink water and take your medicine.",
+        "pt": "Descanse em casa. Você deve beber água e tomar seu remédio."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "I also cut my finger in the kitchen. Do you have a bandage?",
+        "pt": "Também cortei o dedo na cozinha. Você tem um curativo?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Yes, here. And remember your allergy: no peanuts in your food.",
+        "pt": "Sim, aqui. E lembre da sua alergia: nada de amendoim na sua comida."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "For lunch, can we have homemade soup? Spinach soup is my favorite.",
+        "pt": "No almoço, podemos comer sopa caseira? Sopa de espinafre é minha favorita."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Of course. Cooked vegetables, a little oil, and spinach. Healthy and sweet.",
+        "pt": "Claro. Legumes cozidos, um pouco de óleo e espinafre. Saudável e doce."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Thank you. After lunch, I want to meditate and sleep a little.",
+        "pt": "Obrigada. Depois do almoço, quero meditar e dormir um pouco."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Good. Sleep is good for your brain and your body.",
+        "pt": "Bom. Dormir é bom para seu cérebro e seu corpo."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Tomorrow I have an appointment at the clinic for a vaccine.",
+        "pt": "Amanhã tenho consulta na clínica para uma vacina."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Perfect. Small habits every day: good food, exercise, and rest.",
+        "pt": "Perfeito. Pequenos hábitos todo dia: boa comida, exercício e descanso."
+      }
+    ]
+  }
+}

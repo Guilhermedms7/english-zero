@@ -42,8 +42,8 @@ describe('core', () => {
 
 describe('prática gerada da lição', () => {
   it('gera exercícios variados só com vocabulário ensinado', () => {
-    for (const mod of [MODULES[0], MODULES[19], MODULES[39]]) {
-      const taught = MODULES.filter((m) => m.number < mod.number).flatMap((m) => m.vocab);
+    for (const mod of [MODULES[0], MODULES[19], MODULES[27], MODULES[53]]) {
+      const taught = MODULES.slice(0, MODULES.indexOf(mod)).flatMap((m) => m.vocab);
       for (let lesson = 0; lesson < 3; lesson++) {
         const practice = lessonPractice(mod, lesson, taught);
         expect(practice.length).toBeGreaterThanOrEqual(5);

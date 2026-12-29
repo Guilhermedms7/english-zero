@@ -1,0 +1,600 @@
+{
+  "id": "m92",
+  "section": "A2",
+  "number": 92,
+  "title": "Trabalho e dinheiro no dia a dia",
+  "subtitle": "Emprego, salário, contas e compras",
+  "goal": "Falar do trabalho e do salário, cuidar das contas e do banco, e fazer compras com segurança.",
+  "canDo": [
+    "Explico meu trabalho, meu salário e minha rotina",
+    "Pago contas, uso o banco e guardo dinheiro",
+    "Faço compras, comparo preços e pergunto se um produto está disponível"
+  ],
+  "icon": "💼",
+  "lessons": [
+    {
+      "title": "Emprego e rotina de trabalho",
+      "focus": "worker · wage · earn · contract",
+      "theory": [
+        "Beatriz conseguiu o primeiro emprego nos Estados Unidos, e Ana, sua mentora, ajuda com as palavras do dia a dia. Um worker é um trabalhador, e wage é o salário pago por hora ou por semana — muito comum em lojas e restaurantes: She earns fifteen dollars an hour. O verbo earn significa ganhar dinheiro trabalhando. Já salary, que você já conhece, costuma ser o valor fixo do mês ou do ano.",
+        "Antes de começar, Beatriz lê o contract (contrato) e coloca sua signature (assinatura). Antes disso, ela fez uma job interview (entrevista de emprego) com a gerente. No escritório, ela usa tools (ferramentas — também programas de computador) e conhece a meeting room (sala de reunião). Alguns dias, ela pode work from home (trabalhar de casa).",
+        "Na rotina, há o coffee break (pausa para o café) e, quando a pessoa está doente, um sick day (dia de licença por doença): I need a sick day today. I have a fever. Falar disso com frases curtas e claras é suficiente: I work from home on Fridays. · My coffee break is at ten."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "'Ganhar' dinheiro trabalhando é earn ou make money. Win é ganhar um jogo, um prêmio ou uma competição: She won the game, but she earns money at work."
+      },
+      "examples": [
+        {
+          "en": "Beatriz is a new worker at a small company.",
+          "pt": "Beatriz é uma nova trabalhadora em uma empresa pequena."
+        },
+        {
+          "en": "She earns a good wage, and she gets paid every two weeks.",
+          "pt": "Ela ganha um bom salário e recebe a cada duas semanas."
+        },
+        {
+          "en": "Please read the contract and put your signature here.",
+          "pt": "Por favor, leia o contrato e coloque sua assinatura aqui."
+        },
+        {
+          "en": "I work from home on Fridays, and my coffee break is at ten.",
+          "pt": "Trabalho de casa às sextas, e minha pausa para o café é às dez."
+        },
+        {
+          "en": "She has a job interview on Monday and uses the meeting room every day.",
+          "pt": "Ela tem uma entrevista de emprego na segunda-feira e usa a sala de reunião todos os dias."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'She earns fifteen dollars an hour' significa que ela…",
+          "options": [
+            "ganha quinze dólares por hora trabalhando",
+            "ganhou um prêmio de quinze dólares",
+            "deve quinze dólares"
+          ],
+          "answer": 0,
+          "explanation": "Earn é ganhar dinheiro trabalhando; win é ganhar jogo ou prêmio."
+        },
+        {
+          "prompt": "Você está doente e não pode trabalhar hoje. Você pede…",
+          "options": [
+            "a coffee break",
+            "a sick day",
+            "a signature"
+          ],
+          "answer": 1,
+          "explanation": "Sick day é o dia de licença por doença."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Trabalho de casa às sextas.",
+            "Trabalho numa loja às sextas.",
+            "Fico em casa porque estou doente às sextas."
+          ],
+          "answer": 0,
+          "explanation": "I work from home on Fridays. = Trabalho de casa às sextas.",
+          "audio": "I work from home on Fridays."
+        },
+        {
+          "prompt": "Complete: 'Please sign the ___ before you start the job.'",
+          "options": [
+            "wage",
+            "tools",
+            "contract"
+          ],
+          "answer": 2,
+          "explanation": "Assina-se o contrato: sign the contract."
+        }
+      ]
+    },
+    {
+      "title": "Contas, banco e guardar dinheiro",
+      "focus": "tax · loan · insurance · bank account",
+      "theory": [
+        "Com o primeiro salário, Beatriz aprende a cuidar do dinheiro. Ela abre uma bank account (conta bancária) e usa um ATM (caixa eletrônico) para tirar dinheiro. Todo mês, ela precisa pay bills (pagar as contas) de luz, água e internet. Se ela save money (guardar dinheiro) um pouco por mês, não precisa de um loan (empréstimo) quando surge um problema.",
+        "Do salário saem tax (impostos) e, muitas vezes, insurance (seguro) de saúde. Um carro ou um curso pode ter um monthly payment (pagamento mensal): The monthly payment is two hundred dollars. Para enviar dinheiro ao Brasil, Beatriz olha a exchange rate (taxa de câmbio): se o dólar está forte, ela manda mais reais para a família.",
+        "Duas expressões e uma palavra resolvem quase tudo: paycheck é o pagamento do salário, spend money é gastar dinheiro e save money é guardar dinheiro. Compare: She gets her paycheck, spends money on food, and saves money for a trip. Com should e have to, que você já conhece, dá para falar de planos: I should save money this month."
+      ],
+      "tip": {
+        "title": "Dica de banco",
+        "text": "ATM é a sigla que você vê na rua e no banco para o caixa eletrônico. E atenção: save money é guardar; economizar numa compra também pode ser save: I saved ten dollars with this discount."
+      },
+      "examples": [
+        {
+          "en": "Beatriz opened a bank account and got a card for the ATM.",
+          "pt": "Beatriz abriu uma conta bancária e pegou um cartão para o caixa eletrônico."
+        },
+        {
+          "en": "I pay bills online on the first day of every month.",
+          "pt": "Pago as contas online no primeiro dia de cada mês."
+        },
+        {
+          "en": "She saves money every month because she wants to travel.",
+          "pt": "Ela guarda dinheiro todo mês porque quer viajar."
+        },
+        {
+          "en": "The monthly payment for the car is three hundred dollars.",
+          "pt": "O pagamento mensal do carro é trezentos dólares."
+        },
+        {
+          "en": "Check the exchange rate before you send money to Brazil.",
+          "pt": "Veja a taxa de câmbio antes de enviar dinheiro para o Brasil."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Um 'loan' é…",
+          "options": [
+            "um imposto",
+            "um empréstimo",
+            "um seguro"
+          ],
+          "answer": 1,
+          "explanation": "Loan é empréstimo: o banco empresta e você paga de volta."
+        },
+        {
+          "prompt": "Complete: 'I ___ money every month for my trip.'",
+          "options": [
+            "save",
+            "spend all",
+            "owe"
+          ],
+          "answer": 0,
+          "explanation": "Save money é guardar dinheiro para um objetivo."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Pago as contas no banco.",
+            "Pago as contas online todo mês.",
+            "Não tenho contas para pagar."
+          ],
+          "answer": 1,
+          "explanation": "I pay bills online every month. = Pago as contas online todo mês.",
+          "audio": "I pay bills online every month."
+        },
+        {
+          "prompt": "'Tax' e 'insurance' são, respectivamente…",
+          "options": [
+            "seguro e imposto",
+            "empréstimo e conta",
+            "imposto e seguro"
+          ],
+          "answer": 2,
+          "explanation": "Tax é imposto; insurance é seguro."
+        }
+      ]
+    },
+    {
+      "title": "Compras sem medo",
+      "focus": "shopping · sale · checkout · in stock",
+      "theory": [
+        "Fazer shopping (compras) fica fácil com algumas palavras. Uma department store é uma loja de departamentos, daquelas grandes de shopping. Com um coupon (cupom de desconto), Beatriz paga menos: ela leva uma shopping list (lista de compras) e paga com card (cartão) no checkout (caixa, onde se paga).",
+        "Quando um produto está on sale (em promoção), o preço cai: These shoes are on sale today. Se a loja tem o produto, ele está in stock (em estoque); se acabou, está out of stock (fora de estoque, esgotado): Sorry, this size is out of stock. Produtos eletrônicos costumam ter warranty (garantia) de um ano.",
+        "Para perguntar, use frases que você já sabe: How much is this? · Do you have this in a bigger size? · Is it in stock? E para comparar, o comparativo do A1: This coupon makes the shoes cheaper."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Sale sozinho é 'promoção' ou 'venda': a big sale é uma grande liquidação. Não confunda com 'salário' — salário é salary ou wage."
+      },
+      "examples": [
+        {
+          "en": "Beatriz goes shopping on Saturday with a shopping list.",
+          "pt": "Beatriz faz compras no sábado com uma lista de compras."
+        },
+        {
+          "en": "These shoes are on sale, so they are cheaper today.",
+          "pt": "Estes sapatos estão em promoção, então estão mais baratos hoje."
+        },
+        {
+          "en": "Sorry, this phone is out of stock, but we have it in another color.",
+          "pt": "Desculpe, este celular está esgotado, mas temos em outra cor."
+        },
+        {
+          "en": "You can pay by card at the checkout.",
+          "pt": "Você pode pagar com cartão no caixa."
+        },
+        {
+          "en": "This computer has a one-year warranty.",
+          "pt": "Este computador tem garantia de um ano."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'Out of stock' significa que o produto…",
+          "options": [
+            "está em promoção",
+            "acabou na loja",
+            "está no caixa"
+          ],
+          "answer": 1,
+          "explanation": "Out of stock é esgotado; in stock é disponível em estoque."
+        },
+        {
+          "prompt": "Complete: 'These shoes are ___ sale today.'",
+          "options": [
+            "in",
+            "at",
+            "on"
+          ],
+          "answer": 2,
+          "explanation": "A expressão é on sale: em promoção."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Você pode pagar com cartão no caixa.",
+            "Você precisa pagar em dinheiro.",
+            "O caixa está fechado."
+          ],
+          "answer": 0,
+          "explanation": "You can pay by card at the checkout. = Você pode pagar com cartão no caixa.",
+          "audio": "You can pay by card at the checkout."
+        },
+        {
+          "prompt": "Uma 'shopping list' é…",
+          "options": [
+            "a nota da compra",
+            "a lista de compras",
+            "a sacola de compras"
+          ],
+          "answer": 1,
+          "explanation": "Shopping list é a lista do que você vai comprar."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "worker",
+      "pt": "trabalhador(a)",
+      "ipa": "/ˈwɝkɚ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Beatriz is a new worker at the store.",
+      "examplePt": "Beatriz é uma nova trabalhadora na loja."
+    },
+    {
+      "en": "wage",
+      "pt": "salário (por hora/semana)",
+      "ipa": "/weɪdʒ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Her wage is fifteen dollars an hour.",
+      "examplePt": "O salário dela é quinze dólares por hora."
+    },
+    {
+      "en": "earn",
+      "pt": "ganhar (dinheiro trabalhando)",
+      "ipa": "/ɝn/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "She earns money at her new job.",
+      "examplePt": "Ela ganha dinheiro no emprego novo."
+    },
+    {
+      "en": "job interview",
+      "pt": "entrevista de emprego",
+      "ipa": "/dʒɑb ˈɪntərˌvju/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "She has a job interview on Monday.",
+      "examplePt": "Ela tem uma entrevista de emprego na segunda-feira."
+    },
+    {
+      "en": "contract",
+      "pt": "contrato",
+      "ipa": "/ˈkɑntrækt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Read the contract before you sign it.",
+      "examplePt": "Leia o contrato antes de assinar."
+    },
+    {
+      "en": "signature",
+      "pt": "assinatura",
+      "ipa": "/ˈsɪɡnətʃɚ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Put your signature here, please.",
+      "examplePt": "Coloque sua assinatura aqui, por favor."
+    },
+    {
+      "en": "tools",
+      "pt": "ferramentas",
+      "ipa": "/tulz/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "These tools help me do my job.",
+      "examplePt": "Estas ferramentas me ajudam a fazer meu trabalho."
+    },
+    {
+      "en": "meeting room",
+      "pt": "sala de reunião",
+      "ipa": "/ˈmitɪŋ rum/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The meeting room is next to my desk.",
+      "examplePt": "A sala de reunião fica ao lado da minha mesa."
+    },
+    {
+      "en": "work from home",
+      "pt": "trabalhar de casa",
+      "ipa": "/wɝk frəm hoʊm/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "I work from home on Fridays.",
+      "examplePt": "Trabalho de casa às sextas."
+    },
+    {
+      "en": "sick day",
+      "pt": "dia de licença por doença",
+      "ipa": "/sɪk deɪ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I need a sick day today.",
+      "examplePt": "Preciso de um dia de licença hoje."
+    },
+    {
+      "en": "coffee break",
+      "pt": "pausa para o café",
+      "ipa": "/ˈkɔfi breɪk/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "My coffee break is at ten.",
+      "examplePt": "Minha pausa para o café é às dez."
+    },
+    {
+      "en": "tax",
+      "pt": "imposto",
+      "ipa": "/tæks/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We pay tax on our salary.",
+      "examplePt": "Pagamos imposto sobre nosso salário."
+    },
+    {
+      "en": "loan",
+      "pt": "empréstimo",
+      "ipa": "/loʊn/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "She got a loan from the bank.",
+      "examplePt": "Ela pegou um empréstimo no banco."
+    },
+    {
+      "en": "insurance",
+      "pt": "seguro",
+      "ipa": "/ɪnˈʃʊrəns/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Health insurance is important.",
+      "examplePt": "Seguro de saúde é importante."
+    },
+    {
+      "en": "bank account",
+      "pt": "conta bancária",
+      "ipa": "/bæŋk əˈkaʊnt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "I opened a bank account yesterday.",
+      "examplePt": "Abri uma conta bancária ontem."
+    },
+    {
+      "en": "ATM",
+      "pt": "caixa eletrônico",
+      "ipa": "/ˌeɪ ti ˈɛm/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "There is an ATM near the bank.",
+      "examplePt": "Há um caixa eletrônico perto do banco."
+    },
+    {
+      "en": "monthly payment",
+      "pt": "pagamento mensal",
+      "ipa": "/ˈmʌnθli ˈpeɪmənt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The monthly payment is two hundred dollars.",
+      "examplePt": "O pagamento mensal é duzentos dólares."
+    },
+    {
+      "en": "exchange rate",
+      "pt": "taxa de câmbio",
+      "ipa": "/ɪksˈtʃeɪndʒ reɪt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Check the exchange rate today.",
+      "examplePt": "Veja a taxa de câmbio hoje."
+    },
+    {
+      "en": "pay bills",
+      "pt": "pagar as contas",
+      "ipa": "/peɪ bɪlz/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "I pay bills online every month.",
+      "examplePt": "Pago as contas online todo mês."
+    },
+    {
+      "en": "save money",
+      "pt": "guardar dinheiro",
+      "ipa": "/seɪv ˈmʌni/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "She saves money for a trip.",
+      "examplePt": "Ela guarda dinheiro para uma viagem."
+    },
+    {
+      "en": "spend money",
+      "pt": "gastar dinheiro",
+      "ipa": "/spɛnd ˈmʌni/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "We spend money on food every week.",
+      "examplePt": "Gastamos dinheiro com comida toda semana.",
+      "note": "passado: spent"
+    },
+    {
+      "en": "paycheck",
+      "pt": "pagamento do salário; contracheque",
+      "ipa": "/ˈpeɪˌtʃɛk/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "She gets her paycheck every two weeks.",
+      "examplePt": "Ela recebe o pagamento do salário a cada duas semanas.",
+      "note": "pay + check"
+    },
+    {
+      "en": "shopping",
+      "pt": "compras",
+      "ipa": "/ˈʃɑpɪŋ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Shopping is fun with a friend.",
+      "examplePt": "Fazer compras é divertido com uma amiga.",
+      "note": "go shopping = ir às compras"
+    },
+    {
+      "en": "sale",
+      "pt": "promoção, liquidação",
+      "ipa": "/seɪl/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "There is a big sale this weekend.",
+      "examplePt": "Há uma grande promoção neste fim de semana.",
+      "note": "on sale = em promoção"
+    },
+    {
+      "en": "coupon",
+      "pt": "cupom (de desconto)",
+      "ipa": "/ˈkupɑn/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I have a coupon for ten dollars.",
+      "examplePt": "Tenho um cupom de dez dólares."
+    },
+    {
+      "en": "department store",
+      "pt": "loja de departamentos",
+      "ipa": "/dɪˈpɑrtmənt stɔr/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The department store is very big.",
+      "examplePt": "A loja de departamentos é muito grande."
+    },
+    {
+      "en": "card",
+      "pt": "cartão",
+      "ipa": "/kɑrd/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Can I pay by card?",
+      "examplePt": "Posso pagar com cartão?"
+    },
+    {
+      "en": "checkout",
+      "pt": "caixa (onde se paga)",
+      "ipa": "/ˈtʃɛkaʊt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Pay at the checkout, please.",
+      "examplePt": "Pague no caixa, por favor."
+    },
+    {
+      "en": "shopping list",
+      "pt": "lista de compras",
+      "ipa": "/ˈʃɑpɪŋ lɪst/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I wrote a shopping list this morning.",
+      "examplePt": "Escrevi uma lista de compras esta manhã."
+    },
+    {
+      "en": "in stock",
+      "pt": "em estoque, disponível",
+      "ipa": "/ɪn stɑk/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Is this size in stock?",
+      "examplePt": "Este tamanho está em estoque?"
+    },
+    {
+      "en": "out of stock",
+      "pt": "esgotado, fora de estoque",
+      "ipa": "/aʊt əv stɑk/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Sorry, it is out of stock.",
+      "examplePt": "Desculpe, está esgotado."
+    },
+    {
+      "en": "warranty",
+      "pt": "garantia",
+      "ipa": "/ˈwɔrənti/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The phone has a one-year warranty.",
+      "examplePt": "O celular tem garantia de um ano."
+    }
+  ],
+  "dialogue": {
+    "title": "O primeiro salário de Beatriz",
+    "setting": "Beatriz mostra a Ana o primeiro salário e pede ajuda para organizar as contas e as compras da semana.",
+    "lines": [
+      {
+        "speaker": "Beatriz",
+        "en": "Ana, I got my first salary! I earn fifteen dollars an hour at the store.",
+        "pt": "Ana, recebi meu primeiro salário! Ganho quinze dólares por hora na loja."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Congratulations! Did you open a bank account?",
+        "pt": "Parabéns! Você abriu uma conta bancária?"
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Yes, yesterday. But I have to pay bills this week, and the rent is expensive.",
+        "pt": "Sim, ontem. Mas tenho que pagar as contas esta semana, e o aluguel é caro."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Pay the bills first. Then save money for your trip, a little every month.",
+        "pt": "Pague as contas primeiro. Depois guarde dinheiro para sua viagem, um pouco todo mês."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Good idea. I also need shoes for work. Are they on sale at the market?",
+        "pt": "Boa ideia. Também preciso de sapatos para o trabalho. Eles estão em promoção no mercado?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "The shop near your office has a sale. Check if your size is in stock.",
+        "pt": "A loja perto do seu escritório tem uma promoção. Veja se o seu tamanho está em estoque."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "And I should check the exchange rate. I want to send money to my mother.",
+        "pt": "E devo ver a taxa de câmbio. Quero enviar dinheiro para minha mãe."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Send it after your lunch break. There is an ATM next to the bank.",
+        "pt": "Envie depois do seu intervalo de almoço. Há um caixa eletrônico ao lado do banco."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Thank you, Ana. With a plan, I can spend money and save money too.",
+        "pt": "Obrigada, Ana. Com um plano, consigo gastar dinheiro e guardar dinheiro também."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Exactly. And if you get sick, remember: you can take a sick day.",
+        "pt": "Exatamente. E se você ficar doente, lembre: pode tirar um dia de licença."
+      }
+    ]
+  }
+}

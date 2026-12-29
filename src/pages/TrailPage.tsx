@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Check, Lock, MessagesSquare, Flame, Zap, Layers, Type, AudioLines, Trophy, Play, Search, ChevronDown } from 'lucide-react';
-import { MODULES, STATS, lessonKey, ALL_VOCAB } from '../data/curriculum';
+import { MODULES, STATS, lessonKey, ALL_VOCAB, moduleLabel } from '../data/curriculum';
 import { useProgress } from '../context/ProgressContext';
 import { ProgressBar } from '../components/ui';
 import { streakDays, todayISO, isDue, isNew } from '../lib/core';
@@ -31,11 +31,11 @@ export default function TrailPage() {
     for (const mod of MODULES) {
       for (let i = 0; i < mod.lessons.length; i++) {
         if (!progress.completedLessons.includes(lessonKey(mod.id, i))) {
-          return { to: `/licao/${mod.id}/${i + 1}`, label: `Módulo ${mod.number} (${mod.section}) · Lição ${i + 1} — ${mod.lessons[i].title}`, section: mod.section };
+          return { to: `/licao/${mod.id}/${i + 1}`, label: `${moduleLabel(mod)} (${mod.section}) · Lição ${i + 1} — ${mod.lessons[i].title}`, section: mod.section };
         }
       }
       if (!progress.completedDialogues.includes(mod.id)) {
-        return { to: `/dialogo/${mod.id}`, label: `Módulo ${mod.number} (${mod.section}) · Diálogo — ${mod.dialogue.title}`, section: mod.section };
+        return { to: `/dialogo/${mod.id}`, label: `${moduleLabel(mod)} (${mod.section}) · Diálogo — ${mod.dialogue.title}`, section: mod.section };
       }
     }
     return null;
@@ -168,7 +168,7 @@ export default function TrailPage() {
                         <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-honey-100 text-3xl" aria-hidden>{mod.icon}</span>
                         <div className="min-w-0 flex-1">
                           <p className="text-xs font-extrabold uppercase tracking-wider text-coral-500">
-                            Módulo {mod.number} {done && '· concluído ✓'}
+                            {moduleLabel(mod)} {done && '· concluído ✓'}
                           </p>
                           <h3 className="font-display text-xl font-bold leading-tight">{mod.title}</h3>
                           <p className="mt-1 text-sm text-ink-500 dark:text-ink-300">{mod.goal}</p>

@@ -1,0 +1,602 @@
+{
+  "canDo": [
+    "Falo de eleições, cidadãos e líderes",
+    "Discuto lei, justiça, crenças e princípios",
+    "Explico conceitos e teorias com exemplos"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Did you read the article about the election? It was on the national news.",
+        "pt": "Você leu o artigo sobre a eleição? Estava no noticiário nacional.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Yes. In my opinion, economic problems will influence how citizens vote.",
+        "pt": "Sim. Na minha opinião, problemas econômicos vão influenciar como os cidadãos votam.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Is that a common theory? I am still learning these concepts in English.",
+        "pt": "Essa é uma teoria comum? Ainda estou aprendendo esses conceitos em inglês.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "It is. Research shows that jobs are a major topic in every election.",
+        "pt": "É. Pesquisas mostram que empregos são um tema importante em toda eleição.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Our society also debates education, culture and the environment.",
+        "pt": "Nossa sociedade também debate educação, cultura e meio ambiente.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "In Brazil, certain political leaders have a lot of power and influence.",
+        "pt": "No Brasil, certos líderes políticos têm muito poder e influência.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "In a democracy, the government needs evidence, not just beliefs.",
+        "pt": "Em uma democracia, o governo precisa de evidências, não só de crenças.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I agree. Justice and freedom of religion are basic principles.",
+        "pt": "Concordo. Justiça e liberdade de religião são princípios básicos.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Thank you, Ana. This conversation is great experience for my English.",
+        "pt": "Obrigada, Ana. Esta conversa é uma ótima experiência para o meu inglês.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "Anytime! Tomorrow we can debate the future of international trade.",
+        "pt": "Quando quiser! Amanhã podemos debater o futuro do comércio internacional.",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Café depois do trabalho: Ana mentora Beatriz e conversa com Maya sobre um artigo.",
+    "title": "Ana, Maya e Beatriz leem as notícias"
+  },
+  "goal": "Entender e discutir notícias e ideias sobre sociedade, política e economia.",
+  "icon": "🏛️",
+  "id": "m96",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Major é importante, de grande peso: a major problem, a major decision.",
+          "options": [
+            "maior em tamanho",
+            "importante",
+            "comum"
+          ],
+          "prompt": "“A major decision” é uma decisão…"
+        },
+        {
+          "answer": 2,
+          "explanation": "Economic é o adjetivo da economia; economical é que economiza.",
+          "options": [
+            "Economical",
+            "Economy",
+            "Economic"
+          ],
+          "prompt": "Complete: “___ growth helps create jobs.” (crescimento econômico)"
+        },
+        {
+          "answer": 0,
+          "audio": "Citizens vote in the election.",
+          "explanation": "Você ouviu Citizens vote in the election.",
+          "options": [
+            "Citizens vote in the election.",
+            "Citizens vote in the direction.",
+            "Citizens wrote in the election."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "In theory contrasta com in practice: em teoria × na prática.",
+          "options": [
+            "na prática",
+            "em teoria",
+            "em segredo"
+          ],
+          "prompt": "“In theory” significa…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "That is a common mistake for Brazilian students.",
+          "pt": "Esse é um erro comum para alunos brasileiros."
+        },
+        {
+          "en": "The city has a major problem with traffic.",
+          "pt": "A cidade tem um problema importante com o trânsito."
+        },
+        {
+          "en": "In theory, the plan is simple, but in practice it is hard.",
+          "pt": "Em teoria, o plano é simples, mas na prática é difícil."
+        },
+        {
+          "en": "Citizens vote for a new leader in the election.",
+          "pt": "Os cidadãos votam em um novo líder na eleição."
+        },
+        {
+          "en": "Economic growth created jobs in the region.",
+          "pt": "O crescimento econômico criou empregos na região."
+        }
+      ],
+      "focus": "common / major / social / political / economic",
+      "theory": [
+        "Common é comum/frequente: a common mistake (erro comum), a common name. Major é importante/grande: a major problem, a major city. Atenção: major não é “maior” em tamanho qualquer; é o que tem peso: a major decision. Social é social: social life, social media (que você já conhece). Political é político: a political party (partido político), political news. Economic é econômico, da economia: economic growth (crescimento econômico), economic problems.",
+        "Theory é teoria: in theory (em teoria), a scientific theory. Concept é conceito, a ideia por trás de algo: the concept of freedom (o conceito de liberdade). Em textos e notícias, essas duas palavras aparecem o tempo todo: The theory explains the results. · It is a difficult concept.",
+        "Public é público: public transport, a public library. Citizen é cidadão: citizens vote in elections. Election é eleição: election results (resultados da eleição), win an election. Leader é líder: the leader of the team, a political leader. Ana lê as notícias de manhã: Citizens will vote in the election next month."
+      ],
+      "tip": {
+        "text": "Economic é “da economia” (economic growth). Economical é “econômico = que economiza” (an economical car). E common não significa “comum = sem graça” como xingamento: a common mistake é só um erro frequente.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Comum, importante e público"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Legal é da lei: legal advice é aconselhamento jurídico.",
+          "options": [
+            "um conselho bacana",
+            "aconselhamento jurídico",
+            "um aviso legal"
+          ],
+          "prompt": "“Legal advice” é…"
+        },
+        {
+          "answer": 0,
+          "explanation": "A colocação é influence on: influência sobre alguém/algo.",
+          "options": [
+            "on",
+            "in",
+            "for"
+          ],
+          "prompt": "Complete: “Social media has an influence ___ teenagers.”"
+        },
+        {
+          "answer": 0,
+          "audio": "It is illegal to park here.",
+          "explanation": "Illegal é ilegal, proibido por lei.",
+          "options": [
+            "É ilegal estacionar aqui.",
+            "É legal estacionar aqui.",
+            "É impossível estacionar aqui."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "War (guerra) × peace (paz): a peace agreement.",
+          "options": [
+            "justice",
+            "belief",
+            "peace"
+          ],
+          "prompt": "O oposto de war é…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "It is illegal to drive without a license.",
+          "pt": "É ilegal dirigir sem carteira de motorista."
+        },
+        {
+          "en": "After the war, the countries signed a peace agreement.",
+          "pt": "Depois da guerra, os países assinaram um acordo de paz."
+        },
+        {
+          "en": "Freedom of religion is an important principle.",
+          "pt": "A liberdade de religião é um princípio importante."
+        },
+        {
+          "en": "The class had a debate about social media.",
+          "pt": "A turma fez um debate sobre redes sociais."
+        },
+        {
+          "en": "Parents have a strong influence on their children.",
+          "pt": "Os pais têm uma forte influência sobre os filhos."
+        }
+      ],
+      "focus": "legal / justice / belief / principle / debate",
+      "theory": [
+        "Legal é legal no sentido de permitido por lei (não “legal = bacana”): legal advice (aconselhamento jurídico), is it legal? O oposto é illegal: illegal parking, it is illegal to drive without a license. Justice é justiça: the justice system (o sistema de justiça). Peace é paz: a peace agreement; war é guerra: during the war, after the war.",
+        "Belief é crença: a strong belief, belief in freedom. Religion é religião: freedom of religion. Moral é moral, ligado a certo e errado: moral values, a moral question. Principle é princípio: the principle of equality, in principle (em princípio). São palavras de textos sérios e de conversas profundas, como as que Ana tem com Maya.",
+        "Debate é debate: a debate about education, debate a topic. Influence é influência: have influence on people, a good influence. Repare na preposição: influence on + pessoa/coisa. Social media has a big influence on young people."
+      ],
+      "tip": {
+        "text": "Legal em inglês NÃO é “bacana”: é “permitido por lei”. Para “que legal!”, use cool ou great. E advice (conselho) em legal advice é incontável: nada de “advices”.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Lei, crenças e debate"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Population é população; growing, crescendo.",
+          "options": [
+            "a população está viajando",
+            "a população está crescendo",
+            "a população está votando"
+          ],
+          "prompt": "“The population is growing” significa que…"
+        },
+        {
+          "answer": 2,
+          "explanation": "Various reasons = várias/diversas razões.",
+          "options": [
+            "certain",
+            "national",
+            "various"
+          ],
+          "prompt": "Complete: “Students left for ___ reasons.” (várias razões)"
+        },
+        {
+          "answer": 0,
+          "audio": "Citizens have power in a democracy.",
+          "explanation": "Você ouviu Citizens have power in a democracy.",
+          "options": [
+            "Citizens have power in a democracy.",
+            "Citizens have flowers in a democracy.",
+            "Citizens have power in a dictionary."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "Antes do substantivo, certain é certas/determinadas.",
+          "options": [
+            "pessoas certas/seguras",
+            "pessoas comuns",
+            "certas/determinadas pessoas"
+          ],
+          "prompt": "Em “certain people”, certain significa…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "In a democracy, citizens have the power to vote.",
+          "pt": "Em uma democracia, os cidadãos têm o poder de votar."
+        },
+        {
+          "en": "The population of the city is growing fast.",
+          "pt": "A população da cidade está crescendo rápido."
+        },
+        {
+          "en": "The structure of the essay is clear and simple.",
+          "pt": "A estrutura da redação é clara e simples."
+        },
+        {
+          "en": "International students bring various cultures to the school.",
+          "pt": "Alunos internacionais trazem várias culturas para a escola."
+        },
+        {
+          "en": "I am certain that the leader has the authority to decide.",
+          "pt": "Tenho certeza de que o líder tem autoridade para decidir."
+        }
+      ],
+      "focus": "power / authority / population / democracy",
+      "theory": [
+        "Power é poder: political power, the power to decide. Authority é autoridade: the local authority, have the authority to do something. Structure é estrutura: the structure of the essay, the structure of society. Population é população: the population of the city, the population is growing.",
+        "Individual é indivíduo (e também adjetivo: individual needs, necessidades individuais). National é nacional: national news; international é internacional: international students, an international company. Various é vários/diversos: for various reasons (por várias razões). Certain é certo/determinado ou certo = seguro: certain people (certas pessoas), I am certain (tenho certeza).",
+        "Democracy é democracia: democracy and freedom, citizens vote in a democracy. Juntando tudo, Ana consegue ler uma manchete e discutir: In a democracy, citizens have the power to choose their leaders, but various economic problems influence the election."
+      ],
+      "tip": {
+        "text": "Certain tem dois usos: antes de substantivo, “certas/determinadas” (certain people); depois de be, “certo/seguro” (I am certain that…). O contexto decide.",
+        "title": "Macete"
+      },
+      "title": "Poder, população e democracia"
+    }
+  ],
+  "number": 96,
+  "section": "B1",
+  "subtitle": "Política, economia e os conceitos por trás das notícias",
+  "title": "Sociedade e ideias",
+  "vocab": [
+    {
+      "en": "common",
+      "exampleEn": "It is a common mistake in English.",
+      "examplePt": "É um erro comum em inglês.",
+      "ipa": "/ˈkɑːmən/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "comum; frequente"
+    },
+    {
+      "en": "major",
+      "exampleEn": "Traffic is a major problem in this city.",
+      "examplePt": "O trânsito é um problema importante nesta cidade.",
+      "ipa": "/ˈmeɪdʒər/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "importante; principal"
+    },
+    {
+      "en": "social",
+      "exampleEn": "She has an active social life.",
+      "examplePt": "Ela tem uma vida social ativa.",
+      "ipa": "/ˈsoʊʃl/",
+      "lesson": 1,
+      "note": "social media = redes sociais",
+      "pos": "adjetivo",
+      "pt": "social"
+    },
+    {
+      "en": "political",
+      "exampleEn": "He joined a political party last year.",
+      "examplePt": "Ele entrou para um partido político no ano passado.",
+      "ipa": "/pəˈlɪtɪkl/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "político"
+    },
+    {
+      "en": "economic",
+      "exampleEn": "Economic problems are serious for many families.",
+      "examplePt": "Problemas econômicos são sérios para muitas famílias.",
+      "ipa": "/ˌekəˈnɑːmɪk/",
+      "lesson": 1,
+      "note": "economical = que economiza",
+      "pos": "adjetivo",
+      "pt": "econômico (da economia)"
+    },
+    {
+      "en": "theory",
+      "exampleEn": "The theory explains the results well.",
+      "examplePt": "A teoria explica bem os resultados.",
+      "ipa": "/ˈθɪri/",
+      "lesson": 1,
+      "note": "in theory = em teoria",
+      "pos": "substantivo",
+      "pt": "teoria"
+    },
+    {
+      "en": "concept",
+      "exampleEn": "Freedom is an important concept.",
+      "examplePt": "Liberdade é um conceito importante.",
+      "ipa": "/ˈkɑːnsept/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "conceito"
+    },
+    {
+      "en": "public",
+      "exampleEn": "The public library is near my house.",
+      "examplePt": "A biblioteca pública fica perto da minha casa.",
+      "ipa": "/ˈpʌblɪk/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "público"
+    },
+    {
+      "en": "citizen",
+      "exampleEn": "Every citizen has the right to vote.",
+      "examplePt": "Todo cidadão tem o direito de votar.",
+      "ipa": "/ˈsɪtɪzn/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "cidadão"
+    },
+    {
+      "en": "election",
+      "exampleEn": "The election results were a surprise.",
+      "examplePt": "Os resultados da eleição foram uma surpresa.",
+      "ipa": "/ɪˈlekʃn/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "eleição"
+    },
+    {
+      "en": "leader",
+      "exampleEn": "Ana is the leader of the project team.",
+      "examplePt": "Ana é a líder da equipe do projeto.",
+      "ipa": "/ˈliːdər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "líder"
+    },
+    {
+      "en": "legal",
+      "exampleEn": "Is it legal to park here?",
+      "examplePt": "É permitido por lei estacionar aqui?",
+      "ipa": "/ˈliːɡl/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "legal (permitido por lei)"
+    },
+    {
+      "en": "illegal",
+      "exampleEn": "It is illegal to drive without a license.",
+      "examplePt": "É ilegal dirigir sem carteira de motorista.",
+      "ipa": "/ɪˈliːɡl/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "ilegal"
+    },
+    {
+      "en": "justice",
+      "exampleEn": "The justice system protects citizens.",
+      "examplePt": "O sistema de justiça protege os cidadãos.",
+      "ipa": "/ˈdʒʌstɪs/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "justiça"
+    },
+    {
+      "en": "peace",
+      "exampleEn": "They signed a peace agreement.",
+      "examplePt": "Eles assinaram um acordo de paz.",
+      "ipa": "/piːs/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "paz"
+    },
+    {
+      "en": "war",
+      "exampleEn": "The war ended many years ago.",
+      "examplePt": "A guerra terminou há muitos anos.",
+      "ipa": "/wɔːr/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "guerra"
+    },
+    {
+      "en": "belief",
+      "exampleEn": "She has a strong belief in education.",
+      "examplePt": "Ela tem uma forte crença na educação.",
+      "ipa": "/bɪˈliːf/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "crença"
+    },
+    {
+      "en": "religion",
+      "exampleEn": "Freedom of religion is important.",
+      "examplePt": "A liberdade de religião é importante.",
+      "ipa": "/rɪˈlɪdʒən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "religião"
+    },
+    {
+      "en": "moral",
+      "exampleEn": "It is a difficult moral question.",
+      "examplePt": "É uma questão moral difícil.",
+      "ipa": "/ˈmɔːrəl/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "moral"
+    },
+    {
+      "en": "principle",
+      "exampleEn": "Equality is a basic principle.",
+      "examplePt": "A igualdade é um princípio básico.",
+      "ipa": "/ˈprɪnsəpl/",
+      "lesson": 2,
+      "note": "in principle = em princípio",
+      "pos": "substantivo",
+      "pt": "princípio"
+    },
+    {
+      "en": "debate",
+      "exampleEn": "We had a debate about education.",
+      "examplePt": "Tivemos um debate sobre educação.",
+      "ipa": "/dɪˈbeɪt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "debate"
+    },
+    {
+      "en": "influence",
+      "exampleEn": "Teachers have influence on students.",
+      "examplePt": "Professores têm influência sobre os alunos.",
+      "ipa": "/ˈɪnfluəns/",
+      "lesson": 2,
+      "note": "influence on = influência sobre",
+      "pos": "substantivo",
+      "pt": "influência"
+    },
+    {
+      "en": "power",
+      "exampleEn": "Citizens have the power to choose leaders.",
+      "examplePt": "Os cidadãos têm o poder de escolher líderes.",
+      "ipa": "/ˈpaʊər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "poder"
+    },
+    {
+      "en": "authority",
+      "exampleEn": "The manager has the authority to decide.",
+      "examplePt": "O gerente tem autoridade para decidir.",
+      "ipa": "/əˈθɔːrəti/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "autoridade"
+    },
+    {
+      "en": "structure",
+      "exampleEn": "The structure of society is changing.",
+      "examplePt": "A estrutura da sociedade está mudando.",
+      "ipa": "/ˈstrʌktʃər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "estrutura"
+    },
+    {
+      "en": "population",
+      "exampleEn": "The population of Brazil is very large.",
+      "examplePt": "A população do Brasil é muito grande.",
+      "ipa": "/ˌpɑːpjəˈleɪʃn/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "população"
+    },
+    {
+      "en": "individual",
+      "exampleEn": "Each individual has different needs.",
+      "examplePt": "Cada indivíduo tem necessidades diferentes.",
+      "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "indivíduo; individual"
+    },
+    {
+      "en": "national",
+      "exampleEn": "The story was on the national news.",
+      "examplePt": "A história estava no noticiário nacional.",
+      "ipa": "/ˈnæʃnəl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "nacional"
+    },
+    {
+      "en": "international",
+      "exampleEn": "She works for an international company.",
+      "examplePt": "Ela trabalha para uma empresa internacional.",
+      "ipa": "/ˌɪntərˈnæʃnəl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "internacional"
+    },
+    {
+      "en": "various",
+      "exampleEn": "He left for various reasons.",
+      "examplePt": "Ele saiu por várias razões.",
+      "ipa": "/ˈveriəs/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "vários; diversos"
+    },
+    {
+      "en": "certain",
+      "exampleEn": "Certain people learn languages very fast.",
+      "examplePt": "Certas pessoas aprendem línguas muito rápido.",
+      "ipa": "/ˈsɜːrtn/",
+      "lesson": 3,
+      "note": "I am certain = tenho certeza",
+      "pos": "adjetivo",
+      "pt": "certo; determinado"
+    },
+    {
+      "en": "democracy",
+      "exampleEn": "In a democracy, citizens vote in elections.",
+      "examplePt": "Em uma democracia, os cidadãos votam nas eleições.",
+      "ipa": "/dɪˈmɑːkrəsi/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "democracia"
+    }
+  ]
+}

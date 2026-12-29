@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, BookOpenText, Search } from 'lucide-react';
-import { ALL_VOCAB, MODULES } from '../data/curriculum';
+import { ALL_VOCAB, MODULES, moduleLabel } from '../data/curriculum';
 import { AudioBtn } from '../components/ui';
 
 export function VocabPage() {
@@ -70,7 +70,7 @@ export function GrammarPage() {
                   onClick={() => setOpen(open === mod.id ? null : mod.id)}>
                   <span className="text-3xl" aria-hidden>{mod.icon}</span>
                   <span className="flex-1">
-                    <span className="block text-xs font-extrabold uppercase tracking-wider text-coral-500">Módulo {mod.number}</span>
+                    <span className="block text-xs font-extrabold uppercase tracking-wider text-coral-500">{moduleLabel(mod)}</span>
                     <span className="font-display text-xl font-bold">{mod.title}</span>
                     <span className="block text-sm text-ink-500 dark:text-ink-300">{mod.lessons.map((l) => l.focus).join(' · ')}</span>
                   </span>

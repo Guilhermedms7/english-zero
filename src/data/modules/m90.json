@@ -1,0 +1,622 @@
+{
+  "id": "m90",
+  "section": "A2",
+  "number": 90,
+  "title": "Collocations úteis: combinações que nativos usam",
+  "subtitle": "Make, do, take e have com os parceiros certos",
+  "goal": "Usar combinações naturais como make money, do the dishes, take a walk e have trouble, além de solve a problem, face a challenge, effort, risk e difficulty.",
+  "canDo": [
+    "Combino make e do com os substantivos certos",
+    "Uso take e have em frases comuns do dia a dia",
+    "Falo de esforço, risco e dificuldade com as palavras certas"
+  ],
+  "icon": "🧩",
+  "lessons": [
+    {
+      "title": "Make e do: criar × tarefa",
+      "focus": "make money / make an appointment; do exercise / do the dishes",
+      "theory": [
+        "Collocation é a combinação natural de palavras. Com make, pense em criar ou produzir: make money (ganhar dinheiro), make a profit (ter lucro), make a choice (fazer uma escolha), make a suggestion (fazer uma sugestão) e make arrangements (fazer os preparativos). \"Beatriz wants to make money with her small business.\"",
+        "Make também aparece em compromissos e ligações: make an appointment (marcar um horário, por exemplo no médico) e make a phone call (fazer uma ligação). \"I need to make an appointment with the doctor.\"",
+        "Com do, pense em tarefas da casa e atividades: do exercise (fazer exercício), do the dishes (lavar a louça), do the laundry (lavar a roupa) e do the shopping (fazer as compras). Você já conhece do homework; o padrão é o mesmo."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "\"Fazer\" em português vira make ou do conforme o parceiro: make money, make a choice, mas do the dishes, do exercise. Não diga \"do money\" nem \"make the dishes\": aprenda o par inteiro."
+      },
+      "examples": [
+        {
+          "en": "Ana made an appointment with the doctor for Friday.",
+          "pt": "A Ana marcou um horário com o médico para sexta-feira."
+        },
+        {
+          "en": "Can I make a phone call from your office?",
+          "pt": "Posso fazer uma ligação do seu escritório?"
+        },
+        {
+          "en": "You need to make a choice: coffee or tea?",
+          "pt": "Você precisa fazer uma escolha: café ou chá?"
+        },
+        {
+          "en": "Beatriz does exercise in the park every morning.",
+          "pt": "A Beatriz faz exercício no parque toda manhã."
+        },
+        {
+          "en": "After dinner, I usually do the dishes.",
+          "pt": "Depois do jantar, geralmente lavo a louça."
+        },
+        {
+          "en": "On Saturdays, we do the laundry and do the shopping.",
+          "pt": "Aos sábados, lavamos a roupa e fazemos as compras."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"She wants to ___ money with a small store.\"",
+          "options": [
+            "do",
+            "make",
+            "take"
+          ],
+          "answer": 1,
+          "explanation": "A collocation é make money."
+        },
+        {
+          "prompt": "Complete: \"Please ___ the dishes after lunch.\"",
+          "options": [
+            "make",
+            "have",
+            "do"
+          ],
+          "answer": 2,
+          "explanation": "Lavar a louça é do the dishes."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Preciso marcar um horário com o médico.",
+            "Preciso ligar para o médico agora.",
+            "Já fui ao médico ontem."
+          ],
+          "answer": 0,
+          "explanation": "Make an appointment = marcar um horário.",
+          "audio": "I need to make an appointment with the doctor."
+        },
+        {
+          "prompt": "Complete: \"Let's make ___ for the trip this weekend.\"",
+          "options": [
+            "arrangements",
+            "exercise",
+            "laundry"
+          ],
+          "answer": 0,
+          "explanation": "Make arrangements = fazer os preparativos."
+        }
+      ]
+    },
+    {
+      "title": "Take e have: ação e experiência",
+      "focus": "take a walk / take action; have trouble / have an opportunity",
+      "theory": [
+        "Com take, pense em fazer uma ação: take a walk (dar uma caminhada), take a photo (tirar uma foto), take a chance (arriscar, tentar a sorte), take action (tomar uma atitude) e take control (assumir o controle). Take advantage of é aproveitar-se de uma situação: \"Take advantage of the good weather.\"",
+        "Com have, pense em experiências e situações: have a conversation (ter uma conversa), have trouble (ter dificuldade/problema com algo), have access (ter acesso), have an impact (ter impacto) e have an opportunity (ter uma oportunidade). \"I have trouble sleeping when it's hot.\"",
+        "Repare nos artigos: take a walk, take a photo, have a conversation e have an opportunity levam a/an; take action, take control, have trouble e have access, não. Aprender a combinação completa evita a maioria dos erros."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "Take = ação que você faz (a walk, a photo, action). Have = experiência que você vive (a conversation, trouble, an opportunity). E foto se \"tira\" com take: take a photo, nunca make a photo."
+      },
+      "examples": [
+        {
+          "en": "Let's take a walk after dinner.",
+          "pt": "Vamos dar uma caminhada depois do jantar."
+        },
+        {
+          "en": "Can you take a photo of us, please?",
+          "pt": "Você pode tirar uma foto nossa, por favor?"
+        },
+        {
+          "en": "If the rent goes up, we'll have to take action.",
+          "pt": "Se o aluguel subir, teremos que tomar uma atitude."
+        },
+        {
+          "en": "Beatriz had a conversation with her manager about her schedule.",
+          "pt": "A Beatriz teve uma conversa com a gerente sobre seu horário."
+        },
+        {
+          "en": "I have trouble understanding fast English.",
+          "pt": "Tenho dificuldade para entender inglês rápido."
+        },
+        {
+          "en": "This job will have an impact on your future.",
+          "pt": "Este emprego terá um impacto no seu futuro."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"Let's ___ a walk in the park.\"",
+          "options": [
+            "make",
+            "do",
+            "take"
+          ],
+          "answer": 2,
+          "explanation": "Caminhada é take a walk."
+        },
+        {
+          "prompt": "Complete: \"I have ___ sleeping at night.\"",
+          "options": [
+            "trouble",
+            "action",
+            "photo"
+          ],
+          "answer": 0,
+          "explanation": "Have trouble + verbo com -ing = ter dificuldade para fazer algo."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Você tem uma grande oportunidade.",
+            "Você perdeu uma oportunidade.",
+            "Você não quer a oportunidade."
+          ],
+          "answer": 0,
+          "explanation": "Have an opportunity = ter uma oportunidade.",
+          "audio": "You have a great opportunity."
+        },
+        {
+          "prompt": "Complete: \"Take advantage ___ the sunny day.\"",
+          "options": [
+            "for",
+            "of",
+            "with"
+          ],
+          "answer": 1,
+          "explanation": "A expressão é take advantage of."
+        }
+      ]
+    },
+    {
+      "title": "Verbo forte + substantivo: solve, face, lose",
+      "focus": "solve a problem / face a challenge / lose weight / break the law",
+      "theory": [
+        "Alguns substantivos têm um verbo favorito. Problema se resolve: solve a problem. Desafio se enfrenta: face a challenge. Peso se perde: lose weight. Lei se quebra — e não se deve: break the law. \"If you drive too fast, you break the law.\"",
+        "Três substantivos importantes: effort (esforço), risk (risco) e difficulty (dificuldade). Você já conhece make an effort, take a risk e have difficulty; agora reconheça as palavras sozinhas: \"It takes effort to learn a language.\" · \"There's a risk of rain today.\" · \"She had difficulty with the test.\"",
+        "Para fechar: raise money é arrecadar dinheiro (para uma causa), gain experience é ganhar experiência e lose control é perder o controle. \"Beatriz is gaining experience at her new job.\""
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Problema não se \"faz\" nem se \"ganha\": solve a problem. E \"ganhar experiência\" não é win experience, é gain experience. Win é para jogos e prêmios."
+      },
+      "examples": [
+        {
+          "en": "We need to solve this problem today.",
+          "pt": "Precisamos resolver este problema hoje."
+        },
+        {
+          "en": "When you move to a new country, you face a challenge every week.",
+          "pt": "Quando você muda para um país novo, enfrenta um desafio toda semana."
+        },
+        {
+          "en": "He wants to lose weight, so he walks to work.",
+          "pt": "Ele quer perder peso, então vai a pé para o trabalho."
+        },
+        {
+          "en": "The school is raising money for new computers.",
+          "pt": "A escola está arrecadando dinheiro para computadores novos."
+        },
+        {
+          "en": "It takes time and effort to learn English.",
+          "pt": "Leva tempo e esforço para aprender inglês."
+        },
+        {
+          "en": "Don't lose control of the car on wet streets.",
+          "pt": "Não perca o controle do carro em ruas molhadas."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"Can you help me ___ this problem?\"",
+          "options": [
+            "solve",
+            "face",
+            "lose"
+          ],
+          "answer": 0,
+          "explanation": "Solve a problem = resolver um problema."
+        },
+        {
+          "prompt": "Complete: \"Driving without a license breaks the ___.\"",
+          "options": [
+            "weight",
+            "law",
+            "effort"
+          ],
+          "answer": 1,
+          "explanation": "Break the law = infringir a lei."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela quer perder peso.",
+            "Ela quer ganhar peso.",
+            "Ela já perdeu muito peso."
+          ],
+          "answer": 0,
+          "explanation": "Lose weight = perder peso.",
+          "audio": "She wants to lose weight."
+        },
+        {
+          "prompt": "Complete: \"It takes a lot of ___ to learn a new language.\"",
+          "options": [
+            "risk",
+            "law",
+            "effort"
+          ],
+          "answer": 2,
+          "explanation": "Effort = esforço: it takes effort."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "make money",
+      "pt": "ganhar dinheiro",
+      "ipa": "/meɪk ˈmʌni/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "She makes money online.",
+      "examplePt": "Ela ganha dinheiro on-line.",
+      "note": "passado: made money"
+    },
+    {
+      "en": "make a profit",
+      "pt": "ter lucro",
+      "ipa": "/meɪk ə ˈprɑfɪt/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "The store made a profit last year.",
+      "examplePt": "A loja teve lucro no ano passado."
+    },
+    {
+      "en": "make an appointment",
+      "pt": "marcar um horário",
+      "ipa": "/meɪk ən əˈpɔɪntmənt/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Make an appointment with the dentist.",
+      "examplePt": "Marque um horário com o dentista."
+    },
+    {
+      "en": "make a phone call",
+      "pt": "fazer uma ligação",
+      "ipa": "/meɪk ə foʊn kɔl/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "I need to make a phone call.",
+      "examplePt": "Preciso fazer uma ligação."
+    },
+    {
+      "en": "make a choice",
+      "pt": "fazer uma escolha",
+      "ipa": "/meɪk ə tʃɔɪs/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Make a choice and move on.",
+      "examplePt": "Faça uma escolha e siga em frente."
+    },
+    {
+      "en": "make a suggestion",
+      "pt": "fazer uma sugestão",
+      "ipa": "/meɪk ə səˈdʒestʃən/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Can I make a suggestion?",
+      "examplePt": "Posso fazer uma sugestão?"
+    },
+    {
+      "en": "make arrangements",
+      "pt": "fazer os preparativos",
+      "ipa": "/meɪk əˈreɪndʒmənts/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "We made arrangements for the trip.",
+      "examplePt": "Fizemos os preparativos para a viagem."
+    },
+    {
+      "en": "do exercise",
+      "pt": "fazer exercício",
+      "ipa": "/du ˈeksərsaɪz/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Do exercise every day.",
+      "examplePt": "Faça exercício todo dia.",
+      "note": "passado: did exercise"
+    },
+    {
+      "en": "do the dishes",
+      "pt": "lavar a louça",
+      "ipa": "/du ðə ˈdɪʃɪz/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Who does the dishes tonight?",
+      "examplePt": "Quem lava a louça hoje à noite?"
+    },
+    {
+      "en": "do the laundry",
+      "pt": "lavar a roupa",
+      "ipa": "/du ðə ˈlɔndri/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "I do the laundry on Sundays.",
+      "examplePt": "Lavo a roupa aos domingos."
+    },
+    {
+      "en": "do the shopping",
+      "pt": "fazer as compras",
+      "ipa": "/du ðə ˈʃɑpɪŋ/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "She does the shopping on Saturdays.",
+      "examplePt": "Ela faz as compras aos sábados."
+    },
+    {
+      "en": "take action",
+      "pt": "tomar uma atitude",
+      "ipa": "/teɪk ˈækʃən/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "We must take action now.",
+      "examplePt": "Precisamos tomar uma atitude agora.",
+      "note": "passado: took action"
+    },
+    {
+      "en": "take advantage",
+      "pt": "aproveitar-se; aproveitar",
+      "ipa": "/teɪk ədˈvæntɪdʒ/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Take advantage of the sale.",
+      "examplePt": "Aproveite a promoção.",
+      "note": "take advantage of + algo"
+    },
+    {
+      "en": "take a photo",
+      "pt": "tirar uma foto",
+      "ipa": "/teɪk ə ˈfoʊtoʊ/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Take a photo of the park.",
+      "examplePt": "Tire uma foto do parque."
+    },
+    {
+      "en": "take a walk",
+      "pt": "dar uma caminhada",
+      "ipa": "/teɪk ə wɔk/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Take a walk after lunch.",
+      "examplePt": "Dê uma caminhada depois do almoço."
+    },
+    {
+      "en": "take a chance",
+      "pt": "arriscar, tentar a sorte",
+      "ipa": "/teɪk ə tʃæns/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Take a chance and apply for the job.",
+      "examplePt": "Arrisque e candidate-se ao emprego."
+    },
+    {
+      "en": "take control",
+      "pt": "assumir o controle",
+      "ipa": "/teɪk kənˈtroʊl/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Take control of your money.",
+      "examplePt": "Assuma o controle do seu dinheiro."
+    },
+    {
+      "en": "have a conversation",
+      "pt": "ter uma conversa",
+      "ipa": "/hæv ə ˌkɑnvərˈseɪʃən/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "We had a conversation about work.",
+      "examplePt": "Tivemos uma conversa sobre trabalho.",
+      "note": "passado: had"
+    },
+    {
+      "en": "have trouble",
+      "pt": "ter dificuldade/problema",
+      "ipa": "/hæv ˈtrʌbəl/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "I have trouble parking here.",
+      "examplePt": "Tenho dificuldade para estacionar aqui.",
+      "note": "have trouble + verbo com -ing"
+    },
+    {
+      "en": "have access",
+      "pt": "ter acesso",
+      "ipa": "/hæv ˈækses/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Students have access to the library.",
+      "examplePt": "Os alunos têm acesso à biblioteca.",
+      "note": "have access to + algo"
+    },
+    {
+      "en": "have an impact",
+      "pt": "ter impacto",
+      "ipa": "/hæv ən ˈɪmpækt/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Exercise has an impact on health.",
+      "examplePt": "Exercício tem impacto na saúde.",
+      "note": "have an impact on + algo"
+    },
+    {
+      "en": "have an opportunity",
+      "pt": "ter uma oportunidade",
+      "ipa": "/hæv ən ˌɑpərˈtunəti/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "You have an opportunity to travel.",
+      "examplePt": "Você tem uma oportunidade de viajar."
+    },
+    {
+      "en": "lose weight",
+      "pt": "perder peso",
+      "ipa": "/luz weɪt/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "He lost weight last year.",
+      "examplePt": "Ele perdeu peso no ano passado.",
+      "note": "passado: lost weight"
+    },
+    {
+      "en": "break the law",
+      "pt": "infringir a lei",
+      "ipa": "/breɪk ðə lɔ/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Don't break the law.",
+      "examplePt": "Não infrinja a lei.",
+      "note": "passado: broke the law"
+    },
+    {
+      "en": "solve a problem",
+      "pt": "resolver um problema",
+      "ipa": "/sɑlv ə ˈprɑbləm/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Solve the problem step by step.",
+      "examplePt": "Resolva o problema passo a passo."
+    },
+    {
+      "en": "face a challenge",
+      "pt": "enfrentar um desafio",
+      "ipa": "/feɪs ə ˈtʃælɪndʒ/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "We face a challenge at work.",
+      "examplePt": "Enfrentamos um desafio no trabalho."
+    },
+    {
+      "en": "effort",
+      "pt": "esforço",
+      "ipa": "/ˈefərt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "It takes effort to improve.",
+      "examplePt": "É preciso esforço para melhorar.",
+      "note": "make an effort = fazer um esforço"
+    },
+    {
+      "en": "risk",
+      "pt": "risco",
+      "ipa": "/rɪsk/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "There's a risk of rain.",
+      "examplePt": "Há risco de chuva.",
+      "note": "take a risk = correr um risco"
+    },
+    {
+      "en": "difficulty",
+      "pt": "dificuldade",
+      "ipa": "/ˈdɪfɪkəlti/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "She had difficulty with the test.",
+      "examplePt": "Ela teve dificuldade com a prova.",
+      "note": "have difficulty = ter dificuldade"
+    },
+    {
+      "en": "raise money",
+      "pt": "arrecadar dinheiro",
+      "ipa": "/reɪz ˈmʌni/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "They raise money for the school.",
+      "examplePt": "Eles arrecadam dinheiro para a escola."
+    },
+    {
+      "en": "gain experience",
+      "pt": "ganhar experiência",
+      "ipa": "/ɡeɪn ɪkˈspɪriəns/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Gain experience at your job.",
+      "examplePt": "Ganhe experiência no seu emprego."
+    },
+    {
+      "en": "lose control",
+      "pt": "perder o controle",
+      "ipa": "/luz kənˈtroʊl/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Don't lose control of the bike.",
+      "examplePt": "Não perca o controle da bicicleta.",
+      "note": "passado: lost control"
+    }
+  ],
+  "dialogue": {
+    "title": "Sábado de organização",
+    "setting": "Ana ajuda Beatriz a organizar a semana no apartamento, entre café e uma caminhada no bairro.",
+    "lines": [
+      {
+        "speaker": "Beatriz",
+        "en": "Ana, I have trouble with my schedule. Work, classes, and the apartment — it's a lot.",
+        "pt": "Ana, tenho dificuldade com meu horário. Trabalho, aulas e o apartamento — é muita coisa."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Let's solve this problem together. First, make a choice: what is most important this week?",
+        "pt": "Vamos resolver esse problema juntas. Primeiro, faça uma escolha: o que é mais importante esta semana?"
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "My job. I want to gain experience and make money, but I face a challenge every day.",
+        "pt": "Meu emprego. Quero ganhar experiência e ganhar dinheiro, mas enfrento um desafio todo dia."
+      },
+      {
+        "speaker": "Ana",
+        "en": "It takes effort, but you have an opportunity here. Have a conversation with your manager.",
+        "pt": "É preciso esforço, mas você tem uma oportunidade aqui. Tenha uma conversa com sua gerente."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Good idea. I'll make an appointment with her on Monday.",
+        "pt": "Boa ideia. Vou marcar um horário com ela na segunda-feira."
+      },
+      {
+        "speaker": "Ana",
+        "en": "And at home, take control: do the laundry and do the shopping on Saturday morning.",
+        "pt": "E em casa, assuma o controle: lave a roupa e faça as compras no sábado de manhã."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Then I can take a walk in the park and do exercise. I want to lose weight.",
+        "pt": "Aí posso dar uma caminhada no parque e fazer exercício. Quero perder peso."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Take advantage of the sunny weekend. I'll take a photo of you in the park!",
+        "pt": "Aproveite o fim de semana ensolarado. Vou tirar uma foto sua no parque!"
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Deal. Coffee first — then we do the dishes.",
+        "pt": "Combinado. Café primeiro — depois lavamos a louça."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Perfect. Small steps have an impact, Beatriz.",
+        "pt": "Perfeito. Passos pequenos têm impacto, Beatriz."
+      }
+    ]
+  }
+}

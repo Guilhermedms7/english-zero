@@ -1,0 +1,618 @@
+{
+  "id": "m81",
+  "section": "A1",
+  "number": 81,
+  "title": "Vida prática em casa e na rua",
+  "subtitle": "Objetos, limpeza, consertos e serviços do bairro",
+  "goal": "Nomear os objetos essenciais da casa, falar de limpeza e de um conserto simples e encontrar os serviços do bairro.",
+  "canDo": [
+    "Nomeio os objetos principais da cozinha, da sala e do quarto",
+    "Peço ajuda para um vazamento e falo de limpeza",
+    "Encontro padaria, correio, ponto de ônibus e lavanderia no bairro"
+  ],
+  "icon": "🏠",
+  "lessons": [
+    {
+      "title": "Dentro de casa: cozinha, sala e quarto",
+      "focus": "refrigerator · stove · oven · couch · closet",
+      "theory": [
+        "Beatriz acabou de chegar do Brasil e alugou um apartamento pequeno. Ana, agora mentora, mostra a casa palavra por palavra. Na cozinha: refrigerator (geladeira — no dia a dia, quase todo mundo diz fridge, que você já conhece), stove (fogão, a parte de cima, com as bocas), oven (forno, a parte de baixo), microwave (micro-ondas) e sink (pia). Frases para guardar: The milk is in the refrigerator. (O leite está na geladeira.) · I cook rice on the stove. (Eu cozinho arroz no fogão.) · The cake is in the oven. (O bolo está no forno.)",
+        "Na sala e no quarto: couch (sofá — sofa também existe e você já viu; couch é a palavra mais comum em casa), lamp (luminária/abajur), pillow (travesseiro), blanket (cobertor), closet (armário embutido, onde ficam as roupas) e drawer (gaveta). Repare nos pares que se confundem: pillow é o travesseiro de dormir; blanket é o cobertor que esquenta. My clothes are in the closet. (Minhas roupas estão no armário.) · The keys are in the drawer. (As chaves estão na gaveta.)",
+        "Um macete para brasileiro: oven não é 'ovo' — egg é ovo, e oven é o forno onde o ovo cozinha. E sink (pia) tem o som /sɪŋk/, bem curto: The sink is full of dishes. (A pia está cheia de louça.) Com essas onze palavras, você já descreve qualquer apartamento simples e entende um anúncio de aluguel."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Closet não é um armário qualquer: é o armário embutido do quarto, para roupas. O armário da cozinha é cabinet, e a cômoda é dresser. E drawer (gaveta) se pronuncia /drɔr/, quase como 'drór' — o w não soa como em português."
+      },
+      "examples": [
+        {
+          "en": "The milk and the cheese are in the refrigerator.",
+          "pt": "O leite e o queijo estão na geladeira."
+        },
+        {
+          "en": "I cook eggs on the stove every morning.",
+          "pt": "Eu cozinho ovos no fogão toda manhã."
+        },
+        {
+          "en": "The bread is in the oven.",
+          "pt": "O pão está no forno."
+        },
+        {
+          "en": "Beatriz sleeps on the couch because she has no bed.",
+          "pt": "A Beatriz dorme no sofá porque ela não tem cama."
+        },
+        {
+          "en": "My pillow and my blanket are on the bed.",
+          "pt": "Meu travesseiro e meu cobertor estão na cama."
+        },
+        {
+          "en": "Her clothes are in the closet, and her socks are in the drawer.",
+          "pt": "As roupas dela estão no armário, e as meias dela estão na gaveta."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Onde você guarda o leite e o queijo para ficarem frios?",
+          "options": [
+            "in the oven",
+            "in the closet",
+            "in the refrigerator"
+          ],
+          "answer": 2,
+          "explanation": "Refrigerator (ou fridge) é a geladeira; oven é o forno e closet é o armário de roupas."
+        },
+        {
+          "prompt": "Complete: The cake is in the ___. It is hot.",
+          "options": [
+            "oven",
+            "pillow",
+            "lamp"
+          ],
+          "answer": 0,
+          "explanation": "O bolo assa no forno: oven. Pillow é travesseiro e lamp é luminária."
+        },
+        {
+          "prompt": "Ouça e escolha a frase que você ouviu.",
+          "options": [
+            "I cook on the couch.",
+            "I sleep in the sink.",
+            "I sleep on the couch."
+          ],
+          "answer": 2,
+          "explanation": "Você ouviu I sleep on the couch: eu durmo no sofá.",
+          "audio": "I sleep on the couch."
+        },
+        {
+          "prompt": "O que significa 'The keys are in the drawer'?",
+          "options": [
+            "As chaves estão na porta.",
+            "As chaves estão na gaveta.",
+            "As chaves estão no cobertor."
+          ],
+          "answer": 1,
+          "explanation": "Drawer é gaveta. Porta é door e cobertor é blanket."
+        }
+      ]
+    },
+    {
+      "title": "Limpeza e conserto: quando algo quebra",
+      "focus": "soap · broom · bucket · leak · plumber",
+      "theory": [
+        "Casa nova também é casa para limpar. No banheiro: soap (sabonete), toothbrush (escova de dentes) e toothpaste (pasta de dentes) — repare que tooth (dente) aparece nas duas: tooth + brush, tooth + paste. Para a limpeza da casa: broom (vassoura), bucket (balde), sponge (esponja), detergent (detergente/sabão de lavar) e mop (esfregão de pano, o 'mop' que também usamos em português). I wash the dishes with a sponge and detergent. (Eu lavo a louça com uma esponja e detergente.)",
+        "O verbo da vassoura é sweep (varrer; passado: swept): Beatriz sweeps the kitchen every day. (A Beatriz varre a cozinha todo dia.) E quando algo quebra, a palavra de emergência é leak (vazamento; também o verbo vazar): There is a leak in the bathroom. (Há um vazamento no banheiro.) · The sink leaks. (A pia vaza.) Quem conserta vazamento é o plumber (encanador) — atenção: o b de plumber é mudo, pronuncia-se /ˈplʌmər/.",
+        "Frases prontas para pedir ajuda sem pânico: I need a plumber. (Preciso de um encanador.) · There is a leak under the sink. (Há um vazamento embaixo da pia.) · Can you come today? (Você pode vir hoje?) São frases curtas, no presente, e resolvem o problema de verdade — exatamente o espírito desta seção de consolidação."
+      ],
+      "tip": {
+        "title": "Macete de pronúncia",
+        "text": "Plumber tem b mudo: diga 'plâmer'. O mesmo acontece em outras palavras com -mb no fim, como thumb (polegar), que você vê no próximo módulo. E soap é sabonete e também sabão em geral; shampoo continua shampoo."
+      },
+      "examples": [
+        {
+          "en": "I wash my hands with soap and water.",
+          "pt": "Eu lavo as mãos com sabonete e água."
+        },
+        {
+          "en": "Her toothbrush and toothpaste are in the bathroom.",
+          "pt": "A escova de dentes e a pasta de dentes dela estão no banheiro."
+        },
+        {
+          "en": "Ana sweeps the floor with a broom.",
+          "pt": "A Ana varre o chão com uma vassoura."
+        },
+        {
+          "en": "The bucket is full of water.",
+          "pt": "O balde está cheio de água."
+        },
+        {
+          "en": "There is a leak under the sink, so we need a plumber.",
+          "pt": "Há um vazamento embaixo da pia, então precisamos de um encanador."
+        },
+        {
+          "en": "I clean the table with a sponge.",
+          "pt": "Eu limpo a mesa com uma esponja."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: I brush my teeth with a ___.",
+          "options": [
+            "broom",
+            "toothbrush",
+            "bucket"
+          ],
+          "answer": 1,
+          "explanation": "Toothbrush é a escova de dentes; broom é vassoura e bucket é balde."
+        },
+        {
+          "prompt": "Há água saindo embaixo da pia. Você diz:",
+          "options": [
+            "There is a lamp under the sink.",
+            "There is a leak under the sink.",
+            "There is a blanket under the sink."
+          ],
+          "answer": 1,
+          "explanation": "Leak é vazamento. Lamp é luminária e blanket é cobertor."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "We need a plumber today.",
+            "We need a pillow today.",
+            "We need a bakery today."
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu plumber (encanador), com o b mudo.",
+          "audio": "We need a plumber today."
+        },
+        {
+          "prompt": "Qual verbo combina com broom (vassoura)?",
+          "options": [
+            "cook",
+            "sleep",
+            "sweep"
+          ],
+          "answer": 2,
+          "explanation": "Sweep é varrer: sweep the floor with a broom."
+        }
+      ]
+    },
+    {
+      "title": "O bairro: serviços que salvam o dia",
+      "focus": "bakery · post office · bus stop · laundromat · barber",
+      "theory": [
+        "Ana leva Beatriz para conhecer o bairro a pé. Os serviços essenciais: bakery (padaria), post office (correio/agência dos correios), bus stop (ponto de ônibus), laundromat (lavanderia automática, onde você mesmo lava a roupa nas máquinas) e market (mercado — supermarket, que você já conhece, é o mercado grande; market também é feira/mercado menor). Shop é loja em geral: a shoe shop, a coffee shop. The bakery is near the bus stop. (A padaria fica perto do ponto de ônibus.)",
+        "Para cuidar do visual: haircut (corte de cabelo) e barber (barbeiro; barber shop é a barbearia). I need a haircut. (Preciso cortar o cabelo — literalmente, 'preciso de um corte de cabelo'.) · The barber is on this street. (O barbeiro fica nesta rua.) E para pequenos consertos em casa: hammer (martelo) e light bulb (lâmpada, a lâmpada em si; lamp é a luminária). The light bulb is old. I need a new one. (A lâmpada está velha. Preciso de uma nova.)",
+        "Repare como o bairro se descreve com o que você já sabe: near (perto), next to (ao lado de), on this street (nesta rua), in front of (em frente a). The laundromat is next to the market. (A lavanderia fica ao lado do mercado.) · Is there a post office near here? (Há um correio perto daqui?) Com isso, Beatriz já resolve a vida prática sem depender de ninguém."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Bakery é padaria, mas o pão do dia a dia nos EUA costuma vir do supermarket; a bakery é mais para pães especiais, bolos e doces. E laundromat é a lavanderia de autoatendimento — muito comum para quem não tem máquina em casa."
+      },
+      "examples": [
+        {
+          "en": "I buy bread at the bakery every morning.",
+          "pt": "Eu compro pão na padaria toda manhã."
+        },
+        {
+          "en": "The post office is next to the market.",
+          "pt": "O correio fica ao lado do mercado."
+        },
+        {
+          "en": "We wait for the bus at the bus stop.",
+          "pt": "Nós esperamos o ônibus no ponto de ônibus."
+        },
+        {
+          "en": "Beatriz washes her clothes at the laundromat on Sundays.",
+          "pt": "A Beatriz lava as roupas dela na lavanderia aos domingos."
+        },
+        {
+          "en": "Tom needs a haircut, so he goes to the barber.",
+          "pt": "O Tom precisa cortar o cabelo, então ele vai ao barbeiro."
+        },
+        {
+          "en": "I need a hammer and a new light bulb.",
+          "pt": "Eu preciso de um martelo e de uma lâmpada nova."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Onde você lava a roupa nas máquinas, pagando por uso?",
+          "options": [
+            "at the bakery",
+            "at the post office",
+            "at the laundromat"
+          ],
+          "answer": 2,
+          "explanation": "Laundromat é a lavanderia automática. Bakery é padaria e post office é correio."
+        },
+        {
+          "prompt": "Complete: I wait for the bus at the ___.",
+          "options": [
+            "bus stop",
+            "haircut",
+            "hammer"
+          ],
+          "answer": 0,
+          "explanation": "Bus stop é o ponto de ônibus."
+        },
+        {
+          "prompt": "Ouça e escolha a frase que você ouviu.",
+          "options": [
+            "The bakery is near the market.",
+            "The bakery is in the market.",
+            "The barber is near the market."
+          ],
+          "answer": 0,
+          "explanation": "Você ouviu bakery (padaria) near the market: perto do mercado.",
+          "audio": "The bakery is near the market."
+        },
+        {
+          "prompt": "O que significa 'I need a haircut'?",
+          "options": [
+            "Preciso de um martelo.",
+            "Preciso cortar o cabelo.",
+            "Preciso de uma lâmpada."
+          ],
+          "answer": 1,
+          "explanation": "Haircut é corte de cabelo. Martelo é hammer e lâmpada é light bulb."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "refrigerator",
+      "pt": "geladeira",
+      "ipa": "/rɪˈfrɪdʒəˌreɪtər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The milk is in the refrigerator.",
+      "examplePt": "O leite está na geladeira.",
+      "note": "no dia a dia, diz-se fridge"
+    },
+    {
+      "en": "stove",
+      "pt": "fogão",
+      "ipa": "/stoʊv/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I cook rice on the stove.",
+      "examplePt": "Eu cozinho arroz no fogão."
+    },
+    {
+      "en": "oven",
+      "pt": "forno",
+      "ipa": "/ˈʌvən/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The cake is in the oven.",
+      "examplePt": "O bolo está no forno."
+    },
+    {
+      "en": "microwave",
+      "pt": "micro-ondas",
+      "ipa": "/ˈmaɪkrəˌweɪv/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I heat the soup in the microwave.",
+      "examplePt": "Eu esquento a sopa no micro-ondas."
+    },
+    {
+      "en": "sink",
+      "pt": "pia",
+      "ipa": "/sɪŋk/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The sink is full of dishes.",
+      "examplePt": "A pia está cheia de louça."
+    },
+    {
+      "en": "couch",
+      "pt": "sofá",
+      "ipa": "/kaʊtʃ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "We watch TV on the couch.",
+      "examplePt": "Nós assistimos TV no sofá.",
+      "note": "também se diz sofa"
+    },
+    {
+      "en": "lamp",
+      "pt": "luminária; abajur",
+      "ipa": "/læmp/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The lamp is next to the bed.",
+      "examplePt": "A luminária fica ao lado da cama."
+    },
+    {
+      "en": "pillow",
+      "pt": "travesseiro",
+      "ipa": "/ˈpɪloʊ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "My pillow is soft.",
+      "examplePt": "Meu travesseiro é macio."
+    },
+    {
+      "en": "blanket",
+      "pt": "cobertor",
+      "ipa": "/ˈblæŋkɪt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I sleep with a warm blanket.",
+      "examplePt": "Eu durmo com um cobertor quente."
+    },
+    {
+      "en": "closet",
+      "pt": "armário embutido (de roupas)",
+      "ipa": "/ˈklɑzɪt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Her clothes are in the closet.",
+      "examplePt": "As roupas dela estão no armário."
+    },
+    {
+      "en": "drawer",
+      "pt": "gaveta",
+      "ipa": "/drɔr/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The keys are in the drawer.",
+      "examplePt": "As chaves estão na gaveta."
+    },
+    {
+      "en": "soap",
+      "pt": "sabonete; sabão",
+      "ipa": "/soʊp/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "I wash my hands with soap.",
+      "examplePt": "Eu lavo as mãos com sabonete."
+    },
+    {
+      "en": "toothbrush",
+      "pt": "escova de dentes",
+      "ipa": "/ˈtuθˌbrʌʃ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "My toothbrush is blue.",
+      "examplePt": "Minha escova de dentes é azul."
+    },
+    {
+      "en": "toothpaste",
+      "pt": "pasta de dentes",
+      "ipa": "/ˈtuθˌpeɪst/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "I need new toothpaste.",
+      "examplePt": "Eu preciso de pasta de dentes nova."
+    },
+    {
+      "en": "broom",
+      "pt": "vassoura",
+      "ipa": "/brum/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The broom is behind the door.",
+      "examplePt": "A vassoura está atrás da porta."
+    },
+    {
+      "en": "bucket",
+      "pt": "balde",
+      "ipa": "/ˈbʌkɪt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The bucket is full of water.",
+      "examplePt": "O balde está cheio de água."
+    },
+    {
+      "en": "sponge",
+      "pt": "esponja",
+      "ipa": "/spʌndʒ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "I clean the table with a sponge.",
+      "examplePt": "Eu limpo a mesa com uma esponja."
+    },
+    {
+      "en": "detergent",
+      "pt": "detergente; sabão de lavar",
+      "ipa": "/dɪˈtɜrdʒənt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We need detergent for the dishes.",
+      "examplePt": "Precisamos de detergente para a louça."
+    },
+    {
+      "en": "mop",
+      "pt": "esfregão (de pano)",
+      "ipa": "/mɑp/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "She cleans the floor with a mop.",
+      "examplePt": "Ela limpa o chão com um esfregão."
+    },
+    {
+      "en": "sweep",
+      "pt": "varrer",
+      "ipa": "/swip/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "I sweep the kitchen every day.",
+      "examplePt": "Eu varro a cozinha todo dia.",
+      "note": "passado: swept"
+    },
+    {
+      "en": "leak",
+      "pt": "vazamento; vazar",
+      "ipa": "/lik/",
+      "pos": "substantivo/verbo",
+      "lesson": 2,
+      "exampleEn": "There is a leak under the sink.",
+      "examplePt": "Há um vazamento embaixo da pia."
+    },
+    {
+      "en": "plumber",
+      "pt": "encanador(a)",
+      "ipa": "/ˈplʌmər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We need a plumber today.",
+      "examplePt": "Precisamos de um encanador hoje.",
+      "note": "o b é mudo"
+    },
+    {
+      "en": "bakery",
+      "pt": "padaria",
+      "ipa": "/ˈbeɪkəri/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I buy bread at the bakery.",
+      "examplePt": "Eu compro pão na padaria."
+    },
+    {
+      "en": "post office",
+      "pt": "correio (agência)",
+      "ipa": "/poʊst ˈɔfɪs/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The post office is on this street.",
+      "examplePt": "O correio fica nesta rua."
+    },
+    {
+      "en": "bus stop",
+      "pt": "ponto de ônibus",
+      "ipa": "/bʌs stɑp/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "We wait at the bus stop.",
+      "examplePt": "Nós esperamos no ponto de ônibus."
+    },
+    {
+      "en": "laundromat",
+      "pt": "lavanderia automática",
+      "ipa": "/ˈlɔndrəˌmæt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "She washes her clothes at the laundromat.",
+      "examplePt": "Ela lava as roupas dela na lavanderia."
+    },
+    {
+      "en": "haircut",
+      "pt": "corte de cabelo",
+      "ipa": "/ˈherˌkʌt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Tom needs a haircut.",
+      "examplePt": "O Tom precisa cortar o cabelo."
+    },
+    {
+      "en": "barber",
+      "pt": "barbeiro",
+      "ipa": "/ˈbɑrbər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The barber is near the market.",
+      "examplePt": "O barbeiro fica perto do mercado."
+    },
+    {
+      "en": "market",
+      "pt": "mercado; feira",
+      "ipa": "/ˈmɑrkɪt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I buy fruit at the market.",
+      "examplePt": "Eu compro fruta no mercado."
+    },
+    {
+      "en": "shop",
+      "pt": "loja",
+      "ipa": "/ʃɑp/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "This shop sells shoes.",
+      "examplePt": "Esta loja vende sapatos.",
+      "note": "nos EUA, store também é muito comum"
+    },
+    {
+      "en": "hammer",
+      "pt": "martelo",
+      "ipa": "/ˈhæmər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I need a hammer for this picture.",
+      "examplePt": "Eu preciso de um martelo para este quadro."
+    },
+    {
+      "en": "light bulb",
+      "pt": "lâmpada",
+      "ipa": "/laɪt bʌlb/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The light bulb is old.",
+      "examplePt": "A lâmpada está velha."
+    }
+  ],
+  "dialogue": {
+    "title": "Primeiro dia no apartamento da Beatriz",
+    "setting": "Ana visita o apartamento novo de Beatriz, recém-chegada do Brasil, e ajuda com a vida prática.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Welcome to your new apartment, Beatriz! The kitchen is small, but it is good.",
+        "pt": "Bem-vinda ao seu apartamento novo, Beatriz! A cozinha é pequena, mas é boa."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Thank you, Ana! I have a refrigerator and a stove, but I have no couch.",
+        "pt": "Obrigada, Ana! Eu tenho geladeira e fogão, mas não tenho sofá."
+      },
+      {
+        "speaker": "Ana",
+        "en": "You can sleep on my couch this weekend. Do you have a pillow and a blanket?",
+        "pt": "Você pode dormir no meu sofá neste fim de semana. Você tem travesseiro e cobertor?"
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Yes, I do. But there is a leak under the sink in the bathroom.",
+        "pt": "Sim, tenho. Mas há um vazamento embaixo da pia do banheiro."
+      },
+      {
+        "speaker": "Ana",
+        "en": "We need a plumber. I know a good plumber on this street.",
+        "pt": "Precisamos de um encanador. Eu conheço um bom encanador nesta rua."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Great. And where do I buy bread and milk in the morning?",
+        "pt": "Ótimo. E onde eu compro pão e leite de manhã?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "At the bakery near the bus stop. The market is next to the post office.",
+        "pt": "Na padaria perto do ponto de ônibus. O mercado fica ao lado do correio."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Perfect. I also need soap, a toothbrush and a broom.",
+        "pt": "Perfeito. Eu também preciso de sabonete, uma escova de dentes e uma vassoura."
+      },
+      {
+        "speaker": "Ana",
+        "en": "The shop near your house sells all that. Your neighbor is very friendly, too.",
+        "pt": "A loja perto da sua casa vende tudo isso. Sua vizinha é muito simpática também."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "I am happy now. Coffee at my table tomorrow morning?",
+        "pt": "Estou feliz agora. Café na minha mesa amanhã de manhã?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Yes! I bring the bread, and you make the coffee.",
+        "pt": "Sim! Eu trago o pão, e você faz o café."
+      }
+    ]
+  }
+}

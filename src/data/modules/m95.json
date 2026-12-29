@@ -1,0 +1,610 @@
+{
+  "canDo": [
+    "Explico oferta e demanda e como as empresas competem",
+    "Falo de receita, concorrentes, folha de pagamento e investidores",
+    "Descrevo empresas, fornecedores e comércio global"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Good morning, everyone. Let's start the meeting. Tom, how are sales this month?",
+        "pt": "Bom dia, pessoal. Vamos começar a reunião. Tom, como estão as vendas este mês?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Sales are good, but demand is higher than supply. Our supplier is late again.",
+        "pt": "As vendas estão boas, mas a demanda é maior que a oferta. Nosso fornecedor está atrasado de novo.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Should we look for a new supplier? I can check our competitors this week.",
+        "pt": "Devemos procurar um novo fornecedor? Posso pesquisar nossos concorrentes esta semana.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "Good idea, Beatriz. First, check the revenue report and the deadline.",
+        "pt": "Boa ideia, Beatriz. Primeiro, verifique o relatório de receita e o prazo.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "A manufacturer in Brazil offered us a good deal, but labor costs are rising.",
+        "pt": "Um fabricante no Brasil nos ofereceu um bom acordo, mas os custos de mão de obra estão subindo.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I will check the prices and send a report to the manager by email.",
+        "pt": "Vou verificar os preços e enviar um relatório ao gerente por e-mail.",
+        "speaker": "Beatriz"
+      },
+      {
+        "en": "Perfect. Remember: our customers want quality, and our brand is important.",
+        "pt": "Perfeito. Lembre-se: nossos clientes querem qualidade, e nossa marca é importante.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "If a new investor joins us, we will have more resources for the project.",
+        "pt": "Se um novo investidor entrar, teremos mais recursos para o projeto.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I agree. Beatriz, prepare a short presentation for Friday's meeting.",
+        "pt": "Concordo. Beatriz, prepare uma apresentação curta para a reunião de sexta-feira.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Of course! Thank you for the opportunity, Ana. I will check the schedule today.",
+        "pt": "Claro! Obrigada pela oportunidade, Ana. Vou verificar a agenda hoje.",
+        "speaker": "Beatriz"
+      }
+    ],
+    "setting": "Reunião no escritório: Ana lidera o projeto e mentora Beatriz, com Tom da equipe de vendas.",
+    "title": "Ana negocia com um fornecedor"
+  },
+  "goal": "Falar de demanda, concorrência, receita e condições de trabalho com vocabulário de negócios.",
+  "icon": "💼",
+  "id": "m95",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "In demand quer dizer muito procurado, com alta demanda.",
+          "options": [
+            "estão exigindo aumento",
+            "são muito procurados",
+            "estão em greve"
+          ],
+          "prompt": "“Nurses are in demand” significa que enfermeiros…"
+        },
+        {
+          "answer": 2,
+          "explanation": "A dupla fixa é supply and demand: oferta e demanda.",
+          "options": [
+            "competitor",
+            "industry",
+            "demand"
+          ],
+          "prompt": "Complete: “Supply and ___ decide the price.”"
+        },
+        {
+          "answer": 0,
+          "audio": "She works for our main competitor.",
+          "explanation": "Você ouviu She works for our main competitor.",
+          "options": [
+            "She works for our main competitor.",
+            "She works for our main computer.",
+            "She worked for our main competitor."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Goods (mercadorias) é sempre plural, sem -es extra.",
+          "options": [
+            "This shop sells a good for children.",
+            "This shop sells goods for children.",
+            "This shop sells goodses for children."
+          ],
+          "prompt": "Qual frase usa goods corretamente?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Good designers are in demand in the tech industry.",
+          "pt": "Bons designers são muito procurados na indústria de tecnologia."
+        },
+        {
+          "en": "The supply of apartments is low, so prices are high.",
+          "pt": "A oferta de apartamentos é baixa, então os preços estão altos."
+        },
+        {
+          "en": "Our revenue increased because demand is high.",
+          "pt": "Nossa receita aumentou porque a demanda está alta."
+        },
+        {
+          "en": "Consumers want products that are good for the environment.",
+          "pt": "Os consumidores querem produtos que sejam bons para o meio ambiente."
+        },
+        {
+          "en": "Our team doesn't have the resources to finish by Friday.",
+          "pt": "Nossa equipe não tem os recursos para terminar até sexta-feira."
+        }
+      ],
+      "focus": "competitor / demand / supply / revenue / industry",
+      "theory": [
+        "Competitor é o concorrente: our main competitor (nosso principal concorrente). Industry é o setor de atividade como um todo: the tech industry, the food industry. Não confunda: competitor é a empresa rival; industry é o ramo inteiro que produz. Sector é parecido com industry, mas mais formal e usado em relatórios: the technology sector.",
+        "A dupla clássica é supply and demand (oferta e demanda). Demand também aparece em in demand (muito procurado): Good programmers are in demand. Supply é o que é oferecido: The supply of houses is low. Quem compra é o consumer (consumidor); o que ele compra são products (produtos) ou goods (mercadorias, sempre no plural). Trade é o comércio entre empresas ou países: international trade, a trade agreement (acordo comercial).",
+        "Revenue é a receita, o dinheiro que a empresa recebe das vendas: Revenue grew this year. Receita não é lucro: depois de pagar os custos, o que sobra é outra conta. Resource é recurso: natural resources (recursos naturais) e human resources (recursos humanos, o RH). No trabalho, Ana ouve muito: We don't have the resources for that project. — Não temos os recursos para esse projeto."
+      ],
+      "tip": {
+        "text": "Demand não é só “demanda” no sentido de pedido educado: como verbo, demand é exigir com força. Para pedir com educação, use ask for. E goods nunca vira “a good” para mercadoria: diga consumer goods.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Demanda, concorrência e recursos"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Payroll é a folha de pagamento: todos os salários da equipe juntos.",
+          "options": [
+            "Payroll",
+            "Brand",
+            "Sales"
+          ],
+          "prompt": "Complete: “___ is the money a company spends on all its workers' salaries.”"
+        },
+        {
+          "answer": 1,
+          "explanation": "Unemployment é desemprego; falling aqui é diminuindo.",
+          "options": [
+            "os salários estão caindo",
+            "o desemprego está diminuindo",
+            "as empresas estão fechando"
+          ],
+          "prompt": "“Unemployment is falling” significa que…"
+        },
+        {
+          "answer": 0,
+          "audio": "The investor gave capital to the company.",
+          "explanation": "Investor é investidor; capital é o dinheiro investido.",
+          "options": [
+            "O investidor deu capital à empresa.",
+            "O investidor vendeu a empresa.",
+            "A empresa deu capital ao investidor."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Financial é o adjetivo: financial report, financial problems.",
+          "options": [
+            "finance report",
+            "financed report",
+            "financial report"
+          ],
+          "prompt": "Qual é o adjetivo de finanças em “relatório financeiro”?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Sales increased after the company changed its brand.",
+          "pt": "As vendas aumentaram depois que a empresa mudou sua marca."
+        },
+        {
+          "en": "Unemployment is a serious problem in that region.",
+          "pt": "O desemprego é um problema sério naquela região."
+        },
+        {
+          "en": "He works for a law firm in the city center.",
+          "pt": "Ele trabalha para um escritório de advocacia no centro da cidade."
+        },
+        {
+          "en": "Payroll is the biggest cost for small firms.",
+          "pt": "A folha de pagamento é o maior custo para empresas pequenas."
+        },
+        {
+          "en": "An investor gave capital to the new enterprise.",
+          "pt": "Um investidor deu capital ao novo empreendimento."
+        }
+      ],
+      "focus": "brand / payroll / employment / capital / investor",
+      "theory": [
+        "Brand é a marca: a famous brand, brand loyalty (fidelidade à marca). Sales são as vendas: sales team (equipe de vendas), sales increased (as vendas aumentaram). Firm é uma empresa, geralmente de serviços: a law firm (escritório de advocacia). Enterprise é empreendimento/empresa, palavra mais formal: a small enterprise. Commercial é o adjetivo: a commercial building (prédio comercial), commercial flights.",
+        "Employment é emprego como conceito: full-time employment, employment opportunities. O oposto é unemployment (desemprego): Unemployment is falling. Payroll é a folha de pagamento, o custo total com os salários de toda a equipe: Payroll is our biggest cost. Financial é financeiro: financial report (relatório financeiro), financial problems.",
+        "Capital é o dinheiro disponível para investir e crescer: The firm needs capital to expand. Quem coloca esse dinheiro é o investor (investidor): An investor gave money to the enterprise. Nas reuniões, Ana aprendeu a perguntar: How much capital do we need? — De quanto capital precisamos?"
+      ],
+      "tip": {
+        "text": "Capital tem dois sentidos: dinheiro para investir (raise capital = levantar capital) e capital do país (the capital of Brazil). E payroll não é um salário só: é a soma dos salários de toda a equipe.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Empresas, custos e investidores"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Manufacturer é o fabricante; consumer compra, retail store vende.",
+          "options": [
+            "manufacturer",
+            "consumer",
+            "retail store"
+          ],
+          "prompt": "Quem produz o produto é o…"
+        },
+        {
+          "answer": 1,
+          "explanation": "Export é exportar, vender para outros países.",
+          "options": [
+            "import",
+            "export",
+            "retail"
+          ],
+          "prompt": "Complete: “We ___ coffee to other countries.” (exportamos)"
+        },
+        {
+          "answer": 0,
+          "audio": "They made a deal with the supplier.",
+          "explanation": "Você ouviu They made a deal with the supplier.",
+          "options": [
+            "They made a deal with the supplier.",
+            "They made a meal with the supplier.",
+            "They made a deal with the consumer."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "Labor é mão de obra (grafia americana); labor costs, custos de mão de obra.",
+          "options": [
+            "custos de laboratório",
+            "custos de transporte",
+            "custos de mão de obra"
+          ],
+          "prompt": "“Labor costs” são…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ana made a deal with a new supplier this week.",
+          "pt": "Ana fechou um acordo com um novo fornecedor esta semana."
+        },
+        {
+          "en": "This manufacturer exports goods to ten countries.",
+          "pt": "Este fabricante exporta mercadorias para dez países."
+        },
+        {
+          "en": "Property prices are rising around the world.",
+          "pt": "Os preços dos imóveis estão subindo no mundo todo."
+        },
+        {
+          "en": "The retail store imports most of its products.",
+          "pt": "A loja de varejo importa a maioria dos seus produtos."
+        },
+        {
+          "en": "Our workforce grew because demand increased.",
+          "pt": "Nossa força de trabalho cresceu porque a demanda aumentou."
+        }
+      ],
+      "focus": "deal / supplier / import / export / global",
+      "theory": [
+        "Deal é acordo/negócio: make a deal (fechar um acordo), a good deal (um bom negócio). Supplier é o fornecedor, quem entrega produtos para a empresa; manufacturer é o fabricante, quem produz. Retail é o varejo, a venda direta ao consumidor: a retail store. O caminho é: manufacturer → supplier → retail store → consumer.",
+        "Import é importar (e também o produto importado); export é exportar. Brazil exports coffee and imports technology. Global é global/mundial: global trade, a global company. Property é propriedade/imóvel: property prices (preços dos imóveis), private property.",
+        "Labor é mão de obra/trabalho (grafia americana, sem u): labor costs (custos de mão de obra). Workforce é a força de trabalho, o conjunto de trabalhadores: The company has a workforce of 500 people. Quando Ana lidera um projeto, ela negocia com suppliers, controla labor costs e tenta fechar um good deal para a equipe."
+      ],
+      "tip": {
+        "text": "Como substantivos, import e export têm a força na primeira sílaba: IM-port, EX-port. Como verbos, a força vai para o fim: im-PORT, ex-PORT.",
+        "title": "Macete de pronúncia"
+      },
+      "title": "Comércio global e acordos"
+    }
+  ],
+  "number": 95,
+  "section": "B1",
+  "subtitle": "Negócios, indústria e acordos no dia a dia profissional",
+  "title": "Trabalho, empresas e comércio global",
+  "vocab": [
+    {
+      "en": "revenue",
+      "exampleEn": "The company's revenue grew this year.",
+      "examplePt": "A receita da empresa cresceu este ano.",
+      "ipa": "/ˈrɛvəˌnu/",
+      "lesson": 1,
+      "note": "revenue ≠ profit: receita é o total que entra; lucro é o que sobra depois dos custos",
+      "pos": "substantivo",
+      "pt": "receita (da empresa)"
+    },
+    {
+      "en": "industry",
+      "exampleEn": "She works in the food industry.",
+      "examplePt": "Ela trabalha na indústria alimentícia.",
+      "ipa": "/ˈɪndəstri/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "indústria; setor"
+    },
+    {
+      "en": "competitor",
+      "exampleEn": "Our main competitor sells cheaper products.",
+      "examplePt": "Nosso principal concorrente vende produtos mais baratos.",
+      "ipa": "/kəmˈpɛtɪtər/",
+      "lesson": 1,
+      "note": "compete with = competir com",
+      "pos": "substantivo",
+      "pt": "concorrente"
+    },
+    {
+      "en": "demand",
+      "exampleEn": "Demand for houses is very high.",
+      "examplePt": "A demanda por casas é muito alta.",
+      "ipa": "/dɪˈmænd/",
+      "lesson": 1,
+      "note": "in demand = muito procurado; como verbo, demand = exigir",
+      "pos": "substantivo",
+      "pt": "demanda; procura"
+    },
+    {
+      "en": "resource",
+      "exampleEn": "Water is an important natural resource.",
+      "examplePt": "A água é um recurso natural importante.",
+      "ipa": "/ˈriːsɔːrs/",
+      "lesson": 1,
+      "note": "human resources = recursos humanos (RH)",
+      "pos": "substantivo",
+      "pt": "recurso"
+    },
+    {
+      "en": "trade",
+      "exampleEn": "Trade between the two countries is growing.",
+      "examplePt": "O comércio entre os dois países está crescendo.",
+      "ipa": "/treɪd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "comércio"
+    },
+    {
+      "en": "supply",
+      "exampleEn": "The supply of fresh food is limited here.",
+      "examplePt": "A oferta de comida fresca é limitada aqui.",
+      "ipa": "/səˈplaɪ/",
+      "lesson": 1,
+      "note": "supply and demand = oferta e demanda",
+      "pos": "substantivo",
+      "pt": "oferta; fornecimento"
+    },
+    {
+      "en": "consumer",
+      "exampleEn": "Consumers want lower prices.",
+      "examplePt": "Os consumidores querem preços mais baixos.",
+      "ipa": "/kənˈsuːmər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "consumidor"
+    },
+    {
+      "en": "product",
+      "exampleEn": "This product is popular with young consumers.",
+      "examplePt": "Este produto é popular entre consumidores jovens.",
+      "ipa": "/ˈprɑːdʌkt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "produto"
+    },
+    {
+      "en": "goods",
+      "exampleEn": "The store sells goods from many countries.",
+      "examplePt": "A loja vende mercadorias de muitos países.",
+      "ipa": "/ɡʊdz/",
+      "lesson": 1,
+      "note": "sempre no plural: consumer goods",
+      "pos": "substantivo",
+      "pt": "mercadorias"
+    },
+    {
+      "en": "sector",
+      "exampleEn": "He works in the technology sector.",
+      "examplePt": "Ele trabalha no setor de tecnologia.",
+      "ipa": "/ˈsektər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "setor"
+    },
+    {
+      "en": "brand",
+      "exampleEn": "This brand is famous all over the world.",
+      "examplePt": "Esta marca é famosa no mundo inteiro.",
+      "ipa": "/brænd/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "marca"
+    },
+    {
+      "en": "sales",
+      "exampleEn": "Sales were higher in December.",
+      "examplePt": "As vendas foram maiores em dezembro.",
+      "ipa": "/seɪlz/",
+      "lesson": 2,
+      "note": "sales team = equipe de vendas",
+      "pos": "substantivo",
+      "pt": "vendas"
+    },
+    {
+      "en": "payroll",
+      "exampleEn": "Payroll is the company's biggest cost.",
+      "examplePt": "A folha de pagamento é o maior custo da empresa.",
+      "ipa": "/ˈpeɪroʊl/",
+      "lesson": 2,
+      "note": "on the payroll = na folha de pagamento da empresa",
+      "pos": "substantivo",
+      "pt": "folha de pagamento"
+    },
+    {
+      "en": "employment",
+      "exampleEn": "Full-time employment is common in this industry.",
+      "examplePt": "Emprego em tempo integral é comum neste setor.",
+      "ipa": "/ɪmˈplɔɪmənt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "emprego"
+    },
+    {
+      "en": "unemployment",
+      "exampleEn": "Unemployment fell last year.",
+      "examplePt": "O desemprego caiu no ano passado.",
+      "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "desemprego"
+    },
+    {
+      "en": "firm",
+      "exampleEn": "My sister works for a law firm.",
+      "examplePt": "Minha irmã trabalha para um escritório de advocacia.",
+      "ipa": "/fɜːrm/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "empresa; firma"
+    },
+    {
+      "en": "enterprise",
+      "exampleEn": "It is a small enterprise with ten workers.",
+      "examplePt": "É um pequeno empreendimento com dez trabalhadores.",
+      "ipa": "/ˈentərpraɪz/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "empreendimento; empresa"
+    },
+    {
+      "en": "commercial",
+      "exampleEn": "They opened a shop in a commercial building.",
+      "examplePt": "Eles abriram uma loja em um prédio comercial.",
+      "ipa": "/kəˈmɜːrʃl/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "comercial"
+    },
+    {
+      "en": "financial",
+      "exampleEn": "The financial report is ready for the meeting.",
+      "examplePt": "O relatório financeiro está pronto para a reunião.",
+      "ipa": "/faɪˈnænʃl/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "financeiro"
+    },
+    {
+      "en": "capital",
+      "exampleEn": "The firm needs capital to open a new store.",
+      "examplePt": "A empresa precisa de capital para abrir uma nova loja.",
+      "ipa": "/ˈkæpɪtəl/",
+      "lesson": 2,
+      "note": "também capital do país: Brasília is the capital of Brazil",
+      "pos": "substantivo",
+      "pt": "capital"
+    },
+    {
+      "en": "investor",
+      "exampleEn": "An investor gave money to the new enterprise.",
+      "examplePt": "Um investidor deu dinheiro ao novo empreendimento.",
+      "ipa": "/ɪnˈvɛstər/",
+      "lesson": 2,
+      "note": "invest in = investir em",
+      "pos": "substantivo",
+      "pt": "investidor"
+    },
+    {
+      "en": "property",
+      "exampleEn": "Property prices rose again this year.",
+      "examplePt": "Os preços dos imóveis subiram de novo este ano.",
+      "ipa": "/ˈprɑːpərti/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "propriedade; imóvel"
+    },
+    {
+      "en": "supplier",
+      "exampleEn": "Our supplier delivers every Monday.",
+      "examplePt": "Nosso fornecedor entrega toda segunda-feira.",
+      "ipa": "/səˈplaɪər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "fornecedor"
+    },
+    {
+      "en": "labor",
+      "exampleEn": "Labor costs are higher in this city.",
+      "examplePt": "Os custos de mão de obra são maiores nesta cidade.",
+      "ipa": "/ˈleɪbər/",
+      "lesson": 3,
+      "note": "grafia americana; no britânico, labour",
+      "pos": "substantivo",
+      "pt": "mão de obra; trabalho"
+    },
+    {
+      "en": "workforce",
+      "exampleEn": "The firm has a workforce of two hundred people.",
+      "examplePt": "A empresa tem uma força de trabalho de duzentas pessoas.",
+      "ipa": "/ˈwɜːrkfɔːrs/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "força de trabalho"
+    },
+    {
+      "en": "deal",
+      "exampleEn": "That car was a really good deal.",
+      "examplePt": "Aquele carro foi um ótimo negócio.",
+      "ipa": "/diːl/",
+      "lesson": 3,
+      "note": "make a deal = fechar um acordo",
+      "pos": "substantivo",
+      "pt": "acordo; negócio"
+    },
+    {
+      "en": "retail",
+      "exampleEn": "She works in retail, in a clothes store.",
+      "examplePt": "Ela trabalha no varejo, em uma loja de roupas.",
+      "ipa": "/ˈriːteɪl/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "varejo"
+    },
+    {
+      "en": "import",
+      "exampleEn": "We import coffee from Brazil.",
+      "examplePt": "Nós importamos café do Brasil.",
+      "ipa": "/ˈɪmpɔːrt/",
+      "lesson": 3,
+      "note": "substantivo: força na 1ª sílaba (IM-port)",
+      "pos": "verbo",
+      "pt": "importar; importação"
+    },
+    {
+      "en": "export",
+      "exampleEn": "The company exports products to Europe.",
+      "examplePt": "A empresa exporta produtos para a Europa.",
+      "ipa": "/ˈekspɔːrt/",
+      "lesson": 3,
+      "note": "substantivo: força na 1ª sílaba (EX-port)",
+      "pos": "verbo",
+      "pt": "exportar; exportação"
+    },
+    {
+      "en": "global",
+      "exampleEn": "It is a global company with offices in twenty countries.",
+      "examplePt": "É uma empresa global com escritórios em vinte países.",
+      "ipa": "/ˈɡloʊbl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "global; mundial"
+    },
+    {
+      "en": "manufacturer",
+      "exampleEn": "The manufacturer makes phones in Asia.",
+      "examplePt": "O fabricante produz telefones na Ásia.",
+      "ipa": "/ˌmænjəˈfæktʃərər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "fabricante"
+    }
+  ]
+}

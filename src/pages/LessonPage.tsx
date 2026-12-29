@@ -27,7 +27,7 @@ export default function LessonPage() {
 
   const practice: Practice[] = useMemo(() => {
     if (!mod) return [];
-    const taughtBefore = MODULES.filter((m) => m.number < mod.number).flatMap((m) => m.vocab);
+    const taughtBefore = MODULES.slice(0, MODULES.findIndex((m) => m.id === mod.id)).flatMap((m) => m.vocab);
     return lessonPractice(mod, lessonIdx, taughtBefore);
   }, [mod, lessonIdx]);
 
