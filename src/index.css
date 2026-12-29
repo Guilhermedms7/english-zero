@@ -9,7 +9,7 @@ body { @apply antialiased font-sans; background: var(--ez-bg); color: var(--ez-t
 @media (min-width: 640px) { :root { --zig-scale: .85; } }
 @media (min-width: 1024px) { :root { --zig-scale: 1.2; } }
 
-::selection { background: #ffd166; }
+::selection { background: #ddd6fe; }
 
 /* Cartão: borda grossa arredondada, sombra sólida discreta */
 .card { border-radius: 16px; background: var(--ez-surface); border: 1px solid var(--ez-border); }
@@ -17,8 +17,6 @@ body { @apply antialiased font-sans; background: var(--ez-bg); color: var(--ez-t
 /* Botões chunky apertáveis: sombra inferior sólida que some ao apertar */
 .btn { @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 font-extrabold uppercase tracking-wide text-sm transition-all disabled:opacity-40 disabled:pointer-events-none select-none; }
 .btn-primary { @apply btn text-white; background: var(--ez-accent); } .btn-primary:hover { background: var(--ez-accent-hover); }
-.btn-coral { @apply btn bg-coral-500 text-white shadow-[0_4px_0_0_#b21e36] hover:bg-coral-400 active:translate-y-1 active:shadow-[0_0_0_0_#b21e36]; }
-.btn-blue { @apply btn bg-sky2-500 text-white shadow-[0_4px_0_0_#0369a1] hover:bg-sky2-400 active:translate-y-1 active:shadow-[0_0_0_0_#0369a1]; }
 .btn-soft { @apply btn normal-case tracking-normal; background: var(--ez-surface); color: var(--ez-text); border: 1px solid var(--ez-border); } .btn-soft:hover { background: var(--ez-surface-2); }
 .chip { @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-extrabold; }
 
@@ -54,7 +52,7 @@ input[type='range']::-webkit-slider-thumb:active { cursor: grabbing; transform: 
 input[type='range']::-moz-range-thumb { width: 26px; height: 26px; border-radius: 999px; background: #7c3aed; border: 3px solid #fff; box-shadow: 0 3px 0 0 #4c1d95; cursor: grab; }
 input[type='range']::-moz-range-track { height: 14px; border-radius: 999px; background: #dde5ef; }
 .dark input[type='range']::-moz-range-track { background: #2a3a52; }
-input[type='range']:focus-visible { outline: 3px solid #b07dff; outline-offset: 3px; }
+input[type='range']:focus-visible { outline: 3px solid #a78bfa; outline-offset: 3px; }
 
 /* ── Tema escuro neutro editorial (home + sidebar/topbar) ──
    Ardósia/carvão, cartões um tom acima com borda fina, accent índigo

@@ -137,7 +137,7 @@ export default function App() {
                   <Flame size={15} strokeWidth={1.7} className="text-orange-300" aria-hidden /> {streak} {streak === 1 ? 'dia' : 'dias'}
                 </span>
                 <span className="ez-pill" title="XP total">
-                  <Zap size={15} strokeWidth={1.7} className="text-amber-300" aria-hidden /> {progress.xp} XP
+                  <Zap size={15} strokeWidth={1.7} className="text-grape-300" aria-hidden /> {progress.xp} XP
                 </span>
                 <span className="ez-pill" title="Meta diária">
                   <span className="h-2 w-2 rounded-full bg-[var(--ez-accent)]" aria-hidden />
