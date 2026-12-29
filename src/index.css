@@ -3,7 +3,11 @@
 @tailwind utilities;
 
 html { scroll-behavior: smooth; }
-body { @apply bg-[#f1f0fb] text-ink-900 antialiased font-sans; }
+body { @apply bg-[#f1f0fb] text-ink-900 antialiased font-sans; overflow-x: clip; }
+/* Amplitude do zigue-zague do mapa: contida no celular, curva marcada no desktop */
+:root { --zig-scale: .5; }
+@media (min-width: 640px) { :root { --zig-scale: .85; } }
+@media (min-width: 1024px) { :root { --zig-scale: 1.2; } }
 .dark body { @apply bg-ink-950 text-ink-50; }
 ::selection { background: #ffd166; }
 
