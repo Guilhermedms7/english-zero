@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, PartyPopper, Play } from 'lucide-react';
-import { moduleById } from '../data/curriculum';
+import { metaById } from '../data/curriculum';
+import { useModule } from '../lib/useContent';
 import { AudioBtn, ChoiceExercise, ProgressBar, RevealTranslation, SpeakPractice } from '../components/ui';
 import { useProgress } from '../context/ProgressContext';
 import { speak } from '../services/speech';
@@ -13,7 +14,7 @@ export default function DialoguePage() {
   const { moduleId = '' } = useParams();
   const navigate = useNavigate();
   const { progress, addXp, completeDialogue } = useProgress();
-  const mod = moduleById(moduleId);
+  const mod = useModule(moduleId);
   const [revealed, setRevealed] = useState(1);
   const [quizDone, setQuizDone] = useState<Record<number, boolean>>({});
   const [finished, setFinished] = useState(false);
@@ -35,7 +36,8 @@ export default function DialoguePage() {
     });
   }, [mod]);
 
-  if (!mod) return <div className="mx-auto max-w-2xl px-4 py-16 text-center"><Link className="btn-primary" to="/">Voltar à trilha</Link></div>;
+  if (!metaById(moduleId)) return <div className="mx-auto max-w-2xl px-4 py-16 text-center"><Link className="btn-primary" to="/">Voltar à trilha</Link></div>;
+  if (!mod) return <div className="mx-auto max-w-2xl px-4 py-16 text-center"><p>Carregando o diálogo…</p></div>;
   const lines = mod.dialogue.lines;
   const allRevealed = revealed >= lines.length;
   const quizComplete = quiz.every((_, i) => quizDone[i]);

@@ -1,16 +1,19 @@
-import { useState } from 'react';
+import { lazy, Suspense, useState } from 'react';
 import { NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { AudioLines, BookOpenText, Ellipsis, Home, Layers, Settings, Trophy, Type } from 'lucide-react';
 import TrailPage from './pages/TrailPage';
 import SectionPage from './pages/SectionPage';
-import LessonPage from './pages/LessonPage';
-import DialoguePage from './pages/DialoguePage';
-import AlphabetPage from './pages/AlphabetPage';
-import SoundsPage from './pages/SoundsPage';
-import FlashcardsPage from './pages/FlashcardsPage';
-import { GrammarPage, VocabPage } from './pages/LibraryPages';
-import ExamPage from './pages/ExamPage';
-import SettingsPage from './pages/SettingsPage';
+
+// Páginas fora da abertura carregam sob demanda (com o conteúdo da seção).
+const LessonPage = lazy(() => import('./pages/LessonPage'));
+const DialoguePage = lazy(() => import('./pages/DialoguePage'));
+const AlphabetPage = lazy(() => import('./pages/AlphabetPage'));
+const SoundsPage = lazy(() => import('./pages/SoundsPage'));
+const FlashcardsPage = lazy(() => import('./pages/FlashcardsPage'));
+const VocabPage = lazy(() => import('./pages/LibraryPages').then((m) => ({ default: m.VocabPage })));
+const GrammarPage = lazy(() => import('./pages/LibraryPages').then((m) => ({ default: m.GrammarPage })));
+const ExamPage = lazy(() => import('./pages/ExamPage'));
+const SettingsPage = lazy(() => import('./pages/SettingsPage'));
 import { useProgress } from './context/ProgressContext';
 import { Zap } from 'lucide-react';
 
@@ -55,6 +58,7 @@ export default function App() {
       </header>
 
       <main className="pt-6">
+        <Suspense fallback={<div className="mx-auto max-w-2xl px-4 py-16 text-center"><p>Carregando…</p></div>}>
         <Routes>
           <Route path="/" element={<TrailPage />} />
           <Route path="/trilha/:section" element={<SectionPage />} />
@@ -69,6 +73,7 @@ export default function App() {
           <Route path="/configuracoes" element={<SettingsPage />} />
           <Route path="*" element={<TrailPage />} />
         </Routes>
+        </Suspense>
       </main>
 
       {moreOpen && (

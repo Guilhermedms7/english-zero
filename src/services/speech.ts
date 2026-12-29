@@ -1,31 +1,60 @@
-import manifest from '../data/audioManifest.json';
-
-const files = manifest as Record<string, string>;
-let current: HTMLAudioElement | null = null;
+/**
+ * Fala um texto em inglês: usa MP3 pré-gerado quando existe no manifesto
+ * (scripts/generate-audio.cjs), inclusive no modo lento — só reduz o
+ * playbackRate, sem trocar de voz. A voz do navegador é só o fallback de
+ * quando não há MP3 (ou o MP3 falha ao tocar).
+ *
+ * O manifesto (428 KB) também carrega sob demanda, fora do bundle inicial.
+ */
 
 export interface SpeakOpts { voice?: 'en-US' | 'en-GB'; rate?: number; slow?: boolean }
 
 /**
- * Fala um texto em inglês: usa MP3 pré-gerado quando existe no manifesto
- * (scripts/generate-audio.cjs); senão, a voz do navegador (en-US/en-GB).
+ * Texto como deve ser FALADO (o exibido não muda): o TTS em inglês soletra
+ * "Ana" como A-N-A; "Anna" ele lê como nome. Só o nome próprio, com
+ * maiúscula e palavra inteira — nunca o artigo "a" nem palavras com "ana".
+ * Tom, Maya e Ms. Carter já são lidos como nomes pelo TTS en-US.
  */
+export function spokenText(text: string): string {
+  return text.replace(/\bAna(?='s\b|\b)/g, 'Anna');
+}
+
+let manifestPromise: Promise<Record<string, string>> | null = null;
+function loadManifest(): Promise<Record<string, string>> {
+  manifestPromise ??= import('../data/audioManifest.json')
+    .then((m) => m.default as Record<string, string>)
+    .catch(() => ({}));
+  return manifestPromise;
+}
+
+let current: HTMLAudioElement | null = null;
+let generation = 0;
+
 export function speak(text: string, opts: SpeakOpts = {}): void {
   const clean = text.trim();
   if (!clean) return;
   stopSpeaking();
-  const url = files[clean];
-  if (url && !opts.slow && (opts.voice ?? 'en-US') === 'en-US') {
-    current = new Audio(url);
-    current.playbackRate = opts.rate ?? 1;
-    current.play().catch(() => speakWithTts(clean, opts));
+  const gen = ++generation;
+  if ((opts.voice ?? 'en-US') !== 'en-US') {
+    speakWithTts(clean, opts);
     return;
   }
-  speakWithTts(clean, opts);
+  void loadManifest().then((files) => {
+    if (gen !== generation) return; // outra fala começou no meio do caminho
+    const url = files[clean];
+    if (!url) {
+      speakWithTts(clean, opts);
+      return;
+    }
+    current = new Audio(url);
+    current.playbackRate = (opts.rate ?? 1) * (opts.slow ? 0.7 : 1);
+    current.play().catch(() => { if (gen === generation) speakWithTts(clean, opts); });
+  });
 }
 
 function speakWithTts(text: string, opts: SpeakOpts): void {
   if (!('speechSynthesis' in window)) return;
-  const u = new SpeechSynthesisUtterance(text);
+  const u = new SpeechSynthesisUtterance(spokenText(text));
   u.lang = opts.voice ?? 'en-US';
   u.rate = (opts.rate ?? 1) * (opts.slow ? 0.65 : 1);
   const voices = window.speechSynthesis.getVoices();
@@ -36,6 +65,7 @@ function speakWithTts(text: string, opts: SpeakOpts): void {
 }
 
 export function stopSpeaking(): void {
+  generation++;
   if (current) { current.pause(); current = null; }
   if ('speechSynthesis' in window) window.speechSynthesis.cancel();
 }

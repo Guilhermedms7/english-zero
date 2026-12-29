@@ -1,5 +1,14 @@
-import { describe, expect, it } from 'vitest';
-import { MODULES, ALL_VOCAB } from './curriculum';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { MODULE_META, STATS } from './curriculum';
+import { loadAllModules, vocabOf, type VocabEntry } from './content';
+import type { CourseModule } from '../types';
+
+let MODULES: CourseModule[] = [];
+let ALL_VOCAB: VocabEntry[] = [];
+beforeAll(async () => {
+  MODULES = await loadAllModules();
+  ALL_VOCAB = vocabOf(MODULES);
+});
 import { ALPHABET, SOUND_GROUPS } from './alphabet';
 
 describe('currículo english-zero', () => {
@@ -104,5 +113,25 @@ describe('currículo english-zero', () => {
       expect(g.pairs.length, g.id).toBeGreaterThanOrEqual(2);
       expect(g.words.length, g.id).toBeGreaterThanOrEqual(4);
     }
+  });
+});
+
+describe('índice leve (moduleIndex.json)', () => {
+  it('bate com o conteúdo completo — rode `npm run index` se falhar', () => {
+    expect(MODULE_META).toHaveLength(MODULES.length);
+    MODULE_META.forEach((meta, i) => {
+      const mod = MODULES[i];
+      expect(meta.id).toBe(mod.id);
+      expect(meta.section).toBe(mod.section);
+      expect(meta.number).toBe(mod.number);
+      expect(meta.title).toBe(mod.title);
+      expect(meta.lessonTitles).toEqual(mod.lessons.map((l) => l.title));
+      expect(meta.dialogueTitle).toBe(mod.dialogue.title);
+      expect(meta.vocabCount).toBe(mod.vocab.length);
+      expect(meta.vocabRefs).toEqual(mod.vocab.map((v) => [v.en, v.lesson]));
+    });
+    expect(STATS.modules).toBe(97);
+    expect(STATS.lessons).toBe(291);
+    expect(STATS.vocab).toBe(ALL_VOCAB.length);
   });
 });

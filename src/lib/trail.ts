@@ -1,4 +1,4 @@
-import { MODULES, lessonKey, moduleLabel } from '../data/curriculum';
+import { MODULE_META, lessonKey, moduleLabel } from '../data/curriculum';
 import type { Progress, Section } from '../types';
 
 /**
@@ -41,13 +41,13 @@ export interface NextStep { to: string; label: string; section: Section; moduleI
 
 /** Primeira lição/diálogo não concluído, na ordem da trilha (opcionalmente só numa seção). */
 export function nextStep(progress: Progress, onlySection?: Section): NextStep | null {
-  for (const mod of MODULES) {
+  for (const mod of MODULE_META) {
     if (onlySection && mod.section !== onlySection) continue;
-    for (let i = 0; i < mod.lessons.length; i++) {
+    for (let i = 0; i < mod.lessonTitles.length; i++) {
       if (!progress.completedLessons.includes(lessonKey(mod.id, i))) {
         return {
           to: `/licao/${mod.id}/${i + 1}`,
-          label: `${moduleLabel(mod)} (${mod.section}) · Lição ${i + 1} — ${mod.lessons[i].title}`,
+          label: `${moduleLabel(mod)} (${mod.section}) · Lição ${i + 1} — ${mod.lessonTitles[i]}`,
           section: mod.section, moduleId: mod.id,
         };
       }
@@ -55,7 +55,7 @@ export function nextStep(progress: Progress, onlySection?: Section): NextStep | 
     if (!progress.completedDialogues.includes(mod.id)) {
       return {
         to: `/dialogo/${mod.id}`,
-        label: `${moduleLabel(mod)} (${mod.section}) · Diálogo — ${mod.dialogue.title}`,
+        label: `${moduleLabel(mod)} (${mod.section}) · Diálogo — ${mod.dialogueTitle}`,
         section: mod.section, moduleId: mod.id,
       };
     }
@@ -64,13 +64,13 @@ export function nextStep(progress: Progress, onlySection?: Section): NextStep | 
 }
 
 export function sectionProgress(progress: Progress, section: Section) {
-  const mods = MODULES.filter((m) => m.section === section);
+  const mods = MODULE_META.filter((m) => m.section === section);
   const total = mods.length * 4; // 3 lições + 1 diálogo por módulo
   const done = mods.reduce((n, m) =>
-    n + m.lessons.filter((_, i) => progress.completedLessons.includes(lessonKey(m.id, i))).length
+    n + m.lessonTitles.filter((_, i) => progress.completedLessons.includes(lessonKey(m.id, i))).length
     + (progress.completedDialogues.includes(m.id) ? 1 : 0), 0);
   const modulesDone = mods.filter((m) =>
-    m.lessons.every((_, i) => progress.completedLessons.includes(lessonKey(m.id, i)))
+    m.lessonTitles.every((_, i) => progress.completedLessons.includes(lessonKey(m.id, i)))
     && progress.completedDialogues.includes(m.id)).length;
   return {
     done, total, modulesDone, modulesTotal: mods.length,

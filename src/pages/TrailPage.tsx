@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, Flame, Zap, Layers, Type, AudioLines, Trophy, Play } from 'lucide-react';
-import { MODULES, STATS, lessonKey, ALL_VOCAB } from '../data/curriculum';
+import { MODULE_META, STATS, lessonKey } from '../data/curriculum';
 import { useProgress } from '../context/ProgressContext';
 import { ProgressBar } from '../components/ui';
 import { streakDays, todayISO, isDue, isNew } from '../lib/core';
@@ -16,11 +16,12 @@ export default function TrailPage() {
   const doneLessons = progress.completedLessons.length;
   const streak = streakDays(progress.studyDays);
   const todayXp = progress.xpByDay[todayISO()] ?? 0;
-  const unlockedVocab = ALL_VOCAB.filter((v) => {
-    const mod = MODULES.find((m) => m.id === v.moduleId);
-    return mod && progress.completedLessons.includes(lessonKey(mod.id, v.lesson - 1));
-  });
-  const dueCount = unlockedVocab.filter((v) => !isNew(progress.srs[v.id]) && isDue(progress.srs[v.id])).length;
+  // Contagem de cartões vencidos a partir do índice leve (sem baixar o curso).
+  const dueCount = MODULE_META.reduce((n, mod) => n + mod.vocabRefs.filter(([en, lesson]) => {
+    if (!progress.completedLessons.includes(lessonKey(mod.id, lesson - 1))) return false;
+    const card = progress.srs[`${mod.id}:${en.toLowerCase()}`];
+    return !isNew(card) && isDue(card);
+  }).length, 0);
   const next = nextStep(progress);
 
   return (

@@ -1,7 +1,10 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Lightbulb, Mic, PartyPopper } from 'lucide-react';
-import { MODULES, moduleById } from '../data/curriculum';
+import { metaById } from '../data/curriculum';
+import { loadModulesBefore, vocabOf } from '../data/content';
+import { useModule } from '../lib/useContent';
+import type { VocabItem } from '../types';
 import { AudioBtn, ChoiceExercise, PracticeExercise, ProgressBar, RevealTranslation, SpeakPractice } from '../components/ui';
 import { lessonPractice, type Practice } from '../lib/exercises';
 import { useProgress } from '../context/ProgressContext';
@@ -19,7 +22,13 @@ export default function LessonPage() {
   const { moduleId = '', lessonNum = '1' } = useParams();
   const navigate = useNavigate();
   const { progress, addXp, completeLesson } = useProgress();
-  const mod = moduleById(moduleId);
+  const mod = useModule(moduleId);
+  const [taughtBefore, setTaughtBefore] = useState<VocabItem[]>([]);
+  useEffect(() => {
+    let alive = true;
+    loadModulesBefore(moduleId).then((mods) => { if (alive) setTaughtBefore(vocabOf(mods)); });
+    return () => { alive = false; };
+  }, [moduleId]);
   const lessonIdx = Number(lessonNum) - 1;
   const [stepIdx, setStepIdx] = useState(0);
   const [solved, setSolved] = useState<Record<number, boolean>>({});
@@ -27,12 +36,14 @@ export default function LessonPage() {
 
   const practice: Practice[] = useMemo(() => {
     if (!mod) return [];
-    const taughtBefore = MODULES.slice(0, MODULES.findIndex((m) => m.id === mod.id)).flatMap((m) => m.vocab);
     return lessonPractice(mod, lessonIdx, taughtBefore);
-  }, [mod, lessonIdx]);
+  }, [mod, lessonIdx, taughtBefore]);
 
-  if (!mod || !mod.lessons[lessonIdx]) {
+  if (!metaById(moduleId)) {
     return <div className="mx-auto max-w-2xl px-4 py-16 text-center"><p>Lição não encontrada.</p><Link className="btn-primary mt-4" to="/">Voltar à trilha</Link></div>;
+  }
+  if (!mod || !mod.lessons[lessonIdx]) {
+    return <div className="mx-auto max-w-2xl px-4 py-16 text-center"><p>Carregando a lição…</p></div>;
   }
   const lesson = mod.lessons[lessonIdx];
   const vocab = mod.vocab.filter((v) => v.lesson === lessonIdx + 1);

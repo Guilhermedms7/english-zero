@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Clock, PenLine, Trophy } from 'lucide-react';
-import { MODULES } from '../data/curriculum';
+import { MODULE_META } from '../data/curriculum';
+import { loadModules } from '../data/content';
+import type { CourseModule } from '../types';
 import { AudioBtn, ProgressBar } from '../components/ui';
 import { shuffle } from '../lib/core';
 import { useProgress } from '../context/ProgressContext';
@@ -18,8 +20,7 @@ interface Question {
 type ExamKind = 'a1' | 'a2' | 'b1' | 'b2';
 const EXAM_MAX_MODULE: Record<ExamKind, number> = { a1: 20, a2: 40, b1: 60, b2: 80 };
 
-function buildExam(kind: ExamKind): Question[] {
-  const mods = MODULES.filter((m) => m.number <= EXAM_MAX_MODULE[kind]);
+function buildExam(mods: CourseModule[]): Question[] {
   const checks = mods.flatMap((m) => m.lessons.flatMap((l) => l.checks.map((c) => ({
     section: c.audio ? 'Escuta' : 'Gramática e vocabulário',
     prompt: c.prompt,
@@ -78,8 +79,11 @@ export default function ExamPage() {
     return () => window.clearInterval(timer.current);
   }, [kind, finished]);
 
-  const start = (k: ExamKind) => {
-    setKind(k); setQuestions(buildExam(k)); setAnswers({}); setSeconds(0); setFinished(false); setWriting(''); setShowModel(false);
+  const start = async (k: ExamKind) => {
+    // Só baixa o conteúdo das seções que o simulado cobre.
+    const ids = MODULE_META.filter((m) => m.number <= EXAM_MAX_MODULE[k]).map((m) => m.id);
+    const mods = await loadModules(ids);
+    setKind(k); setQuestions(buildExam(mods)); setAnswers({}); setSeconds(0); setFinished(false); setWriting(''); setShowModel(false);
   };
 
   const score = useMemo(() => questions.filter((q, i) => answers[i] === q.answer).length, [questions, answers]);

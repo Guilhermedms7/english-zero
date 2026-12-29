@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Layers, PartyPopper, RotateCcw } from 'lucide-react';
-import { ALL_VOCAB, MODULES, lessonKey } from '../data/curriculum';
+import { MODULE_META, lessonKey } from '../data/curriculum';
+import { useAllVocab } from '../lib/useContent';
 import { useProgress } from '../context/ProgressContext';
 import { buildQueue, isMastered, isNew, todayISO } from '../lib/core';
 import { AudioBtn, ProgressBar } from '../components/ui';
@@ -17,10 +18,11 @@ export default function FlashcardsPage() {
   const [pos, setPos] = useState(0);
   const [revealed, setRevealed] = useState(false);
 
-  const unlocked = useMemo(() => ALL_VOCAB.filter((v) => {
-    const mod = MODULES.find((m) => m.id === v.moduleId);
+  const allVocab = useAllVocab();
+  const unlocked = useMemo(() => (allVocab ?? []).filter((v) => {
+    const mod = MODULE_META.find((m) => m.id === v.moduleId);
     return mod && progress.completedLessons.includes(lessonKey(mod.id, v.lesson - 1));
-  }), [progress.completedLessons]);
+  }), [allVocab, progress.completedLessons]);
 
   const queue = useMemo(() => buildQueue(
     unlocked.map((v) => v.id),
@@ -33,7 +35,7 @@ export default function FlashcardsPage() {
   ), [unlocked, practiceAll, sessionKey]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const mastered = unlocked.filter((v) => isMastered(progress.srs[v.id])).length;
-  const card = ALL_VOCAB.find((v) => v.id === queue[pos]);
+  const card = allVocab?.find((v) => v.id === queue[pos]);
   const direction: Exclude<Mode, 'mixed'> = mode === 'mixed'
     ? (['en-pt', 'pt-en', 'listen'] as const)[pos % 3]
     : mode;
