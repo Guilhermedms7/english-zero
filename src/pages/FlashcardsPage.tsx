@@ -49,10 +49,10 @@ export default function FlashcardsPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-sky2-600">
         <ArrowLeft size={16} /> Trilha
       </Link>
-      <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-extrabold"><Layers className="text-coral-500" /> Flashcards</h1>
+      <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-black"><Layers className="text-coral-500" /> Flashcards</h1>
       <p className="mt-2 text-ink-500 dark:text-ink-300">
         Repetição espaçada: o que você erra volta hoje; o que acerta espaça cada vez mais.
         Cartões novos por dia: até {progress.settings.newCardsPerDay} (ajustável nas configurações).
@@ -66,7 +66,7 @@ export default function FlashcardsPage() {
           </button>
         ))}
         <button type="button" onClick={() => { setPracticeAll(!practiceAll); setPos(0); setSessionKey(sessionKey + 1); }}
-          className={`chip px-4 py-2 text-sm ${practiceAll ? 'bg-coral-500 text-white' : 'bg-ink-100 dark:bg-ink-800'}`}>
+          className={`chip px-4 py-2 text-sm ${practiceAll ? 'bg-leaf-500 text-white shadow-[0_3px_0_0_#0f803c]' : 'bg-ink-100 dark:bg-ink-800'}`}>
           Praticar tudo ({unlocked.length})
         </button>
       </div>
@@ -105,7 +105,7 @@ export default function FlashcardsPage() {
               <div className="flex justify-center gap-3"><AudioBtn text={card.en} /><AudioBtn text={card.en} slow /></div>
             </div>
           ) : direction === 'pt-en' && !revealed ? (
-            <p className="py-10 font-display text-4xl font-extrabold">{card.pt}</p>
+            <p className="py-10 font-display text-4xl font-black">{card.pt}</p>
           ) : (
             <div className="py-6">
               <p className="font-display text-5xl font-extrabold">{card.en}</p>

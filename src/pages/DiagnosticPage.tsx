@@ -115,17 +115,17 @@ export default function DiagnosticPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-sky2-600">
         <ArrowLeft size={16} /> Trilha
       </Link>
-      <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-extrabold">
+      <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-black">
         {isUnlock ? <Lock className="text-coral-500" /> : <Compass className="text-coral-500" />}
         {title}
       </h1>
 
       {isUnlock && !started && (
         <div className="card mt-8 p-6 sm:p-8">
-          <h2 className="font-display text-2xl font-bold">Como funciona esta prova</h2>
+          <h2 className="font-display text-2xl font-black">Como funciona esta prova</h2>
           <ul className="mt-4 list-disc space-y-2 pl-5 leading-relaxed">
             <li><strong>{totalItems} questões</strong> sorteadas de um banco maior — refazer sorteia itens novos, então decorar respostas não adianta.</li>
             <li>Cobre <strong>gramática, vocabulário, escuta e produção digitada</strong> (escrever em inglês) {isModuleUnlock

@@ -19,8 +19,8 @@ export function VocabPage() {
 
   return (
     <div className="mx-auto max-w-5xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500"><ArrowLeft size={16} /> Trilha</Link>
-      <h1 className="mt-3 font-display text-4xl font-extrabold">Vocabulário do curso</h1>
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-sky2-600"><ArrowLeft size={16} /> Trilha</Link>
+      <h1 className="mt-3 font-display text-4xl font-black">Vocabulário do curso</h1>
       <p className="mt-2 text-ink-500 dark:text-ink-300">{STATS.vocab} palavras e expressões ensinadas na trilha, na ordem em que aparecem.</p>
       <div className="mt-6 flex flex-wrap gap-3">
         <label className="flex min-w-64 flex-1 items-center gap-2 rounded-2xl border-2 border-ink-100 bg-white px-4 py-3 dark:border-ink-700 dark:bg-ink-900">
@@ -60,8 +60,8 @@ export function GrammarPage() {
   const modules = useAllModules();
   return (
     <div className="mx-auto max-w-4xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500"><ArrowLeft size={16} /> Trilha</Link>
-      <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-extrabold"><BookOpenText className="text-coral-500" /> Gramática A1–B2</h1>
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-sky2-600"><ArrowLeft size={16} /> Trilha</Link>
+      <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-black"><BookOpenText className="text-coral-500" /> Gramática A1–B2</h1>
       <p className="mt-2 text-ink-500 dark:text-ink-300">Todos os tópicos da trilha, na ordem em que são ensinados. Toque para reler a teoria e os exemplos.</p>
       {(['A1', 'A2', 'B1', 'B2'] as const).map((section) => (
         <section key={section} className="mt-10">
