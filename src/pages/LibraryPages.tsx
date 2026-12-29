@@ -19,7 +19,7 @@ export function VocabPage() {
 
   return (
     <div className="mx-auto max-w-5xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-sky2-600"><ArrowLeft size={16} /> Trilha</Link>
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-grape-600"><ArrowLeft size={16} /> Trilha</Link>
       <h1 className="mt-3 font-display text-4xl font-black">Vocabulário do curso</h1>
       <p className="mt-2 text-ink-500 dark:text-ink-300">{STATS.vocab} palavras e expressões ensinadas na trilha, na ordem em que aparecem.</p>
       <div className="mt-6 flex flex-wrap gap-3">
@@ -42,7 +42,7 @@ export function VocabPage() {
             <div className="flex items-start justify-between gap-2">
               <div>
                 <p className="font-extrabold">{v.en} <span className="text-xs font-semibold text-ink-400">{v.ipa}</span></p>
-                <p className="text-sm"><span className="font-bold text-coral-600">{v.pt}</span> · {v.pos} · {v.section}</p>
+                <p className="text-sm"><span className="font-bold text-grape-600 dark:text-grape-300">{v.pt}</span> · {v.pos} · {v.section}</p>
               </div>
               <AudioBtn text={v.en} />
             </div>
@@ -60,8 +60,8 @@ export function GrammarPage() {
   const modules = useAllModules();
   return (
     <div className="mx-auto max-w-4xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-sky2-600"><ArrowLeft size={16} /> Trilha</Link>
-      <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-black"><BookOpenText className="text-coral-500" /> Gramática A1–B2</h1>
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-grape-600"><ArrowLeft size={16} /> Trilha</Link>
+      <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-black"><BookOpenText className="text-grape-500" /> Gramática A1–B2</h1>
       <p className="mt-2 text-ink-500 dark:text-ink-300">Todos os tópicos da trilha, na ordem em que são ensinados. Toque para reler a teoria e os exemplos.</p>
       {(['A1', 'A2', 'B1', 'B2'] as const).map((section) => (
         <section key={section} className="mt-10">
@@ -73,7 +73,7 @@ export function GrammarPage() {
                   onClick={() => setOpen(open === mod.id ? null : mod.id)}>
                   <span className="text-3xl" aria-hidden>{mod.icon}</span>
                   <span className="flex-1">
-                    <span className="block text-xs font-extrabold uppercase tracking-wider text-coral-500">{moduleLabel(mod)}</span>
+                    <span className="block text-xs font-extrabold uppercase tracking-wider text-grape-500">{moduleLabel(mod)}</span>
                     <span className="font-display text-xl font-bold">{mod.title}</span>
                     <span className="block text-sm text-ink-500 dark:text-ink-300">{mod.lessons.map((l) => l.focus).join(' · ')}</span>
                   </span>
@@ -93,7 +93,7 @@ export function GrammarPage() {
                             </li>
                           ))}
                         </ul>
-                        <Link to={`/licao/${mod.id}/${i + 1}`} className="mt-3 inline-block text-sm font-extrabold text-coral-600 underline">
+                        <Link to={`/licao/${mod.id}/${i + 1}`} className="mt-3 inline-block text-sm font-extrabold text-grape-600 underline dark:text-grape-300">
                           Fazer esta lição →
                         </Link>
                       </div>

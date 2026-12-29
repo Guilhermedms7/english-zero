@@ -28,14 +28,14 @@ export default function ProjectPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-24 pt-6">
-      <Link to={sectionPath(section)} className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-sky2-600">
+      <Link to={sectionPath(section)} className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-grape-600">
         <ArrowLeft size={16} /> Seção {section}
       </Link>
-      <p className="mt-4 text-xs font-extrabold uppercase tracking-wider text-coral-500">
+      <p className="mt-4 text-xs font-extrabold uppercase tracking-wider text-grape-500">
         Projeto da Seção {section} {done && '· concluído ✓'}
       </p>
       <h1 className="mt-1 flex items-center gap-3 font-display text-4xl font-black">
-        <Target className="text-coral-500" /> {project.title}
+        <Target className="text-grape-500" /> {project.title}
       </h1>
       <p className="mt-2 text-ink-500 dark:text-ink-300">{project.goal}</p>
 
@@ -79,7 +79,7 @@ export default function ProjectPage() {
                 type="checkbox"
                 checked={!!checked[i]}
                 onChange={(e) => setChecked((c) => { const n = [...c]; n[i] = e.target.checked; return n; })}
-                className="mt-1 h-5 w-5 accent-leaf-500"
+                className="mt-1 h-5 w-5 accent-grape-600"
               />
               <span className="font-medium">{r}</span>
             </label>
