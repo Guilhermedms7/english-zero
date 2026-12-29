@@ -13,13 +13,13 @@
         "speaker": "Ana"
       },
       {
-        "en": "Sure. But first, let's clean up the kitchen. It really needs work!",
-        "pt": "Claro. Mas primeiro, vamos limpar a cozinha. Ela está precisando!",
+        "en": "Sure. But first, let's tidy the kitchen. It really needs work!",
+        "pt": "Claro. Mas primeiro, vamos arrumar a cozinha. Ela está precisando!",
         "speaker": "Tom"
       },
       {
-        "en": "Good idea. And please put away the books on the table.",
-        "pt": "Boa ideia. E, por favor, guarde os livros que estão na mesa.",
+        "en": "Good idea. And please put the books on the table in your bag.",
+        "pt": "Boa ideia. E, por favor, guarde os livros que estão na mesa na sua bolsa.",
         "speaker": "Ana"
       },
       {
@@ -58,8 +58,8 @@
         "speaker": "Tom"
       },
       {
-        "en": "Great. After the supermarket, we can clean up together and relax.",
-        "pt": "Ótimo. Depois do supermercado, podemos limpar tudo juntos e relaxar.",
+        "en": "Great. After the supermarket, we can tidy everything together and relax.",
+        "pt": "Ótimo. Depois do supermercado, podemos arrumar tudo juntos e relaxar.",
         "speaker": "Ana"
       },
       {
@@ -137,8 +137,8 @@
           "pt": "Você pode cuidar do meu gato neste fim de semana? Minha irmã é alérgica, então ele não pode ficar na casa dela."
         },
         {
-          "en": "Please clean up the kitchen after dinner. Wash the fork and put the napkin in the wash.",
-          "pt": "Por favor, limpe a cozinha depois do jantar. Lave o garfo e coloque o guardanapo para lavar."
+          "en": "The movie turned out to be better than I expected. We watched it after dinner.",
+          "pt": "O filme acabou sendo melhor do que eu esperava. Assistimos a ele depois do jantar."
         },
         {
           "en": "She brought up an important topic at lunch. The food was vegetarian, but a little salty.",
@@ -148,14 +148,14 @@
       "focus": "phrasal verbs separáveis × inseparáveis",
       "theory": [
         "Phrasal verbs são verbos combinados com uma partícula (up, off, out, down…) que muda o sentido: put é “colocar”, mas put off é “adiar”. Você já conhece vários (turn on, look for, get up). Neste módulo, o salto é de quantidade e de precisão: aprender cada um como um bloco, com seu objeto típico — put off a meeting, run out of milk, look after the children.",
-        "A grande dúvida é a posição do objeto. Nos separáveis, o objeto pode ir antes ou depois da partícula: “clean up the kitchen” ou “clean the kitchen up” — as duas estão certas. Mas com pronome (it, them, him), ele vai obrigatoriamente no meio: “clean it up”, nunca “clean up it”. O mesmo vale para put it off, turn it down, hang it up.",
+        "A grande dúvida é a posição do objeto. Nos separáveis, o objeto pode ir antes ou depois da partícula: “turn down the music” ou “turn the music down” — as duas estão certas. Mas com pronome (it, them, him), ele vai obrigatoriamente no meio: “turn it down”, nunca “turn down it”. O mesmo vale para put it off e hang it up. E três blocos novos: turn out (revelar-se: The movie turned out to be great), go on (continuar: Please go on) e run into (encontrar por acaso: I ran into an old friend).",
         "Já os inseparáveis não separam nunca: look after the baby (não “look the baby after”), run out of coffee, get over a cold. E os de três partes (run out of, get in touch, stay in touch) também ficam juntinhos. Estratégia: ao aprender um phrasal verb novo, anote um exemplo com pronome; ele revela se o verbo separa ou não."
       ],
       "tip": {
         "text": "Pronome no meio é a regra de ouro dos separáveis: put it off, clean it up, turn it down. Se você ouvir “look after it”, o verbo é inseparável — o pronome fica depois de tudo.",
         "title": "Macete do pronome"
       },
-      "title": "Tarefas e casa: put off, clean up, run out of"
+      "title": "Tarefas e casa: put off, run into, run out of"
     },
     {
       "checks": [
@@ -313,10 +313,10 @@
       "theory": [
         "No trabalho e nos estudos, alguns phrasal verbs aparecem toda semana. Hand in é entregar um trabalho ou documento: “Hand in your report by Friday”. Fill out é preencher um formulário: “Fill out this form, please”. Work on é trabalhar em algo: “Ana is working on a new project”. Try out é testar: “Try out the new app this week”.",
         "Outros descrevem ritmo e conclusão: keep on e carry on significam continuar (“Keep on practicing”, “Carry on with your work”). Wrap up é concluir ou encerrar: “Let's wrap up the meeting at five”. E deal with é lidar com um problema ou pessoa: “I deal with customers every day”.",
-        "Para fechar, três verbos de pensamento e organização: think over é pensar bem antes de decidir (“Think it over tonight”), sum up é resumir (“Sum up your idea in a few words”) e add up é somar (“Add up the numbers on the list”). Com esses, mais os das lições anteriores, você cobre boa parte dos phrasal verbs mais frequentes do inglês falado."
+        "Para fechar, três verbos de pensamento e organização: think over é pensar bem antes de decidir (“Think it over tonight”), sum up é resumir (“Sum up your idea in a few words”) e end up é acabar fazendo algo ou indo parar num lugar (“We got lost and ended up at the wrong station”). Com esses, mais os das lições anteriores, você cobre boa parte dos phrasal verbs mais frequentes do inglês falado."
       ],
       "tip": {
-        "text": "Agrupe por situação, não por partícula: tarefas (hand in, fill out, put off), pessoas (make friends, make up, stay in touch), casa (clean up, run out of, look after). Seu cérebro guarda o bloco junto com a cena.",
+        "text": "Agrupe por situação, não por partícula: tarefas (hand in, fill out, put off), pessoas (make friends, make up, stay in touch), casa (run out of, look after, turn down). Seu cérebro guarda o bloco junto com a cena.",
         "title": "Macete de estudo"
       },
       "title": "Estudos e trabalho: hand in, work on, wrap up"
@@ -368,34 +368,34 @@
       "pt": "ficar sem, acabar"
     },
     {
-      "en": "clean up",
-      "exampleEn": "Please clean up the kitchen after dinner.",
-      "examplePt": "Por favor, limpe a cozinha depois do jantar.",
-      "ipa": "/klin ʌp/",
+      "en": "turn out",
+      "pt": "revelar-se, acabar sendo",
+      "ipa": "/tɜrn aʊt/",
+      "pos": "phrasal verb",
       "lesson": 1,
-      "note": "separável: clean it up",
-      "pos": "verbo frasal",
-      "pt": "limpar, arrumar (tudo)"
+      "exampleEn": "The movie turned out to be better than I expected.",
+      "examplePt": "O filme acabou sendo melhor do que eu esperava.",
+      "note": "turn out to be + adjetivo/substantivo."
     },
     {
-      "en": "put away",
-      "exampleEn": "Put away your clothes, please.",
-      "examplePt": "Guarde suas roupas, por favor.",
-      "ipa": "/pʊt əˈweɪ/",
+      "en": "go on",
+      "pt": "continuar",
+      "ipa": "/ɡoʊ ɑn/",
+      "pos": "phrasal verb",
       "lesson": 1,
-      "note": "separável: put them away",
-      "pos": "verbo frasal",
-      "pt": "guardar (no lugar)"
+      "exampleEn": "Please go on with your story; I'm listening.",
+      "examplePt": "Por favor, continue com a sua história; estou ouvindo.",
+      "note": "go on + verbo-ing também é continuar: go on talking."
     },
     {
-      "en": "take out",
-      "exampleEn": "She took out her keys from her bag.",
-      "examplePt": "Ela tirou as chaves da bolsa.",
-      "ipa": "/teɪk aʊt/",
+      "en": "run into",
+      "pt": "encontrar por acaso",
+      "ipa": "/rʌn ˈɪntu/",
+      "pos": "phrasal verb",
       "lesson": 1,
-      "note": "passado: took out; separável: take it out",
-      "pos": "verbo frasal",
-      "pt": "tirar (de dentro de algo)"
+      "exampleEn": "I ran into an old friend at the supermarket yesterday.",
+      "examplePt": "Encontrei um amigo antigo por acaso no supermercado ontem.",
+      "note": "passado: ran into."
     },
     {
       "en": "hang up",
@@ -618,14 +618,14 @@
       "pt": "resumir"
     },
     {
-      "en": "add up",
-      "exampleEn": "Add up the numbers on the list.",
-      "examplePt": "Some os números da lista.",
-      "ipa": "/æd ʌp/",
+      "en": "end up",
+      "pt": "acabar (fazendo algo / indo parar em um lugar)",
+      "ipa": "/end ʌp/",
+      "pos": "phrasal verb",
       "lesson": 3,
-      "note": "separável: add them up",
-      "pos": "verbo frasal",
-      "pt": "somar"
+      "exampleEn": "We got lost and ended up at the wrong station.",
+      "examplePt": "Nós nos perdemos e acabamos na estação errada.",
+      "note": "end up + verbo-ing ou lugar: ended up waiting / at home."
     },
     {
       "en": "deal with",

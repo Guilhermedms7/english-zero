@@ -23,8 +23,8 @@
         "speaker": "Maya"
       },
       {
-        "en": "I stopped checking my phone at night, and now I sleep better. As a team leader, I get comments all day, so I need quiet nights.",
-        "pt": "Parei de olhar meu celular à noite, e agora durmo melhor. Como líder de equipe, recebo comentários o dia todo, então preciso de noites tranquilas.",
+        "en": "I stopped checking my phone at night, and now I sleep better. As a team leader, I get messages all day, so I need quiet nights.",
+        "pt": "Parei de olhar meu celular à noite, e agora durmo melhor. Como líder de equipe, recebo mensagens o dia todo, então preciso de noites tranquilas.",
         "speaker": "Ana"
       },
       {
@@ -433,13 +433,14 @@
       "pt": "motivação"
     },
     {
-      "en": "recollection",
-      "exampleEn": "His recollection of that day is strong.",
-      "examplePt": "A lembrança dele daquele dia é forte.",
-      "ipa": "/ˌrekəˈlekʃən/",
+      "en": "avoid",
+      "pt": "evitar",
+      "ipa": "/əˈvɔɪd/",
+      "pos": "verbo",
       "lesson": 2,
-      "pos": "substantivo",
-      "pt": "lembrança, recordação"
+      "exampleEn": "I avoid driving at night because the road is dark.",
+      "examplePt": "Evito dirigir à noite porque a estrada é escura.",
+      "note": "avoid + verbo-ing: avoid driving, avoid eating."
     },
     {
       "en": "compliment",
@@ -469,13 +470,13 @@
       "pt": "admissão, confissão"
     },
     {
-      "en": "denial",
-      "exampleEn": "Her denial was not convincing.",
-      "examplePt": "A negação dela não foi convincente.",
-      "ipa": "/dɪˈnaɪəl/",
+      "en": "include",
+      "pt": "incluir",
+      "ipa": "/ɪnˈklud/",
+      "pos": "verbo",
       "lesson": 2,
-      "pos": "substantivo",
-      "pt": "negação"
+      "exampleEn": "The price includes breakfast and parking.",
+      "examplePt": "O preço inclui café da manhã e estacionamento."
     },
     {
       "en": "reluctance",
@@ -568,22 +569,24 @@
       "pt": "lidar, dar conta"
     },
     {
-      "en": "afterthought",
-      "exampleEn": "It was an afterthought, not part of the plan.",
-      "examplePt": "Foi uma ideia tardia, não parte do plano.",
-      "ipa": "/ˈæftərθɔt/",
+      "en": "consider",
+      "pt": "considerar",
+      "ipa": "/kənˈsɪdər/",
+      "pos": "verbo",
       "lesson": 3,
-      "pos": "substantivo",
-      "pt": "ideia tardia, pensamento posterior"
+      "exampleEn": "We are considering moving to a smaller apartment.",
+      "examplePt": "Estamos considerando nos mudar para um apartamento menor.",
+      "note": "consider + verbo-ing: consider moving."
     },
     {
-      "en": "mindset",
-      "exampleEn": "Her mindset changed after the course.",
-      "examplePt": "A mentalidade dela mudou depois do curso.",
-      "ipa": "/ˈmaɪndset/",
+      "en": "manage to",
+      "pt": "conseguir (fazer algo difícil)",
+      "ipa": "/ˈmænɪdʒ tu/",
+      "pos": "expressão",
       "lesson": 3,
-      "pos": "substantivo",
-      "pt": "mentalidade, forma de pensar"
+      "exampleEn": "She managed to finish the report before lunch.",
+      "examplePt": "Ela conseguiu terminar o relatório antes do almoço.",
+      "note": "manage to + infinitivo; passado: managed to."
     },
     {
       "en": "satisfaction",

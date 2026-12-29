@@ -34,8 +34,8 @@
           "pt": "Procure datas e nomes no texto, depois verifique a seção com a folha de respostas."
         },
         {
-          "en": "The gist is more important than every word; in short, do not stop for every unknown word.",
-          "pt": "A ideia geral é mais importante que cada palavra; em resumo, não pare para cada palavra desconhecida."
+          "en": "The gist is more important than every word; do not stop for every unknown word.",
+          "pt": "A ideia geral é mais importante que cada palavra; não pare para cada palavra desconhecida."
         },
         {
           "en": "Take notes while you listen, and make a decision about each answer when the recording ends.",
@@ -95,8 +95,9 @@
       "focus": "composition · thesis statement · rebuttal · academic",
       "theory": [
         "Uma composition argumentativa B2 — o essay que você já conhece — tem introdução com a sua stance (posição diante do tema), body paragraphs (parágrafos de desenvolvimento) claros e conclusão que retoma a posição. Cada claim (afirmação) precisa de evidence (evidência): exemplo, dado ou experiência.",
-        "O diferencial do B2 é a rebuttal (réplica): reconhecer o counterargument, o outro lado, e responder a ele. 'Some people argue that... However, ...' mostra maturidade. Linking words como however, furthermore, consequently e on the other hand costuram o texto. Para fechar um parágrafo, por exemplo: to sum up, parks improve health, as opposed to empty paved areas (em resumo, parques melhoram a saúde, em oposição a áreas pavimentadas vazias).",
-        "Registro formal: evite contrações e gírias, prefira hedging ('tend to', 'in many cases') a certezas absolutas. Um texto persuasive convence pela lógica, não pelo volume. Planeje 3 minutos antes de escrever. A thesis statement, frase-tese, anuncia sua posição; assert é sustentar uma ideia, e cada supporting detail, detalhe de apoio, a defende. É o tom academic, acadêmico, que a prova espera."
+        "O diferencial do B2 é a rebuttal (réplica): reconhecer o counterargument, o outro lado, e responder a ele. 'Some people argue that... However, ...' mostra maturidade. Linking words como however, moreover, consequently e on the other hand costuram o texto. Para fechar um parágrafo, por exemplo: to sum up, parks improve health, as opposed to empty paved areas (em resumo, parques melhoram a saúde, em oposição a áreas pavimentadas vazias).",
+        "Registro formal: evite contrações e gírias, prefira hedging ('tend to', 'in many cases') a certezas absolutas. Um texto persuasive convence pela lógica, não pelo volume. Planeje 3 minutos antes de escrever. A thesis statement, frase-tese, anuncia sua posição; assert é sustentar uma ideia, e cada supporting detail, detalhe de apoio, a defende. É o tom academic, acadêmico, que a prova espera.",
+        "Word formation é montar palavras com prefixos e sufixos — ponto clássico da parte de Use of English. Prefixos mudam o sentido: un- nega (unhappy, unfair), re- repete (redo, rewrite) e dis- nega (disagree). Sufixos mudam a classe da palavra: -ness vira substantivo (kindness, happiness), -ment também (development, agreement), -ful é 'cheio de' (helpful, careful) e -less é 'sem' (hopeless, careless). Estratégia: ao ver uma palavra nova na prova, separe prefixo, raiz e sufixo antes de chutar o sentido."
       ],
       "tip": {
         "title": "Cuidado, brasileiro!",
@@ -122,6 +123,10 @@
         {
           "en": "'From my point of view, the plan works' is clear. In addition, formal writing avoids contractions and personal stories.",
           "pt": "'Do meu ponto de vista, o plano funciona' é claro. Além disso, a escrita formal evita contrações e histórias pessoais."
+        },
+        {
+          "en": "Her kindness and helpful advice made the unhappy student redo the exercise.",
+          "pt": "A gentileza e os conselhos úteis dela fizeram o aluno infeliz refazer o exercício."
         }
       ],
       "checks": [
@@ -136,14 +141,14 @@
           "explanation": "A réplica reconhece o outro lado e responde — isso fortalece o argumento."
         },
         {
-          "prompt": "Qual frase é mais formal?",
+          "prompt": "Qual palavra é formada com prefixo de negação + sufixo?",
           "options": [
-            "Kids gotta play outside.",
-            "Lots of kids love parks, you know?",
-            "Children need outdoor spaces."
+            "unhappiness",
+            "redo",
+            "helpful"
           ],
-          "answer": 2,
-          "explanation": "Children need outdoor spaces é direta e formal, sem gíria."
+          "answer": 0,
+          "explanation": "Unhappiness = un- (negação) + happy + -ness (substantivo). Redo só tem prefixo; helpful, só sufixo."
         },
         {
           "prompt": "Complete: 'Working from home saves time. ___, it can feel lonely.'",
@@ -545,8 +550,8 @@
       },
       {
         "speaker": "Ms. Carter",
-        "en": "You used your strategy well: you skimmed first, found the main idea, and your outline helped you emphasize the right finding.",
-        "pt": "Você usou bem sua estratégia: leu por cima primeiro, achou a ideia principal e seu esboço ajudou você a enfatizar a descoberta certa."
+        "en": "You used your strategy well and made progress in reading: you skimmed first, found the main idea, and your outline helped you emphasize the right finding.",
+        "pt": "Você usou bem sua estratégia e fez progresso na leitura: leu por cima primeiro, achou a ideia principal e seu esboço ajudou você a enfatizar a descoberta certa."
       },
       {
         "speaker": "Ana",
@@ -580,18 +585,18 @@
       },
       {
         "speaker": "Ana",
-        "en": "So my score is not the whole story? Is my grade only one part of the next level?",
-        "pt": "Então minha nota não é a história inteira? Minha nota é só uma parte do próximo nível?"
+        "en": "So my score is not the whole story? Is my grade only one part of my progress?",
+        "pt": "Então minha nota não é a história inteira? Minha nota é só uma parte do meu progresso?"
       },
       {
         "speaker": "Ms. Carter",
-        "en": "Right. This feedback shows your level today and your next steps. On the whole, you are ready; as a consequence, we can plan the real exam.",
-        "pt": "Isso. Este feedback mostra seu nível hoje e seus próximos passos. No geral, você está pronta; como consequência, podemos planejar a prova de verdade."
+        "en": "Right. This feedback shows your level today and your next steps. Overall, you are ready; therefore, we can plan the real exam.",
+        "pt": "Isso. Este feedback mostra seu nível hoje e seus próximos passos. No geral, você está pronta; portanto, podemos planejar a prova de verdade."
       },
       {
         "speaker": "Ana",
-        "en": "Then I'll practice a little every day, take part in a mock test every Friday, and strongly recommend the same routine to my friends.",
-        "pt": "Então vou praticar um pouco todo dia, participar de um simulado toda sexta-feira e recomendar fortemente a mesma rotina aos meus amigos."
+        "en": "Then I'll practice a little every day, carry out this plan, take part in a mock test every Friday, and strongly recommend the same routine to my friends.",
+        "pt": "Então vou praticar um pouco todo dia, executar este plano, participar de um simulado toda sexta-feira e recomendar fortemente a mesma rotina aos meus amigos."
       }
     ]
   }

@@ -175,8 +175,8 @@
       "focus": "essay · thesis · counterargument · in brief",
       "theory": [
         "Um essay (ensaio, redação) de opinião tem esqueleto fixo. A introduction apresenta o tema e termina com a thesis (tese): a frase que resume a sua posição. The thesis of my essay is clear in the first paragraph. Tese não é tema: o tema é 'cidades grandes'; a tese é 'a diversidade torna as cidades grandes melhores'. Quem lê a tese já sabe o que você vai defender.",
-        "Cada paragraph do desenvolvimento começa com uma topic sentence (frase-tópico) que anuncia a ideia do parágrafo, seguida de evidence e examples: Each paragraph begins with a topic sentence. Depois vem a marca do ensaio maduro: o counterargument (contra-argumento) — você apresenta o melhor argumento do outro lado e o refute (refuta) com evidência: A good counterargument makes your essay more convincing (convincente).",
-        "A conclusion retoma a tese com outras palavras: In brief, both viewpoints have strong arguments, but I support the plan. In brief é em resumo, em poucas palavras; broadly speaking é de modo geral, falando amplamente. E atenção ao tom: um texto biased (tendencioso, parcial) só mostra um lado; um texto neutral (neutro, imparcial) apresenta os fatos sem empurrar o leitor. No ensaio de opinião você tem lado — mas ganha força quando trata o outro lado com justiça."
+        "Cada paragraph do desenvolvimento começa com uma frase principal que anuncia a ideia do parágrafo, seguida de evidence e examples: Each paragraph begins with a clear main idea. Depois vem a marca do ensaio maduro: o counterargument (contra-argumento) — você apresenta o melhor argumento do outro lado e o refute (refuta) com evidência: A good counterargument makes your essay more convincing (convincente).",
+        "A conclusion retoma a tese com outras palavras: In brief, both viewpoints have strong arguments, but I support the plan. In brief é em resumo, em poucas palavras. Temas clássicos de ensaio são government (governo) e education (educação): The government should invest in education. E atenção ao tom: um texto biased (tendencioso, parcial) só mostra um lado; um texto neutral (neutro, imparcial) apresenta os fatos sem empurrar o leitor. No ensaio de opinião você tem lado — mas ganha força quando trata o outro lado com justiça."
       ],
       "tip": {
         "title": "Cuidado, brasileiro!",
@@ -188,8 +188,8 @@
           "pt": "A tese do meu ensaio está clara no primeiro parágrafo: todo bairro precisa de um quintal, um campo e grama onde as crianças possam brincar."
         },
         {
-          "en": "Each paragraph begins with a topic sentence, for example about the distance from home to work.",
-          "pt": "Cada parágrafo começa com uma frase-tópico, por exemplo sobre a distância entre casa e trabalho."
+          "en": "Each paragraph begins with a clear main idea, for example about the distance from home to work.",
+          "pt": "Cada parágrafo começa com uma ideia principal clara, por exemplo sobre a distância entre casa e trabalho."
         },
         {
           "en": "A good counterargument makes your essay more convincing, especially when it mentions the horse, cow, and duck on a family farm.",
@@ -465,13 +465,13 @@
       "note": "plural: theses /ˈθisiz/"
     },
     {
-      "en": "topic sentence",
-      "pt": "frase-tópico",
-      "ipa": "/ˈtɑpɪk ˈsɛntəns/",
+      "en": "government",
+      "pt": "governo",
+      "ipa": "/ˈɡʌvərnmənt/",
       "pos": "substantivo",
       "lesson": 3,
-      "exampleEn": "Each paragraph begins with a topic sentence.",
-      "examplePt": "Cada parágrafo começa com uma frase-tópico."
+      "exampleEn": "The government plans to build more schools.",
+      "examplePt": "O governo planeja construir mais escolas."
     },
     {
       "en": "counterargument",
@@ -510,13 +510,14 @@
       "examplePt": "Em resumo, a cidade precisa de mais parques."
     },
     {
-      "en": "broadly speaking",
-      "pt": "de modo geral",
-      "ipa": "/ˈbrɔdli ˈspikɪŋ/",
-      "pos": "expressão",
+      "en": "education",
+      "pt": "educação, ensino",
+      "ipa": "/ˌɛdʒəˈkeɪʃən/",
+      "pos": "substantivo",
       "lesson": 3,
-      "exampleEn": "Broadly speaking, the plan is a good idea.",
-      "examplePt": "De modo geral, o plano é uma boa ideia."
+      "exampleEn": "Good education can change a person's future.",
+      "examplePt": "Uma boa educação pode mudar o futuro de uma pessoa.",
+      "note": "geralmente incontável: education, sem a/an no sentido geral."
     },
     {
       "en": "convincing",
@@ -557,13 +558,13 @@
       },
       {
         "speaker": "Tom",
-        "en": "What is your thesis? Will you write about the rooftop garden and the courtyard in your building?",
-        "pt": "Qual é a sua tese? Você vai escrever sobre o jardim no terraço e o pátio do seu prédio?"
+        "en": "What is your thesis? Will you write about education or the garden on top of your building?",
+        "pt": "Qual é a sua tese? Você vai escrever sobre educação ou sobre o jardim no topo do seu prédio?"
       },
       {
         "speaker": "Ana",
-        "en": "I argue that diversity makes a city stronger and more interesting. An easygoing neighbor and a cheerful teacher share our hallway.",
-        "pt": "Defendo que a diversidade torna uma cidade mais forte e mais interessante. Um vizinho tranquilo e uma professora alegre dividem nosso corredor."
+        "en": "I argue that diversity makes a city stronger and more interesting. An easygoing neighbor and a cheerful teacher live in our building.",
+        "pt": "Defendo que a diversidade torna uma cidade mais forte e mais interessante. Um vizinho tranquilo e uma professora alegre moram no nosso prédio."
       },
       {
         "speaker": "Tom",
@@ -577,8 +578,8 @@
       },
       {
         "speaker": "Tom",
-        "en": "You can also talk about traditions. In my neighborhood, the food festival brings families together every summer, and the workshop and studio on my street open their doors that day.",
-        "pt": "Você também pode falar de tradições. No meu bairro, o festival de comida reúne as famílias todo verão, e a oficina e o estúdio da minha rua abrem as portas nesse dia."
+        "en": "You can also talk about traditions. For example, in my neighborhood, the food festival brings families together every summer, and the workshop and studio on my street open their doors that day.",
+        "pt": "Você também pode falar de tradições. Por exemplo, no meu bairro, o festival de comida reúne as famílias todo verão, e a oficina e o estúdio da minha rua abrem as portas nesse dia."
       },
       {
         "speaker": "Ana",
@@ -602,8 +603,8 @@
       },
       {
         "speaker": "Ana",
-        "en": "In brief, a city is not perfect, but its community can make it a better home.",
-        "pt": "Em resumo, uma cidade não é perfeita, mas a sua comunidade pode torná-la um lar melhor."
+        "en": "In brief, a city is not perfect, but its community plays an important role and can make it a better home.",
+        "pt": "Em resumo, uma cidade não é perfeita, mas a sua comunidade desempenha um papel importante e pode torná-la um lar melhor."
       }
     ]
   }

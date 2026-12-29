@@ -339,13 +339,13 @@
       "examplePt": "Meu pescoço está duro esta manhã."
     },
     {
-      "en": "nauseous",
-      "pt": "enjoado, com náusea",
-      "ipa": "/ˈnɔːʃəs/",
-      "pos": "adjetivo",
+      "en": "health",
+      "pt": "saúde",
+      "ipa": "/hɛlθ/",
+      "pos": "substantivo",
       "lesson": 1,
-      "exampleEn": "I feel nauseous after lunch.",
-      "examplePt": "Sinto enjoo depois do almoço."
+      "exampleEn": "Regular exercise is good for your health.",
+      "examplePt": "Exercício regular é bom para a sua saúde."
     },
     {
       "en": "meditation",

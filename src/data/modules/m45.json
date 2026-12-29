@@ -238,14 +238,14 @@
           "prompt": "Complete o conselho: 'If I were you, I ___ the job.'"
         },
         {
-          "answer": 0,
-          "explanation": "Give advice = dar conselho; advice não tem plural.",
+          "prompt": "Qual frase dá um conselho forte, quase um aviso?",
           "options": [
-            "Can you give me some advice?",
-            "Can you give me an advices?",
-            "Can you advice me some?"
+            "I'd rather rest today.",
+            "You'd better rest today.",
+            "I rest today, rather."
           ],
-          "prompt": "Qual frase pede um conselho corretamente?"
+          "answer": 1,
+          "explanation": "Had better ('d better) + verbo base é conselho forte: é melhor você descansar. I'd rather expressa preferência."
         },
         {
           "answer": 0,
@@ -289,13 +289,18 @@
         {
           "en": "A sensible plan is better than a perfect dream. Make a plan in case the weather changes; otherwise, the dream stays a dream.",
           "pt": "Um plano sensato é melhor que um sonho perfeito. Faça um plano caso o tempo mude; senão, o sonho continua sendo só um sonho."
+        },
+        {
+          "en": "I'd rather stay home tonight. You'd better rest, too.",
+          "pt": "Prefiro ficar em casa hoje à noite. É melhor você descansar também."
         }
       ],
       "focus": "bravery, realistic, sensible, good side",
       "theory": [
         "Dar conselho em inglês fica mais suave com a imaginação: If I were you, I would… Em vez de ordenar, você se coloca no lugar da pessoa. Para dar conselho, give advice: Here is my advice: rest today. E think about é pensar sobre: Think about the good side before you decide. (Pense no lado bom antes de decidir.)",
         "Nem todo plano precisa ser realistic (realista) para ser útil: imaginar o ideal (ideal) ou o perfect (perfeito) ajuda a escolher o próximo passo practical (prático) e sensible (sensato). If everything were perfect, what would your week look like? Depois, volte para a realidade com um passo pequeno e possível.",
-        "Bravery (bravura, coragem) é a palavra que fecha o módulo: If you had more bravery, what would you try? Ana já respondeu com a própria história — estudou, mudou de país, foi promovida. E você: What would you do if you spoke English well? Responda em voz alta, sem medo de sonhar."
+        "Bravery (bravura, coragem) é a palavra que fecha o módulo: If you had more bravery, what would you try? Ana já respondeu com a própria história — estudou, mudou de país, foi promovida. E você: What would you do if you spoke English well? Responda em voz alta, sem medo de sonhar.",
+        "Você já conhece I'd rather (eu prefiro) do M26; agora o quadro completo: would rather + verbo base, com than para comparar — I'd rather stay home than go out. Para preferir que outra pessoa faça algo, o verbo vai para o passado: I'd rather you stayed home tonight. Já had better ('d better) + verbo base é conselho forte, quase aviso: You'd better rest today. (É melhor você descansar hoje.) A negativa é had better not: You'd better not be late. Apesar do had, had better fala do presente/futuro, não do passado."
       ],
       "tip": {
         "text": "Give advice (dar conselho) é a expressão completa: Can you give me some advice? (Você pode me dar um conselho?) Advice, palavra que você já conhece, não tem plural. E uncertainty (incerteza) faz parte de toda mudança: A new job brings uncertainty, and that is normal.",

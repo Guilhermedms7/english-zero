@@ -4,7 +4,7 @@
   "number": 69,
   "title": "Combinações certas: collocations",
   "subtitle": "Make, take, do e have com os parceiros certos",
-  "goal": "Usar as combinações naturais com make, take, do e have, além de adjetivos fortes como strong coffee e heavy rain.",
+  "goal": "Usar as combinações naturais com make, take, do e have, além de combinações fortes como heavy rain e deep breath, além de make sense e keep in mind.",
   "canDo": [
     "Combino make e take com os substantivos certos",
     "Uso do para tarefas e have para experiências",
@@ -177,12 +177,12 @@
       ]
     },
     {
-      "title": "Adjetivos fortes: strong coffee, heavy rain",
-      "focus": "strong / heavy / deep / bitter; fully aware, highly likely",
+      "title": "Combinações fortes: heavy rain, deep breath",
+      "focus": "heavy / deep; fully aware, highly likely; make sense, keep in mind",
       "theory": [
-        "Alguns adjetivos combinam com certos substantivos e não com outros. Café forte é strong coffee (nunca powerful coffee); chuva forte é heavy rain; trânsito pesado é heavy traffic. Respirar fundo é take a deep breath, e frio cortante é bitter cold. São pares que falantes fluentes repetem sem pensar — e que soam estranhos se você trocar o adjetivo.",
-        "Advérbios também têm pares favoritos: fully aware (totalmente ciente), highly likely (muito provável), strongly recommend (recomendar fortemente), deeply sorry (profundamente arrependido) e widely known (amplamente conhecido). \"It is highly likely that the meeting will change.\"",
-        "A estratégia é colecionar pares, não palavras soltas. Ao anotar uma palavra nova, anote um parceiro dela: rain → heavy rain; coffee → strong coffee. Em pouco tempo, seu inglês soa muito mais natural, porque é assim que a língua realmente se organiza."
+        "Alguns adjetivos combinam com certos substantivos e não com outros. Chuva forte é heavy rain; trânsito pesado é heavy traffic. Respirar fundo é take a deep breath. São pares que falantes fluentes repetem sem pensar — e que soam estranhos se você trocar o adjetivo.",
+        "Advérbios também têm pares favoritos: fully aware (totalmente ciente), highly likely (muito provável) e strongly recommend (recomendar fortemente). \"It is highly likely that the meeting will change.\"",
+        "A estratégia é colecionar pares, não palavras soltas. Ao anotar uma palavra nova, anote um parceiro dela: rain → heavy rain; rain → heavy rain. Em pouco tempo, seu inglês soa muito mais natural, porque é assim que a língua realmente se organiza. E guarde os blocos novos desta lição: make sense (fazer sentido), take into account (levar em consideração), play a role (desempenhar um papel) e keep in mind (ter em mente)."
       ],
       "tip": {
         "title": "Cuidado, brasileiro!",
@@ -190,8 +190,8 @@
       },
       "examples": [
         {
-          "en": "I need a strong coffee; I feel nauseous this morning.",
-          "pt": "Preciso de um café forte; estou com enjoo esta manhã."
+          "en": "Heavy rain again. Keep in mind that traffic will be slow this morning.",
+          "pt": "Chuva forte de novo. Tenha em mente que o trânsito estará lento esta manhã."
         },
         {
           "en": "Heavy rain is coming; make sure you don't oversleep.",
@@ -216,14 +216,14 @@
       ],
       "checks": [
         {
-          "prompt": "Complete: \"I need a ___ coffee.\"",
+          "prompt": "Complete: \"Your explanation makes ___.\"",
           "options": [
-            "heavy",
-            "strong",
-            "deep"
+            "sense",
+            "role",
+            "mind"
           ],
-          "answer": 1,
-          "explanation": "Café forte é strong coffee."
+          "answer": 0,
+          "explanation": "Make sense é fazer sentido: Your explanation makes sense."
         },
         {
           "prompt": "Complete: \"___ rain stopped the buses.\"",
@@ -461,13 +461,13 @@
       "examplePt": "A música tem efeito sobre mim."
     },
     {
-      "en": "strong coffee",
-      "pt": "café forte",
-      "ipa": "/strɔŋ ˈkɔfi/",
+      "en": "keep in mind",
+      "pt": "ter em mente, lembrar",
+      "ipa": "/kip ɪn maɪnd/",
       "pos": "expressão",
       "lesson": 3,
-      "exampleEn": "I drink strong coffee.",
-      "examplePt": "Eu tomo café forte."
+      "exampleEn": "Keep in mind that the office closes early on Fridays.",
+      "examplePt": "Tenha em mente que o escritório fecha cedo às sextas."
     },
     {
       "en": "heavy rain",
@@ -497,13 +497,13 @@
       "examplePt": "Respire fundo."
     },
     {
-      "en": "bitter cold",
-      "pt": "frio cortante",
-      "ipa": "/ˈbɪtər koʊld/",
+      "en": "make sense",
+      "pt": "fazer sentido",
+      "ipa": "/meɪk sɛns/",
       "pos": "expressão",
       "lesson": 3,
-      "exampleEn": "It was bitter cold outside.",
-      "examplePt": "Estava um frio cortante lá fora."
+      "exampleEn": "Your explanation makes sense now.",
+      "examplePt": "Sua explicação faz sentido agora."
     },
     {
       "en": "fully aware",
@@ -533,22 +533,23 @@
       "examplePt": "Recomendo fortemente."
     },
     {
-      "en": "deeply sorry",
-      "pt": "profundamente arrependido",
-      "ipa": "/ˈdipli ˈsɑri/",
+      "en": "play a role",
+      "pt": "desempenhar um papel",
+      "ipa": "/pleɪ ə roʊl/",
       "pos": "expressão",
       "lesson": 3,
-      "exampleEn": "I am deeply sorry.",
-      "examplePt": "Estou profundamente arrependido."
+      "exampleEn": "Teachers play an important role in our lives.",
+      "examplePt": "Os professores desempenham um papel importante nas nossas vidas."
     },
     {
-      "en": "widely known",
-      "pt": "amplamente conhecido",
-      "ipa": "/ˈwaɪdli noʊn/",
+      "en": "take into account",
+      "pt": "levar em consideração",
+      "ipa": "/teɪk ˈɪntu əˈkaʊnt/",
       "pos": "expressão",
       "lesson": 3,
-      "exampleEn": "She is widely known here.",
-      "examplePt": "Ela é amplamente conhecida aqui."
+      "exampleEn": "We must take the cost into account before we decide.",
+      "examplePt": "Precisamos levar o custo em consideração antes de decidir.",
+      "note": "take something into account: o objeto vai no meio."
     }
   ],
   "dialogue": {
@@ -557,8 +558,8 @@
     "lines": [
       {
         "speaker": "Tom",
-        "en": "Heavy traffic again. I need a strong coffee before the meeting.",
-        "pt": "Trânsito pesado de novo. Preciso de um café forte antes da reunião."
+        "en": "Heavy traffic again. Keep in mind that we need to leave early for the meeting.",
+        "pt": "Trânsito pesado de novo. Tenha em mente que precisamos sair cedo para a reunião."
       },
       {
         "speaker": "Ana",

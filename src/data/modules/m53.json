@@ -92,11 +92,12 @@
     },
     {
       "title": "Concordar e discordar com educação",
-      "focus": "That's a good point / I see your point, but…",
+      "focus": "I see your point, but… / a problem came up",
       "theory": [
-        "Concordar é fácil: I agree. · Exactly! · Absolutely. · That's a good point. (Esse é um bom ponto.) Para dar sua opinião: In my opinion, this approach is more effective. E fair enough reconhece que o outro tem razão: “The meeting was too long.” “Fair enough.”",
+        "Concordar é fácil: I agree. · Exactly! · Absolutely. Para dar sua opinião: In my opinion, this approach is more effective. E quando um problema surge na conversa, come up: A problem came up during the meeting. (Um problema surgiu durante a reunião.)",
         "Discordar sem brigar pede uma almofada antes do “mas”: I see your point, but I have a concern about the deadline. · I'm not sure about that. · I agree with the idea, but the plan needs more time. O but vem depois do reconhecimento — é isso que soa profissional.",
-        "Para apoiar ou questionar: I support this proposal. · Can we discuss this issue first? Discutir em inglês, discuss, é debater com calma — não é brigar. Brigar seria argue/fight. Raise an issue é levantar uma questão: Ana raised an important issue in the meeting."
+        "Para apoiar ou questionar: I support this proposal. · Can we discuss this issue first? Discutir em inglês, discuss, é debater com calma — não é brigar. Brigar seria argue/fight. Raise an issue é levantar uma questão: Ana raised an important issue in the meeting.",
+        "Question tags são aquelas perguntinhas no fim da frase que pedem confirmação: You finished the slides, didn't you? (Você terminou os slides, não foi?) A fórmula inverte a polaridade e repete o auxiliar: frase afirmativa + tag negativa (You are ready, aren't you?); frase negativa + tag afirmativa (You aren't late, are you?). Com verbo comum no presente, o auxiliar é do/does; no passado, did: She called, didn't she? Com entonação descendente (a voz cai no fim), você espera um 'sim, é isso'; com entonação ascendente (a voz sobe), é uma pergunta de verdade. Responda curto e pela verdade, não pela tag: Yes, I did. / No, I didn't. Dois casos especiais para guardar: I'm late, aren't I? e Let's start, shall we?"
       ],
       "tip": {
         "title": "Cuidado, brasileiro!",
@@ -104,8 +105,8 @@
       },
       "examples": [
         {
-          "en": "That's a good point from a trustworthy teammate. I completely agree.",
-          "pt": "Esse é um bom ponto de um colega de equipe confiável. Concordo totalmente."
+          "en": "A problem came up with the schedule, but I completely agree with your plan.",
+          "pt": "Surgiu um problema com o cronograma, mas concordo totalmente com o seu plano."
         },
         {
           "en": "I see your point, but we should double-check the cost first.",
@@ -122,6 +123,10 @@
         {
           "en": "I support the suggestion from my coworker, Ana.",
           "pt": "Apoio a proposta da minha colega de trabalho, a Ana."
+        },
+        {
+          "en": "You finished the slides, didn't you? — Yes, I did.",
+          "pt": "Você terminou os slides, não foi? — Terminei, sim."
         }
       ],
       "checks": [
@@ -148,13 +153,13 @@
         {
           "prompt": "Ouça e escolha o significado.",
           "options": [
-            "Esse é um bom ponto. Concordo totalmente.",
-            "Esse é um ponto fraco. Discordo.",
-            "Não entendi seu ponto."
+            "Começamos às nove, não é?",
+            "Começamos às nove ontem.",
+            "Não começamos às nove."
           ],
           "answer": 0,
-          "explanation": "That's a good point + I completely agree: concordância total.",
-          "audio": "That's a good point. I completely agree."
+          "explanation": "A question tag don't we pede confirmação: começamos às nove, não é? A resposta curta seria Yes, we do.",
+          "audio": "We start at nine, don't we?"
         },
         {
           "prompt": "“Let's discuss the budget” significa…",
@@ -173,8 +178,9 @@
       "focus": "by Friday, ahead of/behind schedule, in charge of",
       "theory": [
         "Prazo em reunião se combina com by (até): Can you finish the report by Thursday? On time é pontual, no horário combinado; ahead of schedule é adiantado; behind schedule é atrasado: We are two days behind schedule. (Estamos dois dias atrasados.)",
-        "Responsabilidade clara evita confusão: Who is in charge of the presentation? (Quem é responsável pela apresentação?) · Assign tasks by name: Ana assigned the slides to Tom, and she facilitates the meeting. · Cada action item (tarefa combinada) tem um dono e um prazo: uma pessoa dedicated (dedicada), com title (cargo) claro, para supervise (supervisionar) a entrega. Prioridades: This is urgent; it is our top priority.",
-        "Se algo precisa mudar, remarque com move: Can we move the meeting to Monday? (Podemos remarcar a reunião para segunda?) E registre tudo: minutes é a ata da reunião. E teamwork (trabalho em equipe) aparece quando cada teammate (colega de equipe) colabora: Good teams collaborate and share feedback (retorno) early — the more feedback, the better the result."
+        "Responsabilidade clara evita confusão: Who is in charge of the presentation? (Quem é responsável pela apresentação?) · Assign tasks by name: Ana assigned the slides to Tom, and she facilitates the meeting. · Cada tarefa combinada tem um dono e um prazo: handle é lidar com ela até o fim (Who will handle this task?), e o projeto pode involve (envolver) várias equipes. uma pessoa dedicated (dedicada), com title (cargo) claro, para supervise (supervisionar) a entrega. Prioridades: This is urgent; it is our top priority.",
+        "Se algo precisa mudar, remarque com move: Can we move the meeting to Monday? (Podemos remarcar a reunião para segunda?) E registre tudo: minutes é a ata da reunião. E teamwork (trabalho em equipe) aparece quando cada teammate (colega de equipe) colabora: Good teams collaborate and share feedback (retorno) early — the more feedback, the better the result.",
+        "Be supposed to mostra o que é esperado, combinado ou regra: We are supposed to send the report by Friday. (Devemos enviar o relatório até sexta — é o combinado.) É mais suave que must: não é uma ordem sua, é a expectativa que já existe. No passado, was/were supposed to muitas vezes indica que não aconteceu: The meeting was supposed to start at nine, but it started at ten. Atenção à pronúncia: supposed to soa quase como uma palavra só, /səˈpoʊst tu/."
       ],
       "tip": {
         "title": "Macete",
@@ -194,12 +200,16 @@
           "pt": "Quem é o responsável pela apresentação?"
         },
         {
-          "en": "My action item is to send the report and a short memo by Thursday.",
-          "pt": "Minha tarefa combinada é enviar o relatório e um memorando curto até quinta."
+          "en": "I will handle this task and send the report and a short memo by Thursday.",
+          "pt": "Vou lidar com esta tarefa e enviar o relatório e um memorando curto até quinta."
         },
         {
           "en": "This urgent task is our duty and our top priority.",
           "pt": "Esta tarefa urgente é nosso dever e nossa prioridade máxima."
+        },
+        {
+          "en": "We are supposed to send the report by Friday.",
+          "pt": "Devemos enviar o relatório até sexta — é o combinado."
         }
       ],
       "checks": [
@@ -235,14 +245,14 @@
           "audio": "Who is in charge of the project?"
         },
         {
-          "prompt": "“Can we move the meeting to Monday?” é um pedido para…",
+          "prompt": "'We are supposed to send the report by Friday' significa que…",
           "options": [
-            "cancelar a reunião para sempre",
-            "remarcar a reunião para segunda",
-            "começar a reunião agora"
+            "já enviamos o relatório",
+            "devemos enviar o relatório até sexta (é o combinado)",
+            "é proibido enviar o relatório"
           ],
           "answer": 1,
-          "explanation": "Move the meeting to Monday = remarcar a reunião para segunda."
+          "explanation": "Be supposed to mostra o que é esperado ou combinado: devemos enviar até sexta."
         }
       ]
     }
@@ -348,13 +358,14 @@
       "examplePt": "Nosso cliente adorou a apresentação."
     },
     {
-      "en": "good point",
-      "pt": "bom ponto (argumento)",
-      "ipa": "/ɡʊd pɔɪnt/",
-      "pos": "expressão",
+      "en": "come up",
+      "pt": "surgir (assunto, problema)",
+      "ipa": "/kʌm ʌp/",
+      "pos": "phrasal verb",
       "lesson": 2,
-      "exampleEn": "That's a good point, Maya.",
-      "examplePt": "Esse é um bom ponto, Maya."
+      "exampleEn": "An important question came up during the meeting.",
+      "examplePt": "Uma pergunta importante surgiu durante a reunião.",
+      "note": "passado: came up."
     },
     {
       "en": "in my opinion",
@@ -366,13 +377,13 @@
       "examplePt": "Na minha opinião, o plano está pronto."
     },
     {
-      "en": "fair enough",
-      "pt": "justo; faz sentido",
-      "ipa": "/fɛr ɪˈnʌf/",
-      "pos": "expressão",
+      "en": "problem",
+      "pt": "problema",
+      "ipa": "/ˈprɑbləm/",
+      "pos": "substantivo",
       "lesson": 2,
-      "exampleEn": "You need more time? Fair enough.",
-      "examplePt": "Você precisa de mais tempo? Justo."
+      "exampleEn": "We have a problem with the schedule, but we can fix it.",
+      "examplePt": "Temos um problema com o cronograma, mas podemos resolvê-lo."
     },
     {
       "en": "objection",
@@ -502,22 +513,23 @@
       "examplePt": "Ana conduz a reunião semanal."
     },
     {
-      "en": "action item",
-      "pt": "item de ação, tarefa combinada",
-      "ipa": "/ˈækʃən ˈaɪtəm/",
-      "pos": "substantivo",
+      "en": "handle",
+      "pt": "lidar com",
+      "ipa": "/ˈhændl/",
+      "pos": "verbo",
       "lesson": 3,
-      "exampleEn": "Each action item has an owner and a deadline.",
-      "examplePt": "Cada tarefa combinada tem um responsável e um prazo."
+      "exampleEn": "Ana can handle difficult questions in meetings.",
+      "examplePt": "A Ana sabe lidar com perguntas difíceis em reuniões."
     },
     {
-      "en": "stand-up meeting",
-      "pt": "reunião rápida (geralmente diária)",
-      "ipa": "/ˈstænd ʌp ˈmitɪŋ/",
-      "pos": "substantivo",
+      "en": "involve",
+      "pt": "envolver",
+      "ipa": "/ɪnˈvɑlv/",
+      "pos": "verbo",
       "lesson": 3,
-      "exampleEn": "Our stand-up meeting is at 9 every morning.",
-      "examplePt": "Nossa reunião rápida diária é às 9 toda manhã."
+      "exampleEn": "The project involves working with three teams.",
+      "examplePt": "O projeto envolve trabalhar com três equipes.",
+      "note": "involve + verbo-ing: involves working."
     },
     {
       "en": "urgent",
@@ -560,8 +572,8 @@
       },
       {
         "speaker": "Ana",
-        "en": "That's a good point, Maya. Whose role is it to finish the final slides?",
-        "pt": "Esse é um bom ponto, Maya. De quem é a função de terminar os slides finais?"
+        "en": "I agree, Maya. Whose role is it to finish the final slides?",
+        "pt": "Concordo, Maya. De quem é a função de terminar os slides finais?"
       },
       {
         "speaker": "Tom",
@@ -585,8 +597,8 @@
       },
       {
         "speaker": "Maya",
-        "en": "Fair enough. Let's make it our top priority and carry on with the other meeting on Friday.",
-        "pt": "Justo. Vamos fazer disso nossa prioridade máxima e seguir com a outra reunião na sexta."
+        "en": "You're right. Let's make it our top priority and carry on with the other meeting on Friday.",
+        "pt": "Você tem razão. Vamos fazer disso nossa prioridade máxima e seguir com a outra reunião na sexta."
       },
       {
         "speaker": "Ana",

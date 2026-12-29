@@ -63,8 +63,8 @@
         "speaker": "Ana"
       },
       {
-        "en": "Then let's take a new photo for the album — the three of us, here and now.",
-        "pt": "Então vamos tirar uma foto nova para o álbum — nós três, aqui e agora.",
+        "en": "Then let's take a new photo together — the three of us, here and now.",
+        "pt": "Então vamos tirar uma foto nova juntos — nós três, aqui e agora.",
         "speaker": "Maya"
       }
     ],
@@ -147,7 +147,7 @@
       ],
       "focus": "used to + verbo · didn't use to · did you use to…?",
       "theory": [
-        "Para falar de um hábito ou estado do passado que não é mais verdade, use used to + verbo na forma base: “I used to ride a bicycle to school” (eu costumava ir de bicicleta para a escola — hoje não vou mais). Funciona para ações repetidas e também para estados: “She used to be shy” (ela costumava ser tímida), “We used to live in a small town”. Essa ideia de “antes sim, agora não” vem embutida na estrutura.",
+        "Para falar de um hábito ou estado do passado que não é mais verdade, use used to + verbo na forma base: “I used to ride a bicycle to school” (eu costumava ir de bicicleta para a escola — hoje não vou mais). Funciona para ações repetidas e também para estados: “She used to be shy” (ela costumava ser tímida), “We used to live in a small town”. Essa ideia de “antes sim, agora não” vem embutida na estrutura. E grow up é crescer, passar a infância: I grew up in a small town. (Cresci numa cidade pequena.)",
         "Na negativa, o did assume o passado e o used perde o d: “I didn't use to like coffee” (eu não costumava gostar de café). Na pergunta, o mesmo: “Did you use to play soccer?” — resposta curta: “Yes, I did” / “No, I didn't”. Escrever “didn't used to” é um erro comum até entre nativos, mas na escrita cuidada a forma é use to depois de did/didn't.",
         "Não confunda used to (passado) com usually (presente): “I usually wake up at seven” é minha rotina de hoje; “I used to wake up at seven” era a rotina de antes. E atenção: used to só fala do passado — para hábito presente, volte ao present simple com advérbios de frequência que você já conhece."
       ],
@@ -410,13 +410,14 @@
       "pt": "jogo de tabuleiro"
     },
     {
-      "en": "photo album",
-      "exampleEn": "This photo album shows my family when I was a child.",
-      "examplePt": "Este álbum de fotos mostra minha família quando eu era criança.",
-      "ipa": "/ˈfoʊtoʊ ˈælbəm/",
+      "en": "grow up",
+      "pt": "crescer (passar a infância)",
+      "ipa": "/ɡroʊ ʌp/",
+      "pos": "phrasal verb",
       "lesson": 1,
-      "pos": "substantivo",
-      "pt": "álbum de fotos"
+      "exampleEn": "I grew up in a small town in Brazil.",
+      "examplePt": "Eu cresci numa cidade pequena no Brasil.",
+      "note": "passado: grew up. Grow up é a infância; plantas só grow."
     },
     {
       "en": "outlook",

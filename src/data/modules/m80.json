@@ -16,7 +16,7 @@
       "title": "Virar mentora: ensinar também aprende",
       "focus": "mentorship · newcomer · guidance · encourage",
       "theory": [
-        "Um mentor orienta quem está começando; a pessoa orientada é a mentee, e quem acabou de chegar a um lugar é um newcomer. Guidance é a orientação em si: conselhos, mapa do caminho e presença.",
+        "Um mentor orienta quem está começando, e quem acabou de chegar a um lugar é um newcomer. Knowledge é conhecimento: knowledge grows little by little. Guidance é a orientação em si: conselhos, mapa do caminho e presença.",
         "Encourage é encorajar: 'You can do this; keep going.' Cada milestone, marco alcançado, merece ser nomeado e celebrado. Mentorar pede patience, porque cada pessoa aprende no seu ritmo, step by step. Uma boa mentora também sabe conversar sobre o difícil: a good mentor can bring up difficult topics with care and put forward a simple plan (uma boa mentora pode levantar temas difíceis com cuidado e apresentar um plano simples).",
         "Ana sabe: quem ensina revisa sem perceber. Explicar o present perfect para Beatriz fez Ana dominar o que antes só usava. Ensinar é a revisão mais honesta que existe. Mentorship, a mentoria, é essa relação de cuidado: um passo de cada vez, one step at a time, com perseverance. A frase que Ana mais repete para Beatriz é simples: don't give up. Cada turning point, ponto de virada, merece ser celebrado."
       ],
@@ -30,7 +30,7 @@
           "pt": "Ana virou mentora de alunos novos e aprendeu a cuidar de cada recém-chegado com paciência."
         },
         {
-          "en": "Every newcomer needs guidance, especially when they fall behind with documents or need to clean up a messy schedule.",
+          "en": "Every newcomer needs guidance, especially when they fall behind with documents or need to organize a messy schedule.",
           "pt": "Todo recém-chegado precisa de orientação, especialmente quando fica para trás com documentos ou precisa organizar um horário bagunçado."
         },
         {
@@ -94,7 +94,7 @@
       "title": "Revisão A1–B2: o mapa inteiro",
       "focus": "revise · flashcard · area for improvement · immersion",
       "theory": [
-        "Revisar com método: revise os pontos fracos (weaknesses), proteja os pontos fortes (strengths) e use flashcards para vocabulário, com repetição espaçada. Shadowing, repetir junto com o áudio, treina ritmo e pronúncia. Antes de uma prova, por exemplo: think through each answer and iron out small grammar problems (pense bem em cada resposta e resolva pequenos problemas de gramática).",
+        "Revisar com método: revise os pontos fracos (weaknesses), proteja os pontos fortes (strengths) e use flashcards para vocabulário, com repetição espaçada. Shadowing, repetir junto com o áudio, treina ritmo e pronúncia. Antes de uma prova, por exemplo: think through each answer and figure out small grammar problems (pense bem em cada resposta e entenda os pequenos problemas de gramática).",
         "O mapa gramatical que você construiu: A1, presente e passado simples; A2, present perfect, condicionais básicos e comparações; B1, reported speech, passiva, second conditional; B2, third conditional, inversão, cleft sentences e linking words formais. 'What changed everything was daily practice.'",
         "Immersion e exposure mantêm o inglês vivo: séries com legenda em inglês, leitura, conversa. Track seu progresso, set a goal por trimestre e mantenha uma routine curta e diária. Never have I seen progress without routine — inversão para enfatizar, como você aprendeu. Chame cada weakness de area for improvement, ponto a melhorar, e cada strength de strong point. Um study habit diário, mesmo curto, sustenta tudo."
       ],
@@ -104,8 +104,8 @@
       },
       "examples": [
         {
-          "en": "Review your flashcards every morning, put away your phone, and think over yesterday's mistakes.",
-          "pt": "Revise seus flashcards toda manhã, guarde o celular e reflita sobre os erros de ontem."
+          "en": "Review your flashcards every morning, turn off your phone, and think over yesterday's mistakes.",
+          "pt": "Revise seus flashcards toda manhã, desligue o celular e reflita sobre os erros de ontem."
         },
         {
           "en": "Listening was my weakness; now it's a strength because I learned to catch up with fast speakers.",
@@ -116,8 +116,8 @@
           "pt": "Imersão significa viver na língua: passe tempo com falantes e comece um hobby em inglês."
         },
         {
-          "en": "Track your progress in a notebook; the small numbers add up over three months.",
-          "pt": "Acompanhe seu progresso num caderno; os números pequenos somam ao longo de três meses."
+          "en": "Track your progress in a notebook; the small numbers grow over three months.",
+          "pt": "Acompanhe seu progresso num caderno; os números pequenos crescem ao longo de três meses."
         },
         {
           "en": "Set a goal for the next three months, and do not put off speaking practice until you feel ready.",
@@ -258,13 +258,14 @@
       "examplePt": "A mentoria muda vidas."
     },
     {
-      "en": "mentee",
-      "pt": "mentorado(a)",
-      "ipa": "/mɛnˈti/",
+      "en": "knowledge",
+      "pt": "conhecimento",
+      "ipa": "/ˈnɑlɪdʒ/",
       "pos": "substantivo",
       "lesson": 1,
-      "exampleEn": "Her mentee is from Brazil.",
-      "examplePt": "A mentorada dela é do Brasil."
+      "exampleEn": "She has a lot of knowledge about history.",
+      "examplePt": "Ela tem muito conhecimento de história.",
+      "note": "incontável: knowledge, sem plural."
     },
     {
       "en": "newcomer",
@@ -534,8 +535,8 @@
     "lines": [
       {
         "speaker": "Ana",
-        "en": "Beatriz, welcome! I'm Ana. Ms. Carter asked me to meet you at the airport. Hold on, let me take out my phone and call Tom; he wants to say hello.",
-        "pt": "Beatriz, bem-vinda! Sou a Ana. A Ms. Carter me pediu para te encontrar no aeroporto. Espera, deixa eu tirar meu celular e ligar para o Tom; ele quer dizer olá."
+        "en": "Beatriz, welcome! I'm Ana. Ms. Carter asked me to meet you at the airport. Hold on, let me get my phone and call Tom; he wants to say hello.",
+        "pt": "Beatriz, bem-vinda! Sou a Ana. A Ms. Carter me pediu para te encontrar no aeroporto. Espera, deixa eu pegar meu celular e ligar para o Tom; ele quer dizer olá."
       },
       {
         "speaker": "Beatriz",
@@ -559,13 +560,13 @@
       },
       {
         "speaker": "Beatriz",
-        "en": "What should I do first: find an apartment or a job? How do I weigh up the options without fear?",
-        "pt": "O que devo fazer primeiro: achar um apartamento ou um emprego? Como avalio as opções sem medo?"
+        "en": "What should I do first: find an apartment or a job? How do I decide without fear?",
+        "pt": "O que devo fazer primeiro: achar um apartamento ou um emprego? Como decido sem medo?"
       },
       {
         "speaker": "Ana",
-        "en": "Both, slowly. Tomorrow I'll show you the neighborhood, the library, and a great coffee shop. We can talk over each option and rule out the places that are too expensive.",
-        "pt": "Os dois, devagar. Amanhã te mostro o bairro, a biblioteca e uma ótima cafeteria. Podemos conversar sobre cada opção e descartar os lugares caros demais."
+        "en": "Both, slowly. Tomorrow I'll show you the neighborhood, the library, and a great coffee shop. We can discuss each option and rule out the places that are too expensive.",
+        "pt": "Os dois, devagar. Amanhã te mostro o bairro, a biblioteca e uma ótima cafeteria. Podemos discutir cada opção e descartar os lugares caros demais."
       },
       {
         "speaker": "Beatriz",
@@ -574,13 +575,13 @@
       },
       {
         "speaker": "Ana",
-        "en": "One day, you'll mentor another newcomer. That's how we pay it forward. You will bring about change for someone else, just by staying kind.",
-        "pt": "Um dia, você vai mentorar outra recém-chegada. É assim que passamos a ajuda adiante. Você vai provocar mudança para outra pessoa, só por continuar sendo gentil."
+        "en": "Keep in mind: one day, you'll mentor another newcomer. That's how we pay it forward. You will bring about change for someone else, just by staying kind.",
+        "pt": "Tenha em mente: um dia, você vai mentorar outra recém-chegada. É assim que passamos a ajuda adiante. Você vai provocar mudança para outra pessoa, só por continuar sendo gentil."
       },
       {
         "speaker": "Beatriz",
-        "en": "Deal. But first, can you help me understand this bus schedule? I need to get through this first week without fear.",
-        "pt": "Fechado. Mas primeiro, você pode me ajudar a entender este horário de ônibus? Preciso atravessar esta primeira semana sem medo."
+        "en": "Deal. As soon as I understand this bus schedule, I will feel calmer. Can you help me? I need to get through this first week without fear.",
+        "pt": "Fechado. Assim que eu entender este horário de ônibus, vou ficar mais calma. Você pode me ajudar? Preciso atravessar esta primeira semana sem medo."
       },
       {
         "speaker": "Ana",

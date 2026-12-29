@@ -18,12 +18,12 @@
       "focus": "leadership · overview · objective · underscore",
       "theory": [
         "Ana agora lidera projetos, e liderança (leadership) em inglês se constrói com verbos: lead (liderar — passado led) · motivate (motivar) · delegate (delegar). Quem lidera assume responsibility (responsabilidade) pelo resultado, define priorities (prioridades) e deixa o objective (objetivo) claro para todos: Our main objective is to finish the project this month. Delegar não é se livrar do trabalho: é distribuir tarefas conforme os pontos fortes de cada pessoa.",
-        "Uma boa apresentação tem mapa. Comece com um overview (visão geral): First, I will give an overview of the plan. Depois, underscore (destaque, sublinhe) os pontos principais — cada visual aid (recurso visual, como um slide) deve destacar uma ideia, não dez: This visual aid underscores our three priorities. Feche com a conclusion que você já conhece e um próximo passo claro. A audience agradece quando sabe onde está: First… Then… Finally… são as placas do caminho.",
+        "Uma boa apresentação tem mapa. Comece com um overview (visão geral) e uma strategy (estratégia) clara para meet the deadline (cumprir o prazo): First, I will give an overview of the plan. Depois, underscore (destaque, sublinhe) os pontos principais — cada slide deve destacar uma ideia, não dez: This slide underscores our three priorities. Feche com a conclusion que você já conhece e um próximo passo claro. A audience agradece quando sabe onde está: First… Then… Finally… são as placas do caminho.",
         "Liderar também é linguagem: troque ordens secas por convites e perguntas. Em vez de Do this today!, tente Could you take this part? ou What do you think about this priority? E use o hedging do módulo anterior: The plan seems possible if we start now, but only with clear priorities."
       ],
       "tip": {
         "title": "Dica de apresentação",
-        "text": "Não leia os recursos visuais palavra por palavra: a plateia lê mais rápido que você. O visual aid mostra a ideia; a sua voz explica o porquê. E delegate não é 'delargar': quem delega continua responsável pelo resultado."
+        "text": "Não leia os recursos visuais palavra por palavra: a plateia lê mais rápido que você. O slide mostra a ideia; a sua voz explica o porquê. E delegate não é 'delargar': quem delega continua responsável pelo resultado."
       },
       "examples": [
         {
@@ -39,12 +39,12 @@
           "pt": "Nosso objetivo principal é terminar o projeto este mês, pouco a pouco, sem uma carga de trabalho sem parar para ninguém."
         },
         {
-          "en": "First, I will give an overview of the plan and assign each action item to a teammate.",
-          "pt": "Primeiro, darei uma visão geral do plano e atribuirei cada item de ação a um colega de equipe."
+          "en": "First, I will give an overview of the plan and assign each task to a teammate.",
+          "pt": "Primeiro, darei uma visão geral do plano e atribuirei cada tarefa a um colega de equipe."
         },
         {
-          "en": "This visual aid underscores our three priorities and helps us concentrate throughout the meeting.",
-          "pt": "Este recurso visual destaca nossas três prioridades e nos ajuda a nos concentrar durante toda a reunião."
+          "en": "This slide underscores our three priorities and helps us concentrate throughout the meeting.",
+          "pt": "Este slide destaca nossas três prioridades e nos ajuda a nos concentrar durante toda a reunião."
         },
         {
           "en": "It is my responsibility to oversee the final document and check the comments from our supervisor.",
@@ -84,14 +84,14 @@
           "audio": "Our main objective is to help new customers."
         },
         {
-          "prompt": "Complete: 'This visual aid ___ the most important results.'",
+          "prompt": "Complete: 'This slide ___ the most important results.'",
           "options": [
             "underscoring",
             "underscores",
             "underscore yesterday"
           ],
           "answer": 1,
-          "explanation": "This visual aid é singular e a frase está no presente: underscores. Underscore é destacar, sublinhar."
+          "explanation": "This slide é singular e a frase está no presente: underscores. Underscore é destacar, sublinhar."
         }
       ]
     },
@@ -176,10 +176,10 @@
     },
     {
       "title": "Feedback que ajuda",
-      "focus": "constructive feedback · strength · shortcoming · praise",
+      "focus": "constructive feedback · strength · weakness · praise",
       "theory": [
         "Feedback é o retorno sobre o trabalho de alguém — e a palavra é incontável: some feedback, a piece of feedback, nunca 'feedbacks'. Constructive feedback (feedback construtivo) é specific (específico): aponta um comportamento concreto, o efeito dele e uma sugestão. Compare You are bad at presentations com Your overview was clear, but the last slide was difficult to read. A segunda frase a pessoa consegue usar; a primeira, só machuca.",
-        "Todo feedback equilibrado nomeia strength (ponto forte) e shortcoming (ponto fraco, falha a melhorar): One strength is your clear voice. · My shortcoming is speaking in big meetings. Elogiar também tem verbo próprio: praise (elogiar) — She praised the team for the good work (praise someone for something). Criticism (crítica) em inglês costuma soar negativo; para o retorno que ajuda a crescer, a palavra certa é feedback. Reconhecer progresso importa: recognize (reconhecer) + improvement (melhoria): We recognized her improvement.",
+        "Todo feedback equilibrado nomeia strength (ponto forte) e weakness (ponto fraco, falha a melhorar): One strength is your clear voice. · My weakness is speaking in big meetings. Elogiar também tem verbo próprio: praise (elogiar) — She praised the team for the good work (praise someone for something). Criticism (crítica) em inglês costuma soar negativo; para o retorno que ajuda a crescer, a palavra certa é feedback. Reconhecer progresso importa: recognize (reconhecer) + improvement (melhoria): We recognized her improvement.",
         "Receber feedback é uma habilidade de liderança: escute sem interromper, agradeça (Thank you, that is helpful), peça um exemplo específico (Could you give me an example?) e decida depois o que mudar. O outcome (resultado, desfecho) de um bom feedback não é vencer a conversa: é a próxima versão do trabalho ser melhor que a anterior."
       ],
       "tip": {
@@ -201,7 +201,7 @@
           "note": "praise someone for something"
         },
         {
-          "en": "I get nervous in big meetings; that is a shortcoming, so I prepare ahead of time.",
+          "en": "I get nervous in big meetings; that is a weakness, so I prepare ahead of time.",
           "pt": "Fico nervosa em reuniões grandes; esse é um ponto fraco, então me preparo com antecedência."
         },
         {
@@ -221,14 +221,14 @@
           "explanation": "Feedback construtivo é específico: nomeia o que funcionou e o que melhorar, sem atacar a pessoa."
         },
         {
-          "prompt": "'Strength' e 'shortcoming' são, respectivamente…",
+          "prompt": "'Strength' e 'weakness' são, respectivamente…",
           "options": [
             "ponto fraco e ponto forte",
             "ponto forte e ponto fraco",
             "força física e doença"
           ],
           "answer": 1,
-          "explanation": "Strength é ponto forte; shortcoming é ponto fraco — no trabalho, não só no corpo."
+          "explanation": "Strength é ponto forte; weakness é ponto fraco — no trabalho, não só no corpo."
         },
         {
           "prompt": "Ouça e escolha o significado.",
@@ -339,14 +339,13 @@
       "note": "destacar como quem sublinha"
     },
     {
-      "en": "visual aid",
-      "pt": "recurso visual (de apresentação)",
-      "ipa": "/ˈvɪʒuəl eɪd/",
+      "en": "strategy",
+      "pt": "estratégia",
+      "ipa": "/ˈstrætədʒi/",
       "pos": "substantivo",
       "lesson": 1,
-      "exampleEn": "The last visual aid was difficult to read.",
-      "examplePt": "O último recurso visual estava difícil de ler.",
-      "note": "slide, gráfico ou imagem de apoio"
+      "exampleEn": "We need a clear strategy for the presentation.",
+      "examplePt": "Precisamos de uma estratégia clara para a apresentação."
     },
     {
       "en": "negotiate",
@@ -471,13 +470,13 @@
       "examplePt": "Um ponto forte é a sua voz clara."
     },
     {
-      "en": "shortcoming",
-      "pt": "ponto fraco, falha a melhorar",
-      "ipa": "/ˈʃɔrtˌkʌmɪŋ/",
-      "pos": "substantivo",
+      "en": "meet a deadline",
+      "pt": "cumprir um prazo",
+      "ipa": "/mit ə ˈdɛdˌlaɪn/",
+      "pos": "expressão",
       "lesson": 3,
-      "exampleEn": "My shortcoming is speaking in big meetings.",
-      "examplePt": "Meu ponto fraco é falar em reuniões grandes."
+      "exampleEn": "We worked late to meet the deadline.",
+      "examplePt": "Trabalhamos até tarde para cumprir o prazo."
     },
     {
       "en": "improvement",
@@ -566,8 +565,8 @@
       },
       {
         "speaker": "Ana",
-        "en": "Our objective is good work, but we also need to respect the schedule. Let's brainstorm and hear everyone's input.",
-        "pt": "Nosso objetivo é um bom trabalho, mas também precisamos respeitar o cronograma. Vamos fazer um brainstorm e ouvir a contribuição de todos."
+        "en": "Our objective is good work, but we also need to respect the schedule. Let's figure out a plan together: brainstorm and hear everyone's input.",
+        "pt": "Nosso objetivo é um bom trabalho, mas também precisamos respeitar o cronograma. Vamos montar um plano juntos: brainstorm e ouvir a contribuição de todos."
       },
       {
         "speaker": "Maya",
@@ -581,8 +580,8 @@
       },
       {
         "speaker": "Ana",
-        "en": "That sounds like a fair compromise. Maya, can you delegate the photos to Tom? And Tom, can you facilitate our stand-up meeting tomorrow?",
-        "pt": "Isso parece um meio-termo justo. Maya, você pode delegar as fotos para o Tom? E Tom, você pode facilitar nossa reunião rápida de amanhã?"
+        "en": "That sounds like a fair compromise and a clear strategy to meet the deadline. Maya, can you delegate the photos to Tom? And Tom, can you facilitate our weekly meeting tomorrow?",
+        "pt": "Isso parece um meio-termo justo e uma estratégia clara para cumprir o prazo. Maya, você pode delegar as fotos para o Tom? E Tom, você pode facilitar nossa reunião semanal de amanhã?"
       },
       {
         "speaker": "Maya",
@@ -596,8 +595,8 @@
       },
       {
         "speaker": "Ana",
-        "en": "Thank you. I recognize that shortcoming, and I will practice before Monday. With this agreement, we may even finish ahead of schedule.",
-        "pt": "Obrigada. Reconheço esse ponto fraco e vou praticar antes de segunda-feira. Com este acordo, talvez até terminemos antes do prazo."
+        "en": "Thank you. In retrospect, I should have practiced the last slide; I will practice before Monday. With this agreement, we may even finish ahead of schedule.",
+        "pt": "Obrigada. Olhando para trás, eu deveria ter praticado o último slide; vou praticar antes de segunda-feira. Com este acordo, talvez até terminemos antes do prazo."
       },
       {
         "speaker": "Maya",

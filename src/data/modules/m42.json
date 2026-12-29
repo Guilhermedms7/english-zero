@@ -103,14 +103,14 @@
           "prompt": "Ouça e escolha o significado."
         },
         {
-          "answer": 1,
-          "explanation": "Simultaneously = simultaneamente, ao mesmo tempo.",
+          "prompt": "Complete: 'We ___ going to travel in July, but Ana got a new job.'",
           "options": [
-            "depois de tudo",
-            "simultaneamente",
-            "nunca mais"
+            "are",
+            "were",
+            "will"
           ],
-          "prompt": "O que significa 'simultaneously'?"
+          "answer": 1,
+          "explanation": "Was/were going to mostra um plano do passado que mudou: íamos viajar, mas algo aconteceu."
         }
       ],
       "examples": [
@@ -133,13 +133,18 @@
         {
           "en": "At last, the athlete arrived with her medal, and everyone heard the applause.",
           "pt": "Enfim, a atleta chegou com a medalha dela, e todo mundo ouviu os aplausos."
+        },
+        {
+          "en": "I was going to call you, but I lost my phone.",
+          "pt": "Eu ia te ligar, mas perdi meu celular."
         }
       ],
       "focus": "flashback, earlier, by the time, simultaneously",
       "theory": [
         "Imagine uma história: Ana arrived at the party at eight. (A Ana chegou à festa às oito.) Mas antes disso, algo já tinha acontecido: She had baked a cake at home. (Ela tinha assado um bolo em casa.) Esse 'passado dentro do passado' é o past perfect: had + particípio, igual para todas as pessoas — I had, she had, they had.",
         "O past simple conta o momento principal da história; o past perfect mostra o que aconteceu earlier (antes). When Tom arrived, the movie had already started. (Quando o Tom chegou, o filme já tinha começado.) By the time (quando / até o momento em que) é uma expressão perfeita para isso: By the time we got home, Maya had cooked dinner.",
-        "Simultaneously (simultaneamente) liga duas cenas ao mesmo tempo, e at last (enfim) fecha a espera: Simultaneously, Ana was looking for her keys. At last, she found them in her bag. Repare: o past continuous, que você já conhece, também ajuda a pintar o fundo da cena."
+        "Simultaneously (simultaneamente) liga duas cenas ao mesmo tempo, e at last (enfim) fecha a espera: Simultaneously, Ana was looking for her keys. At last, she found them in her bag. Repare: o past continuous, que você já conhece, também ajuda a pintar o fundo da cena.",
+        "Um plano do passado que não aconteceu se conta com was/were going to + verbo base — o 'futuro no passado': We were going to travel in July, but Ana got a new job. (Íamos viajar em julho, mas a Ana conseguiu um emprego novo.) Quase sempre vem um but depois, mostrando o que mudou o plano. É o parceiro natural do flashback: a intenção existia naquele momento, mesmo que o futuro tenha sido outro."
       ],
       "tip": {
         "text": "Não traduza 'tinha' palavra por palavra em toda frase. Use had + particípio só quando importa mostrar que uma ação veio antes de outra no passado. Para uma sequência simples, o past simple basta: I woke up, ate breakfast and left.",
@@ -160,14 +165,14 @@
           "prompt": "Complete: 'She ___ never ___ snow before that winter.'"
         },
         {
-          "answer": 1,
-          "explanation": "Nostalgic = nostálgico, com saudade do passado.",
+          "prompt": "Complete: 'She was tired because she ___ all day.'",
           "options": [
-            "doente em casa",
-            "nostálgico, com saudade do passado",
-            "cansado de viajar"
+            "had been working",
+            "has work",
+            "works yesterday"
           ],
-          "prompt": "O que significa 'nostalgic'?"
+          "answer": 0,
+          "explanation": "Past perfect continuous (had been + -ing) mostra a ação longa antes de outro momento do passado."
         },
         {
           "answer": 2,
@@ -211,13 +216,18 @@
         {
           "en": "She felt settled after a few months, when she joined a swimming club and a drawing class.",
           "pt": "Ela se sentiu adaptada depois de alguns meses, quando entrou para um clube de natação e uma aula de desenho."
+        },
+        {
+          "en": "She was tired because she had been working all day.",
+          "pt": "Ela estava cansada porque vinha trabalhando o dia todo."
         }
       ],
       "focus": "school days, native country, young adult, nostalgic",
       "theory": [
         "Histórias com flashback adoram voltar aos school days (tempos de escola). Ana spent her school days in a small town in her native country (país natal), Brazil. As a young adult (jovem adulta), she moved to the United States. Before that, she had never lived abroad. (Antes disso, ela nunca tinha morado fora.) O past perfect marca essa experiência anterior.",
         "A nostalgia (nostalgia) aparece nos domingos: At first, Ana felt nostalgic (nostálgica) every Sunday and thought about her family. Com o tempo, ela se sentiu settled (adaptada, estabelecida), e fez amigos — Tom e Maya, que você já conhece bem.",
-        "Para negar e perguntar no past perfect, use hadn't e Had you…?: She hadn't met Maya before that class. Had you ever traveled by plane before 2020? As respostas curtas são Yes, I had. / No, I hadn't."
+        "Para negar e perguntar no past perfect, use hadn't e Had you…?: She hadn't met Maya before that class. Had you ever traveled by plane before 2020? As respostas curtas são Yes, I had. / No, I hadn't.",
+        "Para uma ação longa que vinha acontecendo antes de outro momento do passado, use o past perfect continuous: had been + verbo-ing. She was tired because she had been working all day. (Ela estava cansada porque vinha trabalhando o dia todo.) É o primo do present perfect continuous (have been working, do M41), só que ancorado num momento passado. Ele explica o estado ou o resultado visível naquele momento: His eyes were red because he had been crying."
       ],
       "tip": {
         "text": "Had costuma encolher na fala: I'd, she'd, we'd + particípio. I'd never seen snow. Mas atenção: I'd também pode ser I would — o verbo seguinte resolve: I'd seen (particípio) × I'd like (verbo base).",
@@ -295,7 +305,7 @@
       "theory": [
         "Toda boa história tem um momento de tensão e um desfecho. Ana thought she had lost her passport. (A Ana achou que tinha perdido o passaporte.) Fortunately (felizmente), it was in her bag — que relief (alívio)! She felt peaceful (tranquila) de novo e chegou on time (na hora, pontual).",
         "In time e on time são parecidos, mas não iguais: on time = pontual, no horário marcado (The train arrived on time); in time = a tempo, antes de ser tarde demais (We arrived in time for dinner). E rush é correr/estar com pressa: We rushed to the station because we had left home late.",
-        "Just before (logo antes) ajuda a ordenar a cena final: Just before the party, she had bought flowers. (Logo antes da festa, ela tinha comprado flores.) Junte tudo: past simple para os fatos, past perfect para o flashback, conectores que você já conhece — first, then, suddenly, finally — e a sua história ganha profundidade."
+        "Just before (logo antes) ajuda a ordenar a cena final: Just before the party, she had bought flowers. (Logo antes da festa, ela tinha comprado flores.) Meanwhile (enquanto isso) liga duas cenas ao mesmo tempo: Ana cooked dinner. Meanwhile, Tom washed the dishes. Junte tudo: past simple para os fatos, past perfect para o flashback, conectores que você já conhece — first, then, suddenly, finally — e a sua história ganha profundidade."
       ],
       "tip": {
         "text": "Say sorry (pedir desculpas) e forgiveness (perdão) fecham muitos desfechos: He said sorry for the mistake. (Ele pediu desculpas pelo erro.)",
@@ -544,13 +554,13 @@
       "pt": "a tempo"
     },
     {
-      "en": "frankness",
-      "exampleEn": "She spoke with frankness.",
-      "examplePt": "Ela falou com franqueza.",
-      "ipa": "/ˈfræŋknəs/",
+      "en": "meanwhile",
+      "pt": "enquanto isso",
+      "ipa": "/ˈminˌwaɪl/",
+      "pos": "advérbio",
       "lesson": 3,
-      "pos": "substantivo",
-      "pt": "franqueza"
+      "exampleEn": "Ana cooked dinner. Meanwhile, Tom washed the dishes.",
+      "examplePt": "A Ana fez o jantar. Enquanto isso, o Tom lavou a louça."
     },
     {
       "en": "hidden",

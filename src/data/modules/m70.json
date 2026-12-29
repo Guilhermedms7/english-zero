@@ -17,8 +17,8 @@
       "focus": "come up with / put forward / sort out / work out / think through",
       "theory": [
         "No B2, os phrasal verbs ficam mais abstratos. Come up with é ter uma ideia: \"Ana came up with a great plan.\" Put forward é propor uma ideia formalmente: \"He put forward a new plan at the meeting.\" Think through é pensar bem em algo, em todos os detalhes: \"Think through the plan before Friday.\"",
-        "Sort out é organizar ou resolver uma confusão: \"Let's sort out the schedule.\" Work out é resolver e também dar certo: \"Everything worked out in the end.\" Iron out é resolver os últimos detalhes de um problema: \"We ironed out the details yesterday.\" Talk over é conversar sobre algo com calma: \"Let's talk over the plan.\"",
-        "Weigh up é pesar prós e contras: \"Weigh up the options carefully.\" Rule out é descartar uma possibilidade: \"We ruled out the expensive hotel.\" Bring about é causar uma mudança: \"The new plan brought about big changes.\" Repare no passado irregular: bring → brought."
+        "Sort out é organizar ou resolver uma confusão: \"Let's sort out the schedule.\" Work out é resolver e também dar certo: \"Everything worked out in the end.\" Figure out é descobrir/entender algo: \"I can't figure out this problem.\" Point out é apontar, chamar atenção para: \"She pointed out a mistake in the report.\"",
+        "Carry out é realizar, executar um plano ou tarefa: \"The team carried out the plan.\" Rule out é descartar uma possibilidade: \"We ruled out the expensive hotel.\" Bring about é causar uma mudança: \"The new plan brought about big changes.\" Repare no passado irregular: bring → brought."
       ],
       "tip": {
         "title": "Cuidado, brasileiro!",
@@ -42,8 +42,8 @@
           "pt": "Tudo deu certo depois que encontramos a primeira pista."
         },
         {
-          "en": "Weigh up the proof carefully before you decide.",
-          "pt": "Pese as provas com cuidado antes de decidir."
+          "en": "Carry out the plan carefully, and point out any problem early.",
+          "pt": "Execute o plano com cuidado e aponte qualquer problema cedo."
         },
         {
           "en": "We ruled out the hotel with thin walls.",
@@ -316,23 +316,22 @@
       "examplePt": "Pense bem no plano."
     },
     {
-      "en": "weigh up",
-      "pt": "pesar prós e contras",
-      "ipa": "/weɪ ʌp/",
-      "pos": "verbo frasal",
+      "en": "point out",
+      "pt": "apontar, chamar atenção para",
+      "ipa": "/pɔɪnt aʊt/",
+      "pos": "phrasal verb",
       "lesson": 1,
-      "exampleEn": "Weigh up the options.",
-      "examplePt": "Pese as opções.",
-      "note": "no inglês americano, weigh sozinho também é comum: weigh the options"
+      "exampleEn": "Maya pointed out a mistake in the report.",
+      "examplePt": "A Maya apontou um erro no relatório."
     },
     {
-      "en": "iron out",
-      "pt": "resolver os detalhes",
-      "ipa": "/ˈaɪərn aʊt/",
-      "pos": "verbo frasal",
+      "en": "figure out",
+      "pt": "descobrir, entender",
+      "ipa": "/ˈfɪɡjər aʊt/",
+      "pos": "phrasal verb",
       "lesson": 1,
-      "exampleEn": "Iron out the details.",
-      "examplePt": "Resolva os detalhes."
+      "exampleEn": "I can't figure out why the app stopped working.",
+      "examplePt": "Não consigo entender por que o aplicativo parou de funcionar."
     },
     {
       "en": "rule out",
@@ -344,13 +343,13 @@
       "examplePt": "Descarte aquele hotel."
     },
     {
-      "en": "talk over",
-      "pt": "conversar sobre com calma",
-      "ipa": "/tɔk ˈoʊvər/",
-      "pos": "verbo frasal",
+      "en": "carry out",
+      "pt": "realizar, executar",
+      "ipa": "/ˈkæri aʊt/",
+      "pos": "phrasal verb",
       "lesson": 1,
-      "exampleEn": "Talk over the plan.",
-      "examplePt": "Converse sobre o plano."
+      "exampleEn": "The team carried out the plan without problems.",
+      "examplePt": "A equipe executou o plano sem problemas."
     },
     {
       "en": "put up with",
@@ -574,13 +573,13 @@
       },
       {
         "speaker": "Maya",
-        "en": "Hold on. Let's talk over the schedule first, then the idea.",
-        "pt": "Esperem. Vamos conversar sobre a agenda primeiro, depois a ideia."
+        "en": "Hold on. Can I point out a problem with the schedule first?",
+        "pt": "Esperem. Posso apontar um problema com a agenda primeiro?"
       },
       {
         "speaker": "Ana",
-        "en": "Good point. Maya, can you sort out the deadline with our manager?",
-        "pt": "Bom ponto. Maya, você pode resolver o prazo com nossa gerente?"
+        "en": "You're right. Maya, can you sort out the deadline with our manager?",
+        "pt": "Você tem razão. Maya, você pode resolver o prazo com nossa gerente?"
       },
       {
         "speaker": "Maya",
@@ -609,8 +608,8 @@
       },
       {
         "speaker": "Ana",
-        "en": "Perfect. Let's iron out the details now; look up the numbers and send back the corrected file tonight.",
-        "pt": "Perfeito. Vamos resolver os detalhes agora; consulte os números e devolva o arquivo corrigido hoje à noite."
+        "en": "Perfect. Let's carry out the plan now; look up the numbers and send back the corrected file tonight.",
+        "pt": "Perfeito. Vamos executar o plano agora; consulte os números e devolva o arquivo corrigido hoje à noite."
       },
       {
         "speaker": "Maya",

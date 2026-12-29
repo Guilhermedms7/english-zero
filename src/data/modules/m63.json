@@ -175,7 +175,8 @@
       "theory": [
         "Modais também entram na passiva: modal + be + particípio. Forms must be submitted by Friday. Phones should be turned off during the exam. This form can be completed online. É a linguagem de regras, instruções e avisos — clara e impessoal, sem dizer quem obriga.",
         "Na negativa e nas perguntas, o desenho se mantém: The door must not be opened. Should the report be sent today? E para falar de uma obrigação no passado, usamos had to be + particípio: The form had to be signed twice.",
-        "Por fim, reconheça a passiva com get, comum na fala informal para coisas que acontecem com alguém ou algo: He got promoted last month. The window got broken. Ela soa mais pessoal e menos formal que a passiva com be; em textos oficiais, prefira be. Você só precisa reconhecê-la por enquanto."
+        "Por fim, reconheça a passiva com get, comum na fala informal para coisas que acontecem com alguém ou algo: He got promoted last month. The window got broken. Ela soa mais pessoal e menos formal que a passiva com be; em textos oficiais, prefira be. Você só precisa reconhecê-la por enquanto.",
+        "Quando outra pessoa faz um serviço para você, use have/get + objeto + particípio: I had my car repaired yesterday. (Consertaram meu carro ontem / mandei consertar.) Get é a versão mais informal: I got my hair cut. Compare: I repaired my car (eu mesmo consertei) × I had my car repaired (outra pessoa consertou para mim). O tempo muda no have/get: She has her house cleaned every week. · We will have the documents checked tomorrow."
       ],
       "tip": {
         "title": "Cuidado, brasileiro!",
@@ -201,6 +202,10 @@
         {
           "en": "My keyboard got damaged, so a new charger was ordered.",
           "pt": "Meu teclado foi danificado, então um carregador novo foi pedido."
+        },
+        {
+          "en": "I had my car repaired yesterday, so I can drive to work today.",
+          "pt": "Mandei consertar meu carro ontem, então posso ir de carro ao trabalho hoje."
         }
       ],
       "checks": [
@@ -215,14 +220,14 @@
           "explanation": "Modal na passiva: must be + particípio."
         },
         {
-          "prompt": "Qual aviso está correto?",
+          "prompt": "Qual frase significa que outra pessoa consertou meu carro?",
           "options": [
-            "Phones should turned off.",
-            "Phones should be turned off.",
-            "Phones should is turned off."
+            "I repaired my car yesterday.",
+            "I had my car repaired yesterday.",
+            "My car repaired me yesterday."
           ],
           "answer": 1,
-          "explanation": "Should be turned off segue modal + be + particípio."
+          "explanation": "Have something done: I had my car repaired = mandei consertar, outra pessoa fez o serviço."
         },
         {
           "prompt": "Ouça e escolha o significado.",
@@ -381,17 +386,17 @@
       "ipa": "/dɪˈlɪvər/",
       "pos": "verbo",
       "lesson": 2,
-      "exampleEn": "The package has been delivered.",
-      "examplePt": "O pacote foi entregue."
+      "exampleEn": "Your order has been delivered.",
+      "examplePt": "Seu pedido foi entregue."
     },
     {
-      "en": "assembly line",
-      "pt": "linha de montagem",
-      "ipa": "/əˈsɛmbli laɪn/",
-      "pos": "substantivo",
+      "en": "require",
+      "pt": "exigir, requerer",
+      "ipa": "/rɪˈkwaɪər/",
+      "pos": "verbo",
       "lesson": 1,
-      "exampleEn": "These bikes are made on an assembly line.",
-      "examplePt": "Estas bicicletas são feitas numa linha de montagem."
+      "exampleEn": "This job requires two years of experience.",
+      "examplePt": "Este emprego exige dois anos de experiência."
     },
     {
       "en": "quality control",
@@ -412,13 +417,14 @@
       "examplePt": "As bicicletas são montadas aqui."
     },
     {
-      "en": "package",
-      "pt": "pacote; embalar",
-      "ipa": "/ˈpækɪdʒ/",
-      "pos": "substantivo/verbo",
+      "en": "allow",
+      "pt": "permitir",
+      "ipa": "/əˈlaʊ/",
+      "pos": "verbo",
       "lesson": 2,
-      "exampleEn": "Your package is being prepared.",
-      "examplePt": "Seu pacote está sendo preparado."
+      "exampleEn": "The school allows students to use phones during breaks.",
+      "examplePt": "A escola permite que os alunos usem o celular nos intervalos.",
+      "note": "allow someone to do something."
     },
     {
       "en": "tag",
@@ -493,13 +499,14 @@
       "examplePt": "Só gerentes podem autorizar pagamentos."
     },
     {
-      "en": "cross-check",
-      "pt": "conferir cruzando informações",
-      "ipa": "/krɔs tʃɛk/",
+      "en": "provide",
+      "pt": "fornecer",
+      "ipa": "/prəˈvaɪd/",
       "pos": "verbo",
       "lesson": 2,
-      "exampleEn": "The data has been cross-checked.",
-      "examplePt": "Os dados foram conferidos."
+      "exampleEn": "The company provides training for new employees.",
+      "examplePt": "A empresa fornece treinamento para funcionários novos.",
+      "note": "provide something for someone; provide someone with something."
     },
     {
       "en": "record",
@@ -512,13 +519,13 @@
       "note": "como verbo, a pronúncia muda: /rɪˈkɔrd/"
     },
     {
-      "en": "archive",
-      "pt": "arquivo (digital); arquivar",
-      "ipa": "/ˈɑrkaɪv/",
-      "pos": "substantivo/verbo",
+      "en": "system",
+      "pt": "sistema",
+      "ipa": "/ˈsɪstəm/",
+      "pos": "substantivo",
       "lesson": 2,
-      "exampleEn": "Old files are archived every year.",
-      "examplePt": "Arquivos antigos são arquivados todo ano."
+      "exampleEn": "We use a new system to check our schedule.",
+      "examplePt": "Usamos um sistema novo para verificar nossa agenda."
     },
     {
       "en": "access",
