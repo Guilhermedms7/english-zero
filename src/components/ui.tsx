@@ -19,7 +19,7 @@ export function AudioBtn({ text, sequence, slow = false, label }: { text?: strin
         if (sequence) speakSequence(sequence, opts);
         else if (text) speak(text, opts);
       }}
-      className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-sky2-500 text-white shadow-[0_3px_0_0_#0369a1] transition hover:bg-sky2-400 active:translate-y-0.5 active:shadow-none"
+      className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-grape-500 text-white shadow-[0_3px_0_0_#5b21b6] transition hover:bg-grape-400 active:translate-y-0.5 active:shadow-none"
     >
       {slow ? <Turtle size={17} /> : <Volume2 size={17} />}
     </button>
@@ -31,7 +31,7 @@ export function RevealTranslation({ pt }: { pt: string }) {
   const [shown, setShown] = useState(progress.settings.showTranslation);
   if (shown) return <p className="text-sm text-ink-500 dark:text-ink-300">{pt}</p>;
   return (
-    <button type="button" onClick={() => setShown(true)} className="inline-flex items-center gap-1 text-xs font-bold text-ink-400 hover:text-sky2-600">
+    <button type="button" onClick={() => setShown(true)} className="inline-flex items-center gap-1 text-xs font-bold text-ink-400 hover:text-grape-600">
       <Eye size={14} /> ver tradução
     </button>
   );
@@ -138,7 +138,7 @@ function TypingExercise({ practice, onSolved }: { practice: Extract<Practice, { 
           disabled={solved}
           placeholder="Digite em inglês…"
           autoCapitalize="off" autoCorrect="off"
-          className="min-w-0 flex-1 rounded-2xl border-2 border-b-4 border-ink-200 bg-ink-50 px-5 py-4 font-bold outline-none focus:border-sky2-400 focus:bg-white dark:border-ink-700 dark:bg-ink-800 dark:focus:bg-ink-900"
+          className="min-w-0 flex-1 rounded-2xl border-2 border-b-4 border-ink-200 bg-ink-50 px-5 py-4 font-bold outline-none focus:border-grape-400 focus:bg-white dark:border-ink-700 dark:bg-ink-800 dark:focus:bg-ink-900"
         />
         <button type="button" onClick={submit} disabled={solved} className="btn-primary">Conferir</button>
       </div>
@@ -153,7 +153,7 @@ function TypingExercise({ practice, onSolved }: { practice: Extract<Practice, { 
           )}
         </div>
       )}
-      {showHint && !solved && <p className="mt-3 rounded-2xl bg-honey-100 px-4 py-3 font-bold text-ink-800">{practice.hint}</p>}
+      {showHint && !solved && <p className="mt-3 rounded-2xl border border-honey-200 bg-honey-100 px-4 py-3 font-bold text-ink-800 dark:border-honey-500/30 dark:bg-honey-500/10 dark:text-ink-100">{practice.hint}</p>}
       {solved && (
         <p className="pop mt-4 flex items-center gap-3 rounded-2xl bg-leaf-100 px-4 py-3 font-bold text-leaf-800 dark:bg-leaf-800/40 dark:text-leaf-200">
           <span className="flex-1">{revealed ? `A resposta é “${practice.answerShown}”. ` : 'Isso! '}{practice.explanation}</span>
@@ -258,7 +258,7 @@ export function SpeakPractice({ target, compact = false }: { target: string; com
   return (
     <div className={compact ? 'mt-2' : 'mt-6'}>
       <button type="button" onClick={start} disabled={state === 'listening'}
-        className={compact ? 'chip bg-leaf-500 px-3 py-1.5 shadow-[0_3px_0_0_#0f803c] text-xs text-white disabled:opacity-60' : 'btn-primary disabled:opacity-60'}>
+        className={compact ? 'chip bg-grape-600 px-3 py-1.5 shadow-[0_3px_0_0_#4c1d95] text-xs text-white disabled:opacity-60' : 'btn-primary disabled:opacity-60'}>
         <Mic size={compact ? 13 : 17} /> {state === 'listening' ? 'Ouvindo… fale agora' : 'Falar e conferir'}
       </button>
       {state === 'done' && result && (

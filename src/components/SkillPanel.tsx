@@ -4,8 +4,8 @@ import { useProgress } from '../context/ProgressContext';
 import { skillMetrics } from '../lib/skills';
 import { ProgressBar } from './ui';
 
-const COLORS = ['text-coral-500', 'text-grape-500', 'text-sky2-500', 'text-tang-500', 'text-leaf-500', 'text-honey-500'];
-const BARS = ['bg-coral-400', 'bg-grape-400', 'bg-sky2-400', 'bg-tang-400', 'bg-leaf-400', 'bg-honey-400'];
+const COLORS = ['text-grape-500', 'text-indigo-500', 'text-violet-500', 'text-purple-500', 'text-grape-400', 'text-indigo-400'];
+const BARS = ['bg-grape-400', 'bg-indigo-400', 'bg-violet-400', 'bg-purple-400', 'bg-grape-300', 'bg-indigo-300'];
 const ICONS: Record<string, typeof BookOpen> = {
   leitura: BookOpen, escuta: Headphones, escrita: PenLine,
   fala: Mic, vocabulario: Layers, gramatica: SpellCheck,
@@ -43,7 +43,7 @@ export default function SkillPanel() {
               )}
               <p className="mt-3 text-xs leading-relaxed text-ink-400">{m.measures}</p>
               {m.id === 'leitura' && (
-                <Link to="/leitura" className="mt-3 inline-block text-sm font-extrabold uppercase tracking-wide text-sky2-600 hover:underline dark:text-sky2-300">
+                <Link to="/leitura" className="mt-3 inline-block text-sm font-extrabold uppercase tracking-wide text-grape-600 hover:underline dark:text-grape-300">
                   Abrir biblioteca de leitura
                 </Link>
               )}
