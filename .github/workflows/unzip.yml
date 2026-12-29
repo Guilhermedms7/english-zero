@@ -1,6 +1,8 @@
 name: extract-project
 on:
-  workflow_dispatch:
+  push:
+    branches: [feat/curso-a1-a2]
+    paths: [english-zero.zip]
 permissions:
   contents: write
 jobs:
