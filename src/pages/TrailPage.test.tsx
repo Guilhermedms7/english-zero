@@ -34,20 +34,21 @@ beforeEach(() => localStorage.clear());
 afterEach(() => cleanup());
 
 describe('tela inicial (escuro neutro editorial)', () => {
-  it('mostra hero enxuto, seções do curso, meta diária e revisão rápida', async () => {
+  it('mostra hero enxuto, seções do curso, revisão rápida sem card de meta', async () => {
     renderAt('/');
     expect(screen.getByRole('heading', { name: 'english-zero' })).toBeInTheDocument();
     expect(screen.getByText('Do zero ao B2 · teoria em português')).toBeInTheDocument();
-    expect(screen.getByText(/0\/291 lições/)).toBeInTheDocument();
+    expect(screen.getByText(/0 \/ 291 lições/)).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Continuar lição/ })).toHaveAttribute('href', '/licao/m01/1');
     // Seções como cards com código, título e abrir seção.
     expect(screen.getByRole('heading', { name: 'Seções do curso' })).toBeInTheDocument();
     expect(screen.getByText(/Seção 1 · A1/)).toBeInTheDocument();
     expect(screen.getByText('Primeiros passos')).toBeInTheDocument();
     expect(screen.getAllByRole('link', { name: /Abrir seção/ })[0]).toHaveAttribute('href', '/trilha/a1');
+    expect(screen.getAllByRole('link', { name: /Prévia/ })[0]).toHaveAttribute('href', '/trilha/a2');
     // Painel lateral: meta e revisão rápida sem cartões ainda.
-    expect(screen.getByRole('heading', { name: 'Meta diária' })).toBeInTheDocument();
-    expect(screen.getByText((_, el) => el?.textContent === '0/50 XP')).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Revisão rápida' })).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: 'Meta de hoje' })).not.toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /Revisão rápida/ })).toBeInTheDocument();
     expect(screen.getByText(/Conclua a primeira lição/)).toBeInTheDocument();
     // Diagnóstico e leitura continuam acessíveis pelo painel.
@@ -68,6 +69,7 @@ describe('tela inicial (escuro neutro editorial)', () => {
     fireEvent.click(flip);
     const remembered = await screen.findByRole('button', { name: 'Lembrei' });
     fireEvent.click(remembered);
+    fireEvent.click(screen.getByRole('button', { name: /Próximo/ }));
     // Avançou para o próximo cartão da fila.
     expect(await screen.findByRole('button', { name: 'Virar cartão' })).toBeInTheDocument();
     expect(screen.getByText(/2 de/)).toBeInTheDocument();

@@ -31,12 +31,12 @@ beforeEach(() => localStorage.clear());
 afterEach(() => cleanup());
 
 describe('diagnóstico, desbloqueio e painel', () => {
-  it('tela inicial mostra hero, seções do curso e meta diária', async () => {
+  it('tela inicial mostra hero, seções do curso e revisão rápida', async () => {
     renderAt('/');
     expect(screen.getByRole('heading', { name: 'english-zero' })).toBeInTheDocument();
-    expect(screen.getByText(/0\/291 lições/)).toBeInTheDocument();
+    expect(screen.getByText(/0 \/ 291 lições/)).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Seções do curso' })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: 'Meta diária' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Revisão rápida' })).toBeInTheDocument();
   });
 
   it('diagnóstico responde 20 questões e sugere começar do A1 sem acertos', () => {
