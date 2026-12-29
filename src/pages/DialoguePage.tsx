@@ -5,7 +5,7 @@ import { metaById } from '../data/curriculum';
 import { useModule } from '../lib/useContent';
 import { AudioBtn, ChoiceExercise, ProgressBar, RevealTranslation, SpeakPractice } from '../components/ui';
 import { useProgress } from '../context/ProgressContext';
-import { speak } from '../services/speech';
+import { speakSequence } from '../services/speech';
 import { seeded, shuffle } from '../lib/core';
 
 const AVATARS: Record<string, string> = { Ana: '🙋‍♀️', Tom: '🙋‍♂️', Maya: '💁‍♀️', 'Ms. Carter': '👩‍🏫' };
@@ -42,11 +42,10 @@ export default function DialoguePage() {
   const allRevealed = revealed >= lines.length;
   const quizComplete = quiz.every((_, i) => quizDone[i]);
 
-  const playAll = async () => {
-    for (const line of lines) {
-      speak(line.en, { voice: progress.settings.voice, rate: progress.settings.rate });
-      await new Promise((r) => setTimeout(r, 900 + line.en.length * 55));
-    }
+  const playAll = () => {
+    speakSequence(lines.map((l) => l.en), {
+      voice: progress.settings.voice, rate: progress.settings.rate, pauseMs: 350,
+    });
   };
 
   return (

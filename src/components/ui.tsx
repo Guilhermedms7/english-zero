@@ -1,19 +1,24 @@
 import { useMemo, useState } from 'react';
 import { Volume2, Turtle, Eye, EyeOff, Check, X, Lightbulb, Mic } from 'lucide-react';
-import { speak } from '../services/speech';
+import { speak, speakSequence } from '../services/speech';
 import { listenOnce, recognitionSupported, type ListenResult } from '../services/recognition';
 import { useProgress } from '../context/ProgressContext';
 import { shuffle } from '../lib/core';
 import type { Practice } from '../lib/exercises';
 import { answerMatches } from '../lib/core';
 
-export function AudioBtn({ text, slow = false, label }: { text: string; slow?: boolean; label?: string }) {
+export function AudioBtn({ text, sequence, slow = false, label }: { text?: string; sequence?: string[]; slow?: boolean; label?: string }) {
   const { progress } = useProgress();
   return (
     <button
       type="button"
-      aria-label={label ?? `Ouvir: ${text}`}
-      onClick={(e) => { e.stopPropagation(); speak(text, { voice: progress.settings.voice, rate: progress.settings.rate, slow }); }}
+      aria-label={label ?? `Ouvir: ${text ?? sequence?.join(' ')}`}
+      onClick={(e) => {
+        e.stopPropagation();
+        const opts = { voice: progress.settings.voice, rate: progress.settings.rate, slow };
+        if (sequence) speakSequence(sequence, opts);
+        else if (text) speak(text, opts);
+      }}
       className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-ink-900 text-white transition hover:bg-coral-500 dark:bg-ink-100 dark:text-ink-900"
     >
       {slow ? <Turtle size={17} /> : <Volume2 size={17} />}
@@ -35,6 +40,7 @@ export function RevealTranslation({ pt }: { pt: string }) {
 interface ChoiceProps {
   prompt: string;
   audio?: string;
+  audioSequence?: string[];
   options: string[];
   answer: string;
   explanation: string;
@@ -42,7 +48,7 @@ interface ChoiceProps {
 }
 
 /** Múltipla escolha embaralhada; 1º erro dá dica sem entregar a resposta. */
-export function ChoiceExercise({ prompt, audio, options, answer, explanation, onSolved }: ChoiceProps) {
+export function ChoiceExercise({ prompt, audio, audioSequence, options, answer, explanation, onSolved }: ChoiceProps) {
   const shuffled = useMemo(() => shuffle(options), [options]);
   const [picked, setPicked] = useState<string[]>([]);
   const [solved, setSolved] = useState(false);
@@ -63,6 +69,7 @@ export function ChoiceExercise({ prompt, audio, options, answer, explanation, on
       <div className="flex items-start gap-3">
         <p className="flex-1 text-lg font-bold">{prompt}</p>
         {audio && <span className="flex gap-2"><AudioBtn text={audio} /><AudioBtn text={audio} slow /></span>}
+        {audioSequence && <span className="flex gap-2"><AudioBtn sequence={audioSequence} label="Ouvir a soletração" /><AudioBtn sequence={audioSequence} slow label="Ouvir a soletração devagar" /></span>}
       </div>
       <div className="mt-5 grid gap-3">
         {shuffled.map((opt) => {
@@ -202,7 +209,7 @@ function BlocksExercise({ practice, onSolved }: { practice: Extract<Practice, { 
       {solved && (
         <p className="mt-4 flex items-center gap-3 rounded-2xl bg-mint-100 px-4 py-3 text-sm font-medium text-ink-800 dark:bg-ink-800 dark:text-ink-100">
           <span className="flex-1">Perfeito! {practice.explanation}</span>
-          <AudioBtn text={practice.answer.join(' ')} />
+          <AudioBtn text={practice.audio} />
         </p>
       )}
     </div>

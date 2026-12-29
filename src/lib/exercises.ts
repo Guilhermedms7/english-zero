@@ -4,7 +4,7 @@ import { seeded, shuffle } from './core';
 export type Practice =
   | { kind: 'choice'; prompt: string; audio?: string; options: string[]; answer: string; explanation: string }
   | { kind: 'typing'; prompt: string; accepted: string[]; answerShown: string; hint: string; explanation: string }
-  | { kind: 'blocks'; prompt: string; blocks: string[]; answer: string[]; explanation: string };
+  | { kind: 'blocks'; prompt: string; blocks: string[]; answer: string[]; audio: string; explanation: string };
 
 function distractors(pool: VocabItem[], item: VocabItem, field: 'en' | 'pt', rng: () => number): string[] {
   const samePos = pool.filter((v) => v.en !== item.en && v.pos === item.pos && v[field] !== item[field]);
@@ -99,6 +99,7 @@ export function lessonPractice(
       prompt: `Monte a frase: “${example?.pt ?? ''}”`,
       blocks: shuffle(words, rng),
       answer: words,
+      audio: example?.en ?? sentence,
       explanation: `${sentence}. — ${example?.pt ?? ''}`,
     });
   }

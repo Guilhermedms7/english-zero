@@ -19,8 +19,9 @@ export default defineConfig({
     rollupOptions: {
       output: {
         manualChunks(id) {
+          // Manifesto de áudio já vem dividido em 8 arquivos sob demanda;
+          // agrupar aqui desfaria a divisão.
           return sectionChunk(id)
-            ?? (id.includes('audioManifest') ? 'audio-manifest' : undefined)
             ?? (id.includes('node_modules') ? 'vendor' : undefined);
         },
       },

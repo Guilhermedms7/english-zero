@@ -1,9 +1,9 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, SpellCheck } from 'lucide-react';
 import { ALPHABET } from '../data/alphabet';
 import { AudioBtn, ChoiceExercise } from '../components/ui';
-import { speak } from '../services/speech';
+import { speak, speakSequence, stopSpeaking } from '../services/speech';
 import { useProgress } from '../context/ProgressContext';
 import { shuffle } from '../lib/core';
 
@@ -23,6 +23,8 @@ export default function AlphabetPage() {
   const [selected, setSelected] = useState(ALPHABET[0]);
   const [quizIdx, setQuizIdx] = useState(0);
   const [quizKey, setQuizKey] = useState(0);
+
+  useEffect(() => stopSpeaking, []);
 
   const sayLetter = (letter: string) =>
     speak(letter, { voice: progress.settings.voice, rate: 0.85 });
@@ -80,7 +82,7 @@ export default function AlphabetPage() {
           <button
             type="button"
             className="btn-soft mt-5 w-full"
-            onClick={() => speak(ALPHABET.map((l) => l.letter).join('. '), { voice: progress.settings.voice, rate: 0.8 })}
+            onClick={() => speakSequence(ALPHABET.map((l) => l.letter), { voice: progress.settings.voice, rate: 0.9 })}
           >
             Ouvir o alfabeto inteiro
           </button>
@@ -94,14 +96,14 @@ export default function AlphabetPage() {
           <ChoiceExercise
             key={`${quizIdx}-${quizKey}`}
             prompt={`Qual palavra foi soletrada? (${quiz.item.pt})`}
-            audio={quiz.item.word.split('').join('. ')}
+            audioSequence={quiz.item.word.split('')}
             options={quiz.options}
             answer={quiz.item.word}
             explanation={`${quiz.item.word.split('').join('-')} = ${quiz.item.word.toLowerCase()} (${quiz.item.pt}).`}
             onSolved={(errors) => addXp(Math.max(4, 10 - errors * 2))}
           />
         </div>
-        <button type="button" className="btn-soft mt-5" onClick={() => { setQuizIdx(quizIdx + 1); setQuizKey(quizKey + 1); }}>
+        <button type="button" className="btn-soft mt-5" onClick={() => { stopSpeaking(); setQuizIdx(quizIdx + 1); setQuizKey(quizKey + 1); }}>
           Próxima palavra
         </button>
       </section>
