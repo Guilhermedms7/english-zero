@@ -120,7 +120,7 @@ export default function TrailPage() {
                           <span className="ez-current-seal">Você está aqui</span>
                         )}
                         {p.complete && (
-                          <span className="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-500">
+                          <span className="inline-flex items-center gap-1.5 text-xs font-medium text-grape-500 dark:text-grape-300">
                             <Check size={14} strokeWidth={1.7} aria-hidden /> Seção concluída
                           </span>
                         )}
