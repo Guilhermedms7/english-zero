@@ -1,1 +1,668 @@
-{"canDo":["Uso os passados irregulares essenciais","Pergunto e nego no passado com did/didn't","Conto uma história curta no passado"],"dialogue":{"lines":[{"en":"Hi, Tom! What did you do last Saturday?","pt":"Oi, Tom! O que você fez no sábado passado?","speaker":"Ana"},{"en":"I went to the beach with my brother.","pt":"Eu fui à praia com meu irmão.","speaker":"Tom"},{"en":"Nice! Did you swim?","pt":"Legal! Você nadou?","speaker":"Ana"},{"en":"Yes, we swam and played volleyball. We ate fish at a small restaurant.","pt":"Sim, nós nadamos e jogamos vôlei. Comemos peixe em um restaurante pequeno.","speaker":"Tom"},{"en":"Did you take photos?","pt":"Você tirou fotos?","speaker":"Ana"},{"en":"I took photos, but I forgot my hat at home.","pt":"Eu tirei fotos, mas esqueci meu chapéu em casa.","speaker":"Tom"},{"en":"Oh no! And on Sunday?","pt":"Ah, não! E no domingo?","speaker":"Ana"},{"en":"I stayed home, read a book and slept early. I was very tired.","pt":"Eu fiquei em casa, li um livro e dormi cedo. Eu estava muito cansado.","speaker":"Tom"},{"en":"It was a good weekend!","pt":"Foi um bom fim de semana!","speaker":"Ana"},{"en":"It was. Come with us on Saturday!","pt":"Foi mesmo. Venha com a gente no sábado!","speaker":"Tom"}],"setting":"Na segunda-feira, Ana pergunta a Tom sobre o fim de semana dele.","title":"O sábado de Tom"},"goal":"Contar histórias com os verbos irregulares mais usados e fazer perguntas e negativas no passado com did/didn't.","icon":"📖","id":"m17","lessons":[{"checks":[{"answer":2,"explanation":"Go é irregular: o passado é went. 'Goed' não existe.","options":["goed","goes","went"],"prompt":"Qual é o passado de go?"},{"answer":2,"explanation":"Write é irregular: wrote.","options":["writed","writes","wrote"],"prompt":"Complete: Last night, Ana ___ a book."},{"answer":2,"audio":"We saw a good film.","explanation":"Você ouviu saw, passado de see: We saw a good film.","options":["We are seeing a good film.","We see a good film.","We saw a good film."],"prompt":"Ouça e escolha a frase que você ouviu."},{"answer":2,"explanation":"No passado, read soa /red/, igual à cor vermelha em inglês.","options":["/rid/","/reɪd/","/red/"],"prompt":"Como se pronuncia read em 'I read a book yesterday'?"}],"examples":[{"en":"I went to the beach yesterday.","pt":"Eu fui à praia ontem."},{"en":"She ate pizza last night.","pt":"Ela comeu pizza ontem à noite."},{"en":"We saw Maya at the museum.","pt":"Nós vimos a Maya no museu."},{"en":"Tom bought a new bike.","pt":"O Tom comprou uma bicicleta nova."},{"en":"They came home late.","pt":"Eles chegaram em casa tarde."}],"focus":"go → went · see → saw · eat → ate","theory":["Nem todo verbo ganha -ed. Os verbos mais usados do inglês são justamente os irregulares: eles mudam de forma no passado e precisam ser aprendidos um a um. A boa notícia: a forma é a mesma para todas as pessoas, e são poucos os que aparecem o tempo todo. Comece por estes: go → went (ir), come → came (vir), see → saw (ver), eat → ate (comer), drink → drank (beber), have → had (ter), do → did (fazer), get → got (pegar/conseguir), take → took (pegar/levar), make → made (fazer/criar), buy → bought (comprar), think → thought (pensar/achar), catch → caught (pegar), spend → spent (gastar/passar tempo), keep → kept (guardar).","Mais um grupo essencial: say → said (dizer), tell → told (contar/dizer), speak → spoke (falar), write → wrote (escrever), read → read (ler — a escrita não muda, mas a pronúncia vira /red/), meet → met (encontrar/conhecer), leave → left (sair/partir), feel → felt (sentir), sleep → slept (dormir), run → ran (correr), bring → brought (trazer), give → gave (dar), find → found (encontrar/achar), begin → began (começar), become → became (tornar-se), sit → sat (sentar), stand → stood (ficar de pé), hear → heard (ouvir), grow → grew (crescer/cultivar).","Na frase, nada muda além do verbo: Yesterday I went to the park. · She ate pizza last night. · We saw a good film. · They came home late. Repare que não existe 'goed' nem 'eated': se o verbo é irregular, a forma nova substitui o -ed por completo."],"tip":{"text":"Read no passado se escreve igual ao presente, mas se pronuncia /red/, como a cor red. I read a book yesterday. — o yesterday mostra que é passado, e a pronúncia confirma.","title":"Cuidado, brasileiro!"},"title":"Verbos que mudam de forma"},{"checks":[{"answer":1,"explanation":"Pergunta no passado usa Did + forma base: Did you see…?","options":["Do","Did","Were"],"prompt":"Complete a pergunta: ___ you see Maya yesterday?"},{"answer":1,"explanation":"Depois de did, o verbo fica na forma base: go.","options":["Did you went home?","Did you go home?","You did go home?"],"prompt":"Qual frase está correta?"},{"answer":0,"audio":"What did you do yesterday?","explanation":"Você ouviu did, marca do passado: What did you do yesterday?","options":["What did you do yesterday?","What do you do every day?","What are you doing now?"],"prompt":"Ouça e escolha a pergunta que você ouviu."},{"answer":0,"explanation":"Negativa no passado: didn't + forma base (watch).","options":["didn't","don't","wasn't"],"prompt":"Complete: I ___ watch the film last night."}],"examples":[{"en":"Did you go to the party?","pt":"Você foi à festa?"},{"en":"I didn't see Tom yesterday.","pt":"Eu não vi o Tom ontem."},{"en":"What did you do last weekend?","pt":"O que você fez no fim de semana passado?"},{"en":"She didn't call me.","pt":"Ela não me ligou."},{"en":"Where did they travel?","note":"travel é regular: traveled","pt":"Para onde eles viajaram?"}],"focus":"Did you go? · I didn't go.","theory":["Para perguntar no passado, o inglês usa um ajudante: did. A estrutura é Did + pessoa + verbo na forma base? Did you go to the party? · Did she call you? · What did you do yesterday? Repare: depois de did, o verbo volta à forma base, sem -ed e sem forma irregular. É o did quem carrega o passado — por isso 'Did you went?' está errado.","A negativa usa didn't + verbo na forma base: I didn't go. · She didn't call me. · They didn't watch the film. E as respostas curtas são simples: Yes, I did. / No, I didn't. Para was/were, não use did: Were you at home? — Yes, I was. (Isso você já sabe do módulo 15.)","Perguntas com palavras wh- seguem o mesmo molde: Where did you go? · When did she arrive? · Who did you meet? · Why did he leave? · How did you travel? Com esse molde e os verbos irregulares, você já sustenta uma conversa inteira sobre ontem."],"tip":{"text":"Pense no did como um 'carregador de passado': ele já mostra que é passado, então o verbo principal descansa na forma base. Did you see? (nunca 'Did you saw?').","title":"Macete do did"},"title":"Perguntas e negativas com did"},{"checks":[{"answer":1,"explanation":"Teach é irregular: taught.","options":["teached","taught","teaches"],"prompt":"Qual é o passado de teach?"},{"answer":0,"explanation":"Forget → forgot no passado.","options":["forgot","forget","forgeted"],"prompt":"Complete: I ___ my phone at home yesterday."},{"answer":0,"audio":"Our team won yesterday.","explanation":"Você ouviu won, passado de win: Our team won yesterday.","options":["Our team won yesterday.","Our team wins every Saturday.","Our team is winning now."],"prompt":"Ouça e escolha a frase que você ouviu."},{"answer":1,"explanation":"Put → put: a forma é a mesma no presente e no passado.","options":["break","put","sing"],"prompt":"Qual verbo não muda no passado?"}],"examples":[{"en":"Ms. Carter taught us yesterday.","pt":"A Ms. Carter nos ensinou ontem."},{"en":"Our team won yesterday.","pt":"Nosso time ganhou ontem."},{"en":"I forgot my keys at home.","pt":"Eu esqueci minhas chaves em casa."},{"en":"She wore a red dress.","pt":"Ela usou um vestido vermelho."},{"en":"We understood the lesson.","pt":"Nós entendemos a lição."}],"focus":"teach → taught · win → won · forget → forgot","theory":["Para fechar o grupo essencial, mais alguns verbos que aparecem em qualquer história: teach → taught (ensinar), learn é regular (learned), win → won (ganhar/vencer), lose → lost (perder), pay → paid (pagar), send → sent (enviar), forget → forgot (esquecer), understand → understood (entender), break → broke (quebrar), wear → wore (vestir/usar roupa — wear você conheceu no módulo 8), build → built (construir), wake → woke (acordar), drive → drove (dirigir), fly → flew (voar), sing → sang (cantar), swim → swam (nadar), choose → chose (escolher).","Alguns verbos não mudam nada no passado: put → put (colocar), cut → cut (cortar), let → let (deixar/permitir), set → set (definir/colocar). E alguns você já viu em expressões: have → had aparece em had lunch, had a good time. Não tente decorar tudo de uma vez: os cartões de revisão vão trazer essas formas de volta até elas ficarem automáticas.","Agora junte tudo em uma história curta, na ordem em que as coisas aconteceram: Last Saturday I woke up early. I ate breakfast and went to the park. I met Maya there. We walked, talked and laughed. In the evening I came home, cooked dinner and slept early. It was a good day. Com was/were, regulares e irregulares, seu passado está completo para o A1."],"tip":{"text":"Quatro passados rimam: bought (comprou), thought (pensou), taught (ensinou) e caught (pegou) — todos terminam no som /ɔt/. Agrupar pelo som ajuda a decorar: bought, thought, taught, caught.","title":"Macete do som /ɔt/"},"title":"Mais irregulares e sua primeira história"}],"number":17,"section":"A1","subtitle":"Passado irregular e perguntas com did","title":"Eu fui, eu vi, eu comi","vocab":[{"en":"go","exampleEn":"I went to the park yesterday.","examplePt":"Eu fui ao parque ontem.","ipa":"/ɡoʊ/","lesson":1,"note":"passado: went","pos":"verbo","pt":"ir"},{"en":"come","exampleEn":"She came home late.","examplePt":"Ela chegou em casa tarde.","ipa":"/kʌm/","lesson":1,"note":"passado: came","pos":"verbo","pt":"vir"},{"en":"see","exampleEn":"We saw a good film.","examplePt":"Nós vimos um filme bom.","ipa":"/si/","lesson":1,"note":"passado: saw","pos":"verbo","pt":"ver"},{"en":"catch","exampleEn":"They caught the bus yesterday.","examplePt":"Eles pegaram o ônibus ontem.","ipa":"/kætʃ/","lesson":1,"note":"passado: caught /kɔt/","pos":"verbo","pt":"pegar"},{"en":"buy","exampleEn":"Tom bought a new bike.","examplePt":"O Tom comprou uma bicicleta nova.","ipa":"/baɪ/","lesson":1,"note":"passado: bought /bɔt/","pos":"verbo","pt":"comprar"},{"en":"think","exampleEn":"I thought about you.","examplePt":"Eu pensei em você.","ipa":"/θɪŋk/","lesson":1,"note":"passado: thought /θɔt/","pos":"verbo","pt":"pensar / achar"},{"en":"get","exampleEn":"She got a book yesterday.","examplePt":"Ela recebeu um livro ontem.","ipa":"/ɡet/","lesson":1,"note":"passado: got","pos":"verbo","pt":"pegar / conseguir / chegar"},{"en":"take","exampleEn":"He took a photo.","examplePt":"Ele tirou uma foto.","ipa":"/teɪk/","lesson":1,"note":"passado: took","pos":"verbo","pt":"pegar / levar / tirar"},{"en":"make","exampleEn":"Ana made a cake.","examplePt":"A Ana fez um bolo.","ipa":"/meɪk/","lesson":1,"note":"passado: made","pos":"verbo","pt":"fazer / criar"},{"en":"say","exampleEn":"She said hello.","examplePt":"Ela disse olá.","ipa":"/seɪ/","lesson":2,"note":"passado: said /sed/","pos":"verbo","pt":"dizer"},{"en":"give","exampleEn":"I gave her a book.","examplePt":"Eu dei um livro para ela.","ipa":"/ɡɪv/","lesson":2,"note":"passado: gave","pos":"verbo","pt":"dar"},{"en":"find","exampleEn":"We found a nice park.","examplePt":"Nós encontramos um parque legal.","ipa":"/faɪnd/","lesson":2,"note":"passado: found","pos":"verbo","pt":"encontrar / achar"},{"en":"tell","exampleEn":"He told a good story.","examplePt":"Ele contou uma história boa.","ipa":"/tel/","lesson":2,"note":"passado: told","pos":"verbo","pt":"contar / dizer"},{"en":"begin","exampleEn":"I began English last year.","examplePt":"Eu comecei inglês no ano passado.","ipa":"/bɪˈɡɪn/","lesson":2,"note":"passado: began","pos":"verbo","pt":"começar"},{"en":"become","exampleEn":"They became friends last year.","examplePt":"Eles se tornaram amigos no ano passado.","ipa":"/bɪˈkʌm/","lesson":2,"note":"passado: became","pos":"verbo","pt":"tornar-se; virar"},{"en":"meet","exampleEn":"I met Maya at school.","examplePt":"Eu conheci a Maya na escola.","ipa":"/mit/","lesson":2,"note":"passado: met","pos":"verbo","pt":"encontrar / conhecer"},{"en":"sit","exampleEn":"She sat in the park yesterday.","examplePt":"Ela se sentou no parque ontem.","ipa":"/sɪt/","lesson":2,"note":"passado: sat","pos":"verbo","pt":"sentar(-se)"},{"en":"stand","exampleEn":"Ana stood at the door.","examplePt":"A Ana ficou de pé na porta.","ipa":"/stænd/","lesson":2,"note":"passado: stood","pos":"verbo","pt":"ficar de pé"},{"en":"hear","exampleEn":"I heard music last night.","examplePt":"Eu ouvi música ontem à noite.","ipa":"/hɪr/","lesson":2,"note":"passado: heard /hɜrd/","pos":"verbo","pt":"ouvir"},{"en":"run","exampleEn":"He ran in the park.","examplePt":"Ele correu no parque.","ipa":"/rʌn/","lesson":2,"note":"passado: ran","pos":"verbo","pt":"correr"},{"en":"bring","exampleEn":"Tom brought his guitar.","examplePt":"O Tom trouxe o violão dele.","ipa":"/brɪŋ/","lesson":2,"note":"passado: brought /brɔt/","pos":"verbo","pt":"trazer"},{"en":"spend","exampleEn":"We spent the day at the beach.","examplePt":"Nós passamos o dia na praia.","ipa":"/spend/","lesson":1,"note":"passado: spent","pos":"verbo","pt":"gastar; passar (tempo)"},{"en":"grow","exampleEn":"Tom grew tomatoes last year.","examplePt":"O Tom cultivou tomates no ano passado.","ipa":"/ɡroʊ/","lesson":2,"note":"passado: grew","pos":"verbo","pt":"crescer; cultivar"},{"en":"build","exampleEn":"They built a house last year.","examplePt":"Eles construíram uma casa no ano passado.","ipa":"/bɪld/","lesson":3,"note":"passado: built","pos":"verbo","pt":"construir"},{"en":"win","exampleEn":"Our team won yesterday.","examplePt":"Nosso time ganhou ontem.","ipa":"/wɪn/","lesson":3,"note":"passado: won /wʌn/","pos":"verbo","pt":"ganhar / vencer"},{"en":"lose","exampleEn":"She lost her keys.","examplePt":"Ela perdeu as chaves dela.","ipa":"/luz/","lesson":3,"note":"passado: lost","pos":"verbo","pt":"perder"},{"en":"pay","exampleEn":"I paid for lunch.","examplePt":"Eu paguei o almoço.","ipa":"/peɪ/","lesson":3,"note":"passado: paid /peɪd/","pos":"verbo","pt":"pagar"},{"en":"send","exampleEn":"He sent me a book.","examplePt":"Ele me enviou um livro.","ipa":"/send/","lesson":3,"note":"passado: sent","pos":"verbo","pt":"enviar"},{"en":"forget","exampleEn":"I forgot my keys.","examplePt":"Eu esqueci minhas chaves.","ipa":"/fərˈɡet/","lesson":3,"note":"passado: forgot","pos":"verbo","pt":"esquecer"},{"en":"understand","exampleEn":"We understood the lesson.","examplePt":"Nós entendemos a lição.","ipa":"/ˌʌndərˈstænd/","lesson":3,"note":"passado: understood","pos":"verbo","pt":"entender"},{"en":"break","exampleEn":"She broke her phone.","examplePt":"Ela quebrou o celular dela.","ipa":"/breɪk/","lesson":3,"note":"passado: broke","pos":"verbo","pt":"quebrar"},{"en":"wake","exampleEn":"Ana woke early yesterday.","examplePt":"A Ana acordou cedo ontem.","ipa":"/weɪk/","lesson":3,"note":"passado: woke; wake up = acordar e levantar","pos":"verbo","pt":"acordar"},{"en":"keep","exampleEn":"We kept the book at home.","examplePt":"Nós guardamos o livro em casa.","ipa":"/kip/","lesson":1,"note":"passado: kept","pos":"verbo","pt":"guardar; manter"},{"en":"do","exampleEn":"What did you do yesterday?","examplePt":"O que você fez ontem?","ipa":"/du/","lesson":2,"note":"passado: did","pos":"verbo","pt":"fazer"}]}
+{
+  "canDo": [
+    "Uso os passados irregulares essenciais",
+    "Pergunto e nego no passado com did/didn't",
+    "Conto uma história curta no passado"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Hi, Tom! What did you do last Saturday?",
+        "pt": "Oi, Tom! O que você fez no sábado passado?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I woke up early and went to the beach by bus with my brother.",
+        "pt": "Eu acordei cedo e fui à praia de ônibus com meu irmão.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Nice! Did you swim? Was the weather good?",
+        "pt": "Legal! Você nadou? O tempo estava bom?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Yes, it was sunny and hot. We swam and played volleyball.",
+        "pt": "Sim, estava ensolarado e quente. Nós nadamos e jogamos vôlei.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Did you eat there?",
+        "pt": "Vocês comeram lá?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "We ate fish and salad at a small restaurant, and we drank juice.",
+        "pt": "Comemos peixe e salada em um restaurante pequeno, e bebemos suco.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Did you take photos?",
+        "pt": "Você tirou fotos?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I took photos, but I forgot my hat and my jacket at home. We left the beach at six.",
+        "pt": "Eu tirei fotos, mas esqueci meu chapéu e minha jaqueta em casa. Saímos da praia às seis.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Oh no! And on Sunday?",
+        "pt": "Ah, não! E no domingo?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I stayed home, read a book and taught my sister a song. I felt tired and slept early.",
+        "pt": "Eu fiquei em casa, li um livro e ensinei uma canção à minha irmã. Eu me senti cansado e dormi cedo.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "It was a good weekend!",
+        "pt": "Foi um bom fim de semana!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "It was. Come with us on Saturday!",
+        "pt": "Foi mesmo. Venha com a gente no sábado!",
+        "speaker": "Tom"
+      }
+    ],
+    "setting": "Na segunda-feira, Ana pergunta a Tom sobre o fim de semana dele.",
+    "title": "O sábado de Tom"
+  },
+  "goal": "Contar histórias com os verbos irregulares mais usados e fazer perguntas e negativas no passado com did/didn't.",
+  "icon": "📖",
+  "id": "m17",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Go é irregular: o passado é went. 'Goed' não existe.",
+          "options": [
+            "goed",
+            "goes",
+            "went"
+          ],
+          "prompt": "Qual é o passado de go?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Eat é irregular: o passado é ate. 'Eated' não existe.",
+          "options": [
+            "ate",
+            "eated",
+            "eats"
+          ],
+          "prompt": "Complete: Last night, Ana ___ pizza and salad."
+        },
+        {
+          "answer": 2,
+          "audio": "We saw a good film.",
+          "explanation": "Você ouviu saw, passado de see: We saw a good film.",
+          "options": [
+            "We are seeing a good film.",
+            "We see a good film.",
+            "We saw a good film."
+          ],
+          "prompt": "Ouça e escolha a frase que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "No passado, read soa /red/, igual à cor vermelha em inglês.",
+          "options": [
+            "/rid/",
+            "/reɪd/",
+            "/red/"
+          ],
+          "prompt": "Como se pronuncia read em 'I read a book yesterday'?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I went to the beach yesterday.",
+          "pt": "Eu fui à praia ontem."
+        },
+        {
+          "en": "She ate pizza and salad last night.",
+          "pt": "Ela comeu pizza e salada ontem à noite."
+        },
+        {
+          "en": "We saw Maya at the museum.",
+          "pt": "Nós vimos a Maya no museu."
+        },
+        {
+          "en": "Tom bought a new bike.",
+          "pt": "O Tom comprou uma bicicleta nova."
+        },
+        {
+          "en": "They came home late.",
+          "pt": "Eles chegaram em casa tarde."
+        }
+      ],
+      "focus": "go → went · see → saw · eat → ate",
+      "theory": [
+        "Nem todo verbo ganha -ed. Os verbos mais usados do inglês são justamente os irregulares: eles mudam de forma no passado e precisam ser aprendidos um a um. A boa notícia: a forma é a mesma para todas as pessoas, e são poucos os que aparecem o tempo todo. Comece por estes: go → went (ir), come → came (vir), see → saw (ver), eat → ate (comer), drink → drank (beber), have → had (ter), do → did (fazer), get → got (pegar/conseguir), take → took (pegar/levar), make → made (fazer/criar), buy → bought (comprar), think → thought (pensar/achar), catch → caught (pegar), spend → spent (gastar/passar tempo), keep → kept (guardar).",
+        "Mais um grupo essencial: say → said (dizer), tell → told (contar/dizer), speak → spoke (falar), write → wrote (escrever), read → read (ler — a escrita não muda, mas a pronúncia vira /red/), meet → met (encontrar/conhecer), leave → left (sair/partir), feel → felt (sentir), sleep → slept (dormir), teach → taught (ensinar), run → ran (correr), bring → brought (trazer), give → gave (dar), find → found (encontrar/achar), begin → began (começar), become → became (tornar-se), sit → sat (sentar), stand → stood (ficar de pé), hear → heard (ouvir), grow → grew (crescer/cultivar).",
+        "Na frase, nada muda além do verbo: Yesterday I went to the park. · She ate pizza last night. · We saw a good film. · They came home late. Repare que não existe 'goed' nem 'eated': se o verbo é irregular, a forma nova substitui o -ed por completo.",
+        "Mais seis irregulares para o seu caderno: shake → shook (sacudir; apertar a mão), bite → bit (morder), cut → cut (cortar), put → put (colocar), let → let (deixar) e hold → held (segurar). Cut, put e let não mudam no passado — presente ou passado, quem conta é o contexto: Yesterday I cut the bread."
+      ],
+      "tip": {
+        "text": "Read no passado se escreve igual ao presente, mas se pronuncia /red/, como a cor red. I read a book yesterday. — o yesterday mostra que é passado, e a pronúncia confirma.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Verbos que mudam de forma"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Pergunta no passado usa Did + forma base: Did you see…?",
+          "options": [
+            "Do",
+            "Did",
+            "Were"
+          ],
+          "prompt": "Complete a pergunta: ___ you see Maya yesterday?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Depois de did, o verbo fica na forma base: go.",
+          "options": [
+            "Did you went home?",
+            "Did you go home?",
+            "You did go home?"
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 0,
+          "audio": "What did you do yesterday?",
+          "explanation": "Você ouviu did, marca do passado: What did you do yesterday?",
+          "options": [
+            "What did you do yesterday?",
+            "What do you do every day?",
+            "What are you doing now?"
+          ],
+          "prompt": "Ouça e escolha a pergunta que você ouviu."
+        },
+        {
+          "answer": 0,
+          "explanation": "Negativa no passado: didn't + forma base (watch).",
+          "options": [
+            "didn't",
+            "don't",
+            "wasn't"
+          ],
+          "prompt": "Complete: I ___ watch the film last night."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Did you go to the party?",
+          "pt": "Você foi à festa?"
+        },
+        {
+          "en": "I didn't see Tom yesterday.",
+          "pt": "Eu não vi o Tom ontem."
+        },
+        {
+          "en": "What did you do last weekend?",
+          "pt": "O que você fez no fim de semana passado?"
+        },
+        {
+          "en": "She didn't call me.",
+          "pt": "Ela não me ligou."
+        },
+        {
+          "en": "Where did they travel?",
+          "note": "travel é regular: traveled",
+          "pt": "Para onde eles viajaram?"
+        },
+        {
+          "en": "Did you eat lunch at the restaurant?",
+          "pt": "Você almoçou no restaurante?"
+        }
+      ],
+      "focus": "Did you go? · I didn't go.",
+      "theory": [
+        "Para perguntar no passado, o inglês usa um ajudante: did. A estrutura é Did + pessoa + verbo na forma base? Did you go to the party? · Did she call you? · What did you do yesterday? Repare: depois de did, o verbo volta à forma base, sem -ed e sem forma irregular. É o did quem carrega o passado — por isso 'Did you went?' está errado.",
+        "A negativa usa didn't + verbo na forma base: I didn't go. · She didn't call me. · They didn't watch the film. E as respostas curtas são simples: Yes, I did. / No, I didn't. Para was/were, não use did: Were you at home? — Yes, I was. (Isso você já sabe do módulo 15.)",
+        "Perguntas com palavras wh- seguem o mesmo molde: Where did you go? · When did she arrive? · Who did you meet? · Why did he leave? · How did you travel? Com esse molde e os verbos irregulares, você já sustenta uma conversa inteira sobre ontem."
+      ],
+      "tip": {
+        "text": "Pense no did como um 'carregador de passado': ele já mostra que é passado, então o verbo principal descansa na forma base. Did you see? (nunca 'Did you saw?').",
+        "title": "Macete do did"
+      },
+      "title": "Perguntas e negativas com did"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Teach é irregular: taught.",
+          "options": [
+            "teached",
+            "taught",
+            "teaches"
+          ],
+          "prompt": "Qual é o passado de teach?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Forget → forgot no passado.",
+          "options": [
+            "forgot",
+            "forget",
+            "forgeted"
+          ],
+          "prompt": "Complete: I ___ my phone at home yesterday."
+        },
+        {
+          "answer": 0,
+          "audio": "Our team won yesterday.",
+          "explanation": "Você ouviu won, passado de win: Our team won yesterday.",
+          "options": [
+            "Our team won yesterday.",
+            "Our team wins every Saturday.",
+            "Our team is winning now."
+          ],
+          "prompt": "Ouça e escolha a frase que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Put → put: a forma é a mesma no presente e no passado.",
+          "options": [
+            "break",
+            "put",
+            "sing"
+          ],
+          "prompt": "Qual verbo não muda no passado?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ms. Carter taught us yesterday.",
+          "pt": "A Ms. Carter nos ensinou ontem."
+        },
+        {
+          "en": "Our team won yesterday.",
+          "pt": "Nosso time ganhou ontem."
+        },
+        {
+          "en": "I forgot my keys at home.",
+          "pt": "Eu esqueci minhas chaves em casa."
+        },
+        {
+          "en": "She wore a red dress.",
+          "pt": "Ela usou um vestido vermelho."
+        },
+        {
+          "en": "We understood the lesson.",
+          "pt": "Nós entendemos a lição."
+        },
+        {
+          "en": "I felt tired and slept early last night.",
+          "pt": "Eu me senti cansado e dormi cedo ontem à noite."
+        }
+      ],
+      "focus": "teach → taught · win → won · forget → forgot",
+      "theory": [
+        "Para fechar o grupo essencial, mais alguns verbos que aparecem em qualquer história: teach → taught (ensinar), learn é regular (learned), win → won (ganhar/vencer), lose → lost (perder), pay → paid (pagar), send → sent (enviar), forget → forgot (esquecer), understand → understood (entender), break → broke (quebrar), wear → wore (vestir/usar roupa — wear você conheceu no módulo 8), build → built (construir), wake up → woke up (acordar), drive → drove (dirigir), fly → flew (voar), sing → sang (cantar), swim → swam (nadar), choose → chose (escolher).",
+        "Alguns verbos não mudam nada no passado: put → put (colocar), cut → cut (cortar), let → let (deixar/permitir), set → set (definir/colocar). E alguns você já viu em expressões: have → had aparece em had lunch, had a good time. Não tente decorar tudo de uma vez: os cartões de revisão vão trazer essas formas de volta até elas ficarem automáticas.",
+        "Agora junte tudo em uma história curta, na ordem em que as coisas aconteceram: Last Saturday I woke up early. I ate breakfast and went to the park. I met Maya there. We walked, talked and laughed. In the evening I came home, cooked dinner and slept early. It was a good day. Com was/were, regulares e irregulares, seu passado está completo para o A1."
+      ],
+      "tip": {
+        "text": "Quatro passados rimam: bought (comprou), thought (pensou), taught (ensinou) e caught (pegou) — todos terminam no som /ɔt/. Agrupar pelo som ajuda a decorar: bought, thought, taught, caught.",
+        "title": "Macete do som /ɔt/"
+      },
+      "title": "Mais irregulares e sua primeira história"
+    }
+  ],
+  "number": 17,
+  "section": "A1",
+  "subtitle": "Passado irregular e perguntas com did",
+  "title": "Eu fui, eu vi, eu comi",
+  "vocab": [
+    {
+      "en": "shake",
+      "exampleEn": "Shake hands and say hello.",
+      "examplePt": "Aperte as mãos e diga olá.",
+      "ipa": "/ʃeɪk/",
+      "lesson": 1,
+      "note": "passado: shook",
+      "pos": "verbo",
+      "pt": "sacudir, tremer; apertar (a mão)"
+    },
+    {
+      "en": "bite",
+      "exampleEn": "The dog does not bite.",
+      "examplePt": "O cachorro não morde.",
+      "ipa": "/baɪt/",
+      "lesson": 1,
+      "note": "passado: bit",
+      "pos": "verbo",
+      "pt": "morder"
+    },
+    {
+      "en": "see",
+      "exampleEn": "We saw a good film.",
+      "examplePt": "Nós vimos um filme bom.",
+      "ipa": "/si/",
+      "lesson": 1,
+      "note": "passado: saw",
+      "pos": "verbo",
+      "pt": "ver"
+    },
+    {
+      "en": "catch",
+      "exampleEn": "They caught the bus yesterday.",
+      "examplePt": "Eles pegaram o ônibus ontem.",
+      "ipa": "/kætʃ/",
+      "lesson": 1,
+      "note": "passado: caught /kɔt/",
+      "pos": "verbo",
+      "pt": "pegar"
+    },
+    {
+      "en": "buy",
+      "exampleEn": "Tom bought a new bike.",
+      "examplePt": "O Tom comprou uma bicicleta nova.",
+      "ipa": "/baɪ/",
+      "lesson": 1,
+      "note": "passado: bought /bɔt/",
+      "pos": "verbo",
+      "pt": "comprar"
+    },
+    {
+      "en": "think",
+      "exampleEn": "I thought about you.",
+      "examplePt": "Eu pensei em você.",
+      "ipa": "/θɪŋk/",
+      "lesson": 1,
+      "note": "passado: thought /θɔt/",
+      "pos": "verbo",
+      "pt": "pensar / achar"
+    },
+    {
+      "en": "cut",
+      "exampleEn": "Cut the bread, please.",
+      "examplePt": "Corte o pão, por favor.",
+      "ipa": "/kʌt/",
+      "lesson": 1,
+      "note": "passado: cut (não muda)",
+      "pos": "verbo",
+      "pt": "cortar"
+    },
+    {
+      "en": "put",
+      "exampleEn": "Put the book on the table.",
+      "examplePt": "Coloque o livro na mesa.",
+      "ipa": "/pʊt/",
+      "lesson": 1,
+      "note": "passado: put (não muda)",
+      "pos": "verbo",
+      "pt": "colocar, pôr"
+    },
+    {
+      "en": "let",
+      "exampleEn": "Let me help you.",
+      "examplePt": "Deixe-me ajudar você.",
+      "ipa": "/let/",
+      "lesson": 1,
+      "note": "passado: let (não muda)",
+      "pos": "verbo",
+      "pt": "deixar, permitir"
+    },
+    {
+      "en": "hold",
+      "exampleEn": "Hold my hand.",
+      "examplePt": "Segure minha mão.",
+      "ipa": "/hoʊld/",
+      "lesson": 2,
+      "note": "passado: held",
+      "pos": "verbo",
+      "pt": "segurar"
+    },
+    {
+      "en": "give",
+      "exampleEn": "I gave her a book.",
+      "examplePt": "Eu dei um livro para ela.",
+      "ipa": "/ɡɪv/",
+      "lesson": 2,
+      "note": "passado: gave",
+      "pos": "verbo",
+      "pt": "dar"
+    },
+    {
+      "en": "find",
+      "exampleEn": "We found a nice park.",
+      "examplePt": "Nós encontramos um parque legal.",
+      "ipa": "/faɪnd/",
+      "lesson": 2,
+      "note": "passado: found",
+      "pos": "verbo",
+      "pt": "encontrar / achar"
+    },
+    {
+      "en": "tell",
+      "exampleEn": "He told a good story.",
+      "examplePt": "Ele contou uma história boa.",
+      "ipa": "/tel/",
+      "lesson": 2,
+      "note": "passado: told",
+      "pos": "verbo",
+      "pt": "contar / dizer"
+    },
+    {
+      "en": "begin",
+      "exampleEn": "I began English last year.",
+      "examplePt": "Eu comecei inglês no ano passado.",
+      "ipa": "/bɪˈɡɪn/",
+      "lesson": 2,
+      "note": "passado: began",
+      "pos": "verbo",
+      "pt": "começar"
+    },
+    {
+      "en": "become",
+      "exampleEn": "They became friends last year.",
+      "examplePt": "Eles se tornaram amigos no ano passado.",
+      "ipa": "/bɪˈkʌm/",
+      "lesson": 2,
+      "note": "passado: became",
+      "pos": "verbo",
+      "pt": "tornar-se; virar"
+    },
+    {
+      "en": "meet",
+      "exampleEn": "I met Maya at school.",
+      "examplePt": "Eu conheci a Maya na escola.",
+      "ipa": "/mit/",
+      "lesson": 2,
+      "note": "passado: met",
+      "pos": "verbo",
+      "pt": "encontrar / conhecer"
+    },
+    {
+      "en": "sit",
+      "exampleEn": "She sat in the park yesterday.",
+      "examplePt": "Ela se sentou no parque ontem.",
+      "ipa": "/sɪt/",
+      "lesson": 2,
+      "note": "passado: sat",
+      "pos": "verbo",
+      "pt": "sentar(-se)"
+    },
+    {
+      "en": "stand",
+      "exampleEn": "Ana stood at the door.",
+      "examplePt": "A Ana ficou de pé na porta.",
+      "ipa": "/stænd/",
+      "lesson": 2,
+      "note": "passado: stood",
+      "pos": "verbo",
+      "pt": "ficar de pé"
+    },
+    {
+      "en": "hear",
+      "exampleEn": "I heard music last night.",
+      "examplePt": "Eu ouvi música ontem à noite.",
+      "ipa": "/hɪr/",
+      "lesson": 2,
+      "note": "passado: heard /hɜrd/",
+      "pos": "verbo",
+      "pt": "ouvir"
+    },
+    {
+      "en": "run",
+      "exampleEn": "He ran in the park.",
+      "examplePt": "Ele correu no parque.",
+      "ipa": "/rʌn/",
+      "lesson": 2,
+      "note": "passado: ran",
+      "pos": "verbo",
+      "pt": "correr"
+    },
+    {
+      "en": "bring",
+      "exampleEn": "Tom brought his guitar.",
+      "examplePt": "O Tom trouxe o violão dele.",
+      "ipa": "/brɪŋ/",
+      "lesson": 2,
+      "note": "passado: brought /brɔt/",
+      "pos": "verbo",
+      "pt": "trazer"
+    },
+    {
+      "en": "spend",
+      "exampleEn": "We spent the day at the beach.",
+      "examplePt": "Nós passamos o dia na praia.",
+      "ipa": "/spend/",
+      "lesson": 1,
+      "note": "passado: spent",
+      "pos": "verbo",
+      "pt": "gastar; passar (tempo)"
+    },
+    {
+      "en": "grow",
+      "exampleEn": "Tom grew tomatoes last year.",
+      "examplePt": "O Tom cultivou tomates no ano passado.",
+      "ipa": "/ɡroʊ/",
+      "lesson": 2,
+      "note": "passado: grew",
+      "pos": "verbo",
+      "pt": "crescer; cultivar"
+    },
+    {
+      "en": "build",
+      "exampleEn": "They built a house last year.",
+      "examplePt": "Eles construíram uma casa no ano passado.",
+      "ipa": "/bɪld/",
+      "lesson": 3,
+      "note": "passado: built",
+      "pos": "verbo",
+      "pt": "construir"
+    },
+    {
+      "en": "win",
+      "exampleEn": "Our team won yesterday.",
+      "examplePt": "Nosso time ganhou ontem.",
+      "ipa": "/wɪn/",
+      "lesson": 3,
+      "note": "passado: won /wʌn/",
+      "pos": "verbo",
+      "pt": "ganhar / vencer"
+    },
+    {
+      "en": "lose",
+      "exampleEn": "She lost her keys.",
+      "examplePt": "Ela perdeu as chaves dela.",
+      "ipa": "/luz/",
+      "lesson": 3,
+      "note": "passado: lost",
+      "pos": "verbo",
+      "pt": "perder"
+    },
+    {
+      "en": "pay",
+      "exampleEn": "I paid for lunch.",
+      "examplePt": "Eu paguei o almoço.",
+      "ipa": "/peɪ/",
+      "lesson": 3,
+      "note": "passado: paid /peɪd/",
+      "pos": "verbo",
+      "pt": "pagar"
+    },
+    {
+      "en": "send",
+      "exampleEn": "He sent me a book.",
+      "examplePt": "Ele me enviou um livro.",
+      "ipa": "/send/",
+      "lesson": 3,
+      "note": "passado: sent",
+      "pos": "verbo",
+      "pt": "enviar"
+    },
+    {
+      "en": "forget",
+      "exampleEn": "I forgot my keys.",
+      "examplePt": "Eu esqueci minhas chaves.",
+      "ipa": "/fərˈɡet/",
+      "lesson": 3,
+      "note": "passado: forgot",
+      "pos": "verbo",
+      "pt": "esquecer"
+    },
+    {
+      "en": "understand",
+      "exampleEn": "We understood the lesson.",
+      "examplePt": "Nós entendemos a lição.",
+      "ipa": "/ˌʌndərˈstænd/",
+      "lesson": 3,
+      "note": "passado: understood",
+      "pos": "verbo",
+      "pt": "entender"
+    },
+    {
+      "en": "break",
+      "exampleEn": "She broke her phone.",
+      "examplePt": "Ela quebrou o celular dela.",
+      "ipa": "/breɪk/",
+      "lesson": 3,
+      "note": "passado: broke",
+      "pos": "verbo",
+      "pt": "quebrar"
+    },
+    {
+      "en": "wake up",
+      "exampleEn": "Ana woke up early yesterday.",
+      "examplePt": "A Ana acordou cedo ontem.",
+      "ipa": "/weɪk ʌp/",
+      "lesson": 3,
+      "note": "passado: woke up; get up (módulo 5) é levantar da cama",
+      "pos": "verbo frasal",
+      "pt": "acordar"
+    },
+    {
+      "en": "keep",
+      "exampleEn": "We kept the book at home.",
+      "examplePt": "Nós guardamos o livro em casa.",
+      "ipa": "/kip/",
+      "lesson": 1,
+      "note": "passado: kept",
+      "pos": "verbo",
+      "pt": "guardar; manter"
+    },
+    {
+      "en": "do",
+      "exampleEn": "What did you do yesterday?",
+      "examplePt": "O que você fez ontem?",
+      "ipa": "/du/",
+      "lesson": 2,
+      "note": "passado: did",
+      "pos": "verbo",
+      "pt": "fazer"
+    }
+  ]
+}

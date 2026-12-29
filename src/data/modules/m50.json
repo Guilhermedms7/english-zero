@@ -1,0 +1,607 @@
+{
+  "canDo": [
+    "Diferencio stop doing de stop to do",
+    "Uso remember/forget + -ing para memórias e + to para tarefas",
+    "Diferencio try doing (testar) de try to do (tentar com esforço)",
+    "Expresso arrependimentos leves com regret + -ing"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Ana, I forgot to buy coffee again. I regret not making a list — and I still need to confirm the booking for our trip.",
+        "pt": "Ana, esqueci de comprar café de novo. Arrependo-me de não ter feito uma lista — e ainda preciso confirmar a reserva da nossa viagem.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Try using your phone for the list. It helps me a lot. I already chose the accommodation, near the tour guide's office.",
+        "pt": "Experimente usar o celular para a lista. Isso me ajuda muito. Já escolhi a hospedagem, perto do escritório do guia turístico.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Good idea. I tried to remember everything, but my memory is not good.",
+        "pt": "Boa ideia. Tentei lembrar de tudo, mas minha memória não é boa.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I stopped checking my phone at night, and now I sleep better. As a team leader, I get comments all day, so I need quiet nights.",
+        "pt": "Parei de olhar meu celular à noite, e agora durmo melhor. Como líder de equipe, recebo comentários o dia todo, então preciso de noites tranquilas.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Really? You used to answer emails late at night!",
+        "pt": "Sério? Você costumava responder e-mails tarde da noite!",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I regret doing that. I was always tired at work, even with the bonus at the end of the year.",
+        "pt": "Arrependo-me de ter feito isso. Eu estava sempre cansada no trabalho, mesmo com o bônus no fim do ano.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Remember to rest this weekend, OK? No work emails on Sunday.",
+        "pt": "Lembre-se de descansar neste fim de semana, está bem? Nada de e-mails de trabalho no domingo.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I will. And you remember to buy coffee tomorrow morning!",
+        "pt": "Vou descansar. E você, lembre-se de comprar café amanhã de manhã!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "OK! Let's stop to buy coffee now, together.",
+        "pt": "Está bem! Vamos parar para comprar café agora, juntas.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Perfect. And I will never forget talking with you today.",
+        "pt": "Perfeito. E nunca vou esquecer de conversar com você hoje.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Me neither. Small decisions, better days!",
+        "pt": "Eu também não. Pequenas decisões, dias melhores!",
+        "speaker": "Maya"
+      }
+    ],
+    "setting": "Ana e Maya conversam sobre hábitos e esquecimentos depois do trabalho, num café.",
+    "title": "Pequenos arrependimentos, boas decisões"
+  },
+  "goal": "Distinguir stop, remember, forget, try e regret seguidos de -ing ou de to, escolhendo a forma pelo sentido que você quer.",
+  "icon": "⚖️",
+  "id": "m50",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Stop + -ing = parar de fazer; a ação termina.",
+          "options": [
+            "Parei para olhar o celular à noite",
+            "Comecei a olhar o celular à noite",
+            "Parei de olhar o celular à noite"
+          ],
+          "prompt": "“I stopped checking my phone at night” significa:"
+        },
+        {
+          "answer": 1,
+          "explanation": "Parar para comprar: stop + to + verbo indica o objetivo da pausa.",
+          "options": [
+            "buying",
+            "to buy",
+            "for buy"
+          ],
+          "prompt": "Complete (paramos para comprar): “We stopped ___ coffee on the way.”"
+        },
+        {
+          "answer": 0,
+          "audio": "She stopped to talk to Ana.",
+          "explanation": "Você ouviu stopped to talk: ela fez uma pausa para falar.",
+          "options": [
+            "Ela parou para falar com a Ana.",
+            "Ela parou de falar com a Ana.",
+            "Ela começou a falar com a Ana."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Stop + -ing (eating) mostra o hábito que terminou.",
+          "options": [
+            "He stopped to eat lunch.",
+            "He stopped eating sugar.",
+            "He stopped eat sugar."
+          ],
+          "prompt": "Qual frase fala de abandonar um hábito?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I stopped checking my phone at night. Now I write in my diary before bed.",
+          "pt": "Parei de olhar meu celular à noite. Agora escrevo no meu diário antes de dormir."
+        },
+        {
+          "en": "We stopped to buy coffee and a magazine on the way to work.",
+          "pt": "Paramos para comprar café e uma revista no caminho para o trabalho."
+        },
+        {
+          "en": "She stopped talking when the teacher arrived for the grammar lesson.",
+          "pt": "Ela parou de falar quando a professora chegou para a aula de gramática."
+        },
+        {
+          "en": "He stopped to rest for a minute during the walk. Their destination was still far away.",
+          "pt": "Ele parou para descansar um minuto durante a caminhada. O destino deles ainda estava longe."
+        },
+        {
+          "en": "Ana stopped buying coffee every day to save money. She saw the price list and a bike for sale, and chose the bike.",
+          "pt": "A Ana parou de comprar café todos os dias para economizar dinheiro. Ela viu a lista de preços e uma bicicleta à venda, e escolheu a bicicleta."
+        },
+        {
+          "en": "Let's stop to take a photo here, in front of this famous landmark.",
+          "pt": "Vamos parar para tirar uma foto aqui, em frente a este ponto turístico famoso."
+        }
+      ],
+      "focus": "stop + -ing (parar de) · stop + to (parar para)",
+      "theory": [
+        "Você já conhece verbos que pedem -ing (enjoy reading) e verbos que pedem to (want to read). Agora vem o grupo traiçoeiro: verbos que aceitam os dois, mas mudam de sentido. O primeiro é stop. Stop + -ing significa parar de fazer algo, abandonar a ação: “I stopped checking my phone at night” (parei de olhar o celular à noite). A ação com -ing é a que termina.",
+        "Stop + to + verbo significa parar uma coisa para fazer outra: “We stopped to buy coffee” (paramos para comprar café — estávamos andando/dirigindo e fizemos uma pausa com esse objetivo). Aqui, o verbo com to é o objetivo da parada, não o que terminou. Compare: “She stopped talking” (ela parou de falar) × “She stopped to talk to Ana” (ela parou para falar com a Ana).",
+        "Um teste simples: se você consegue trocar por “parar de”, use -ing; se cabe “parar para”, use to. Esse contraste aparece em conversas sobre hábitos e saúde o tempo todo: “He stopped eating sugar”, “I stopped to rest for a minute”. Dominá-lo deixa suas histórias muito mais precisas."
+      ],
+      "tip": {
+        "text": "Parar DE fazer = stop doing. Parar PARA fazer = stop to do. O português já faz a distinção; é só ligar cada preposição à forma inglesa certa.",
+        "title": "Macete do de/para"
+      },
+      "title": "Stop doing × stop to do"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Remember + to aponta para uma tarefa ainda não feita.",
+          "options": [
+            "uma memória do passado",
+            "um lembrete de uma tarefa",
+            "um arrependimento"
+          ],
+          "prompt": "“Remember to lock the door” é:"
+        },
+        {
+          "answer": 0,
+          "explanation": "Esqueci de comprar (a tarefa não aconteceu): forgot to buy.",
+          "options": [
+            "to buy",
+            "buying",
+            "buy"
+          ],
+          "prompt": "Complete: “I forgot ___ milk, so we have no milk.”"
+        },
+        {
+          "answer": 2,
+          "audio": "I remember meeting Ana for the first time.",
+          "explanation": "Você ouviu remember meeting: memória de algo já vivido.",
+          "options": [
+            "Lembre-se de conhecer a Ana.",
+            "Esqueci de conhecer a Ana.",
+            "Lembro-me de ter conhecido a Ana."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Forget + -ing refere-se à memória de uma experiência passada.",
+          "options": [
+            "uma tarefa futura",
+            "uma memória que fica",
+            "uma obrigação"
+          ],
+          "prompt": "“I'll never forget visiting Brazil” fala de:"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I remember meeting Ana for the first time. I was surprised, and very interested in her story.",
+          "pt": "Lembro-me de ter conhecido a Ana pela primeira vez. Fiquei surpreso e muito interessado na história dela."
+        },
+        {
+          "en": "Remember to lock the door when you leave. I have reminded you several times, and nothing is more important.",
+          "pt": "Lembre-se de trancar a porta quando sair. Já te lembrei várias vezes, e nada é mais importante."
+        },
+        {
+          "en": "I forgot to buy a carton of milk and a slice of cheese at the supermarket.",
+          "pt": "Esqueci de comprar uma caixa de leite e uma fatia de queijo no supermercado."
+        },
+        {
+          "en": "I'll never forget visiting my grandmother's town. Our itinerary had sightseeing every morning.",
+          "pt": "Nunca vou esquecer de ter visitado a cidade da minha avó. Nosso roteiro tinha passeios turísticos toda manhã."
+        },
+        {
+          "en": "Did you remember to bring your homework? No one in the class forgot it today.",
+          "pt": "Você se lembrou de trazer sua lição de casa? Ninguém na turma esqueceu hoje."
+        },
+        {
+          "en": "She forgot to call her mother yesterday to send her best wishes. The flower shop was closed — she forgot its opening hours.",
+          "pt": "Ela esqueceu de ligar para a mãe ontem para mandar os melhores votos. A floricultura estava fechada — ela esqueceu o horário de funcionamento."
+        }
+      ],
+      "focus": "remember/forget + -ing · remember/forget + to",
+      "theory": [
+        "Remember e forget também mudam de sentido conforme a forma seguinte. Com -ing, falam de memória, de algo que já aconteceu: “I remember meeting Ana for the first time” (lembro-me de ter conhecido a Ana — a cena está na minha memória). “I'll never forget visiting Brazil” (nunca vou esquecer de ter visitado o Brasil). O verbo com -ing aponta para trás, para o passado vivido.",
+        "Com to, falam de tarefa, de algo que ainda precisa ser feito: “Remember to lock the door” (lembre-se de trancar a porta — ainda não trancou). “I forgot to buy milk” (esqueci de comprar leite — a tarefa não foi feita). Repare: forget to + verbo quase sempre significa que a ação não aconteceu, o que rende boas desculpas e bons pedidos de desculpa.",
+        "Compare o par clássico: “I forgot to lock the door” (esqueci de trancar; a porta ficou aberta) × “I forgot locking the door” (não me lembro de ter trancado; talvez eu tenha trancado, mas não tenho a memória). Na prática, forget + -ing aparece mais em frases como “I'll never forget…” e perguntas sobre memória. Se a ideia é compromisso futuro, escolha to sem pensar duas vezes."
+      ],
+      "tip": {
+        "text": "-ing olha para trás (memória do que já foi); to olha para frente (tarefa que ainda vem). “Remember to call” = ainda vou ligar. “I remember calling” = já liguei e lembro disso.",
+        "title": "Macete da seta do tempo"
+      },
+      "title": "Remember e forget: memória × tarefa"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Try + -ing sugere experimentar uma solução.",
+          "options": [
+            "uma sugestão para testar",
+            "um esforço sem sucesso",
+            "um arrependimento"
+          ],
+          "prompt": "“Try drinking tea before bed” é:"
+        },
+        {
+          "answer": 2,
+          "explanation": "Esforço sem sucesso pede try + to: tried to open.",
+          "options": [
+            "opening",
+            "open",
+            "to open"
+          ],
+          "prompt": "Complete: “I tried ___ the door, but I couldn't. It was locked.”"
+        },
+        {
+          "answer": 1,
+          "audio": "I regret saying that to my friend.",
+          "explanation": "Você ouviu regret saying: arrependimento pelo que já foi dito.",
+          "options": [
+            "Vou dizer isso de novo.",
+            "Arrependo-me de ter dito isso.",
+            "Esqueci de dizer isso."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 0,
+          "explanation": "Regret + -ing mostra arrependimento por algo do passado.",
+          "options": [
+            "se arrepende de não ter estudado mais",
+            "não quer estudar mais",
+            "esqueceu de estudar"
+          ],
+          "prompt": "“She regrets not studying more” significa que ela:"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Try drinking tea before bed after a tiring day. It might help.",
+          "pt": "Experimente tomar chá antes de dormir depois de um dia cansativo. Pode ajudar."
+        },
+        {
+          "en": "I tried to open the door, but it was locked. The key must be somewhere in the house.",
+          "pt": "Tentei abrir a porta, mas estava trancada. A chave deve estar em algum lugar da casa."
+        },
+        {
+          "en": "I regret saying those annoying words to my friend. I need to be brave and say sorry.",
+          "pt": "Arrependo-me de ter dito aquelas palavras irritantes ao meu amigo. Preciso ser corajoso e pedir desculpas."
+        },
+        {
+          "en": "She regrets not studying more last year. This year, her teacher wished her good luck, and her achievement was the best in class.",
+          "pt": "Ela se arrepende de não ter estudado mais no ano passado. Este ano, a professora desejou boa sorte a ela, e o desempenho dela foi o melhor da turma."
+        },
+        {
+          "en": "Try calling him again later. Don't be lazy — he is waiting for your answer.",
+          "pt": "Experimente ligar para ele de novo mais tarde. Não seja preguiçoso — ele está esperando sua resposta."
+        },
+        {
+          "en": "He tried to finish the report, but he was too tired. His workload was huge, and his supervisor knew it.",
+          "pt": "Ele tentou terminar o relatório, mas estava cansado demais. A carga de trabalho dele era enorme, e o supervisor dele sabia disso."
+        }
+      ],
+      "focus": "try doing × try to do · regret doing",
+      "theory": [
+        "Try também tem dois sentidos. Try + -ing é testar uma solução, experimentar para ver se funciona: “Try drinking tea before bed; it might help you sleep” (experimente tomar chá antes de dormir). Try + to é tentar com esforço, sem garantia de sucesso: “I tried to open the door, but it was locked” (tentei abrir a porta, mas estava trancada). Se a ideia é “experimenta isso”, -ing; se é “fiz o esforço”, to.",
+        "Regret + -ing expressa arrependimento por algo feito: “I regret saying that” (arrependo-me de ter dito isso), “She regrets not studying more” (ela se arrepende de não ter estudado mais). É a forma perfeita para arrependimentos leves do dia a dia, sem drama. Existe ainda regret to say/tell/inform, fórmula formal para dar uma notícia ruim (“We regret to inform you…”), que você só precisa reconhecer em e-mails e avisos por enquanto.",
+        "Juntando o módulo: stop, remember, forget, try e regret são verbos em que a forma seguinte carrega o sentido. Antes de falar, pergunte-se: é memória ou tarefa? Hábito que termina ou pausa com objetivo? Teste ou esforço? Com esse reflexo, você evita os erros mais comuns de brasileiros no nível B1 — e soa muito mais preciso."
+      ],
+      "tip": {
+        "text": "“Tentei abrir a porta” (esforço) = “I tried to open the door”. “Experimenta tomar chá” (teste) = “Try drinking tea”. Trocar as formas muda a história que você conta.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Try e regret: testar, esforçar-se, arrepender-se"
+    }
+  ],
+  "number": 50,
+  "section": "B1",
+  "subtitle": "Gerúndio e infinitivo com sentidos diferentes",
+  "title": "Parar de fazer × parar para fazer",
+  "vocab": [
+    {
+      "en": "quit",
+      "exampleEn": "He quit his job last month.",
+      "examplePt": "Ele largou o emprego no mês passado.",
+      "ipa": "/kwɪt/",
+      "lesson": 1,
+      "note": "passado: quit",
+      "pos": "verbo",
+      "pt": "largar, desistir de; sair (emprego)"
+    },
+    {
+      "en": "postpone",
+      "exampleEn": "Stop postponing your chores.",
+      "examplePt": "Pare de adiar suas tarefas domésticas.",
+      "ipa": "/poʊstˈpoʊn/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "adiar"
+    },
+    {
+      "en": "errand",
+      "exampleEn": "My first errand today is at the pharmacy.",
+      "examplePt": "Minha primeira tarefa na rua hoje é na farmácia.",
+      "ipa": "/ˈerənd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "tarefa rápida na rua, recado"
+    },
+    {
+      "en": "chore",
+      "exampleEn": "The dishes are my chore tonight.",
+      "examplePt": "A louça é minha tarefa doméstica esta noite.",
+      "ipa": "/tʃɔr/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "tarefa doméstica"
+    },
+    {
+      "en": "laundry",
+      "exampleEn": "I do the laundry on Sunday mornings.",
+      "examplePt": "Lavo a roupa nas manhãs de domingo.",
+      "ipa": "/ˈlɔndri/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "roupa para lavar; lavanderia"
+    },
+    {
+      "en": "dishes",
+      "exampleEn": "Who washed the dishes after dinner?",
+      "examplePt": "Quem lavou a louça depois do jantar?",
+      "ipa": "/ˈdɪʃɪz/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "louça (pratos etc.)"
+    },
+    {
+      "en": "garbage",
+      "exampleEn": "Please take the garbage out tonight.",
+      "examplePt": "Por favor, leve o lixo para fora esta noite.",
+      "ipa": "/ˈɡɑrbɪdʒ/",
+      "lesson": 1,
+      "note": "sinônimo de trash, que você já viu",
+      "pos": "substantivo",
+      "pt": "lixo"
+    },
+    {
+      "en": "mailbox",
+      "exampleEn": "There is a letter in the mailbox.",
+      "examplePt": "Há uma carta na caixa de correio.",
+      "ipa": "/ˈmeɪlbɑks/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "caixa de correio"
+    },
+    {
+      "en": "envelope",
+      "exampleEn": "Put the letter in the envelope, please.",
+      "examplePt": "Coloque a carta no envelope, por favor.",
+      "ipa": "/ˈenvəloʊp/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "envelope"
+    },
+    {
+      "en": "stamp",
+      "exampleEn": "Put a stamp on the envelope, please.",
+      "examplePt": "Coloque um selo no envelope, por favor.",
+      "ipa": "/stæmp/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "selo (postal)"
+    },
+    {
+      "en": "attempt",
+      "exampleEn": "Her first attempt was not perfect.",
+      "examplePt": "A primeira tentativa dela não foi perfeita.",
+      "ipa": "/əˈtempt/",
+      "lesson": 2,
+      "pos": "substantivo/verbo",
+      "pt": "tentativa; tentar"
+    },
+    {
+      "en": "motivation",
+      "exampleEn": "Remembering your goal gives you motivation.",
+      "examplePt": "Lembrar do seu objetivo dá motivação a você.",
+      "ipa": "/ˌmoʊtəˈveɪʃən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "motivação"
+    },
+    {
+      "en": "recollection",
+      "exampleEn": "His recollection of that day is strong.",
+      "examplePt": "A lembrança dele daquele dia é forte.",
+      "ipa": "/ˌrekəˈlekʃən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "lembrança, recordação"
+    },
+    {
+      "en": "compliment",
+      "exampleEn": "She remembered to give him a compliment.",
+      "examplePt": "Ela se lembrou de fazer um elogio a ele.",
+      "ipa": "/ˈkɑmplɪmənt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "elogio"
+    },
+    {
+      "en": "recommendation",
+      "exampleEn": "Try following her recommendation.",
+      "examplePt": "Experimente seguir a recomendação dela.",
+      "ipa": "/ˌrekəmenˈdeɪʃən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "recomendação"
+    },
+    {
+      "en": "admission",
+      "exampleEn": "His admission surprised everyone.",
+      "examplePt": "A confissão dele surpreendeu todo mundo.",
+      "ipa": "/ədˈmɪʃən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "admissão, confissão"
+    },
+    {
+      "en": "denial",
+      "exampleEn": "Her denial was not convincing.",
+      "examplePt": "A negação dela não foi convincente.",
+      "ipa": "/dɪˈnaɪəl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "negação"
+    },
+    {
+      "en": "reluctance",
+      "exampleEn": "I understand your reluctance to change.",
+      "examplePt": "Entendo sua relutância em mudar.",
+      "ipa": "/rɪˈlʌktəns/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "relutância, hesitação"
+    },
+    {
+      "en": "excuse",
+      "exampleEn": "That is not a good excuse for being late.",
+      "examplePt": "Essa não é uma boa desculpa para o atraso.",
+      "ipa": "/ɪkˈskjus/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "desculpa, justificativa"
+    },
+    {
+      "en": "importance",
+      "exampleEn": "Remember the importance of rest.",
+      "examplePt": "Lembre-se da importância do descanso.",
+      "ipa": "/ɪmˈpɔrtəns/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "importância"
+    },
+    {
+      "en": "remorse",
+      "exampleEn": "He felt remorse after saying that.",
+      "examplePt": "Ele sentiu remorso depois de dizer isso.",
+      "ipa": "/rɪˈmɔrs/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "remorso"
+    },
+    {
+      "en": "guilt",
+      "exampleEn": "She felt guilt about forgetting the birthday.",
+      "examplePt": "Ela sentiu culpa por esquecer o aniversário.",
+      "ipa": "/ɡɪlt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "culpa (sentimento)"
+    },
+    {
+      "en": "danger",
+      "exampleEn": "There is danger on this road at night.",
+      "examplePt": "Há perigo nesta estrada à noite.",
+      "ipa": "/ˈdeɪndʒər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "perigo"
+    },
+    {
+      "en": "reflect",
+      "exampleEn": "She stopped to reflect on her decision.",
+      "examplePt": "Ela parou para refletir sobre a decisão dela.",
+      "ipa": "/rɪˈflekt/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "refletir; pensar sobre"
+    },
+    {
+      "en": "purpose",
+      "exampleEn": "Her purpose is to study every day.",
+      "examplePt": "O propósito dela é estudar todos os dias.",
+      "ipa": "/ˈpɜrpəs/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "propósito, objetivo"
+    },
+    {
+      "en": "succeed",
+      "exampleEn": "She worked hard and succeeded.",
+      "examplePt": "Ela trabalhou duro e teve sucesso.",
+      "ipa": "/səkˈsid/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "ter sucesso, conseguir"
+    },
+    {
+      "en": "cope",
+      "exampleEn": "He learned to cope with his new schedule.",
+      "examplePt": "Ele aprendeu a lidar com o novo horário dele.",
+      "ipa": "/koʊp/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "lidar, dar conta"
+    },
+    {
+      "en": "afterthought",
+      "exampleEn": "It was an afterthought, not part of the plan.",
+      "examplePt": "Foi uma ideia tardia, não parte do plano.",
+      "ipa": "/ˈæftərθɔt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "ideia tardia, pensamento posterior"
+    },
+    {
+      "en": "mindset",
+      "exampleEn": "Her mindset changed after the course.",
+      "examplePt": "A mentalidade dela mudou depois do curso.",
+      "ipa": "/ˈmaɪndset/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "mentalidade, forma de pensar"
+    },
+    {
+      "en": "satisfaction",
+      "exampleEn": "There is great satisfaction in finishing a course.",
+      "examplePt": "Há uma grande satisfação em terminar um curso.",
+      "ipa": "/ˌsætɪsˈfækʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "satisfação"
+    },
+    {
+      "en": "flaw",
+      "exampleEn": "The flaw in the plan is the cost.",
+      "examplePt": "A falha do plano é o custo.",
+      "ipa": "/flɔ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "falha, defeito"
+    }
+  ]
+}

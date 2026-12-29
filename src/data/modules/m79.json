@@ -1,0 +1,598 @@
+{
+  "id": "m79",
+  "section": "B2",
+  "number": 79,
+  "title": "Simulado B2: treino completo",
+  "subtitle": "Leitura, escuta, escrita e fala",
+  "goal": "Treinar leitura, escuta, escrita argumentativa e fala em formato de simulado B2, sem aval oficial.",
+  "canDo": [
+    "Uso estratégias de leitura e escuta",
+    "Escrevo um texto argumentativo curto",
+    "Falo com fluência e me corrijo"
+  ],
+  "icon": "📝",
+  "lessons": [
+    {
+      "title": "Leitura e escuta com estratégia",
+      "focus": "skim · scan · gist · infer · paraphrase",
+      "theory": [
+        "Este módulo é um simulado de treino no estilo B2, sem aval oficial: serve para medir seu nível e achar pontos fracos. Na leitura, primeiro skim o passage (texto) para pegar o gist, a ideia geral; depois scan, procurando a informação específica de cada pergunta. Um gráfico simples também ajuda: a simple chart can illustrate the main point of a passage (um gráfico simples pode ilustrar o ponto principal de um texto).",
+        "As alternativas erradas costumam repetir palavras do texto com sentido trocado. A certa geralmente parafraseia (paraphrase): diz o mesmo in other words, com outras palavras. Infer é concluir o que o texto sugere sem dizer diretamente.",
+        "Na escuta, use o time limit a seu favor: leia as perguntas antes, take notes de números e nomes, e não trave numa palavra desconhecida. Em multiple choice, elimine o que é claramente falso primeiro. Treine com exercícios timed, cronometrados, e use margin notes, anotações na margem, só com o essencial. That is to say, ou seja: estratégia também se treina."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não traduza palavra por palavra: em prova B2, quem traduz tudo fica sem tempo. Busque a ideia, não cada palavra."
+      },
+      "examples": [
+        {
+          "en": "Skim the passage before you answer, and highlight each main point in the margin.",
+          "pt": "Leia o texto por cima antes de responder e destaque cada ponto principal na margem."
+        },
+        {
+          "en": "Scan the text for dates and names, then check the section with the answer sheet.",
+          "pt": "Procure datas e nomes no texto, depois verifique a seção com a folha de respostas."
+        },
+        {
+          "en": "The gist is more important than every word; in short, do not stop for every unknown word.",
+          "pt": "A ideia geral é mais importante que cada palavra; em resumo, não pare para cada palavra desconhecida."
+        },
+        {
+          "en": "Take notes while you listen, and make a decision about each answer when the recording ends.",
+          "pt": "Faça anotações enquanto ouve e tome uma decisão sobre cada resposta só depois que a gravação terminar."
+        },
+        {
+          "en": "In other words, the author disagrees; on the contrary, she supports the other plan.",
+          "pt": "Em outras palavras, o autor discorda; pelo contrário, ela apoia o outro plano."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Texto: 'Although the city invested in buses, traffic got worse, because more people moved there.' O que o texto sugere?",
+          "options": [
+            "Os ônibus causaram o trânsito",
+            "A cidade não investiu",
+            "A população cresceu"
+          ],
+          "answer": 2,
+          "explanation": "Inferência: o trânsito piorou porque mais gente se mudou para lá, apesar do investimento."
+        },
+        {
+          "prompt": "Skim significa…",
+          "options": [
+            "ler por cima para a ideia geral",
+            "ler cada palavra devagar",
+            "procurar um nome"
+          ],
+          "answer": 0,
+          "explanation": "Skim é leitura rápida para o gist; procurar dado específico é scan."
+        },
+        {
+          "prompt": "Numa entrevista, a falante diz 'I used to hate mornings, but now I run at six.' Hoje ela…",
+          "options": [
+            "odeia manhãs",
+            "corre às seis",
+            "dorme até tarde"
+          ],
+          "answer": 1,
+          "explanation": "Used to hate é passado; agora ela corre às seis."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela parafraseou a pergunta.",
+            "Ela respondeu sem ouvir.",
+            "A pergunta era fácil."
+          ],
+          "answer": 0,
+          "explanation": "'She paraphrased the question' = ela parafraseou a pergunta.",
+          "audio": "She paraphrased the question."
+        }
+      ]
+    },
+    {
+      "title": "Escrita argumentativa curta",
+      "focus": "composition · thesis statement · rebuttal · academic",
+      "theory": [
+        "Uma composition argumentativa B2 — o essay que você já conhece — tem introdução com a sua stance (posição diante do tema), body paragraphs (parágrafos de desenvolvimento) claros e conclusão que retoma a posição. Cada claim (afirmação) precisa de evidence (evidência): exemplo, dado ou experiência.",
+        "O diferencial do B2 é a rebuttal (réplica): reconhecer o counterargument, o outro lado, e responder a ele. 'Some people argue that... However, ...' mostra maturidade. Linking words como however, furthermore, consequently e on the other hand costuram o texto. Para fechar um parágrafo, por exemplo: to sum up, parks improve health, as opposed to empty paved areas (em resumo, parques melhoram a saúde, em oposição a áreas pavimentadas vazias).",
+        "Registro formal: evite contrações e gírias, prefira hedging ('tend to', 'in many cases') a certezas absolutas. Um texto persuasive convence pela lógica, não pelo volume. Planeje 3 minutos antes de escrever. A thesis statement, frase-tese, anuncia sua posição; assert é sustentar uma ideia, e cada supporting detail, detalhe de apoio, a defende. É o tom academic, acadêmico, que a prova espera."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não comece toda frase com 'I think'. Varie: 'In my view', 'It is clear that', 'Evidence suggests that'. E formal não é difícil: é claro e organizado."
+      },
+      "examples": [
+        {
+          "en": "My claim is simple: cities need parks. Moreover, parks can make a difference to public health.",
+          "pt": "Minha afirmação é simples: cidades precisam de parques. Além disso, parques podem fazer diferença para a saúde pública."
+        },
+        {
+          "en": "The evidence supports this stance; for instance, scientists who do research on air quality found cleaner air near green areas.",
+          "pt": "A evidência apoia essa posição; por exemplo, cientistas que fazem pesquisa sobre qualidade do ar encontraram ar mais limpo perto de áreas verdes."
+        },
+        {
+          "en": "A strong rebuttal makes your composition stronger. Nevertheless, despite the other side's argument, you must answer it with respect.",
+          "pt": "Uma réplica forte deixa sua redação mais forte. No entanto, apesar do argumento do outro lado, você deve respondê-lo com justiça."
+        },
+        {
+          "en": "Each body paragraph needs a clear main idea, a supporting detail, as well as a transition to the next section.",
+          "pt": "Cada parágrafo de desenvolvimento precisa de uma ideia principal clara, um detalhe de apoio, bem como uma transição para a próxima seção."
+        },
+        {
+          "en": "'From my point of view, the plan works' is clear. In addition, formal writing avoids contractions and personal stories.",
+          "pt": "'Do meu ponto de vista, o plano funciona' é claro. Além disso, a escrita formal evita contrações e histórias pessoais."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Uma rebuttal serve para…",
+          "options": [
+            "reconhecer e responder ao outro lado",
+            "repetir sua opinião",
+            "encher o texto"
+          ],
+          "answer": 0,
+          "explanation": "A réplica reconhece o outro lado e responde — isso fortalece o argumento."
+        },
+        {
+          "prompt": "Qual frase é mais formal?",
+          "options": [
+            "Kids gotta play outside.",
+            "Lots of kids love parks, you know?",
+            "Children need outdoor spaces."
+          ],
+          "answer": 2,
+          "explanation": "Children need outdoor spaces é direta e formal, sem gíria."
+        },
+        {
+          "prompt": "Complete: 'Working from home saves time. ___, it can feel lonely.'",
+          "options": [
+            "Consequently",
+            "On the other hand",
+            "For example"
+          ],
+          "answer": 1,
+          "explanation": "On the other hand introduz o contraste: economiza tempo, mas pode isolar."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "A evidência é fraca.",
+            "Não há evidência.",
+            "A evidência apoia a afirmação."
+          ],
+          "answer": 2,
+          "explanation": "'The evidence supports the claim' = a evidência apoia a afirmação.",
+          "audio": "The evidence supports the claim."
+        }
+      ]
+    },
+    {
+      "title": "Fala: fluência com precisão",
+      "focus": "fluency · accuracy · rephrase · peer review",
+      "theory": [
+        "Na fala B2, fluency (fluidez) e accuracy (precisão) andam juntas, mas travar é pior que errar uma preposição. Se uma palavra fugir, rephrase: explique com outras palavras. Hesitate um pouco é normal; silêncio longo, não.",
+        "Estruture respostas longas: opinião, razão, exemplo, conclusão — in conclusion, ... Use on the other hand para comparar e dê exemplos da sua vida: examinadores e interlocutores adoram o concreto.",
+        "Depois do mock exam, faça self-assessment com criteria claros: consegui responder tudo? Usei tempos variados? O feedback vira plano de estudo. Simulado não é julgamento: é mapa. Filler words como 'well' ganham segundos para pensar; peer review, revisar o texto de um colega, ensina tanto quanto ser corrigido. Exam technique, técnica de prova, ajuda muito; conversely (inversamente), sem estratégia, até quem sabe perde pontos. Ultimately, no fim das contas, simulado é treino, não julgamento."
+      ],
+      "tip": {
+        "title": "Macete de prova oral",
+        "text": "Não sabe a palavra? Descreva: 'the thing you use to...' e siga falando. Reformular é habilidade B2, não derrota."
+      },
+      "examples": [
+        {
+          "en": "Fluency grows with daily practice; take a break, then rehearse your answer aloud.",
+          "pt": "A fluidez cresce com prática diária; faça uma pausa, depois ensaie sua resposta em voz alta."
+        },
+        {
+          "en": "Accuracy matters in formal writing, so make sure each verb agrees with its subject.",
+          "pt": "A precisão importa na escrita formal, então certifique-se de que cada verbo concorda com seu sujeito."
+        },
+        {
+          "en": "Don't hesitate to rephrase; have a chat with a partner and describe the word you forgot.",
+          "pt": "Não hesite em reformular; converse com um parceiro e descreva a palavra que você esqueceu."
+        },
+        {
+          "en": "Feedback shows your next steps; make an effort to use each suggestion in your study plan.",
+          "pt": "O feedback mostra seus próximos passos; faça um esforço para usar cada sugestão no seu plano de estudo."
+        },
+        {
+          "en": "In conclusion, practice beats perfection. Thus, a short daily routine is better than one long session each month.",
+          "pt": "Em conclusão, prática vence perfeição. Assim, uma rotina diária curta é melhor que uma sessão longa por mês."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Se você esquece uma palavra falando, o melhor é…",
+          "options": [
+            "ficar em silêncio",
+            "reformular com outras palavras",
+            "mudar para português"
+          ],
+          "answer": 1,
+          "explanation": "Rephrase mantém a conversa e mostra nível B2."
+        },
+        {
+          "prompt": "Um mock exam é…",
+          "options": [
+            "uma prova oficial",
+            "uma entrevista de emprego",
+            "um simulado de treino"
+          ],
+          "answer": 2,
+          "explanation": "Mock exam é simulado, sem aval oficial."
+        },
+        {
+          "prompt": "Complete: 'On the other hand, living alone is ___.'",
+          "options": [
+            "quieter",
+            "quiet yesterday",
+            "more quieter"
+          ],
+          "answer": 0,
+          "explanation": "Comparativo correto: quieter, sem more duplicado."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela reformulou e continuou.",
+            "Ela hesitou e parou.",
+            "Ela não entendeu nada."
+          ],
+          "answer": 0,
+          "explanation": "'She rephrased and kept going' = ela reformulou e continuou.",
+          "audio": "She rephrased and kept going."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "passage",
+      "pt": "texto, trecho (de prova)",
+      "ipa": "/ˈpæsɪdʒ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Read the passage carefully.",
+      "examplePt": "Leia o texto com atenção."
+    },
+    {
+      "en": "skim",
+      "pt": "ler por cima",
+      "ipa": "/skɪm/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Skim the article first.",
+      "examplePt": "Leia o artigo por cima primeiro."
+    },
+    {
+      "en": "scan",
+      "pt": "procurar informação específica",
+      "ipa": "/skæn/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Scan the page for the price.",
+      "examplePt": "Procure o preço na página."
+    },
+    {
+      "en": "infer",
+      "pt": "inferir, concluir",
+      "ipa": "/ɪnˈfɜr/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "We can infer she is unhappy.",
+      "examplePt": "Podemos inferir que ela está infeliz."
+    },
+    {
+      "en": "gist",
+      "pt": "ideia geral",
+      "ipa": "/dʒɪst/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I got the gist of it.",
+      "examplePt": "Peguei a ideia geral."
+    },
+    {
+      "en": "multiple choice",
+      "pt": "múltipla escolha",
+      "ipa": "/ˈmʌltəpəl tʃɔɪs/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The test is multiple choice.",
+      "examplePt": "A prova é de múltipla escolha."
+    },
+    {
+      "en": "timed",
+      "pt": "cronometrado, com tempo marcado",
+      "ipa": "/taɪmd/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "Practice with timed exercises.",
+      "examplePt": "Pratique com exercícios cronometrados."
+    },
+    {
+      "en": "margin notes",
+      "pt": "anotações na margem",
+      "ipa": "/ˈmɑrdʒən noʊts/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Margin notes help you find answers fast.",
+      "examplePt": "Anotações na margem ajudam a achar respostas rápido."
+    },
+    {
+      "en": "that is to say",
+      "pt": "isto é, ou seja",
+      "ipa": "/ðæt ɪz tə seɪ/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "That is to say, we agree.",
+      "examplePt": "Ou seja, concordamos."
+    },
+    {
+      "en": "paraphrase",
+      "pt": "parafrasear",
+      "ipa": "/ˈpærəˌfreɪz/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Paraphrase the sentence.",
+      "examplePt": "Parafraseie a frase."
+    },
+    {
+      "en": "composition",
+      "pt": "redação, composição",
+      "ipa": "/ˌkɑmpəˈzɪʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Write a short composition.",
+      "examplePt": "Escreva uma redação curta."
+    },
+    {
+      "en": "thesis statement",
+      "pt": "frase-tese",
+      "ipa": "/ˈθisɪs ˈsteɪtmənt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Write a clear thesis statement.",
+      "examplePt": "Escreva uma frase-tese clara."
+    },
+    {
+      "en": "rebuttal",
+      "pt": "réplica",
+      "ipa": "/rɪˈbʌtəl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Answer the counterargument with a clear rebuttal.",
+      "examplePt": "Responda ao contra-argumento com uma réplica clara."
+    },
+    {
+      "en": "assert",
+      "pt": "afirmar, sustentar",
+      "ipa": "/əˈsɜrt/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "The author asserts the opposite.",
+      "examplePt": "O autor sustenta o contrário."
+    },
+    {
+      "en": "supporting detail",
+      "pt": "detalhe de apoio",
+      "ipa": "/səˈpɔrtɪŋ ˈditeɪl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Add a supporting detail here.",
+      "examplePt": "Acrescente um detalhe de apoio aqui."
+    },
+    {
+      "en": "stance",
+      "pt": "posição diante de um tema",
+      "ipa": "/stæns/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "I understand your stance.",
+      "examplePt": "Entendo a sua posição."
+    },
+    {
+      "en": "body paragraph",
+      "pt": "parágrafo de desenvolvimento",
+      "ipa": "/ˈbɑdi ˈpærəˌɡræf/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Start each body paragraph with a clear main idea.",
+      "examplePt": "Comece cada parágrafo de desenvolvimento com uma ideia principal clara."
+    },
+    {
+      "en": "linking word",
+      "pt": "palavra de ligação",
+      "ipa": "/ˈlɪŋkɪŋ wɜrd/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "However is a linking word.",
+      "examplePt": "However é uma palavra de ligação."
+    },
+    {
+      "en": "academic",
+      "pt": "acadêmico",
+      "ipa": "/ˌækəˈdɛmɪk/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "Academic writing is formal.",
+      "examplePt": "A escrita acadêmica é formal."
+    },
+    {
+      "en": "persuasive",
+      "pt": "persuasivo",
+      "ipa": "/pərˈsweɪsɪv/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "Her speech was persuasive.",
+      "examplePt": "O discurso dela foi persuasivo."
+    },
+    {
+      "en": "fluency",
+      "pt": "fluidez",
+      "ipa": "/ˈfluənsi/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Fluency takes practice.",
+      "examplePt": "Fluidez exige prática."
+    },
+    {
+      "en": "accuracy",
+      "pt": "precisão",
+      "ipa": "/ˈækjərəsi/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Accuracy improves with feedback.",
+      "examplePt": "A precisão melhora com feedback."
+    },
+    {
+      "en": "filler word",
+      "pt": "palavra de preenchimento",
+      "ipa": "/ˈfɪlər wɜrd/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Well is a common filler word.",
+      "examplePt": "Well é uma palavra de preenchimento comum."
+    },
+    {
+      "en": "rephrase",
+      "pt": "reformular",
+      "ipa": "/riˈfreɪz/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Rephrase it more simply.",
+      "examplePt": "Reformule de forma mais simples."
+    },
+    {
+      "en": "mock exam",
+      "pt": "simulado",
+      "ipa": "/mɑk ɪɡˈzæm/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Take a mock exam monthly.",
+      "examplePt": "Faça um simulado todo mês."
+    },
+    {
+      "en": "peer review",
+      "pt": "revisão por colegas",
+      "ipa": "/pɪr rɪˈvju/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Peer review improves essays.",
+      "examplePt": "A revisão por colegas melhora redações."
+    },
+    {
+      "en": "exam technique",
+      "pt": "técnica de prova",
+      "ipa": "/ɪɡˈzæm tɛkˈnik/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Exam technique saves time.",
+      "examplePt": "Técnica de prova economiza tempo."
+    },
+    {
+      "en": "self-assessment",
+      "pt": "autoavaliação",
+      "ipa": "/ˌsɛlf əˈsɛsmənt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Self-assessment guides study.",
+      "examplePt": "A autoavaliação guia o estudo."
+    },
+    {
+      "en": "criteria",
+      "pt": "critérios",
+      "ipa": "/kraɪˈtɪriə/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The criteria are clear.",
+      "examplePt": "Os critérios são claros.",
+      "note": "plural de criterion (critério)"
+    },
+    {
+      "en": "conversely",
+      "pt": "inversamente",
+      "ipa": "/ˈkɑnvɜrsli/",
+      "pos": "advérbio",
+      "lesson": 3,
+      "exampleEn": "Practice helps; conversely, no practice slows you down.",
+      "examplePt": "Praticar ajuda; inversamente, não praticar te atrasa."
+    },
+    {
+      "en": "ultimately",
+      "pt": "no fim das contas",
+      "ipa": "/ˈʌltəmətli/",
+      "pos": "advérbio",
+      "lesson": 3,
+      "exampleEn": "Ultimately, it went well.",
+      "examplePt": "No fim das contas, foi bem."
+    }
+  ],
+  "dialogue": {
+    "title": "Depois do simulado",
+    "setting": "Ms. Carter entrega o feedback do simulado B2 de Ana.",
+    "lines": [
+      {
+        "speaker": "Ms. Carter",
+        "en": "Ana, your mock exam is finished. How do you feel?",
+        "pt": "Ana, seu simulado terminou. Como você se sente?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Nervous, but confident. The reading passage was long, the time limit scared me, and I was afraid to make a mistake in the listening section.",
+        "pt": "Nervosa, mas confiante. O texto de leitura era longo, o limite de tempo me assustou e eu tinha medo de cometer um erro na seção de escuta."
+      },
+      {
+        "speaker": "Ms. Carter",
+        "en": "You used your strategy well: you skimmed first, found the main idea, and your outline helped you emphasize the right finding.",
+        "pt": "Você usou bem sua estratégia: leu por cima primeiro, achou a ideia principal e seu esboço ajudou você a enfatizar a descoberta certa."
+      },
+      {
+        "speaker": "Ana",
+        "en": "In the listening part, I took notes, but one speaker spoke very fast. Did you notice I have difficulty when speakers talk fast?",
+        "pt": "Na parte de escuta, fiz anotações, mas um falante falou muito rápido. Você notou que tenho dificuldade quando os falantes falam rápido?"
+      },
+      {
+        "speaker": "Ms. Carter",
+        "en": "Your essay had a clear opinion, good examples, and a strong conclusion. Your body language in speaking also helped; you looked calm.",
+        "pt": "Sua redação tinha opinião clara, bons exemplos e uma conclusão forte. Sua linguagem corporal na fala também ajudou; você parecia relaxada."
+      },
+      {
+        "speaker": "Ana",
+        "en": "I almost forgot the counterargument, so I added it in the last paragraph. In spite of the time, I finished the composition.",
+        "pt": "Quase esqueci o contra-argumento, então o acrescentei no último parágrafo. Apesar do tempo, terminei a redação."
+      },
+      {
+        "speaker": "Ms. Carter",
+        "en": "That made your argument more persuasive. On the other hand, watch your accuracy with past forms and small words.",
+        "pt": "Isso deixou seu argumento mais persuasivo. Por outro lado, cuide da precisão com as formas do passado e com as palavrinhas."
+      },
+      {
+        "speaker": "Ana",
+        "en": "When I hesitated in speaking, I rephrased instead of stopping. I told myself: do your best and have fun.",
+        "pt": "Quando hesitei na fala, reformulei em vez de parar. Eu disse a mim mesma: faça o seu melhor e divirta-se."
+      },
+      {
+        "speaker": "Ms. Carter",
+        "en": "Exactly. Fluency is not perfection; it is keeping the conversation going.",
+        "pt": "Exatamente. Fluidez não é perfeição; é manter a conversa andando."
+      },
+      {
+        "speaker": "Ana",
+        "en": "So my score is not the whole story? Is my grade only one part of the next level?",
+        "pt": "Então minha nota não é a história inteira? Minha nota é só uma parte do próximo nível?"
+      },
+      {
+        "speaker": "Ms. Carter",
+        "en": "Right. This feedback shows your level today and your next steps. On the whole, you are ready; as a consequence, we can plan the real exam.",
+        "pt": "Isso. Este feedback mostra seu nível hoje e seus próximos passos. No geral, você está pronta; como consequência, podemos planejar a prova de verdade."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Then I'll practice a little every day, take part in a mock test every Friday, and strongly recommend the same routine to my friends.",
+        "pt": "Então vou praticar um pouco todo dia, participar de um simulado toda sexta-feira e recomendar fortemente a mesma rotina aos meus amigos."
+      }
+    ]
+  }
+}

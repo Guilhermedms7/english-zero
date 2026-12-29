@@ -1,0 +1,594 @@
+{
+  "id": "m62",
+  "section": "B2",
+  "number": 62,
+  "title": "Queria que fosse diferente",
+  "subtitle": "Mixed conditionals e wish/if only",
+  "goal": "Misturar tempos nas condicionais e expressar desejos sobre o presente e o passado.",
+  "canDo": [
+    "Uso wish/if only + past simple para desejos sobre o presente",
+    "Uso wish/if only + past perfect para arrependimento sobre o passado",
+    "Formo mixed conditionals ligando passado e presente",
+    "Uso wish + would para hábitos que me incomodam"
+  ],
+  "icon": "🌠",
+  "lessons": [
+    {
+      "title": "Wish e if only: desejo sobre o presente",
+      "focus": "I wish I knew · if only I were…",
+      "theory": [
+        "Wish e if only expressam desejo de que a realidade fosse diferente. Para o presente, usamos o past simple depois deles — mesmo falando de agora: I wish I knew the answer (não sei). If only I had more time! (não tenho). O passado aqui não indica tempo passado: indica distância da realidade, como no second conditional.",
+        "Com o verbo be, a forma mais comum é were para todas as pessoas: I wish I were taller. If only she were here. Was também aparece na fala informal (I wish I was…), mas were é a escolha segura em prova e escrita cuidada. If only é mais forte e emocional que wish, muito usado sozinho, como um suspiro: If only!",
+        "Compare com hope: hope fala de algo possível (I hope you pass), wish fala de algo contrário ao fato ou improvável (I wish I could fly). Para desejar algo a alguém em datas especiais, usamos outra fórmula, sem verbo no passado: I wish you luck! Happy birthday — make a wish!"
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não diga 'I wish I have more time' nem 'I wish I will travel'. Desejo sobre o presente pede past simple: I wish I had more time. E para 'queria poder', use could: I wish I could help you."
+      },
+      "examples": [
+        {
+          "en": "I wish these jeans weren't so tight, and I wish my yellow shirt matched them.",
+          "pt": "Queria que esta calça jeans não fosse tão apertada, e queria que minha camisa amarela combinasse com ela."
+        },
+        {
+          "en": "If only this skirt had pockets!",
+          "pt": "Se ao menos esta saia tivesse bolsos!"
+        },
+        {
+          "en": "She wishes her glasses were new; the old ones hurt her eyes.",
+          "pt": "Ela queria que os óculos dela fossem novos; os antigos machucam os olhos dela."
+        },
+        {
+          "en": "I wish I could wear shorts and pink socks to the office.",
+          "pt": "Queria poder usar bermuda e meias rosa no escritório."
+        },
+        {
+          "en": "We wish our gray pants were clean for dinner tonight.",
+          "pt": "Queríamos que nossas calças cinza estivessem limpas para o jantar de hoje à noite."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: I wish I ___ taller.",
+          "options": [
+            "will be",
+            "am",
+            "were"
+          ],
+          "answer": 2,
+          "explanation": "Com wish sobre o presente, usamos were para todas as pessoas."
+        },
+        {
+          "prompt": "Qual frase expressa um desejo contrário à realidade?",
+          "options": [
+            "I wish I lived near the beach.",
+            "I want to live near the beach.",
+            "I hope it rains tomorrow."
+          ],
+          "answer": 0,
+          "explanation": "Wish + past simple (lived) mostra que ela não mora perto da praia."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Eu tive tempo ontem.",
+            "Se ao menos eu tivesse mais tempo!",
+            "Eu tenho muito tempo livre."
+          ],
+          "answer": 1,
+          "explanation": "If only + had expressa desejo sobre o presente.",
+          "audio": "If only I had more time!"
+        },
+        {
+          "prompt": "Complete: He wishes he ___ drive.",
+          "options": [
+            "can",
+            "could",
+            "will"
+          ],
+          "answer": 1,
+          "explanation": "'Queria poder' é I wish I could + verbo."
+        }
+      ]
+    },
+    {
+      "title": "Arrependimento e incômodo",
+      "focus": "wish + had done · wish + would",
+      "theory": [
+        "Para lamentar algo do passado, wish/if only pedem past perfect: I wish I had studied more (não estudei). If only we had left earlier! É o parceiro natural do third conditional: If we had left earlier, we would have arrived on time. A diferença é de foco: wish expressa o sentimento; a condicional, a consequência imaginada.",
+        "Já wish + would serve para reclamar de hábitos e situações que queremos que mudem — quase sempre sobre outras pessoas ou coisas, não sobre nós mesmos: I wish you would listen to me. I wish it would stop raining. O tom pode soar impaciente, então use com cuidado com chefes e desconhecidos.",
+        "Resumindo o mapa: wish + past simple = presente diferente; wish + past perfect = passado diferente; wish + would = comportamento/situação que quero ver mudar. If only segue as mesmas três fórmulas, com emoção extra."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "Pense em escada: quanto mais longe da realidade, mais 'para trás' o verbo vai. Presente irreal usa forma de passado; passado irreal usa past perfect."
+      },
+      "examples": [
+        {
+          "en": "I wish I had ordered the grilled fish instead of the fried chicken.",
+          "pt": "Queria ter pedido o peixe grelhado em vez do frango frito."
+        },
+        {
+          "en": "If only we had asked for a vegetarian main course!",
+          "pt": "Se ao menos tivéssemos pedido um prato principal vegetariano!"
+        },
+        {
+          "en": "I wish you would pass me a fork and a knife.",
+          "pt": "Queria que você me passasse um garfo e uma faca."
+        },
+        {
+          "en": "He wishes he hadn't added so much honey; now the tea is too sweet, not sour.",
+          "pt": "Ele queria não ter colocado tanto mel; agora o chá está doce demais, não azedo."
+        },
+        {
+          "en": "I wish I had known you were allergic to peanuts before I cooked.",
+          "pt": "Queria ter sabido que você era alérgico a amendoim antes de eu cozinhar."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: I wish I ___ that job offer last year.",
+          "options": [
+            "had accepted",
+            "would accept",
+            "accept"
+          ],
+          "answer": 0,
+          "explanation": "Arrependimento sobre o passado: wish + past perfect."
+        },
+        {
+          "prompt": "Qual frase reclama de um hábito?",
+          "options": [
+            "I wish I had called her.",
+            "I wish I were taller.",
+            "I wish he would stop interrupting me."
+          ],
+          "answer": 2,
+          "explanation": "Wish + would expressa incômodo com comportamento que se quer mudar."
+        },
+        {
+          "prompt": "Ouça e escolha a frase que você ouviu.",
+          "options": [
+            "I knew it.",
+            "I wish I had known about the meeting.",
+            "I wish I know."
+          ],
+          "answer": 1,
+          "explanation": "Had known depois de wish indica lamento sobre o passado.",
+          "audio": "I wish I had known about the meeting."
+        },
+        {
+          "prompt": "Complete: If only we ___ the tickets yesterday!",
+          "options": [
+            "had bought",
+            "will buy",
+            "buy"
+          ],
+          "answer": 0,
+          "explanation": "Yesterday pede lamento no passado: had bought."
+        }
+      ]
+    },
+    {
+      "title": "Mixed conditionals: passado e presente ligados",
+      "focus": "If I had saved money, I would be rich now",
+      "theory": [
+        "Às vezes a condição imaginária está no passado, mas o resultado aparece no presente. É o mixed conditional mais comum: If + had + particípio, would + verbo (sem have). If I had saved more money, I would be more comfortable now. A decisão foi ontem; o efeito imaginado é hoje. Palavras como now e today costumam marcar esse presente.",
+        "O caminho inverso também existe: condição presente (geral) com resultado passado. If I were more organized, I would have finished the report yesterday. Aqui, ser organizado é uma característica atual; o resultado imaginado ficou no passado. Compare com calma: a metade com would have sempre aponta para o passado; would sozinho, para o presente/futuro.",
+        "Na prática, misture conforme o sentido, não por fórmula decorada. Pergunte: a condição é sobre quando? E o resultado? If Ana had taken that job in Chicago (passado), she would live there now (presente). Se os dois forem passado, volte ao third conditional do M61."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não coloque have no resultado presente: 'If I had studied, I would have be fluent now' está errado. Resultado agora = would be; resultado no passado = would have been."
+      },
+      "examples": [
+        {
+          "en": "If I had eaten a smaller appetizer, I would be ready for dessert now.",
+          "pt": "Se eu tivesse comido uma entrada menor, eu estaria pronto para a sobremesa agora."
+        },
+        {
+          "en": "If Ana had mixed butter into the dough in that bowl, this cookie would be tasty now.",
+          "pt": "Se a Ana tivesse misturado manteiga na massa naquela tigela, este biscoito estaria gostoso agora."
+        },
+        {
+          "en": "If I were a better cook, I would have given the soup more flavor yesterday.",
+          "pt": "Se eu fosse um cozinheiro melhor, eu teria dado mais sabor à sopa ontem."
+        },
+        {
+          "en": "If we hadn't ordered ice cream, we would have money for a bigger tip now.",
+          "pt": "Se não tivéssemos pedido sorvete, teríamos dinheiro para uma gorjeta maior agora."
+        },
+        {
+          "en": "If she wore purple more often, she would have chosen that dress yesterday.",
+          "pt": "Se ela usasse roxo com mais frequência, ela teria escolhido aquele vestido ontem."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: If you had practiced more, you ___ fluent now.",
+          "options": [
+            "will be",
+            "would be",
+            "would have been yesterday"
+          ],
+          "answer": 1,
+          "explanation": "Condição passada + resultado presente: would be (sem have)."
+        },
+        {
+          "prompt": "Qual frase é um mixed conditional?",
+          "options": [
+            "If I leave earlier, I will be home soon.",
+            "If I had left earlier, I would have caught the train.",
+            "If I had left earlier, I would be home now."
+          ],
+          "answer": 2,
+          "explanation": "Had left (passado) com would be… now (presente) mistura os tempos."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Se eu tivesse economizado, estaria confortável agora.",
+            "Se eu economizar, ficarei confortável.",
+            "Eu economizei e estou confortável."
+          ],
+          "answer": 0,
+          "explanation": "Had saved + would be now: passado imaginário, presente imaginário.",
+          "audio": "If I had saved more, I would be comfortable now."
+        },
+        {
+          "prompt": "Complete: If she were more patient, she ___ that yesterday.",
+          "options": [
+            "won't say",
+            "doesn't say",
+            "wouldn't have said"
+          ],
+          "answer": 2,
+          "explanation": "Característica presente (were) com resultado passado: wouldn't have said."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "if only",
+      "pt": "se ao menos",
+      "ipa": "/ɪf ˈoʊnli/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "If only I were there!",
+      "examplePt": "Se ao menos eu estivesse lá!"
+    },
+    {
+      "en": "yearn",
+      "pt": "ansiar, desejar muito",
+      "ipa": "/jɜrn/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "She yearns to travel the world.",
+      "examplePt": "Ela anseia viajar pelo mundo."
+    },
+    {
+      "en": "homesick",
+      "pt": "com saudade de casa",
+      "ipa": "/ˈhoʊmˌsɪk/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "Ana felt homesick in her first month abroad.",
+      "examplePt": "A Ana sentiu saudade de casa no primeiro mês no exterior."
+    },
+    {
+      "en": "daydream",
+      "pt": "sonhar acordado; devaneio",
+      "ipa": "/ˈdeɪdrim/",
+      "pos": "verbo/substantivo",
+      "lesson": 1,
+      "exampleEn": "Stop daydreaming in class.",
+      "examplePt": "Pare de sonhar acordado na aula."
+    },
+    {
+      "en": "in a perfect world",
+      "pt": "num mundo perfeito",
+      "ipa": "/ɪn ə ˈpɜrfɪkt wɜrld/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "In a perfect world, weekends would be longer.",
+      "examplePt": "Num mundo perfeito, os fins de semana seriam mais longos."
+    },
+    {
+      "en": "unrealistic",
+      "pt": "irrealista",
+      "ipa": "/ˌʌnriəˈlɪstɪk/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "That goal is unrealistic this year.",
+      "examplePt": "Essa meta é irrealista este ano."
+    },
+    {
+      "en": "dream of",
+      "pt": "sonhar com",
+      "ipa": "/drim əv/",
+      "pos": "verbo frasal",
+      "lesson": 1,
+      "exampleEn": "He dreams of living by the sea.",
+      "examplePt": "Ele sonha em morar perto do mar."
+    },
+    {
+      "en": "ideally",
+      "pt": "idealmente",
+      "ipa": "/aɪˈdiəli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "Ideally, we would live near work.",
+      "examplePt": "Idealmente, moraríamos perto do trabalho."
+    },
+    {
+      "en": "envy",
+      "pt": "inveja; invejar",
+      "ipa": "/ˈɛnvi/",
+      "pos": "substantivo/verbo",
+      "lesson": 1,
+      "exampleEn": "I envy how fluent she is.",
+      "examplePt": "Eu invejo o quanto ela é fluente."
+    },
+    {
+      "en": "envious",
+      "pt": "invejoso, com inveja",
+      "ipa": "/ˈɛnviəs/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "He is envious of his brother's success.",
+      "examplePt": "Ele tem inveja do sucesso do irmão."
+    },
+    {
+      "en": "appreciative",
+      "pt": "grato, reconhecido",
+      "ipa": "/əˈpriʃəˌtɪv/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "I'm appreciative of your help.",
+      "examplePt": "Sou grato pela sua ajuda."
+    },
+    {
+      "en": "appreciation",
+      "pt": "gratidão, reconhecimento",
+      "ipa": "/əˌpriʃiˈeɪʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "She showed her appreciation with a letter.",
+      "examplePt": "Ela mostrou sua gratidão com uma carta."
+    },
+    {
+      "en": "content",
+      "pt": "satisfeito, contente",
+      "ipa": "/kənˈtɛnt/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "He is content with his life.",
+      "examplePt": "Ele está satisfeito com a vida dele."
+    },
+    {
+      "en": "dissatisfied",
+      "pt": "insatisfeito",
+      "ipa": "/dɪsˈsætɪsˌfaɪd/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "Many customers were dissatisfied.",
+      "examplePt": "Muitos clientes estavam insatisfeitos."
+    },
+    {
+      "en": "frustration",
+      "pt": "frustração",
+      "ipa": "/frʌˈstreɪʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "She felt frustration with the traffic.",
+      "examplePt": "Ela sentiu frustração com o trânsito."
+    },
+    {
+      "en": "impatient",
+      "pt": "impaciente",
+      "ipa": "/ɪmˈpeɪʃənt/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "Don't be impatient with beginners.",
+      "examplePt": "Não seja impaciente com iniciantes."
+    },
+    {
+      "en": "tolerance",
+      "pt": "tolerância, paciência com os outros",
+      "ipa": "/ˈtɑlərəns/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Teaching beginners takes tolerance.",
+      "examplePt": "Ensinar iniciantes exige tolerância."
+    },
+    {
+      "en": "fluent",
+      "pt": "fluente",
+      "ipa": "/ˈfluənt/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "She is fluent in three languages.",
+      "examplePt": "Ela é fluente em três idiomas."
+    },
+    {
+      "en": "interrupt",
+      "pt": "interromper",
+      "ipa": "/ˌɪntəˈrʌpt/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "Please don't interrupt me.",
+      "examplePt": "Por favor, não me interrompa."
+    },
+    {
+      "en": "find fault with",
+      "pt": "procurar defeito em, criticar",
+      "ipa": "/faɪnd fɔlt wɪð/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "He finds fault with everything.",
+      "examplePt": "Ele procura defeito em tudo."
+    },
+    {
+      "en": "at present",
+      "pt": "atualmente, no momento",
+      "ipa": "/æt ˈprɛzənt/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "She lives in Austin at present.",
+      "examplePt": "Ela mora em Austin atualmente."
+    },
+    {
+      "en": "nowadays",
+      "pt": "hoje em dia",
+      "ipa": "/ˈnaʊəˌdeɪz/",
+      "pos": "advérbio",
+      "lesson": 3,
+      "exampleEn": "Nowadays, everyone works online.",
+      "examplePt": "Hoje em dia, todo mundo trabalha online."
+    },
+    {
+      "en": "permanently",
+      "pt": "permanentemente",
+      "ipa": "/ˈpɜrmənəntli/",
+      "pos": "advérbio",
+      "lesson": 3,
+      "exampleEn": "They moved permanently to Canada.",
+      "examplePt": "Eles se mudaram permanentemente para o Canadá."
+    },
+    {
+      "en": "short-term",
+      "pt": "de curto prazo, temporário",
+      "ipa": "/ʃɔrt tɜrm/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "It's a short-term job.",
+      "examplePt": "É um emprego temporário."
+    },
+    {
+      "en": "temporarily",
+      "pt": "temporariamente",
+      "ipa": "/ˌtɛmpəˈrɛrəli/",
+      "pos": "advérbio",
+      "lesson": 3,
+      "exampleEn": "The office is temporarily closed.",
+      "examplePt": "O escritório está temporariamente fechado."
+    },
+    {
+      "en": "situation",
+      "pt": "situação",
+      "ipa": "/ˌsɪtʃuˈeɪʃən/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The situation is better now.",
+      "examplePt": "A situação está melhor agora."
+    },
+    {
+      "en": "circumstance",
+      "pt": "circunstância",
+      "ipa": "/ˈsɜrkəmˌstæns/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Under these circumstances, we wait.",
+      "examplePt": "Nestas circunstâncias, nós esperamos."
+    },
+    {
+      "en": "personality",
+      "pt": "personalidade",
+      "ipa": "/ˌpɜrsəˈnæləti/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "She has a friendly personality.",
+      "examplePt": "Ela tem uma personalidade amigável."
+    },
+    {
+      "en": "behavior",
+      "pt": "comportamento",
+      "ipa": "/bɪˈheɪvjər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "His behavior changed a lot.",
+      "examplePt": "O comportamento dele mudou muito.",
+      "note": "grafia americana; no inglês britânico: behaviour"
+    },
+    {
+      "en": "annoyance",
+      "pt": "irritação, incômodo",
+      "ipa": "/əˈnɔɪəns/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "He hid his annoyance well.",
+      "examplePt": "Ele escondeu bem a irritação dele."
+    },
+    {
+      "en": "wishful thinking",
+      "pt": "ilusão, desejo sem base real",
+      "ipa": "/ˈwɪʃfəl ˈθɪŋkɪŋ/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "That's just wishful thinking.",
+      "examplePt": "Isso é só ilusão."
+    }
+  ],
+  "dialogue": {
+    "title": "Se ao menos…",
+    "setting": "Ana, Maya e Tom conversam no apartamento de Ana sobre desejos e escolhas.",
+    "lines": [
+      {
+        "speaker": "Maya",
+        "en": "I wish my apartment were bigger. My desk is in the kitchen, next to the fridge, and my purple skirt is on the chair!",
+        "pt": "Queria que meu apartamento fosse maior. Minha mesa fica na cozinha, ao lado da geladeira, e minha saia roxa está na cadeira!"
+      },
+      {
+        "speaker": "Ana",
+        "en": "If only you had chosen the other place last year. It had a garden and a quiet street.",
+        "pt": "Se ao menos você tivesse escolhido o outro lugar no ano passado. Ele tinha um jardim e uma rua tranquila."
+      },
+      {
+        "speaker": "Tom",
+        "en": "If you had chosen it, you would pay much more rent now. This neighborhood is better.",
+        "pt": "Se você o tivesse escolhido, pagaria um aluguel muito maior agora. Este bairro é melhor."
+      },
+      {
+        "speaker": "Maya",
+        "en": "True. I wish I earned more, but I love my job and my team.",
+        "pt": "Verdade. Queria ganhar mais, mas amo meu emprego e minha equipe."
+      },
+      {
+        "speaker": "Ana",
+        "en": "I wish Tom would stop interrupting people in meetings, though.",
+        "pt": "Queria que o Tom parasse de interromper as pessoas nas reuniões, no entanto."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Sorry! If I were more patient, I would have heard your idea yesterday.",
+        "pt": "Desculpe! Se eu fosse mais paciente, eu teria ouvido a sua ideia ontem."
+      },
+      {
+        "speaker": "Maya",
+        "en": "And I wish I could speak English like Ms. Carter, without stopping to think.",
+        "pt": "E eu queria poder falar inglês como a Ms. Carter, sem parar para pensar."
+      },
+      {
+        "speaker": "Ana",
+        "en": "You practice every day, with your classmates and at work. You are getting there.",
+        "pt": "Você pratica todos os dias, com seus colegas de turma e no trabalho. Você está chegando lá."
+      },
+      {
+        "speaker": "Tom",
+        "en": "If we had started earlier, we would all be fluent now.",
+        "pt": "Se tivéssemos começado mais cedo, estaríamos todos fluentes agora."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Maybe. But I'm happy with my home, this city, and my friends.",
+        "pt": "Talvez. Mas estou feliz com minha casa, esta cidade e meus amigos."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Me too. Less wishful thinking, more coffee — and Tom, here's a napkin before you spill yours.",
+        "pt": "Eu também. Menos ilusão, mais café — e Tom, aqui está um guardanapo antes que você derrame o seu."
+      }
+    ]
+  }
+}

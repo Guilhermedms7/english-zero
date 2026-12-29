@@ -1,0 +1,597 @@
+{
+  "id": "m76",
+  "section": "B2",
+  "number": 76,
+  "title": "Arte que fica: filmes, livros e música",
+  "subtitle": "Resenhas e recomendações",
+  "goal": "Escrever e falar resenhas de filmes, livros e música, recomendando obras com precisão.",
+  "canDo": [
+    "Resenho um filme sem dar spoiler",
+    "Comparo livro, música e exposição",
+    "Recomendo obras com adjetivos precisos"
+  ],
+  "icon": "🎬",
+  "lessons": [
+    {
+      "title": "Cinema: além do 'gostei'",
+      "focus": "plot · director · cast · soundtrack",
+      "theory": [
+        "Uma boa resenha (review) tem três partes: apresentar a obra, avaliar e recomendar. Para apresentar um filme, diga o gênero (genre), o diretor (director) e o enredo (plot) sem entregar o final: 'It's a drama about a singer who loses her voice.' O elenco é o cast, e a trilha sonora é a soundtrack. Numa resenha de fantasia, por exemplo: the make-believe kingdom feels real (o reino de faz de conta parece real).",
+        "Para avaliar, fale de partes específicas: o roteiro (screenplay), as atuações, as legendas (subtitles) e até o trailer, que às vezes promete mais do que o filme entrega. Um sucesso enorme de bilheteria é um blockbuster; uma obra-prima, um masterpiece. Se o filme tem continuação, ela é a sequel.",
+        "Use o presente para falar da história ('The hero returns home') e o passado para a sua experiência ('I watched it last night and cried'). Essa mistura é típica de resenhas em inglês."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "'Assistir' é watch, não assist (assist = ajudar). E as legendas de um filme são subtitles, no plural: 'I watched it with subtitles.'"
+      },
+      "examples": [
+        {
+          "en": "The plot is simple, but the acting is excellent, and the hero must climb a mountain to find a castle.",
+          "pt": "O enredo é simples, mas a atuação é excelente, e o herói precisa escalar uma montanha para encontrar um castelo."
+        },
+        {
+          "en": "The director filmed the sequel in Brazil, where a dancer can perform in a colorful parade.",
+          "pt": "O diretor filmou a continuação no Brasil, onde uma dançarina pode se apresentar num desfile colorido."
+        },
+        {
+          "en": "I always watch foreign movies with subtitles, especially fantasy stories with magic and a time machine.",
+          "pt": "Sempre assisto a filmes estrangeiros com legendas, especialmente histórias de fantasia com magia e uma máquina do tempo."
+        },
+        {
+          "en": "The soundtrack made every scene more emotional, and the piano music gave me a sense of bravery.",
+          "pt": "A trilha sonora deixou cada cena mais emocionante, e a música de piano me deu uma sensação de coragem."
+        },
+        {
+          "en": "It was a blockbuster, but it was not a masterpiece; the imaginary world felt silly, not realistic.",
+          "pt": "Foi um sucesso de bilheteria, mas não uma obra-prima; o mundo imaginário parecia bobo, não realista."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Numa resenha, 'the plot' é…",
+          "options": [
+            "o elenco",
+            "o enredo",
+            "a trilha sonora"
+          ],
+          "answer": 1,
+          "explanation": "Plot é o enredo, a história do filme. Elenco é cast e trilha sonora é soundtrack."
+        },
+        {
+          "prompt": "'The cast was excellent' significa que…",
+          "options": [
+            "os atores foram excelentes",
+            "o cinema estava cheio",
+            "o trailer foi excelente"
+          ],
+          "answer": 0,
+          "explanation": "Cast é o conjunto de atores, o elenco."
+        },
+        {
+          "prompt": "Complete: 'The sequel was better than the first movie, and the ___ was beautiful.'",
+          "options": [
+            "genre",
+            "subtitles",
+            "soundtrack"
+          ],
+          "answer": 2,
+          "explanation": "Soundtrack, a trilha sonora, combina com 'beautiful'. Genre é gênero e subtitles são legendas."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "O diretor assistiu ao trailer ontem.",
+            "O trailer mostra o final do filme.",
+            "O trailer não mostra o enredo inteiro."
+          ],
+          "answer": 2,
+          "explanation": "'The trailer doesn't show the whole plot' = o trailer não mostra o enredo inteiro.",
+          "audio": "The trailer doesn't show the whole plot."
+        }
+      ]
+    },
+    {
+      "title": "Livros, música e galerias",
+      "focus": "novel · lyrics · album · exhibition",
+      "theory": [
+        "Um romance (livro de ficção) é um novel, dividido em capítulos (chapters) e escrito por um autor (author). Quando você não consegue parar de ler, o livro é um page-turner: 'I finished the novel in two days; it was a real page-turner.'",
+        "Na música, a letra é lyrics (normalmente no plural) e a parte que se repete é o chorus, o refrão. Um album reúne várias faixas. Nas artes visuais, uma exhibition numa gallery pode mostrar paintings e sculptures de vários artistas.",
+        "Para comparar obras, use o que você já sabe: comparativos ('better than the novel'), present perfect ('I've read it twice') e relative clauses ('the author who wrote...'). Resenha boa mistura opinião com evidência da obra."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Novel não é 'novela' de TV: é romance, livro. E music é incontável: diga 'some music', nunca 'musics'."
+      },
+      "examples": [
+        {
+          "en": "The author wrote the novel in only six months, drawing on her imagination and a childhood desire to explore.",
+          "pt": "A autora escreveu o romance em apenas seis meses, usando sua imaginação e um desejo de infância de explorar."
+        },
+        {
+          "en": "The last chapter made me cry, because the invisible hero finally becomes visible to his family.",
+          "pt": "O último capítulo me fez chorar, porque o herói invisível finalmente se torna visível para a família."
+        },
+        {
+          "en": "I love the lyrics, especially the chorus, and I play it on the piano after swimming.",
+          "pt": "Adoro a letra, especialmente o refrão, e toco no piano depois de nadar."
+        },
+        {
+          "en": "Her new album has twelve songs about camping, hiking, and fishing by a quiet lake.",
+          "pt": "O novo álbum dela tem doze músicas sobre acampar, fazer trilhas e pescar perto de um lago tranquilo."
+        },
+        {
+          "en": "The exhibition includes sculptures from three countries and a photograph of a marathon champion.",
+          "pt": "A exposição inclui esculturas de três países e uma fotografia de um campeão de maratona."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'It was a real page-turner' quer dizer que o livro…",
+          "options": [
+            "era muito longo",
+            "prendia a leitura",
+            "tinha páginas rasgadas"
+          ],
+          "answer": 1,
+          "explanation": "Page-turner é o livro que você não consegue largar."
+        },
+        {
+          "prompt": "A letra de uma música é…",
+          "options": [
+            "the lyrics",
+            "the chorus",
+            "the album"
+          ],
+          "answer": 0,
+          "explanation": "Lyrics é a letra; chorus é o refrão e album é o álbum."
+        },
+        {
+          "prompt": "Onde você vê uma exhibition de sculptures?",
+          "options": [
+            "numa pharmacy",
+            "numa library",
+            "numa gallery"
+          ],
+          "answer": 2,
+          "explanation": "Exhibition acontece numa gallery, galeria de arte."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela escreveu dois capítulos.",
+            "Ela leu o capítulo duas vezes.",
+            "O autor leu o livro dela."
+          ],
+          "answer": 1,
+          "explanation": "'She has read the chapter twice' = ela leu o capítulo duas vezes.",
+          "audio": "She has read the chapter twice."
+        }
+      ]
+    },
+    {
+      "title": "Opinar com precisão e recomendar",
+      "focus": "gripping · stunning · must-see · worth watching",
+      "theory": [
+        "Adjetivos graduáveis aceitam very e quite: very good, quite dull, quite predictable. Já adjetivos extremos (hilarious, stunning) combinam melhor com absolutely ou completely: 'absolutely hilarious'. Na fala informal você até ouve 'very hilarious', mas absolutely é a escolha natural e segura. Essa diferença faz sua opinião soar natural em nível B2.",
+        "Para avaliar: gripping (envolvente), moving (comovente), dull (monótono), predictable (previsível), overrated (superestimado) e underrated (subestimado). Combine com evidência: 'It's gripping because every chapter ends with a surprise.'",
+        "Para recomendar, use recommend + -ing ('I recommend watching it'), recommend something to someone e worth + -ing: 'It's worth watching twice.' Evite 'recommend me a movie'; o padrão seguro é 'recommend a movie to me'. Um must-see é aquela obra imperdível que você indica sem pensar duas vezes."
+      ],
+      "tip": {
+        "title": "Macete de resenha",
+        "text": "Troque 'very good' por um adjetivo preciso: gripping, moving, stunning, hilarious. Um adjetivo certo vale mais que três 'very'."
+      },
+      "examples": [
+        {
+          "en": "The movie was absolutely stunning, and luckily we found seats near the front.",
+          "pt": "O filme foi absolutamente deslumbrante, e felizmente encontramos lugares perto da frente."
+        },
+        {
+          "en": "The ending was rather predictable, and unfortunately the sequel felt dull.",
+          "pt": "O final foi meio previsível, e infelizmente a continuação pareceu monótona."
+        },
+        {
+          "en": "It's an underrated novel; few people know it, but every fan of chess and video game stories should read it.",
+          "pt": "É um romance subestimado; pouca gente o conhece, mas todo fã de histórias de xadrez e videogame deveria lê-lo."
+        },
+        {
+          "en": "I recommend reading the book before the movie, especially if you love basketball and sport stories.",
+          "pt": "Recomendo ler o livro antes do filme, especialmente se você adora histórias de basquete e esporte."
+        },
+        {
+          "en": "That documentary is worth watching; afterwards, you will want to camp under the stars.",
+          "pt": "Aquele documentário vale a pena assistir; depois, você vai querer acampar sob as estrelas."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual combinação soa mais natural com um adjetivo extremo?",
+          "options": [
+            "very hilarious",
+            "quite hilarious movie is",
+            "absolutely hilarious"
+          ],
+          "answer": 2,
+          "explanation": "Hilarious é adjetivo extremo: a combinação natural é absolutely hilarious."
+        },
+        {
+          "prompt": "'The movie is overrated' significa que o filme…",
+          "options": [
+            "recebe elogios demais",
+            "é melhor do que dizem",
+            "não tem avaliação"
+          ],
+          "answer": 0,
+          "explanation": "Overrated = superestimado, elogiado além do que merece."
+        },
+        {
+          "prompt": "Complete: 'I recommend ___ the exhibition this weekend.'",
+          "options": [
+            "visit",
+            "visiting",
+            "to visiting"
+          ],
+          "answer": 1,
+          "explanation": "Depois de recommend, use o verbo com -ing: recommend visiting."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "O livro vale a pena ler.",
+            "O livro é caro demais.",
+            "Vale a pena vender o livro."
+          ],
+          "answer": 0,
+          "explanation": "'The book is worth reading' = o livro vale a pena ler.",
+          "audio": "The book is worth reading."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "plot",
+      "pt": "enredo",
+      "ipa": "/plɑt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The plot surprised me.",
+      "examplePt": "O enredo me surpreendeu."
+    },
+    {
+      "en": "director",
+      "pt": "diretor(a)",
+      "ipa": "/dəˈrɛktər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The director is Brazilian.",
+      "examplePt": "O diretor é brasileiro."
+    },
+    {
+      "en": "cast",
+      "pt": "elenco",
+      "ipa": "/kæst/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The cast includes two famous actors.",
+      "examplePt": "O elenco inclui dois atores famosos."
+    },
+    {
+      "en": "soundtrack",
+      "pt": "trilha sonora",
+      "ipa": "/ˈsaʊndˌtræk/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The soundtrack is beautiful.",
+      "examplePt": "A trilha sonora é linda."
+    },
+    {
+      "en": "sequel",
+      "pt": "continuação (de filme/livro)",
+      "ipa": "/ˈsikwəl/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The sequel comes out next year.",
+      "examplePt": "A continuação sai no ano que vem."
+    },
+    {
+      "en": "genre",
+      "pt": "gênero (artístico)",
+      "ipa": "/ˈʒɑnrə/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Comedy is my favorite genre.",
+      "examplePt": "Comédia é meu gênero favorito."
+    },
+    {
+      "en": "screenplay",
+      "pt": "roteiro (de cinema)",
+      "ipa": "/ˈskrinˌpleɪ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "She wrote the screenplay herself.",
+      "examplePt": "Ela mesma escreveu o roteiro."
+    },
+    {
+      "en": "subtitles",
+      "pt": "legendas",
+      "ipa": "/ˈsʌbˌtaɪtəlz/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Turn on the subtitles, please.",
+      "examplePt": "Ligue as legendas, por favor."
+    },
+    {
+      "en": "trailer",
+      "pt": "trailer",
+      "ipa": "/ˈtreɪlər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The trailer shows too much.",
+      "examplePt": "O trailer mostra demais."
+    },
+    {
+      "en": "blockbuster",
+      "pt": "sucesso de bilheteria",
+      "ipa": "/ˈblɑkˌbʌstər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "It became a summer blockbuster.",
+      "examplePt": "Virou um sucesso de bilheteria do verão."
+    },
+    {
+      "en": "masterpiece",
+      "pt": "obra-prima",
+      "ipa": "/ˈmæstərˌpis/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Critics call it a masterpiece.",
+      "examplePt": "Os críticos o chamam de obra-prima."
+    },
+    {
+      "en": "novel",
+      "pt": "romance (livro)",
+      "ipa": "/ˈnɑvəl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "I'm reading a novel about the sea.",
+      "examplePt": "Estou lendo um romance sobre o mar."
+    },
+    {
+      "en": "author",
+      "pt": "autor(a)",
+      "ipa": "/ˈɔθər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The author lives in Canada.",
+      "examplePt": "O autor mora no Canadá."
+    },
+    {
+      "en": "chapter",
+      "pt": "capítulo",
+      "ipa": "/ˈtʃæptər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Chapter three is very short.",
+      "examplePt": "O capítulo três é bem curto."
+    },
+    {
+      "en": "page-turner",
+      "pt": "livro que prende a leitura",
+      "ipa": "/ˈpeɪdʒˌtɜrnər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Her novel is a page-turner.",
+      "examplePt": "O romance dela prende a leitura."
+    },
+    {
+      "en": "lyrics",
+      "pt": "letra (de música)",
+      "ipa": "/ˈlɪrɪks/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The lyrics are in Portuguese.",
+      "examplePt": "A letra é em português."
+    },
+    {
+      "en": "album",
+      "pt": "álbum",
+      "ipa": "/ˈælbəm/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Their first album is my favorite.",
+      "examplePt": "O primeiro álbum deles é meu favorito."
+    },
+    {
+      "en": "chorus",
+      "pt": "refrão",
+      "ipa": "/ˈkɔrəs/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Everyone sang the chorus.",
+      "examplePt": "Todo mundo cantou o refrão."
+    },
+    {
+      "en": "exhibition",
+      "pt": "exposição",
+      "ipa": "/ˌɛksəˈbɪʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The exhibition ends on Sunday.",
+      "examplePt": "A exposição termina no domingo."
+    },
+    {
+      "en": "gallery",
+      "pt": "galeria (de arte)",
+      "ipa": "/ˈɡæləri/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The gallery is near the theater.",
+      "examplePt": "A galeria fica perto do teatro."
+    },
+    {
+      "en": "sculpture",
+      "pt": "escultura",
+      "ipa": "/ˈskʌlptʃər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The sculpture is made of wood.",
+      "examplePt": "A escultura é feita de madeira."
+    },
+    {
+      "en": "gripping",
+      "pt": "envolvente, que prende",
+      "ipa": "/ˈɡrɪpɪŋ/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "It was a gripping story.",
+      "examplePt": "Foi uma história envolvente."
+    },
+    {
+      "en": "predictable",
+      "pt": "previsível",
+      "ipa": "/prɪˈdɪktəbəl/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "The ending was predictable.",
+      "examplePt": "O final foi previsível."
+    },
+    {
+      "en": "moving",
+      "pt": "comovente",
+      "ipa": "/ˈmuvɪŋ/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "It was a moving scene.",
+      "examplePt": "Foi uma cena comovente."
+    },
+    {
+      "en": "hilarious",
+      "pt": "hilário, engraçadíssimo",
+      "ipa": "/hɪˈlɛriəs/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "The movie is absolutely hilarious.",
+      "examplePt": "O filme é absolutamente hilário."
+    },
+    {
+      "en": "dull",
+      "pt": "monótono, sem graça",
+      "ipa": "/dʌl/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "The second half was dull.",
+      "examplePt": "A segunda metade foi monótona."
+    },
+    {
+      "en": "stunning",
+      "pt": "deslumbrante",
+      "ipa": "/ˈstʌnɪŋ/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "The photos are stunning.",
+      "examplePt": "As fotos são deslumbrantes."
+    },
+    {
+      "en": "overrated",
+      "pt": "superestimado",
+      "ipa": "/ˌoʊvərˈreɪtɪd/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "That restaurant is overrated.",
+      "examplePt": "Aquele restaurante é superestimado."
+    },
+    {
+      "en": "underrated",
+      "pt": "subestimado",
+      "ipa": "/ˌʌndərˈreɪtɪd/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "She is an underrated singer.",
+      "examplePt": "Ela é uma cantora subestimada."
+    },
+    {
+      "en": "must-see",
+      "pt": "imperdível",
+      "ipa": "/ˈmʌstˌsi/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "This exhibition is a must-see.",
+      "examplePt": "Esta exposição é imperdível."
+    },
+    {
+      "en": "worth watching",
+      "pt": "que vale a pena assistir",
+      "ipa": "/wɜrθ ˈwɑtʃɪŋ/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "The documentary is worth watching.",
+      "examplePt": "O documentário vale a pena assistir."
+    }
+  ],
+  "dialogue": {
+    "title": "Um fim de semana de arte",
+    "setting": "Ana e Maya conversam sobre um filme, um show e uma exposição.",
+    "lines": [
+      {
+        "speaker": "Maya",
+        "en": "Ana, did you finally watch that movie with Tom last weekend, after his race at the stadium?",
+        "pt": "Ana, você finalmente assistiu àquele filme com o Tom no fim de semana passado, depois da corrida dele no estádio?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "I did! We bought tickets at the theater near my apartment, and the performer in the first scene was amazing.",
+        "pt": "Assisti! Compramos ingressos no cinema perto do meu apartamento, e o artista da primeira cena estava incrível."
+      },
+      {
+        "speaker": "Maya",
+        "en": "I read the book last year, and the story made me cry. Was the plot predictable?",
+        "pt": "Li o livro no ano passado, e a história me fez chorar. O enredo era previsível?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Not at all. It was gripping, every song in the soundtrack fit the story perfectly, and the applause at the end lasted five minutes.",
+        "pt": "De jeito nenhum. Era envolvente, cada música da trilha sonora combinava perfeitamente com a história, e os aplausos no final duraram cinco minutos."
+      },
+      {
+        "speaker": "Maya",
+        "en": "The director also made that funny movie about the musician, right? He was once an athlete, I think.",
+        "pt": "O diretor também fez aquele filme engraçado sobre o músico, né? Ele já foi atleta, eu acho."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Yes! The audience laughed, cried, and clapped at the end. Eventually, everyone in the theater was dancing.",
+        "pt": "Sim! A plateia riu, chorou e aplaudiu no final. No fim, todo mundo no cinema estava dançando."
+      },
+      {
+        "speaker": "Maya",
+        "en": "I recommend reading the novel too, because some scenes are different.",
+        "pt": "Recomendo ler o romance também, porque algumas cenas são diferentes."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Good idea. By the way, are you going to the concert at the festival on Saturday?",
+        "pt": "Boa ideia. Aliás, você vai ao show no festival no sábado?"
+      },
+      {
+        "speaker": "Maya",
+        "en": "I am! The band's new album is a masterpiece, and their performance last year was unforgettable.",
+        "pt": "Vou! O novo álbum da banda é uma obra-prima, e a apresentação deles no ano passado foi inesquecível."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Then let's meet for coffee before it, and you can tell me about the exhibition at the gallery.",
+        "pt": "Então vamos tomar um café antes, e você me conta sobre a exposição na galeria."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Deal. The painting by that young artist was absolutely stunning; it shows a hero with a superpower above the city.",
+        "pt": "Fechado. A pintura daquele jovem artista era absolutamente deslumbrante; ela mostra um herói com um superpoder sobre a cidade."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Perfect weekend: a moving movie, great music, and my favorite friend. Next, let's dive into that novel together.",
+        "pt": "Fim de semana perfeito: um filme comovente, música ótima e minha amiga favorita. Depois, vamos mergulhar naquele romance juntas."
+      }
+    ]
+  }
+}

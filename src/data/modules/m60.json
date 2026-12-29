@@ -1,0 +1,588 @@
+{
+  "canDo": [
+    "Estruturo uma apresentação com abertura, pontos principais e fechamento",
+    "Mostro dados em gráficos e respondo perguntas da plateia",
+    "Faço um simulado B1 e sei meus pontos fortes e fracos"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Good morning, everyone. Thank you for coming to this meeting. Today I'm going to talk about our project and the progress our team made. First, the problem: customers said our answers were too slow, and the budget was small. Our programmer and designer built a simpler service, and this chart shows the data. In January, only sixty percent of customers were happy.",
+        "pt": "Bom dia a todos. Obrigada por virem a esta reunião. Hoje vou falar sobre nosso projeto e o progresso que nossa equipe fez. Primeiro, o problema: os clientes disseram que nossas respostas eram lentas demais, e o orçamento era pequeno. Nosso programador e nosso designer criaram um serviço mais simples, e este gráfico mostra os dados. Em janeiro, só sessenta por cento dos clientes estavam felizes."
+      },
+      {
+        "speaker": "Manager",
+        "en": "And what was your main finding, Ana?",
+        "pt": "E qual foi sua principal descoberta, Ana?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "The more we listened, the happier customers became. We gave training to every shift, and as a result, the percentage rose to eighty-five percent.",
+        "pt": "Quanto mais escutávamos, mais felizes os clientes ficavam. Demos treinamento a cada turno e, como resultado, a porcentagem subiu para oitenta e cinco por cento."
+      },
+      {
+        "speaker": "Tom",
+        "en": "That slide, with the short video, is such a clear summary. Did you rehearse a lot?",
+        "pt": "Esse slide, com o vídeo curto, é um resumo tão claro. Você ensaiou muito?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "I rehearsed three times with my checklist, so I felt confident, not nervous. To sum up: we finished before the deadline, saved money, and worked hard to achieve our goal.",
+        "pt": "Ensaiei três vezes com minha lista de verificação, então me senti confiante, não nervosa. Resumindo: terminamos antes do prazo, economizamos dinheiro e trabalhamos duro para alcançar nossa meta."
+      },
+      {
+        "speaker": "Tom",
+        "en": "How do customers find out about updates to the service?",
+        "pt": "Como os clientes descobrem as atualizações do serviço?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "They log in on any device and click one button; the update is simple and fast.",
+        "pt": "Eles fazem login em qualquer dispositivo e clicam num botão; a atualização é simples e rápida."
+      },
+      {
+        "speaker": "Manager",
+        "en": "Excellent presentation. The audience loved your example, and this team has earned a well-earned bonus.",
+        "pt": "Excelente apresentação. A plateia adorou seu exemplo, e esta equipe ganhou um bônus bem merecido."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Thank you! Please download the handout, upload your questions, and send me your feedback by email; then we plan the next step together.",
+        "pt": "Obrigada! Por favor, baixem o material de apoio, enviem suas perguntas e me mandem o retorno de vocês por e-mail; depois planejamos o próximo passo juntos."
+      },
+      {
+        "speaker": "Manager",
+        "en": "Well done, Ana. A new position will open soon, and you should apply for it. Keep going — the next level of your career starts here.",
+        "pt": "Muito bem, Ana. Um novo cargo abrirá em breve, e você deveria se candidatar. Continue — o próximo nível da sua carreira começa aqui."
+      }
+    ],
+    "setting": "Sala de reunião, segunda de manhã: Ana apresenta os resultados para a gerente e a equipe.",
+    "title": "Ana apresenta o projeto"
+  },
+  "goal": "Apresentar um projeto em inglês e revisar o B1 inteiro com um simulado guiado.",
+  "icon": "🎤",
+  "id": "m60",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "audio": "Today I'm going to talk about our project.",
+          "explanation": "Talk about our project: falar sobre o projeto.",
+          "options": [
+            "Falar sobre o projeto da equipe",
+            "Apresentar uma colega nova",
+            "Cancelar a reunião"
+          ],
+          "prompt": "Ouça e escolha o que a apresentadora fará."
+        },
+        {
+          "answer": 2,
+          "explanation": "To sum up introduz o resumo final.",
+          "options": [
+            "First, I'll show the problem.",
+            "Good morning, everyone.",
+            "To sum up, we saved time and money."
+          ],
+          "prompt": "Qual frase fecha uma apresentação?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Highlight é destacar o ponto importante.",
+          "options": [
+            "highlights",
+            "rehearses",
+            "outlines"
+          ],
+          "prompt": "Complete: 'This chart ___ the main problem.'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Overall é 'no geral, em resumo'.",
+          "options": [
+            "de repente",
+            "no geral",
+            "em primeiro lugar"
+          ],
+          "prompt": "Overall significa…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Good morning, everyone. Thank you, every member of this team. Today I'm going to talk about our project.",
+          "pt": "Bom dia a todos. Obrigada, cada membro desta equipe. Hoje vou falar sobre nosso projeto."
+        },
+        {
+          "en": "First, I'll explain the problem; then, I'll select and show our solution.",
+          "pt": "Primeiro, vou explicar o problema; depois, vou selecionar e mostrar nossa solução."
+        },
+        {
+          "en": "This slide helps me describe and highlight the main point of my presentation.",
+          "pt": "Este slide me ajuda a descrever e destacar o ponto principal da minha apresentação."
+        },
+        {
+          "en": "Customers said they were happier with the new service and paid us a compliment.",
+          "pt": "Os clientes disseram que estavam mais felizes com o novo serviço e nos fizeram um elogio."
+        },
+        {
+          "en": "To sum up, the team finished before the deadline, saved money, and that was a real achievement.",
+          "pt": "Resumindo, a equipe terminou antes do prazo, economizou dinheiro, e isso foi uma conquista de verdade."
+        }
+      ],
+      "focus": "presenter / slide / outline / main point / to sum up",
+      "theory": [
+        "Chegou o projeto final do B1: Ana apresenta os resultados do projeto dela para a equipe. Você já conhece presentation, audience, project, summary, introduction e conclusion. Agora as peças finas: o presenter é quem apresenta, cada slide é uma tela, o outline é o roteiro/esboço e o main point é o ponto principal de cada parte.",
+        "A abertura (opening) promete o caminho: Good morning, everyone. Today I'm going to talk about our project. First, I'll show the problem; then, our solution. As transições (transitions) costuram: Moving on to the next point… · As a result… · For example… E o fechamento resume: To sum up, we saved money and time. Overall, the project was a success.",
+        "Destaque o que importa: highlight é destacar e emphasize é enfatizar — The chart highlights the problem. I want to emphasize one thing: the team did this together. Repare como a apresentação recicla o B1 inteiro: reported speech (Customers said they were happier), passiva (The report was written by the team), causa e efeito do M58 e so/such do M59."
+      ],
+      "tip": {
+        "text": "Não leia os slides palavra por palavra: slide é apoio, não roteiro. E 'make a presentation' está certo; 'do a presentation' também aparece, mas give a presentation é o mais natural no trabalho.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Estrutura da apresentação"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Depois de número, percent sem s.",
+          "options": [
+            "percents",
+            "percent",
+            "percentage of"
+          ],
+          "prompt": "Complete: 'Sales rose by twenty ___.'"
+        },
+        {
+          "answer": 0,
+          "explanation": "Finding é o resultado/descoberta encontrado.",
+          "options": [
+            "uma descoberta do estudo",
+            "uma pergunta da plateia",
+            "um slide colorido"
+          ],
+          "prompt": "Um finding é…"
+        },
+        {
+          "answer": 0,
+          "audio": "She rehearsed the presentation twice.",
+          "explanation": "Rehearsed twice: ensaiou duas vezes.",
+          "options": [
+            "Ela ensaiou a apresentação duas vezes.",
+            "Ela cancelou a apresentação duas vezes.",
+            "Ela escreveu a apresentação em dois dias."
+          ],
+          "prompt": "Ouça e escolha o que foi dito."
+        },
+        {
+          "answer": 0,
+          "explanation": "Feedback é o retorno que ajuda a melhorar.",
+          "options": [
+            "o retorno/opinião sobre seu trabalho",
+            "o gráfico de barras",
+            "o material impresso"
+          ],
+          "prompt": "Feedback é…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "This graph shows how sales rose recently, last year.",
+          "pt": "Este gráfico mostra como as vendas subiram recentemente, no ano passado."
+        },
+        {
+          "en": "Our main finding was not a guess: customers wanted faster answers.",
+          "pt": "Nossa principal descoberta não foi um palpite: os clientes queriam respostas mais rápidas."
+        },
+        {
+          "en": "The percentage of happy customers grew from sixty to eighty-five percent in fourteen stores.",
+          "pt": "A porcentagem de clientes felizes cresceu de sessenta para oitenta e cinco por cento em quatorze lojas."
+        },
+        {
+          "en": "Please take a handout; the data and my email address are on the last page.",
+          "pt": "Por favor, peguem um material de apoio; os dados e meu endereço de e-mail estão na última página."
+        },
+        {
+          "en": "I rehearsed twice, so I felt brave, confident and calm.",
+          "pt": "Ensaiei duas vezes, então me senti corajosa, confiante e calma."
+        }
+      ],
+      "focus": "chart / graph / data / finding / percentage / feedback",
+      "theory": [
+        "Apresentação sem dados é opinião. Chart é o gráfico em geral, graph é geralmente o gráfico de linhas (bar chart é o de barras), data são os dados e percentage é a porcentagem: Sales rose by twenty percent. Um finding é uma descoberta do estudo: Our main finding was simple — customers wanted faster answers. Rise é subir (passado rose) e fall, que você conhece, é cair.",
+        "Para ilustrar: This graph illustrates the change. Compare com o que sabe: The more we listened, the happier customers became (M51). A plateia recebe um handout, o material impresso de apoio, e no fim você abre para perguntas: Are there any questions? I'd be happy to answer.",
+        "Feedback é o retorno que você recebe — e pede: I'd love your feedback on the presentation. Antes do dia, rehearse: ensaiar em voz alta, com tempo marcado. Ana ensaiou três vezes, e foi por isso que pareceu tão confiante. Confiança, aqui, é preparação disfarçada — como no chess (xadrez) ou no drawing (desenho), o treino aparece no dia. E cuide da body language: postura aberta e contato visual dizem 'confio no que estou falando' antes das palavras."
+      ],
+      "tip": {
+        "text": "Data é plural na origem (the data are…), mas no trabalho quase todo mundo diz the data is. E percent não ganha s depois de número: twenty percent, nunca 'twenty percents'.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Dados, gráficos e perguntas"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Mock test é simulado, sem valor oficial.",
+          "options": [
+            "um simulado de treino",
+            "uma entrevista de emprego",
+            "uma prova oficial valendo diploma"
+          ],
+          "prompt": "Um mock test é…"
+        },
+        {
+          "answer": 1,
+          "audio": "Listening is still my weakness.",
+          "explanation": "Listening is my weakness: escuta é o ponto fraco.",
+          "options": [
+            "leitura",
+            "escuta",
+            "escrita"
+          ],
+          "prompt": "Ouça e escolha o ponto fraco dela."
+        },
+        {
+          "answer": 0,
+          "explanation": "For + período (two years); since + ponto no tempo.",
+          "options": [
+            "for",
+            "ago",
+            "since"
+          ],
+          "prompt": "Complete: 'I've been studying ___ two years.'"
+        },
+        {
+          "answer": 2,
+          "explanation": "If + passado, would: situação imaginária.",
+          "options": [
+            "If it rains, we will stay home.",
+            "If you heat ice, it melts.",
+            "If I had time, I would travel more."
+          ],
+          "prompt": "Qual frase usa o segundo condicional?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I did a mock test on Saturday, read every instruction, and finished every section.",
+          "pt": "Fiz um simulado no sábado, li cada instrução e terminei todas as seções."
+        },
+        {
+          "en": "My strength is grammar and reading, but listening is still my weakness.",
+          "pt": "Meu ponto forte é gramática e leitura, mas escuta ainda é meu ponto fraco."
+        },
+        {
+          "en": "I've been studying English for two years, since college, and I used to be afraid to speak.",
+          "pt": "Estudo inglês há dois anos, desde a faculdade, e eu costumava ter medo de falar."
+        },
+        {
+          "en": "If I had more time, I would practice writing in a diary every day.",
+          "pt": "Se eu tivesse mais tempo, praticaria escrita num diário todo dia."
+        },
+        {
+          "en": "Keep going, and good luck: the next level is closer than you think.",
+          "pt": "Continue, e boa sorte: o próximo nível está mais perto do que você pensa."
+        }
+      ],
+      "focus": "mock test / section / listening / writing / study plan",
+      "theory": [
+        "O mock test é o simulado: prova de treino no formato real, sem valer nota oficial. Ele tem sections (seções): listening (escuta), reading (leitura, do M39), writing (escrita) e speaking (fala). Cada seção tem um time limit, limite de tempo — e estratégia (strategy) é como você usa esse tempo: leia as perguntas antes do áudio, não trave numa questão só. Na prática: anotações rápidas durante a escuta e review (revisão, do M40) nos dias anteriores, respostas claras na answer sheet — nada de absent (ausente) no dia: chegue cedo, nem que seja sua sixth (sexta) tentativa — e, depois do simulado, um study plan com o próximo foco.",
+        "Na revisão integradora, passe pelo B1 inteiro com exemplos seus: present perfect continuous (I've been studying for a year), past perfect (The meeting had ended when I arrived), reported speech, passiva, segundo condicional, relative clauses, deduction, used to, phrasal verbs, comparativos, futuro contínuo e so/such. Um exemplo verdadeiro de cada um vale mais que dez regras decoradas.",
+        "Feche com honestidade: qual é sua strength (ponto forte) e sua weakness (ponto fraco)? Focus é focar: Next month, I'll focus on listening. E a frase que leva para o B2: keep going — continue. Você começou do zero e agora apresenta um projeto em inglês. O próximo nível (next level) espera, sem pressa e sem promessa mágica: só prática."
+      ],
+      "tip": {
+        "text": "Simulado não é 'simulated test': é mock test ou practice test. E weakness não é defeito de caráter — é só o próximo foco de estudo.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Simulado B1 e revisão integradora"
+    }
+  ],
+  "number": 60,
+  "section": "B1",
+  "subtitle": "Projeto final: apresentar no trabalho e revisar tudo",
+  "title": "Simulado B1 e apresentação",
+  "vocab": [
+    {
+      "en": "presenter",
+      "exampleEn": "The presenter smiled at the audience.",
+      "examplePt": "A apresentadora sorriu para a plateia.",
+      "ipa": "/prɪˈzentər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "apresentador"
+    },
+    {
+      "en": "slide",
+      "exampleEn": "This slide shows our goal.",
+      "examplePt": "Este slide mostra nossa meta.",
+      "ipa": "/slaɪd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "slide, tela de apresentação"
+    },
+    {
+      "en": "outline",
+      "exampleEn": "Write an outline before you start.",
+      "examplePt": "Escreva um roteiro antes de começar.",
+      "ipa": "/ˈaʊtlaɪn/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "roteiro, esboço"
+    },
+    {
+      "en": "opening",
+      "exampleEn": "A strong opening gets attention.",
+      "examplePt": "Uma abertura forte prende a atenção.",
+      "ipa": "/ˈoʊpənɪŋ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "abertura"
+    },
+    {
+      "en": "main point",
+      "exampleEn": "The main point is simple.",
+      "examplePt": "O ponto principal é simples.",
+      "ipa": "/meɪn pɔɪnt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "ponto principal"
+    },
+    {
+      "en": "highlight",
+      "exampleEn": "Highlight the most important number.",
+      "examplePt": "Destaque o número mais importante.",
+      "ipa": "/ˈhaɪlaɪt/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "destacar"
+    },
+    {
+      "en": "emphasize",
+      "exampleEn": "I want to emphasize teamwork.",
+      "examplePt": "Quero enfatizar o trabalho em equipe.",
+      "ipa": "/ˈemfəsaɪz/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "enfatizar"
+    },
+    {
+      "en": "transition",
+      "exampleEn": "Use a transition between topics.",
+      "examplePt": "Use uma transição entre os temas.",
+      "ipa": "/trænˈzɪʃən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "transição"
+    },
+    {
+      "en": "to sum up",
+      "exampleEn": "To sum up, we did a great job.",
+      "examplePt": "Resumindo, fizemos um ótimo trabalho.",
+      "ipa": "/tuː sʌm ʌp/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "resumindo"
+    },
+    {
+      "en": "overall",
+      "exampleEn": "Overall, the project was a success.",
+      "examplePt": "No geral, o projeto foi um sucesso.",
+      "ipa": "/ˌoʊvərˈɔːl/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "no geral"
+    },
+    {
+      "en": "chart",
+      "exampleEn": "The chart shows our progress.",
+      "examplePt": "O gráfico mostra nosso progresso.",
+      "ipa": "/tʃɑːrt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "gráfico"
+    },
+    {
+      "en": "graph",
+      "exampleEn": "This graph compares two years.",
+      "examplePt": "Este gráfico compara dois anos.",
+      "ipa": "/ɡræf/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "gráfico de linhas"
+    },
+    {
+      "en": "data",
+      "exampleEn": "The data comes from customers.",
+      "examplePt": "Os dados vêm dos clientes.",
+      "ipa": "/ˈdeɪtə/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "dados"
+    },
+    {
+      "en": "finding",
+      "exampleEn": "Our finding surprised the team.",
+      "examplePt": "Nossa descoberta surpreendeu a equipe.",
+      "ipa": "/ˈfaɪndɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "descoberta, resultado"
+    },
+    {
+      "en": "percentage",
+      "exampleEn": "The percentage is growing.",
+      "examplePt": "A porcentagem está crescendo.",
+      "ipa": "/pərˈsentɪdʒ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "porcentagem"
+    },
+    {
+      "en": "rise",
+      "exampleEn": "Prices rise every year.",
+      "examplePt": "Os preços sobem todo ano.",
+      "ipa": "/raɪz/",
+      "lesson": 2,
+      "note": "passado: rose",
+      "pos": "verbo",
+      "pt": "subir, aumentar"
+    },
+    {
+      "en": "body language",
+      "pt": "linguagem corporal",
+      "ipa": "/ˈbɑːdi ˈlæŋɡwɪdʒ/",
+      "pos": "substantivo",
+      "exampleEn": "Open body language builds trust.",
+      "examplePt": "Linguagem corporal aberta cria confiança.",
+      "lesson": 2
+    },
+    {
+      "en": "handout",
+      "exampleEn": "Take a handout, please.",
+      "examplePt": "Pegue um material de apoio, por favor.",
+      "ipa": "/ˈhændaʊt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "material de apoio impresso"
+    },
+    {
+      "en": "rehearse",
+      "exampleEn": "Rehearse out loud twice.",
+      "examplePt": "Ensaie em voz alta duas vezes.",
+      "ipa": "/rɪˈhɜːrs/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "ensaiar"
+    },
+    {
+      "en": "illustrate",
+      "exampleEn": "This example illustrates the problem.",
+      "examplePt": "Este exemplo ilustra o problema.",
+      "ipa": "/ˈɪləstreɪt/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "ilustrar, exemplificar"
+    },
+    {
+      "en": "mock test",
+      "exampleEn": "I did a mock test yesterday.",
+      "examplePt": "Fiz um simulado ontem.",
+      "ipa": "/mɑːk test/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "simulado"
+    },
+    {
+      "en": "section",
+      "exampleEn": "The listening section is first.",
+      "examplePt": "A seção de escuta é a primeira.",
+      "ipa": "/ˈsekʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "seção"
+    },
+    {
+      "en": "listening",
+      "exampleEn": "Listening takes practice.",
+      "examplePt": "Escuta exige prática.",
+      "ipa": "/ˈlɪsənɪŋ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "escuta, compreensão oral"
+    },
+    {
+      "en": "writing",
+      "exampleEn": "Her writing is clear and kind.",
+      "examplePt": "A escrita dela é clara e gentil.",
+      "ipa": "/ˈraɪtɪŋ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "escrita"
+    },
+    {
+      "en": "time limit",
+      "exampleEn": "The time limit is one hour.",
+      "examplePt": "O limite de tempo é uma hora.",
+      "ipa": "/taɪm ˈlɪmɪt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "limite de tempo"
+    },
+    {
+      "en": "answer sheet",
+      "pt": "folha de respostas",
+      "ipa": "/ˈænsər ʃiːt/",
+      "pos": "substantivo",
+      "exampleEn": "Write clearly on the answer sheet.",
+      "examplePt": "Escreva com clareza na folha de respostas.",
+      "lesson": 3
+    },
+    {
+      "en": "grade",
+      "pt": "nota (de prova)",
+      "ipa": "/ɡreɪd/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Her grade improved after the mock test.",
+      "examplePt": "A nota dela melhorou depois do simulado."
+    },
+    {
+      "en": "study plan",
+      "pt": "plano de estudos",
+      "ipa": "/ˈstʌdi plæn/",
+      "pos": "substantivo",
+      "exampleEn": "Make a study plan for B2.",
+      "examplePt": "Faça um plano de estudos para o B2.",
+      "lesson": 3
+    },
+    {
+      "en": "weakness",
+      "exampleEn": "Every weakness can improve.",
+      "examplePt": "Todo ponto fraco pode melhorar.",
+      "ipa": "/ˈwiːknəs/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "ponto fraco"
+    },
+    {
+      "en": "keep going",
+      "exampleEn": "Keep going, you are almost there.",
+      "examplePt": "Continue, você está quase lá.",
+      "ipa": "/kiːp ˈɡoʊɪŋ/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "continue, não pare"
+    },
+    {
+      "en": "next level",
+      "exampleEn": "B2 is the next level.",
+      "examplePt": "B2 é o próximo nível.",
+      "ipa": "/nekst ˈlevəl/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "próximo nível"
+    }
+  ]
+}

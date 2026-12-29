@@ -224,7 +224,7 @@
       "theory": [
         "O verbo mais importante do inglês é be (ser/estar). Ele muda conforme a pessoa: I am (eu sou/estou) · you are (você é/está; vocês são/estão) · he is (ele é/está) · she is (ela é/está) · it is (ele/ela, para coisas e animais) · we are (nós somos/estamos) · they are (eles/elas são/estão). Repare: you serve tanto para 'você' quanto para 'vocês', e o verbo é sempre are.",
         "No dia a dia, quase sempre usamos as contrações, que juntam o pronome e o verbo com apóstrofo: I'm (I am) · you're (you are) · he's (he is) · she's (she is) · it's (it is) · we're (we are) · they're (they are). Falar I'm Ana é o normal; I am Ana soa enfático, como 'eu SOU a Ana'.",
-        "Com be você já diz quem é, como está e de onde é: I'm Ana. She's Maya. We are friends. (Nós somos amigos.) Para perguntar como alguém está, use a frase pronta How are you? (Como você está?) e responda I'm fine, thank you. (Estou bem, obrigado/a.) Please (por favor), thank you (obrigado/a) e sorry (desculpe) são as três palavrinhas de educação que abrem qualquer porta."
+        "Com be você já diz quem é, como está e de onde é: I'm Ana. She's Maya. We are friends. (Nós somos amigos.) Para perguntar como alguém está, use a frase pronta How are you? (Como você está?) e responda I'm fine, thank you. (Estou bem, obrigado/a.) Please (por favor), thank you (obrigado/a) e sorry (desculpe) são as três palavrinhas de educação que abrem qualquer porta. Dois adjetivos essenciais: good (bom/boa) e bad (ruim/mau): She's a good teacher. (Ela é uma boa professora.) · It is bad. (Isso é ruim.) Repare que good também aparece nos cumprimentos que você já conhece: good morning, good night."
       ],
       "tip": {
         "text": "O pronome I (eu) é escrito sempre com letra maiúscula, em qualquer lugar da frase: 'Tom and I are friends.' É a única palavra de uma letra só com essa regra.",
@@ -457,6 +457,25 @@
       "lesson": 2,
       "pos": "adjetivo",
       "pt": "legal, agradável"
+    },
+    {
+      "en": "good",
+      "exampleEn": "She's a good teacher.",
+      "examplePt": "Ela é uma boa professora.",
+      "ipa": "/ɡʊd/",
+      "lesson": 2,
+      "note": "Também nos cumprimentos: good morning, good night.",
+      "pos": "adjetivo",
+      "pt": "bom, boa"
+    },
+    {
+      "en": "bad",
+      "exampleEn": "It is bad.",
+      "examplePt": "Isso é ruim.",
+      "ipa": "/bæd/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "ruim; mau, má"
     },
     {
       "en": "please",

@@ -13,8 +13,8 @@
         "speaker": "Maya"
       },
       {
-        "en": "It's as big as mine, but it's much brighter.",
-        "pt": "Ele é tão grande quanto o meu, mas é bem mais claro.",
+        "en": "It's as big as mine, but it's much brighter. And it's downtown, near the station!",
+        "pt": "Ele é tão grande quanto o meu, mas é bem mais claro. E fica no centro, perto da estação!",
         "speaker": "Ana"
       },
       {
@@ -23,8 +23,8 @@
         "speaker": "Maya"
       },
       {
-        "en": "True. Is the kitchen big enough for a table?",
-        "pt": "Verdade. A cozinha é grande o suficiente para uma mesa?",
+        "en": "True. Is the kitchen big enough for a table? My roommate cooks dinner every day.",
+        "pt": "Verdade. A cozinha é grande o suficiente para uma mesa? Meu colega de apartamento cozinha o jantar todos os dias.",
         "speaker": "Ana"
       },
       {
@@ -33,23 +33,23 @@
         "speaker": "Maya"
       },
       {
-        "en": "Who is the woman who lives upstairs?",
-        "pt": "Quem é a mulher que mora no andar de cima?",
+        "en": "Who lives next door?",
+        "pt": "Quem mora na casa ao lado?",
         "speaker": "Ana"
       },
       {
-        "en": "She's a teacher who works at our school. The neighbors here are friendly.",
-        "pt": "Ela é uma professora que trabalha na nossa escola. Os vizinhos aqui são simpáticos.",
+        "en": "A teacher who works at our school. The neighbors here are friendly.",
+        "pt": "Uma professora que trabalha na nossa escola. Os vizinhos aqui são simpáticos.",
         "speaker": "Maya"
       },
       {
-        "en": "How do I get to the station from here?",
-        "pt": "Como eu chego à estação daqui?",
+        "en": "What's the address? And how do I get to the station from here?",
+        "pt": "Qual é o endereço? E como eu chego à estação daqui?",
         "speaker": "Ana"
       },
       {
-        "en": "Go along this street, past the bakery, and walk across the bridge.",
-        "pt": "Siga por esta rua, passe pela padaria e atravesse a ponte.",
+        "en": "Go east along this street, past the supermarket, and walk across the bridge. Don't go west — that is the park.",
+        "pt": "Vá para o leste por esta rua, passe pelo supermercado e atravesse a ponte. Não vá para o oeste — lá fica o parque.",
         "speaker": "Maya"
       },
       {
@@ -63,8 +63,8 @@
         "speaker": "Maya"
       },
       {
-        "en": "You're right. I'll call the landlord today!",
-        "pt": "Você tem razão. Vou ligar para o senhorio hoje!",
+        "en": "You're right. I'll move here next month and invite you for dinner!",
+        "pt": "Você tem razão. Vou me mudar para cá no próximo mês e te convidar para jantar!",
         "speaker": "Ana"
       }
     ],
@@ -141,10 +141,6 @@
           "pt": "Nós não temos dinheiro suficiente para aquela casa."
         },
         {
-          "en": "Is the street safe enough at night?",
-          "pt": "A rua é segura o suficiente à noite?"
-        },
-        {
           "en": "The rent is too expensive for me.",
           "pt": "O aluguel é caro demais para mim."
         }
@@ -153,7 +149,7 @@
       "theory": [
         "Para dizer que duas coisas são iguais em alguma qualidade, use as + adjetivo + as: This apartment is as big as yours (este apartamento é tão grande quanto o seu). Na negativa, not as…as mostra que um perde para o outro: My street is not as quiet as yours (minha rua não é tão calma quanto a sua).",
         "Too + adjetivo significa \"demais\", geralmente um problema: The kitchen is too small (a cozinha é pequena demais). Já enough significa \"suficiente\" e vem depois do adjetivo: The kitchen is big enough (a cozinha é grande o suficiente). Com substantivos, enough vem antes: We don't have enough money (não temos dinheiro suficiente).",
-        "Repare na ordem, que é o erro mais comum: adjetivo + enough (big enough, quiet enough), mas too + adjetivo (too big, too noisy). E atenção: too também significa \"também\" no fim da frase (Me too!), mas antes de adjetivo é sempre \"demais\"."
+        "Repare na ordem, que é o erro mais comum: adjetivo + enough (big enough, quiet enough), mas too + adjetivo (too big, too noisy). E atenção: too também significa \"também\" no fim da frase (Me too!), mas antes de adjetivo é sempre \"demais\". Palavras da casa e do bairro nesta lição: downtown (centro da cidade) · next door (na casa ou apartamento ao lado) · roommate (colega de apartamento). Exemplo: My roommate and I live downtown. Our friend Maya lives next door."
       ],
       "tip": {
         "text": "Too vem antes (too small = pequeno demais); enough vem depois do adjetivo (big enough = grande o suficiente). Pense: o enough é tímido e fica atrás.",
@@ -235,7 +231,7 @@
       "theory": [
         "Para identificar qual pessoa ou coisa você quer dizer, junte uma frasezinha com who (para pessoas), which (para coisas e lugares) ou that (para os dois, muito comum na fala): The woman who lives upstairs is my neighbor (a mulher que mora no andar de cima é minha vizinha). The house that has a garden is expensive (a casa que tem jardim é cara).",
         "A frasezinha vem logo depois do substantivo e funciona como um adjetivo gigante. Compare: I know a man. He fixes computers. → I know a man who fixes computers. O verbo depois de who/which/that concorda com a pessoa ou coisa: the neighbors who live here (plural, live), the apartment that is near the park (singular, is).",
-        "Neste nível, use essas frases só para identificar, sem vírgulas: the street that goes to the station, the friend who helped me. É uma ferramenta poderosa para descrever sua casa e seu bairro sem frases soltas."
+        "Neste nível, use essas frases só para identificar, sem vírgulas: the street that goes to the station, the friend who helped me. É uma ferramenta poderosa para descrever sua casa e seu bairro sem frases soltas. E para dizer onde a casa fica: address (endereço) — What's your address? The address is 10 Green Street."
       ],
       "tip": {
         "text": "Em português, \"que\" serve para tudo. Em inglês, escolha: pessoa → who; coisa/lugar → which ou that. Na dúvida na conversa, that funciona para os dois.",
@@ -309,15 +305,15 @@
           "pt": "Meu apartamento fica em frente ao parque."
         },
         {
-          "en": "The bus goes through the city center.",
-          "pt": "O ônibus passa pelo centro da cidade."
+          "en": "The bus goes east, through downtown.",
+          "pt": "O ônibus vai para o leste, atravessando o centro da cidade."
         }
       ],
-      "focus": "preposições de movimento · descrever o caminho",
+      "focus": "preposições de movimento · east/west · descrever o caminho",
       "theory": [
         "Você já sabe dar direções com imperativos desde o M9. Agora, quatro preposições de movimento deixam o caminho mais preciso: across (atravessando, de um lado ao outro: walk across the bridge), along (ao longo de: go along this street), through (através de, por dentro: walk through the park) e past (passando por: go past the bank).",
         "Compare across e through: across é sobre uma superfície ou de um lado ao outro (across the street, across the river); through é por dentro de algo com volume (through the park, through the tunnel, through the door). E past é só passar ao lado, sem entrar: Walk past the school and turn left.",
-        "Com essas palavras, você descreve seu bairro inteiro: My apartment is across from the park. Go along Green Street, past the bakery, and my building is on the corner. Repare em across from, que significa \"em frente a\", do outro lado da rua."
+        "Com essas palavras, você descreve seu bairro inteiro: My apartment is across from the park. Go along Green Street, past the bakery, and my building is on the corner. Repare em across from, que significa \"em frente a\", do outro lado da rua. Direções no mapa: east (leste) e west (oeste) — Go east along this street. The park is west of the station."
       ],
       "tip": {
         "text": "Across = atravessar a superfície (rua, ponte, rio). Through = passar por dentro (parque, túnel, porta). Past = passar ao lado sem entrar. Along = seguir ao longo (rua, rio).",
@@ -341,13 +337,14 @@
       "pt": "bairro"
     },
     {
-      "en": "lease",
-      "exampleEn": "The lease is for one year.",
-      "examplePt": "O contrato de aluguel é de um ano.",
-      "ipa": "/liːs/",
+      "en": "address",
+      "exampleEn": "What's your address?",
+      "examplePt": "Qual é o seu endereço?",
+      "ipa": "/əˈdres/",
       "lesson": 2,
+      "note": "endereço de e-mail é email address (você vê no M39)",
       "pos": "substantivo",
-      "pt": "contrato de aluguel"
+      "pt": "endereço"
     },
     {
       "en": "rent",
@@ -359,22 +356,23 @@
       "pt": "aluguel; alugar"
     },
     {
-      "en": "landlord",
-      "exampleEn": "My landlord lives upstairs.",
-      "examplePt": "Meu senhorio mora no andar de cima.",
-      "ipa": "/ˈlændlɔːrd/",
+      "en": "next door",
+      "exampleEn": "My friend Maya lives next door.",
+      "examplePt": "Minha amiga Maya mora na casa ao lado.",
+      "ipa": "/ˌnekst ˈdɔːr/",
       "lesson": 1,
-      "pos": "substantivo",
-      "pt": "senhorio; dono do imóvel"
+      "note": "next-door neighbor = vizinho(a) da porta ao lado",
+      "pos": "advérbio",
+      "pt": "na casa/apartamento ao lado"
     },
     {
-      "en": "tenant",
-      "exampleEn": "The tenant who lives upstairs is friendly.",
-      "examplePt": "O inquilino que mora no andar de cima é simpático.",
-      "ipa": "/ˈtenənt/",
+      "en": "roommate",
+      "exampleEn": "My roommate cooks dinner on Fridays.",
+      "examplePt": "Meu colega de apartamento cozinha o jantar às sextas-feiras.",
+      "ipa": "/ˈruːmmeɪt/",
       "lesson": 1,
       "pos": "substantivo",
-      "pt": "inquilino(a)"
+      "pt": "colega de apartamento/quarto"
     },
     {
       "en": "balcony",
@@ -477,13 +475,14 @@
       "pt": "quintal"
     },
     {
-      "en": "suburb",
-      "exampleEn": "They live in a quiet suburb.",
-      "examplePt": "Eles moram em um subúrbio calmo.",
-      "ipa": "/ˈsʌbɜːrb/",
+      "en": "downtown",
+      "exampleEn": "I work downtown, near the station.",
+      "examplePt": "Eu trabalho no centro, perto da estação.",
+      "ipa": "/ˌdaʊnˈtaʊn/",
       "lesson": 1,
-      "pos": "substantivo",
-      "pt": "subúrbio; bairro afastado"
+      "note": "muito comum no inglês americano",
+      "pos": "advérbio",
+      "pt": "centro da cidade; no centro"
     },
     {
       "en": "convenient",
@@ -601,6 +600,24 @@
       "lesson": 2,
       "pos": "substantivo",
       "pt": "garagem"
+    },
+    {
+      "en": "east",
+      "exampleEn": "The station is east of here.",
+      "examplePt": "A estação fica a leste daqui.",
+      "ipa": "/iːst/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "leste"
+    },
+    {
+      "en": "west",
+      "exampleEn": "Don't go west. The park is east of here.",
+      "examplePt": "Não vá para o oeste. O parque fica a leste daqui.",
+      "ipa": "/west/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "oeste"
     }
   ]
 }

@@ -1,0 +1,615 @@
+{
+  "id": "m69",
+  "section": "B2",
+  "number": 69,
+  "title": "Combinações certas: collocations",
+  "subtitle": "Make, take, do e have com os parceiros certos",
+  "goal": "Usar as combinações naturais com make, take, do e have, além de adjetivos fortes como strong coffee e heavy rain.",
+  "canDo": [
+    "Combino make e take com os substantivos certos",
+    "Uso do para tarefas e have para experiências",
+    "Uso pares fortes como heavy rain, deep breath e highly likely"
+  ],
+  "icon": "🧩",
+  "lessons": [
+    {
+      "title": "Make e take: as combinações certas",
+      "focus": "make a decision / make progress; take a break / take part",
+      "theory": [
+        "Collocation é a combinação natural de palavras: falantes fluentes não escolhem make ou do ao acaso, eles repetem pares fixos. Com make, pense em criar ou produzir algo: make a decision (tomar uma decisão), make a mistake (cometer um erro), make progress (fazer progresso), make an effort (fazer um esforço) e make a difference (fazer diferença). Make sure (certificar-se) também é make: \"Make sure the door is closed.\"",
+        "Com take, pense em pegar, participar ou assumir: take a break (fazer uma pausa), take part in (participar de), take care of (cuidar de), take a risk (correr um risco) e take notes (anotar). Você já conhece take a shower e take off de módulos anteriores; agora o repertório cresce.",
+        "O erro clássico do brasileiro é traduzir \"fazer\" sempre como do ou make. Não existe regra perfeita: aprenda o par inteiro como uma palavra só. Diga a combinação em voz alta algumas vezes — make a decision, take a break — e ela gruda."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "\"Do a decision\" está errado, e pausa não se diz com make. Decisão se \"faz\" com make (make a decision); pausa se \"pega\" com take (take a break). Quando travar, lembre: make cria, take pega."
+      },
+      "examples": [
+        {
+          "en": "We need to make a decision: healthy eating starts today.",
+          "pt": "Precisamos tomar uma decisão: a alimentação saudável começa hoje."
+        },
+        {
+          "en": "Everyone makes mistakes; a careless cook can get hurt with a knife.",
+          "pt": "Todo mundo comete erros; um cozinheiro descuidado pode se machucar com uma faca."
+        },
+        {
+          "en": "You are making great progress with your weekly meditation.",
+          "pt": "Você está fazendo um grande progresso com sua meditação semanal."
+        },
+        {
+          "en": "Let's take a break at noon and drink some water.",
+          "pt": "Vamos fazer uma pausa ao meio-dia e beber um pouco de água."
+        },
+        {
+          "en": "Maya took part in a new sport on Saturday.",
+          "pt": "A Maya participou de um esporte novo no sábado."
+        },
+        {
+          "en": "Make sure you rest that joint after the game.",
+          "pt": "Certifique-se de descansar aquela articulação depois do jogo."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"We need to ___ a decision today.\"",
+          "options": [
+            "do",
+            "make",
+            "take"
+          ],
+          "answer": 1,
+          "explanation": "A collocation é make a decision."
+        },
+        {
+          "prompt": "Complete: \"Let's ___ a break.\"",
+          "options": [
+            "make",
+            "do",
+            "take"
+          ],
+          "answer": 2,
+          "explanation": "Pausa é take a break."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Você está cometendo muitos erros.",
+            "Você está fazendo um grande progresso.",
+            "Você precisa fazer uma pausa."
+          ],
+          "answer": 1,
+          "explanation": "Make progress = fazer progresso.",
+          "audio": "You are making great progress in English."
+        },
+        {
+          "prompt": "Complete: \"She took ___ in the meeting.\"",
+          "options": [
+            "part",
+            "care",
+            "sure"
+          ],
+          "answer": 0,
+          "explanation": "Take part in = participar de."
+        }
+      ]
+    },
+    {
+      "title": "Do e have: trabalho e experiências",
+      "focus": "do research / do your best; have a chat / have difficulty",
+      "theory": [
+        "Com do, pense em tarefas e atividades: do research (fazer pesquisa), do business (fazer negócios), do damage (causar dano) e do your best (dar o seu melhor). Você já conhece do homework; o padrão é o mesmo. Do a favor (fazer um favor) é a forma americana, com favor sem u.",
+        "Com have, pense em experiências e momentos: have a chat (bater um papo), have a seat (sentar-se), have fun (divertir-se), have a look (dar uma olhada) e have difficulty (ter dificuldade): \"I have difficulty with pronunciation.\" Have an effect on (ter efeito sobre) aparece em textos mais formais: \"Music has an effect on my day.\"",
+        "Repare nos artigos: have a chat, have a seat, have a look levam a; have fun e have difficulty, não. Aprender a combinação completa, com artigo e tudo, evita a maioria dos erros."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "Do = tarefa que se executa (research, business, homework). Have = experiência que se vive (a chat, a seat, fun). Se dá para \"viver\" o momento, provavelmente é have."
+      },
+      "examples": [
+        {
+          "en": "Ana does research on weight loss for the project.",
+          "pt": "A Ana faz pesquisa sobre perda de peso para o projeto."
+        },
+        {
+          "en": "Do your best to cope with the crowded bus.",
+          "pt": "Dê o seu melhor para lidar com o ônibus lotado."
+        },
+        {
+          "en": "Can you do me a favor and wash the dishes?",
+          "pt": "Você pode me fazer um favor e lavar a louça?"
+        },
+        {
+          "en": "Let's have a chat about your favorite pastime.",
+          "pt": "Vamos bater um papo sobre seu passatempo favorito."
+        },
+        {
+          "en": "I have difficulty sleeping when the night is humid.",
+          "pt": "Tenho dificuldade para dormir quando a noite está úmida."
+        },
+        {
+          "en": "Have a look at these pants and shorts.",
+          "pt": "Dê uma olhada nestas calças e nestes shorts."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"She ___ research every week.\"",
+          "options": [
+            "makes",
+            "does",
+            "takes"
+          ],
+          "answer": 1,
+          "explanation": "Pesquisa é do research."
+        },
+        {
+          "prompt": "Complete: \"Let's have a ___ after lunch.\"",
+          "options": [
+            "chat",
+            "research",
+            "decision"
+          ],
+          "answer": 0,
+          "explanation": "Have a chat = bater um papo."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Tenho dificuldade com a pronúncia.",
+            "Adoro pronúncia.",
+            "A pronúncia é fácil para mim."
+          ],
+          "answer": 0,
+          "explanation": "Have difficulty with = ter dificuldade com.",
+          "audio": "I have difficulty with pronunciation."
+        },
+        {
+          "prompt": "Complete: \"Can you do me a ___?\"",
+          "options": [
+            "break",
+            "favor",
+            "look"
+          ],
+          "answer": 1,
+          "explanation": "Do a favor = fazer um favor (grafia americana, sem u)."
+        }
+      ]
+    },
+    {
+      "title": "Adjetivos fortes: strong coffee, heavy rain",
+      "focus": "strong / heavy / deep / bitter; fully aware, highly likely",
+      "theory": [
+        "Alguns adjetivos combinam com certos substantivos e não com outros. Café forte é strong coffee (nunca powerful coffee); chuva forte é heavy rain; trânsito pesado é heavy traffic. Respirar fundo é take a deep breath, e frio cortante é bitter cold. São pares que falantes fluentes repetem sem pensar — e que soam estranhos se você trocar o adjetivo.",
+        "Advérbios também têm pares favoritos: fully aware (totalmente ciente), highly likely (muito provável), strongly recommend (recomendar fortemente), deeply sorry (profundamente arrependido) e widely known (amplamente conhecido). \"It is highly likely that the meeting will change.\"",
+        "A estratégia é colecionar pares, não palavras soltas. Ao anotar uma palavra nova, anote um parceiro dela: rain → heavy rain; coffee → strong coffee. Em pouco tempo, seu inglês soa muito mais natural, porque é assim que a língua realmente se organiza."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "\"Strong rain\" e \"heavy coffee\" soam errados para um nativo. Chuva e trânsito são heavy; café e cheiro são strong. E \"very likely\" está certo, mas highly likely é a combinação que marca o nível avançado."
+      },
+      "examples": [
+        {
+          "en": "I need a strong coffee; I feel nauseous this morning.",
+          "pt": "Preciso de um café forte; estou com enjoo esta manhã."
+        },
+        {
+          "en": "Heavy rain is coming; make sure you don't oversleep.",
+          "pt": "Vem chuva forte aí; certifique-se de não perder a hora."
+        },
+        {
+          "en": "The heavy traffic made the uncomfortable seat feel even worse.",
+          "pt": "O trânsito pesado fez o assento desconfortável parecer ainda pior."
+        },
+        {
+          "en": "Take a deep breath; a thoughtful pause helps you succeed.",
+          "pt": "Respire fundo; uma pausa reflexiva ajuda você a ter sucesso."
+        },
+        {
+          "en": "It is highly likely that he will quit if the danger grows.",
+          "pt": "É muito provável que ele desista se o perigo aumentar."
+        },
+        {
+          "en": "I strongly recommend this video game for your downtime.",
+          "pt": "Recomendo fortemente este videogame para o seu tempo livre."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"I need a ___ coffee.\"",
+          "options": [
+            "heavy",
+            "strong",
+            "deep"
+          ],
+          "answer": 1,
+          "explanation": "Café forte é strong coffee."
+        },
+        {
+          "prompt": "Complete: \"___ rain stopped the buses.\"",
+          "options": [
+            "Strong",
+            "Heavy",
+            "Bitter"
+          ],
+          "answer": 1,
+          "explanation": "Chuva forte é heavy rain."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "É muito provável que ela aceite.",
+            "Ela nunca vai aceitar.",
+            "Ela já aceitou ontem."
+          ],
+          "answer": 0,
+          "explanation": "Highly likely = muito provável.",
+          "audio": "It is highly likely that she will accept."
+        },
+        {
+          "prompt": "Complete: \"Take a ___ breath and relax.\"",
+          "options": [
+            "strong",
+            "heavy",
+            "deep"
+          ],
+          "answer": 2,
+          "explanation": "Respirar fundo é take a deep breath."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "make a decision",
+      "pt": "tomar uma decisão",
+      "ipa": "/meɪk ə dɪˈsɪʒən/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Make a decision today.",
+      "examplePt": "Tome uma decisão hoje."
+    },
+    {
+      "en": "make a mistake",
+      "pt": "cometer um erro",
+      "ipa": "/meɪk ə mɪˈsteɪk/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Everyone makes mistakes.",
+      "examplePt": "Todo mundo comete erros."
+    },
+    {
+      "en": "make progress",
+      "pt": "fazer progresso",
+      "ipa": "/meɪk ˈprɑɡres/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "You are making progress.",
+      "examplePt": "Você está fazendo progresso."
+    },
+    {
+      "en": "make an effort",
+      "pt": "fazer um esforço",
+      "ipa": "/meɪk ən ˈefərt/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Make an effort to arrive early.",
+      "examplePt": "Faça um esforço para chegar cedo."
+    },
+    {
+      "en": "make a difference",
+      "pt": "fazer diferença",
+      "ipa": "/meɪk ə ˈdɪfərəns/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Your help makes a difference.",
+      "examplePt": "Sua ajuda faz diferença."
+    },
+    {
+      "en": "make sure",
+      "pt": "certificar-se",
+      "ipa": "/meɪk ʃʊr/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Make sure the door is closed.",
+      "examplePt": "Certifique-se de que a porta está fechada."
+    },
+    {
+      "en": "take a break",
+      "pt": "fazer uma pausa",
+      "ipa": "/teɪk ə breɪk/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Take a break now.",
+      "examplePt": "Faça uma pausa agora."
+    },
+    {
+      "en": "take part",
+      "pt": "participar",
+      "ipa": "/teɪk pɑrt/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "She took part in the meeting.",
+      "examplePt": "Ela participou da reunião.",
+      "note": "take part in + atividade"
+    },
+    {
+      "en": "take care",
+      "pt": "cuidar; cuide-se",
+      "ipa": "/teɪk ker/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Take care of your health.",
+      "examplePt": "Cuide da sua saúde.",
+      "note": "take care of + pessoa/coisa"
+    },
+    {
+      "en": "take a risk",
+      "pt": "correr um risco",
+      "ipa": "/teɪk ə rɪsk/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "He took a risk at work.",
+      "examplePt": "Ele correu um risco no trabalho."
+    },
+    {
+      "en": "take notes",
+      "pt": "anotar, fazer anotações",
+      "ipa": "/teɪk noʊts/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Take notes in class.",
+      "examplePt": "Anote na aula."
+    },
+    {
+      "en": "do research",
+      "pt": "fazer pesquisa",
+      "ipa": "/du rɪˈsɜrtʃ/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "We do research every week.",
+      "examplePt": "Fazemos pesquisa toda semana."
+    },
+    {
+      "en": "do your best",
+      "pt": "dar o seu melhor",
+      "ipa": "/du jʊr best/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Do your best today.",
+      "examplePt": "Dê o seu melhor hoje."
+    },
+    {
+      "en": "do damage",
+      "pt": "causar dano",
+      "ipa": "/du ˈdæmɪdʒ/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "The rain did serious damage to the house.",
+      "examplePt": "A chuva causou sérios danos à casa."
+    },
+    {
+      "en": "do a favor",
+      "pt": "fazer um favor",
+      "ipa": "/du ə ˈfeɪvər/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Can you do me a favor?",
+      "examplePt": "Você pode me fazer um favor?"
+    },
+    {
+      "en": "do business",
+      "pt": "fazer negócios",
+      "ipa": "/du ˈbɪznəs/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "They do business in Canada.",
+      "examplePt": "Eles fazem negócios no Canadá."
+    },
+    {
+      "en": "have a look",
+      "pt": "dar uma olhada",
+      "ipa": "/hæv ə lʊk/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Have a look at this.",
+      "examplePt": "Dê uma olhada nisto."
+    },
+    {
+      "en": "have a chat",
+      "pt": "bater um papo",
+      "ipa": "/hæv ə tʃæt/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Let's have a chat.",
+      "examplePt": "Vamos bater um papo."
+    },
+    {
+      "en": "have a seat",
+      "pt": "sentar-se",
+      "ipa": "/hæv ə sit/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Please have a seat.",
+      "examplePt": "Por favor, sente-se."
+    },
+    {
+      "en": "have fun",
+      "pt": "divertir-se",
+      "ipa": "/hæv fʌn/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Have fun at the party!",
+      "examplePt": "Divirta-se na festa!"
+    },
+    {
+      "en": "have difficulty",
+      "pt": "ter dificuldade",
+      "ipa": "/hæv ˈdɪfɪkəlti/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "I have difficulty sleeping.",
+      "examplePt": "Tenho dificuldade para dormir."
+    },
+    {
+      "en": "have an effect",
+      "pt": "ter efeito",
+      "ipa": "/hæv ən ɪˈfekt/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Music has an effect on me.",
+      "examplePt": "A música tem efeito sobre mim."
+    },
+    {
+      "en": "strong coffee",
+      "pt": "café forte",
+      "ipa": "/strɔŋ ˈkɔfi/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "I drink strong coffee.",
+      "examplePt": "Eu tomo café forte."
+    },
+    {
+      "en": "heavy rain",
+      "pt": "chuva forte",
+      "ipa": "/ˈhevi reɪn/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Heavy rain is coming.",
+      "examplePt": "Vem chuva forte aí."
+    },
+    {
+      "en": "heavy traffic",
+      "pt": "trânsito pesado",
+      "ipa": "/ˈhevi ˈtræfɪk/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Heavy traffic made us late.",
+      "examplePt": "O trânsito pesado nos atrasou."
+    },
+    {
+      "en": "deep breath",
+      "pt": "respiração profunda",
+      "ipa": "/dip breθ/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Take a deep breath.",
+      "examplePt": "Respire fundo."
+    },
+    {
+      "en": "bitter cold",
+      "pt": "frio cortante",
+      "ipa": "/ˈbɪtər koʊld/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "It was bitter cold outside.",
+      "examplePt": "Estava um frio cortante lá fora."
+    },
+    {
+      "en": "fully aware",
+      "pt": "totalmente ciente",
+      "ipa": "/ˈfʊli əˈwer/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "I am fully aware of the risk.",
+      "examplePt": "Estou totalmente ciente do risco."
+    },
+    {
+      "en": "highly likely",
+      "pt": "muito provável",
+      "ipa": "/ˈhaɪli ˈlaɪkli/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "It is highly likely to rain.",
+      "examplePt": "É muito provável que chova."
+    },
+    {
+      "en": "strongly recommend",
+      "pt": "recomendar fortemente",
+      "ipa": "/ˈstrɔŋli ˌrekəˈmend/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "I strongly recommend it.",
+      "examplePt": "Recomendo fortemente."
+    },
+    {
+      "en": "deeply sorry",
+      "pt": "profundamente arrependido",
+      "ipa": "/ˈdipli ˈsɑri/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "I am deeply sorry.",
+      "examplePt": "Estou profundamente arrependido."
+    },
+    {
+      "en": "widely known",
+      "pt": "amplamente conhecido",
+      "ipa": "/ˈwaɪdli noʊn/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "She is widely known here.",
+      "examplePt": "Ela é amplamente conhecida aqui."
+    }
+  ],
+  "dialogue": {
+    "title": "Antes da reunião",
+    "setting": "Ana, Tom e Maya se preparam para apresentar o plano à gerente.",
+    "lines": [
+      {
+        "speaker": "Tom",
+        "en": "Heavy traffic again. I need a strong coffee before the meeting.",
+        "pt": "Trânsito pesado de novo. Preciso de um café forte antes da reunião."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Take a deep breath. We still have time to make a decision.",
+        "pt": "Respire fundo. Ainda temos tempo para tomar uma decisão."
+      },
+      {
+        "speaker": "Maya",
+        "en": "I did some research last night, and the team is making progress.",
+        "pt": "Fiz uma pesquisa ontem à noite, e a equipe está fazendo progresso."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Great. Can you do me a favor and take notes today?",
+        "pt": "Ótimo. Você pode me fazer um favor e anotar hoje?"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Sure. But make sure everyone takes part in the conversation.",
+        "pt": "Claro. Mas certifique-se de que todos participem da conversa."
+      },
+      {
+        "speaker": "Ana",
+        "en": "After the meeting, let's take a break and have a chat.",
+        "pt": "Depois da reunião, vamos fazer uma pausa e bater um papo."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Good idea. I have no appetite when I feel unprepared.",
+        "pt": "Boa ideia. Não tenho apetite quando me sinto despreparado."
+      },
+      {
+        "speaker": "Maya",
+        "en": "It is highly likely that our manager will accept the plan.",
+        "pt": "É muito provável que nossa gerente aceite o plano."
+      },
+      {
+        "speaker": "Ana",
+        "en": "I strongly recommend we present it on Friday, so we don't fall behind.",
+        "pt": "Recomendo fortemente que apresentemos na sexta-feira, para não ficarmos para trás."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Agreed. If we do our best, this project will make a difference.",
+        "pt": "Concordo. Se dermos o nosso melhor, este projeto vai fazer diferença."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Then let's start. Coffee first, though!",
+        "pt": "Então vamos começar. Mas café primeiro!"
+      }
+    ]
+  }
+}

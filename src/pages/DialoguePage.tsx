@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, PartyPopper, Play } from 'lucide-react';
 import { moduleById } from '../data/curriculum';
-import { AudioBtn, ChoiceExercise, ProgressBar, RevealTranslation } from '../components/ui';
+import { AudioBtn, ChoiceExercise, ProgressBar, RevealTranslation, SpeakPractice } from '../components/ui';
 import { useProgress } from '../context/ProgressContext';
 import { speak } from '../services/speech';
 import { seeded, shuffle } from '../lib/core';
@@ -72,6 +72,7 @@ export default function DialoguePage() {
                   <AudioBtn text={line.en} slow />
                   <RevealTranslation pt={line.pt} />
                 </div>
+                {isAna && <SpeakPractice target={line.en} compact />}
               </div>
             </div>
           );

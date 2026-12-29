@@ -1,0 +1,609 @@
+{
+  "id": "m75",
+  "section": "B2",
+  "number": 75,
+  "title": "Crime, lei e notícias",
+  "subtitle": "Passiva de reporte: is said to, is believed to",
+  "goal": "Entender notícias de crime e lei: vocabulário de investigação e tribunal e a passiva de reporte que os jornalistas usam para não afirmar o que ainda não foi provado.",
+  "canDo": [
+    "Entendo as informações principais de uma notícia de crime",
+    "Distingo theft, robbery e burglary — e suspeito de culpado",
+    "Uso is said to / is believed to / is reported to para relatar sem afirmar",
+    "Reconheço allegedly e according to como marcas de cautela jornalística"
+  ],
+  "icon": "⚖️",
+  "lessons": [
+    {
+      "title": "Crime e investigação",
+      "focus": "crime · suspect · theft × robbery × burglary",
+      "theory": [
+        "As notícias de crime têm um elenco fixo: o crime (crime) e o criminal (criminoso), o suspect (suspeito) e a victim (vítima). Atenção à palavra mais importante da lista: suspeito não é culpado. A polícia arrest (prende) um suspeito e investigate (investiga) o caso — The police are investigating the robbery. E repare: the police é plural em inglês, The police are…, nunca 'the police is'.",
+        "O português usa 'roubo' para quase tudo; o inglês separa três crimes. Theft (furto) é levar algo sem violência: A victim of theft should call the police right away. Robbery (assalto) envolve violência ou ameaça contra uma pessoa, como num banco. Burglary é entrar ilegalmente num lugar — casa, loja — para furtar (não precisa arrombar nada): There was a burglary in our neighborhood last night. E murder é assassinato, o crime mais grave das manchetes.",
+        "Dois verbos vizinhos completam o quadro, apresentados aqui só para reconhecimento: steal (furtar uma coisa — steal money) × rob (assaltar um lugar ou pessoa — rob a bank). Nas notícias, esses verbos aparecem muito na passiva que você já domina: The money was stolen. · The bank was robbed. Quem fez importa menos que o que aconteceu — até a investigação descobrir."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Suspect muda de acento conforme a função: o substantivo é SUSpect /ˈsʌspɛkt/ (o suspeito) e o verbo é susPECT /səˈspɛkt/ (suspeitar). E nunca traduza 'suspeito' por guilty: guilty é culpado, depois do julgamento."
+      },
+      "examples": [
+        {
+          "en": "The police arrested a suspect near the bank, and a reporter from the local press was already there.",
+          "pt": "A polícia prendeu um suspeito perto do banco, e um repórter da imprensa local já estava lá."
+        },
+        {
+          "en": "A victim of theft should call the police right away and check if a camera recorded the crime.",
+          "pt": "Uma vítima de furto deve ligar para a polícia imediatamente e verificar se uma câmera gravou o crime."
+        },
+        {
+          "en": "There was a burglary in our neighborhood last night, and the story went viral on social media.",
+          "pt": "Houve uma invasão para furtar no nosso bairro ontem à noite, e a história viralizou nas redes sociais."
+        },
+        {
+          "en": "The police are investigating the robbery, and every channel will broadcast an alert at midday.",
+          "pt": "A polícia está investigando o assalto, e cada canal vai transmitir um alerta no meio do dia.",
+          "note": "the police + verbo no plural"
+        },
+        {
+          "en": "The criminal left the store before the police arrived, but a viewer sent the images to a television station.",
+          "pt": "O criminoso saiu da loja antes de a polícia chegar, mas um telespectador enviou as imagens para uma emissora de televisão."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Um assalto a banco, com ameaça às pessoas, é…",
+          "options": [
+            "a theft",
+            "a robbery",
+            "a burglary"
+          ],
+          "answer": 1,
+          "explanation": "Robbery é assalto com violência ou ameaça. Theft é furto sem violência; burglary é invadir um lugar para furtar."
+        },
+        {
+          "prompt": "Um 'suspect' é alguém que…",
+          "options": [
+            "já foi condenado pelo crime",
+            "viu o crime acontecer",
+            "a polícia acredita que pode ter cometido o crime"
+          ],
+          "answer": 2,
+          "explanation": "Suspect é suspeito: ainda não foi julgado. Quem viu o crime é a witness, que você já conhece."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Houve uma invasão para furtar no nosso bairro ontem à noite.",
+            "Houve uma festa no nosso bairro ontem à noite.",
+            "O bairro estava vazio ontem à noite."
+          ],
+          "answer": 0,
+          "explanation": "There was a burglary in our neighborhood last night. = Houve uma invasão para furtar no nosso bairro ontem à noite.",
+          "audio": "There was a burglary in our neighborhood last night."
+        },
+        {
+          "prompt": "A 'victim' de um crime é…",
+          "options": [
+            "quem cometeu o crime",
+            "quem sofreu o crime",
+            "quem investiga o crime"
+          ],
+          "answer": 1,
+          "explanation": "Victim é a vítima: a pessoa que sofreu o crime. Quem investiga é a polícia."
+        }
+      ]
+    },
+    {
+      "title": "Lei e tribunal",
+      "focus": "court · jury · guilty × innocent · charged with",
+      "theory": [
+        "Depois da prisão, o caso vai para o court (tribunal). Lá, o judge (juiz) conduz o trial (julgamento) e o jury (júri) decide: guilty (culpado) ou innocent (inocente). A frase que resume o sistema: He is innocent until proven guilty — inocente até prova em contrário. O witness que você já conhece depõe: The judge listened to the witness in court.",
+        "Dois verbos de acusação com preposições fixas: charge someone with a crime (acusar formalmente de) e accuse someone of a crime (acusar de): She was charged with theft. · He was accused of robbery, but there was little evidence. Repare como a passiva domina as notícias de tribunal — o foco é a pessoa acusada, não quem acusa.",
+        "Se o júri decide guilty, vem a sentence: a sentença, a pena — The criminal was sentenced to five years in prison (prisão). Sentence também é 'frase', como em topic sentence do módulo anterior; o contexto decide. E uma palavra de reconhecimento: fine, que você conhece como 'bem/ótimo', no tribunal é multa. A lei tem vocabulário próprio, e o jornal espera que você o reconheça."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Trial é julgamento; process, do módulo de ciência, é processo em geral — 'processo judicial' em notícia é case ou trial, não process. E guilty também pode ser sentimento (feel guilty, sentir-se culpado); na notícia, porém, é a decisão do tribunal."
+      },
+      "examples": [
+        {
+          "en": "The judge listened to the witness in court while the interviewer waited outside with a camera.",
+          "pt": "O juiz ouviu a testemunha no tribunal enquanto o entrevistador esperava do lado de fora com uma câmera."
+        },
+        {
+          "en": "The jury decided that the man was innocent, and the editor asked the team to fact-check every detail.",
+          "pt": "O júri decidiu que o homem era inocente, e o editor pediu à equipe para verificar cada detalhe."
+        },
+        {
+          "en": "She was charged with theft after she took a car from the parking lot without a license.",
+          "pt": "Ela foi acusada formalmente de furto depois de pegar um carro do estacionamento sem carteira de motorista.",
+          "note": "charge someone with a crime"
+        },
+        {
+          "en": "He was accused of robbery, but there was little evidence, and the law says a suspect is innocent until proven guilty.",
+          "pt": "Ele foi acusado de assalto, mas havia pouca evidência, e a lei diz que um suspeito é inocente até prova em contrário.",
+          "note": "accuse someone of a crime"
+        },
+        {
+          "en": "The criminal was sentenced to five years in prison, and each reader of the newspaper could follow the coverage online.",
+          "pt": "O criminoso foi condenado a cinco anos de prisão, e cada leitor do jornal podia acompanhar a cobertura online.",
+          "note": "sentence someone to + tempo"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: 'She was charged ___ theft.'",
+          "options": [
+            "of",
+            "with",
+            "for"
+          ],
+          "answer": 1,
+          "explanation": "A preposição fixa é with: charged with theft. Já accuse pede of: accused of robbery."
+        },
+        {
+          "prompt": "Se o júri decide que a pessoa é 'innocent', ela…",
+          "options": [
+            "vai para a prisão",
+            "paga uma multa",
+            "não cometeu o crime, segundo o tribunal"
+          ],
+          "answer": 2,
+          "explanation": "Innocent é inocente; o oposto é guilty, culpado. Só o guilty recebe a sentença."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "O júri decidiu que o homem era inocente.",
+            "O juiz prendeu o homem ontem.",
+            "O homem decidiu sair do tribunal."
+          ],
+          "answer": 0,
+          "explanation": "The jury decided that the man was innocent. = O júri decidiu que o homem era inocente.",
+          "audio": "The jury decided that the man was innocent."
+        },
+        {
+          "prompt": "Em 'a sentence of five years in prison', sentence é…",
+          "options": [
+            "uma frase",
+            "uma pergunta",
+            "uma sentença, uma pena"
+          ],
+          "answer": 2,
+          "explanation": "No contexto do tribunal, sentence é a pena decidida pelo juiz. 'Frase' é o outro sentido da mesma palavra."
+        }
+      ]
+    },
+    {
+      "title": "Passiva de reporte: is said to…",
+      "focus": "is said to · allegedly · according to",
+      "theory": [
+        "Jornalista cuidadoso não afirma o que não foi provado — e a gramática ajuda. A passiva de reporte transforma People say that he is in another city em The suspect is said to be in another city. (Dizem que o suspeito está em outra cidade.) O padrão: is said to / is believed to (acredita-se que) / is reported to (relata-se que) + infinitivo. Para o passado, infinitivo perfeito: The suspect is believed to have left the city. (Acredita-se que o suspeito tenha saído da cidade.)",
+        "Duas marcas de cautela acompanham essa estrutura. Allegedly (supostamente, alegadamente) avisa que aquilo é uma alegação, não um fato: He allegedly took the money. E according to (segundo, de acordo com) atribui a informação a uma source (fonte): According to officials, the trial will begin next week. Officials são as autoridades; um official statement é um comunicado oficial. Nunca diga according to me para a sua opinião — isso é In my opinion, que você já sabe. Um exemplo de manchete exclusiva: an exclusive post is not always a true story (uma postagem exclusiva nem sempre é uma história verdadeira).",
+        "O vocabulário da reação oficial fecha o módulo: statement (declaração, comunicado) · deny (negar) × admit (admitir) · release (divulgar; também liberar uma pessoa). Police released a statement about the arrest. · The man denied the crime. · She admitted the theft. Com is said to, allegedly e according to, você lê uma notícia de crime separando fato, alegação e fonte — leitura crítica de verdade, em inglês."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Allegedly não é enfeite: é a palavra que protege o jornal — e você — de afirmar um crime não provado. Ao contar uma notícia, prefira The suspect is said to… a afirmar The suspect did it antes do julgamento."
+      },
+      "examples": [
+        {
+          "en": "The suspect is said to be in another city, according to a spokesperson for the police.",
+          "pt": "Dizem que o suspeito está em outra cidade, segundo um porta-voz da polícia.",
+          "note": "is said to + infinitivo"
+        },
+        {
+          "en": "The suspect is believed to have left the city; police also say he was not wearing a seat belt.",
+          "pt": "Acredita-se que o suspeito tenha saído da cidade; a polícia também diz que ele não estava usando cinto de segurança.",
+          "note": "passado: to have + particípio"
+        },
+        {
+          "en": "According to officials, the trial will begin next week, and the press conference will be live on television.",
+          "pt": "Segundo as autoridades, o julgamento começará na semana que vem, e a coletiva de imprensa será ao vivo na televisão."
+        },
+        {
+          "en": "The man denied the crime in a statement and asked the media to verify the fact before they publish his name.",
+          "pt": "O homem negou o crime em um comunicado e pediu à mídia para verificar o fato antes de publicar o nome dele."
+        },
+        {
+          "en": "Police released a statement about the arrest, warning drivers to slow down and never carry a passenger who has no helmet.",
+          "pt": "A polícia divulgou um comunicado sobre a prisão, alertando motoristas para reduzir a velocidade e nunca levar um passageiro sem capacete."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Transforme com a passiva de reporte: 'People say that he is rich.'",
+          "options": [
+            "He is said to be rich.",
+            "He says to be rich.",
+            "He is saying rich."
+          ],
+          "answer": 0,
+          "explanation": "O padrão é is said to + infinitivo: He is said to be rich (dizem que ele é rico)."
+        },
+        {
+          "prompt": "'Allegedly' numa notícia indica que a informação…",
+          "options": [
+            "já foi provada no tribunal",
+            "é uma alegação ainda não provada",
+            "é uma opinião do jornalista"
+          ],
+          "answer": 1,
+          "explanation": "Allegedly marca alegação: supostamente. É a cautela do jornal antes da prova."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Segundo as autoridades, o julgamento começará na semana que vem.",
+            "As autoridades cancelaram o julgamento.",
+            "O julgamento terminou na semana passada."
+          ],
+          "answer": 0,
+          "explanation": "According to officials, the trial will begin next week. = Segundo as autoridades, o julgamento começará na semana que vem.",
+          "audio": "According to officials, the trial will begin next week."
+        },
+        {
+          "prompt": "Quem 'denies' um crime…",
+          "options": [
+            "admite o crime",
+            "investiga o crime",
+            "nega o crime"
+          ],
+          "answer": 2,
+          "explanation": "Deny é negar; o oposto é admit, admitir. Os dois aparecem em todo comunicado oficial."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "crime",
+      "pt": "crime",
+      "ipa": "/kraɪm/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The police are investigating the crime.",
+      "examplePt": "A polícia está investigando o crime."
+    },
+    {
+      "en": "criminal",
+      "pt": "criminoso; criminal",
+      "ipa": "/ˈkrɪmɪnəl/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The criminal left the store before the police arrived.",
+      "examplePt": "O criminoso saiu da loja antes de a polícia chegar."
+    },
+    {
+      "en": "suspect",
+      "pt": "suspeito",
+      "ipa": "/ˈsʌspɛkt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The police arrested a suspect near the bank.",
+      "examplePt": "A polícia prendeu um suspeito perto do banco.",
+      "note": "substantivo com acento na 1ª sílaba; o verbo suspect /səˈspɛkt/ é suspeitar"
+    },
+    {
+      "en": "victim",
+      "pt": "vítima",
+      "ipa": "/ˈvɪktɪm/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The victim is in the hospital, but she is safe.",
+      "examplePt": "A vítima está no hospital, mas está segura."
+    },
+    {
+      "en": "theft",
+      "pt": "furto",
+      "ipa": "/θɛft/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "She was charged with theft.",
+      "examplePt": "Ela foi acusada formalmente de furto.",
+      "note": "sem violência; com violência é robbery"
+    },
+    {
+      "en": "robbery",
+      "pt": "assalto, roubo com violência",
+      "ipa": "/ˈrɑbəri/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "There was a robbery at the bank.",
+      "examplePt": "Houve um assalto no banco."
+    },
+    {
+      "en": "burglary",
+      "pt": "invasão de imóvel para furtar",
+      "ipa": "/ˈbɝɡləri/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "There was a burglary in our neighborhood last night.",
+      "examplePt": "Houve uma invasão para furtar no nosso bairro ontem à noite."
+    },
+    {
+      "en": "murder",
+      "pt": "assassinato; assassinar",
+      "ipa": "/ˈmɝdɚ/",
+      "pos": "substantivo/verbo",
+      "lesson": 1,
+      "exampleEn": "The murder was in all the newspapers.",
+      "examplePt": "O assassinato estava em todos os jornais."
+    },
+    {
+      "en": "arrest",
+      "pt": "prender; prisão",
+      "ipa": "/əˈrɛst/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "The police arrested a man an hour ago.",
+      "examplePt": "A polícia prendeu um homem há uma hora."
+    },
+    {
+      "en": "investigate",
+      "pt": "investigar",
+      "ipa": "/ɪnˈvɛstɪɡeɪt/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "The police are investigating the robbery.",
+      "examplePt": "A polícia está investigando o assalto."
+    },
+    {
+      "en": "court",
+      "pt": "tribunal",
+      "ipa": "/kɔrt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The judge listened to the witness in court.",
+      "examplePt": "O juiz ouviu a testemunha no tribunal."
+    },
+    {
+      "en": "judge",
+      "pt": "juiz; julgar",
+      "ipa": "/dʒʌdʒ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The judge listened to the witness.",
+      "examplePt": "O juiz ouviu a testemunha."
+    },
+    {
+      "en": "jury",
+      "pt": "júri",
+      "ipa": "/ˈdʒʊri/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The jury decided that the man was innocent.",
+      "examplePt": "O júri decidiu que o homem era inocente."
+    },
+    {
+      "en": "trial",
+      "pt": "julgamento",
+      "ipa": "/ˈtraɪəl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The trial will begin next week.",
+      "examplePt": "O julgamento começará na semana que vem."
+    },
+    {
+      "en": "guilty",
+      "pt": "culpado",
+      "ipa": "/ˈɡɪlti/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "The jury decided he was guilty.",
+      "examplePt": "O júri decidiu que ele era culpado."
+    },
+    {
+      "en": "innocent",
+      "pt": "inocente",
+      "ipa": "/ˈɪnəsənt/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "He is innocent until proven guilty.",
+      "examplePt": "Ele é inocente até prova em contrário."
+    },
+    {
+      "en": "charge",
+      "pt": "acusar formalmente; acusação",
+      "ipa": "/tʃɑrdʒ/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "She was charged with theft.",
+      "examplePt": "Ela foi acusada formalmente de furto.",
+      "note": "charge someone with a crime"
+    },
+    {
+      "en": "accuse",
+      "pt": "acusar",
+      "ipa": "/əˈkjuz/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "He was accused of robbery.",
+      "examplePt": "Ele foi acusado de assalto.",
+      "note": "accuse someone of a crime"
+    },
+    {
+      "en": "sentence",
+      "pt": "sentença, pena; condenar",
+      "ipa": "/ˈsɛntəns/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "He received a sentence of five years in prison.",
+      "examplePt": "Ele recebeu uma pena de cinco anos de prisão.",
+      "note": "sentence someone to + tempo; também significa frase"
+    },
+    {
+      "en": "prison",
+      "pt": "prisão",
+      "ipa": "/ˈprɪzən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The criminal was sentenced to five years in prison.",
+      "examplePt": "O criminoso foi condenado a cinco anos de prisão."
+    },
+    {
+      "en": "is said to",
+      "pt": "dizem que, afirma-se que",
+      "ipa": "/ɪz sɛd tə/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "The suspect is said to be in another city.",
+      "examplePt": "Dizem que o suspeito está em outra cidade.",
+      "note": "passiva de reporte: is said to + infinitivo"
+    },
+    {
+      "en": "is believed to",
+      "pt": "acredita-se que",
+      "ipa": "/ɪz bɪˈlivd tə/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "The money is believed to be in the house.",
+      "examplePt": "Acredita-se que o dinheiro esteja na casa.",
+      "note": "passado: is believed to have left"
+    },
+    {
+      "en": "is reported to",
+      "pt": "relata-se que, segundo relatos",
+      "ipa": "/ɪz rɪˈpɔrtɪd tə/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "The victim is reported to be safe.",
+      "examplePt": "Segundo relatos, a vítima está segura."
+    },
+    {
+      "en": "allegedly",
+      "pt": "supostamente, alegadamente",
+      "ipa": "/əˈlɛdʒɪdli/",
+      "pos": "advérbio",
+      "lesson": 3,
+      "exampleEn": "He allegedly took the money from the bank.",
+      "examplePt": "Ele supostamente pegou o dinheiro do banco."
+    },
+    {
+      "en": "according to",
+      "pt": "segundo, de acordo com",
+      "ipa": "/əˈkɔrdɪŋ tə/",
+      "pos": "preposição",
+      "lesson": 3,
+      "exampleEn": "According to officials, the trial will begin next week.",
+      "examplePt": "Segundo as autoridades, o julgamento começará na semana que vem."
+    },
+    {
+      "en": "source",
+      "pt": "fonte",
+      "ipa": "/sɔrs/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The journalist protected her source.",
+      "examplePt": "A jornalista protegeu a sua fonte."
+    },
+    {
+      "en": "official",
+      "pt": "autoridade; oficial",
+      "ipa": "/əˈfɪʃəl/",
+      "pos": "substantivo/adjetivo",
+      "lesson": 3,
+      "exampleEn": "According to officials, the victim is safe.",
+      "examplePt": "Segundo as autoridades, a vítima está segura."
+    },
+    {
+      "en": "statement",
+      "pt": "declaração, comunicado",
+      "ipa": "/ˈsteɪtmənt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Police released a statement about the arrest.",
+      "examplePt": "A polícia divulgou um comunicado sobre a prisão."
+    },
+    {
+      "en": "deny",
+      "pt": "negar",
+      "ipa": "/dɪˈnaɪ/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "The man denied the crime.",
+      "examplePt": "O homem negou o crime.",
+      "note": "passado: denied"
+    },
+    {
+      "en": "admit",
+      "pt": "admitir",
+      "ipa": "/ədˈmɪt/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "She admitted the theft to the police.",
+      "examplePt": "Ela admitiu o furto para a polícia.",
+      "note": "passado: admitted"
+    },
+    {
+      "en": "release",
+      "pt": "divulgar; liberar",
+      "ipa": "/rɪˈlis/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Police released a statement about the arrest.",
+      "examplePt": "A polícia divulgou um comunicado sobre a prisão.",
+      "note": "release a statement; release a suspect"
+    }
+  ],
+  "dialogue": {
+    "title": "A notícia do assalto",
+    "setting": "Maya e Ana leem a notícia de um assalto a banco perto do escritório e acompanham as atualizações.",
+    "lines": [
+      {
+        "speaker": "Maya",
+        "en": "Ana, did you read the headline in the newspaper this morning? It was breaking news on every channel.",
+        "pt": "Ana, você leu a manchete no jornal esta manhã? Era notícia de última hora em todos os canais."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Yes. There was a robbery at the bank near my office, and a tabloid already published a fake news story about it.",
+        "pt": "Sim. Houve um assalto no banco perto do meu escritório, e um tabloide já publicou uma notícia falsa sobre isso."
+      },
+      {
+        "speaker": "Maya",
+        "en": "According to officials, the suspect is said to have left the city in a blue car. Reportedly, he was alone.",
+        "pt": "Segundo as autoridades, dizem que o suspeito saiu da cidade em um carro azul. Segundo relatos, ele estava sozinho."
+      },
+      {
+        "speaker": "Ana",
+        "en": "A witness took a photo with her phone and called the police. She later became an interviewee on the evening news.",
+        "pt": "Uma testemunha tirou uma foto com o celular e ligou para a polícia. Depois, ela virou entrevistada no jornal da noite."
+      },
+      {
+        "speaker": "Maya",
+        "en": "The victim is in the hospital, but she is safe now. Her family asked every follower online to stop sharing her address.",
+        "pt": "A vítima está no hospital, mas está segura agora. A família dela pediu a cada seguidor online para parar de compartilhar o endereço dela."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Good. The report says the money is believed to be in a house in our neighborhood, so misinformation can really hurt people.",
+        "pt": "Que bom. A reportagem diz que se acredita que o dinheiro esteja em uma casa no nosso bairro, então a desinformação pode realmente prejudicar as pessoas."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Wait, there is an update. The police arrested a man an hour ago, and the arrest was shown in a live stream.",
+        "pt": "Espera, tem uma atualização. A polícia prendeu um homem há uma hora, e a prisão foi mostrada numa transmissão ao vivo."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Is he guilty? Did he admit the crime or deny it?",
+        "pt": "Ele é culpado? Ele admitiu o crime ou negou?"
+      },
+      {
+        "speaker": "Maya",
+        "en": "We don't know. He denied the crime, and he will go to court next week. It is forbidden to publish his photo before the trial.",
+        "pt": "Não sabemos. Ele negou o crime, e ele irá ao tribunal na semana que vem. É proibido publicar a foto dele antes do julgamento."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Right. He is innocent until proven guilty. A comment online is not evidence.",
+        "pt": "Isso. Ele é inocente até prova em contrário. Um comentário online não é evidência."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Exactly. Let's read the article together over coffee on Monday and check what is allowed in a fair report.",
+        "pt": "Exatamente. Vamos ler o artigo juntas tomando um café na segunda-feira e verificar o que é permitido numa reportagem justa."
+      }
+    ]
+  }
+}

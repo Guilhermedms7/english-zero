@@ -7,54 +7,49 @@
   "dialogue": {
     "lines": [
       {
+        "speaker": "Maya",
         "en": "Would you like to go to the park on Saturday?",
-        "pt": "Vocês gostariam de ir ao parque no sábado?",
-        "speaker": "Maya"
+        "pt": "Você gostaria de ir ao parque no sábado?"
       },
       {
-        "en": "I'd love to! What time?",
-        "pt": "Eu adoraria! Que horas?",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "I'd love to! What time? I can bring sandwiches and juice.",
+        "pt": "Adoraria! Que horas? Posso levar sanduíches e suco."
       },
       {
+        "speaker": "Maya",
         "en": "At ten. But it might rain in the afternoon.",
-        "pt": "Às dez. Mas talvez chova à tarde.",
-        "speaker": "Maya"
+        "pt": "Às dez. Mas talvez chova à tarde."
       },
       {
-        "en": "Maybe we can go in the morning and have lunch there.",
-        "pt": "Talvez a gente possa ir de manhã e almoçar lá.",
-        "speaker": "Tom"
+        "speaker": "Tom",
+        "en": "Maybe we can go in the morning and have a picnic there.",
+        "pt": "Talvez a gente possa ir de manhã e fazer um piquenique lá."
       },
       {
-        "en": "Good suggestion. Could you bring your ball, Tom?",
-        "pt": "Boa sugestão. Você poderia trazer sua bola, Tom?",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Good suggestion. Could you bring your guitar, Tom?",
+        "pt": "Boa sugestão. Você poderia trazer seu violão, Tom?"
       },
       {
-        "en": "Of course. Ana, can I borrow your camera?",
-        "pt": "Claro. Ana, posso pegar sua câmera emprestada?",
-        "speaker": "Tom"
+        "speaker": "Tom",
+        "en": "Of course. Ana, can I borrow your phone? I want to take photos.",
+        "pt": "Claro. Ana, posso pegar seu telefone emprestado? Quero tirar fotos."
       },
       {
-        "en": "Sure. I'd rather take photos with my phone anyway.",
-        "pt": "Claro. Prefiro tirar fotos com meu celular mesmo.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Sure. Maya, do you mind if I invite my brother too?",
+        "pt": "Claro. Maya, você se importa se eu convidar meu irmão também?"
       },
       {
-        "en": "Great! Do you mind if I invite my sister too?",
-        "pt": "Ótimo! Vocês se importam se eu convidar minha irmã também?",
-        "speaker": "Maya"
+        "speaker": "Maya",
+        "en": "No, not at all. Bring him along! He can play soccer with us.",
+        "pt": "Não, nem um pouco. Traga ele junto! Ele pode jogar futebol com a gente."
       },
       {
-        "en": "No, not at all. Bring her along!",
-        "pt": "Não, de jeito nenhum. Traz ela junto!",
-        "speaker": "Tom"
-      },
-      {
-        "en": "Perfect. See you both on Saturday at ten.",
-        "pt": "Perfeito. Vejo vocês dois no sábado às dez.",
-        "speaker": "Ana"
+        "speaker": "Tom",
+        "en": "Perfect. See you both on Saturday at ten. I might take the bus.",
+        "pt": "Perfeito. Vejo vocês dois no sábado às dez. Talvez eu pegue o ônibus."
       }
     ],
     "setting": "Depois da aula, Maya convida Ana e Tom para um passeio.",
@@ -200,8 +195,8 @@
           "pt": "Você se importa se eu fechar a porta?"
         },
         {
-          "en": "Can I borrow your dictionary for a moment?",
-          "pt": "Posso pegar seu dicionário emprestado por um momento?"
+          "en": "Can I borrow your pen for a moment?",
+          "pt": "Posso pegar sua caneta emprestada por um momento?"
         },
         {
           "en": "Could you lend me a pen, please?",

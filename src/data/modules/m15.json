@@ -7,59 +7,64 @@
   "dialogue": {
     "lines": [
       {
+        "speaker": "Ms. Carter",
         "en": "Ana, you were absent yesterday. Where were you?",
-        "pt": "Ana, você faltou ontem. Onde você estava?",
-        "speaker": "Ms. Carter"
+        "pt": "Ana, você faltou ontem. Onde você estava?"
       },
       {
-        "en": "I was at home. I was sick last night.",
-        "pt": "Eu estava em casa. Eu estava doente ontem à noite.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "I was at home. I was sick and tired last night.",
+        "pt": "Eu estava em casa. Eu estava doente e cansada ontem à noite."
       },
       {
+        "speaker": "Ms. Carter",
         "en": "Oh, I'm sorry. How do you feel today?",
-        "pt": "Ah, sinto muito. Como você se sente hoje?",
-        "speaker": "Ms. Carter"
+        "pt": "Ah, sinto muito. Como você se sente hoje?"
       },
       {
-        "en": "I feel fine today, thank you.",
-        "pt": "Estou me sentindo bem hoje, obrigada.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "I feel fine today, thank you. The hot soup and tea were good.",
+        "pt": "Estou me sentindo bem hoje, obrigada. A sopa e o chá quentes estavam bons."
       },
       {
+        "speaker": "Tom",
         "en": "Yesterday was Maya's birthday. There was a party at her house.",
-        "pt": "Ontem foi o aniversário da Maya. Houve uma festa na casa dela.",
-        "speaker": "Tom"
+        "pt": "Ontem foi o aniversário da Maya. Houve uma festa na casa dela."
       },
       {
+        "speaker": "Ana",
         "en": "Really? How was the party?",
-        "pt": "Sério? Como foi a festa?",
-        "speaker": "Ana"
+        "pt": "Sério? Como foi a festa?"
       },
       {
-        "en": "It was fun! There were ten friends there.",
-        "pt": "Foi divertida! Havia dez amigos lá.",
-        "speaker": "Maya"
+        "speaker": "Maya",
+        "en": "It was fun! There were ten friends, and there was cake, pizza and juice.",
+        "pt": "Foi divertida! Havia dez amigos, e tinha bolo, pizza e suco."
       },
       {
+        "speaker": "Tom",
+        "en": "Maya was in a red dress, and the weather was sunny and warm.",
+        "pt": "A Maya estava de vestido vermelho, e o tempo estava ensolarado e agradável."
+      },
+      {
+        "speaker": "Ana",
         "en": "I was sad at home. Happy birthday, Maya!",
-        "pt": "Eu estava triste em casa. Feliz aniversário, Maya!",
-        "speaker": "Ana"
+        "pt": "Eu estava triste em casa. Feliz aniversário, Maya!"
       },
       {
+        "speaker": "Maya",
         "en": "Thank you! When is your birthday, Ana?",
-        "pt": "Obrigada! Quando é seu aniversário, Ana?",
-        "speaker": "Maya"
+        "pt": "Obrigada! Quando é seu aniversário, Ana?"
       },
       {
+        "speaker": "Ana",
         "en": "It's on June third. I was born in 2001.",
-        "pt": "É em 3 de junho. Nasci em 2002.",
-        "speaker": "Ana"
+        "pt": "É em 3 de junho. Nasci em 2001."
       },
       {
-        "en": "June third? That's in summer here. Perfect for a party!",
-        "pt": "3 de junho? Isso é no verão aqui. Perfeito para uma festa!",
-        "speaker": "Tom"
+        "speaker": "Tom",
+        "en": "June third? That's in summer here. Perfect for a party in the park!",
+        "pt": "3 de junho? Isso é no verão aqui. Perfeito para uma festa no parque!"
       }
     ],
     "setting": "Ana faltou à aula ontem. Hoje, Ms. Carter e os amigos querem saber o que aconteceu.",
@@ -123,8 +128,8 @@
           "pt": "A Ana estava doente ontem à noite."
         },
         {
-          "en": "They were at the park.",
-          "pt": "Eles estavam no parque."
+          "en": "They were at the park in their jackets.",
+          "pt": "Eles estavam no parque com suas jaquetas."
         },
         {
           "en": "It was cold and rainy yesterday.",
@@ -211,13 +216,17 @@
         {
           "en": "Was there an exam yesterday? — No, there wasn't.",
           "pt": "Teve prova ontem? — Não, não teve."
+        },
+        {
+          "en": "There was hot tea and soup at home.",
+          "pt": "Havia chá quente e sopa em casa."
         }
       ],
       "focus": "was/were em perguntas · there was/were",
       "theory": [
         "Para perguntar sobre ontem, inverta was/were com o sujeito, como você fazia com am/is/are: Were you at home yesterday? (Você estava em casa ontem?) · Was Ana in class? (A Ana estava na aula?) · Where were you last night? (Onde você estava ontem à noite?) · How was the party? (Como foi a festa?) As respostas curtas seguem o padrão: Yes, I was. / No, I wasn't. · Yes, she was. / No, she wasn't.",
         "O there is/are que você conhece (módulo 4) também ganha passado: there was (havia/tinha, singular) e there were (havia/tinha, plural). There was a party at Maya's house. (Houve uma festa na casa da Maya.) · There were ten students in class. (Havia dez alunos na aula.) · Was there a test yesterday? (Teve prova ontem?) — No, there wasn't. (Não, não teve.)",
-        "Com isso, você já conta um pedacinho de ontem: Yesterday was my birthday. There was a party at my house. Tom and Maya were there. The cake was delicious and I was very happy. (Ontem foi meu aniversário. Houve uma festa na minha casa. O Tom e a Maya estavam lá. O bolo estava delicioso e eu estava muito feliz.) Só com was/were você já narra o cenário inteiro."
+        "Com isso, você já conta um pedacinho de ontem: Yesterday was my birthday. There was a party at my house. Tom and Maya were there. The cake and the soup were delicious and I was very happy. (Ontem foi meu aniversário. Houve uma festa na minha casa. O Tom e a Maya estavam lá. O bolo e a sopa estavam deliciosos e eu estava muito feliz.) Só com was/were você já narra o cenário inteiro."
       ],
       "tip": {
         "text": "Resposta curta repete o verbo da pergunta: Were you…? → Yes, I was. Was she…? → No, she wasn't. Nunca responda só \"Yes\" seco para um estranho — a resposta curta completa soa educada e é fácil: Yes, I was. / No, I wasn't.",
@@ -289,6 +298,10 @@
         {
           "en": "January is the first month of the year.",
           "pt": "Janeiro é o primeiro mês do ano."
+        },
+        {
+          "en": "It was cold and rainy on my birthday.",
+          "pt": "Estava frio e chuvoso no meu aniversário."
         }
       ],
       "focus": "ordinais 1st–31st · on May 5th · I was born in…",

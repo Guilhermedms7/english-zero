@@ -1,0 +1,594 @@
+{
+  "id": "m65",
+  "section": "B2",
+  "number": 65,
+  "title": "Deve ter sido…",
+  "subtitle": "Modais perfeitos: dedução e arrependimento sobre o passado",
+  "goal": "Deduzir o que provavelmente aconteceu e avaliar o que deveria ou poderia ter sido feito.",
+  "canDo": [
+    "Uso must have / can't have para conclusões fortes sobre o passado",
+    "Uso might/may/could have para possibilidades passadas",
+    "Uso should have para crítica e arrependimento",
+    "Distingo dedução de arrependimento pelo contexto"
+  ],
+  "icon": "🔎",
+  "lessons": [
+    {
+      "title": "Conclusão forte: must have e can't have",
+      "focus": "must have done · can't have done",
+      "theory": [
+        "No M47 você deduziu sobre o presente: She must be tired. He can't be at home. Para deduzir sobre o passado, acrescente have + particípio: She must have forgotten the meeting (quase certeza de que esqueceu). He can't have seen my message (é impossível que tenha visto). A estrutura é modal + have + particípio, igual à do third conditional.",
+        "Must have expressa conclusão lógica forte a partir de evidências: The ground is wet. It must have rained. Can't have é o espelho negativo: She can't have taken the train; her car is here. Repare que a negativa de must have, nesse sentido de dedução, é can't have — não mustn't have, que não se usa assim.",
+        "Na fala, must have vira um som rápido, 'must-uv', e can't have também contrai. Na escrita, mantenha have por extenso. E atenção: have aqui não é posse nem tempo verbal comum; é a peça que joga a dedução para o passado."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "'Ele deve ter esquecido' é He must have forgotten — não 'He must had forgotten' nem 'He must to forget'. Depois do modal, have fica na forma base e o particípio fecha a frase."
+      },
+      "examples": [
+        {
+          "en": "She must have missed her departure; her boarding pass is still here.",
+          "pt": "Ela deve ter perdido a partida; o cartão de embarque dela ainda está aqui."
+        },
+        {
+          "en": "They can't have gone to check out; their checked bag is still at reception.",
+          "pt": "Eles não podem ter ido fazer o check-out; a mala despachada deles ainda está na recepção."
+        },
+        {
+          "en": "The traveler must have taken the shuttle to the terminal.",
+          "pt": "O viajante deve ter pegado o ônibus de traslado para o terminal."
+        },
+        {
+          "en": "You must have been stranded overseas during the layover.",
+          "pt": "Você deve ter ficado preso no exterior durante a conexão."
+        },
+        {
+          "en": "They can't have decided to get on that plane; their carry-on is still here.",
+          "pt": "Eles não podem ter decidido embarcar naquele avião; a bagagem de mão deles ainda está aqui."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: The lights are off. They ___ gone home.",
+          "options": [
+            "must",
+            "must to",
+            "must have"
+          ],
+          "answer": 2,
+          "explanation": "Dedução sobre o passado: must have + particípio."
+        },
+        {
+          "prompt": "Qual frase expressa impossibilidade no passado?",
+          "options": [
+            "She must have called you.",
+            "She can't have called you; her phone is here.",
+            "She should call you."
+          ],
+          "answer": 1,
+          "explanation": "Can't have indica que aquilo não pode ter acontecido."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela deve ter esquecido a reunião.",
+            "Ela esqueceu de marcar a reunião amanhã.",
+            "Ela não quer ir à reunião."
+          ],
+          "answer": 0,
+          "explanation": "Must have forgotten é conclusão forte sobre o passado.",
+          "audio": "She must have forgotten the meeting."
+        },
+        {
+          "prompt": "Complete: He ___ seen the email; he replied to it.",
+          "options": [
+            "must have",
+            "should",
+            "can't have"
+          ],
+          "answer": 0,
+          "explanation": "Se ele respondeu, a conclusão é que ele deve ter visto: must have seen."
+        }
+      ]
+    },
+    {
+      "title": "Possibilidade: might, may e could have",
+      "focus": "might have done · could have done",
+      "theory": [
+        "Quando a evidência não fecha a questão, usamos might have, may have ou could have para possibilidades passadas: I can't find my keys. I might have left them at the office. She may have taken the earlier train. As três são parecidas; might e may soam um pouco mais cautelosos, could um pouco mais aberto.",
+        "Could have também aparece no sentido de oportunidade perdida, que você viu no M61: We could have won, but we made mistakes. O contexto decide: com evidências e dúvida, é possibilidade; com 'mas não fizemos', é chance perdida. Compare: He could have called (talvez ligou / ele tinha a chance de ligar).",
+        "Para negar a possibilidade, usamos might not have / may not have: She might not have received the invitation. Já couldn't have é mais forte: impossibilidade ou, em outro contexto, 'não teria conseguido': I couldn't have done it without you."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "Escala de certeza sobre o passado: must have (quase certo que sim) → might/may/could have (talvez) → can't have (quase certo que não). Escolha conforme a evidência, não conforme o desejo."
+      },
+      "examples": [
+        {
+          "en": "I might have left my key card at the front desk.",
+          "pt": "Talvez eu tenha deixado meu cartão-chave na recepção."
+        },
+        {
+          "en": "She may have asked for a window seat or an upgrade.",
+          "pt": "Talvez ela tenha pedido um assento na janela ou um upgrade."
+        },
+        {
+          "en": "We could have chosen to reserve a double room instead of a single room.",
+          "pt": "Poderíamos ter escolhido reservar um quarto duplo em vez de um quarto de solteiro."
+        },
+        {
+          "en": "She might not have received the voucher for the cancellation.",
+          "pt": "Talvez ela não tenha recebido o voucher pelo cancelamento."
+        },
+        {
+          "en": "The flight attendant might have taken your bag to the lost and found.",
+          "pt": "A comissária de bordo talvez tenha levado sua bolsa para os achados e perdidos."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: I can't find my phone. I ___ left it in the car.",
+          "options": [
+            "will",
+            "might have",
+            "must to"
+          ],
+          "answer": 1,
+          "explanation": "Possibilidade passada sem certeza: might have left."
+        },
+        {
+          "prompt": "Qual frase fala de oportunidade perdida?",
+          "options": [
+            "We must have taken a taxi.",
+            "We take a taxi every day.",
+            "We could have taken a taxi, but we walked."
+          ],
+          "answer": 2,
+          "explanation": "Could have + 'but we walked' mostra a chance não aproveitada."
+        },
+        {
+          "prompt": "Ouça e escolha a frase que você ouviu.",
+          "options": [
+            "She may have taken the earlier train.",
+            "She takes the train daily.",
+            "She will take the train."
+          ],
+          "answer": 0,
+          "explanation": "May have taken expressa possibilidade no passado.",
+          "audio": "She may have taken the earlier train."
+        },
+        {
+          "prompt": "Complete: She ___ received the invitation; she said she never saw it.",
+          "options": [
+            "can't to",
+            "might not have",
+            "must have"
+          ],
+          "answer": 1,
+          "explanation": "Ela nunca viu o convite: talvez não o tenha recebido — might not have received."
+        }
+      ]
+    },
+    {
+      "title": "Crítica e arrependimento: should have",
+      "focus": "should have done · shouldn't have done",
+      "theory": [
+        "Should have + particípio avalia o passado: diz o que seria certo, sábio ou esperado — mas não aconteceu. You should have called me (você não ligou; eu critico ou lamento). I should have studied more (arrependimento). É o parceiro natural do third conditional e do wish + past perfect.",
+        "A negativa critica o que foi feito: You shouldn't have said that. We shouldn't have left so late. O tom varia do conselho carinhoso à bronca; com outras pessoas, suavize: Maybe you should have checked first soa bem melhor que um should have seco apontando o dedo.",
+        "Não confunda os três vizinhos: should have (avaliação/arrependimento), could have (possibilidade ou chance perdida) e must have (conclusão lógica). A mesma cena rende as três: He should have left earlier (crítica). He could have taken a taxi (chance). He must have missed the bus (dedução)."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Should have não é 'deveria' de presente: 'You should call her' aconselha agora; 'You should have called her' olha para trás. O have é o que muda o tempo da avaliação."
+      },
+      "examples": [
+        {
+          "en": "You should have asked at the information desk about the arrival time.",
+          "pt": "Você deveria ter perguntado no balcão de informações sobre o horário de chegada."
+        },
+        {
+          "en": "I should have made a reservation before the hotel got full.",
+          "pt": "Eu deveria ter feito uma reserva antes de o hotel lotar."
+        },
+        {
+          "en": "You should have made a complaint about the dirty room and the leaking shower.",
+          "pt": "Você deveria ter feito uma reclamação sobre o quarto sujo e o chuveiro vazando."
+        },
+        {
+          "en": "We should have waited nearby, not on the cold platform.",
+          "pt": "Deveríamos ter esperado por perto, não na plataforma fria."
+        },
+        {
+          "en": "Maybe you should have asked housekeeping for hot water and help with the Wi-Fi.",
+          "pt": "Talvez você devesse ter pedido à equipe de limpeza água quente e ajuda com o Wi-Fi."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: I ___ brought an umbrella. Now I'm wet!",
+          "options": [
+            "should have",
+            "must to",
+            "will"
+          ],
+          "answer": 0,
+          "explanation": "Arrependimento sobre o passado: should have brought."
+        },
+        {
+          "prompt": "Qual frase é uma crítica ao que foi feito?",
+          "options": [
+            "You might spend a lot.",
+            "You shouldn't have spent so much.",
+            "You must have spent a lot."
+          ],
+          "answer": 1,
+          "explanation": "Shouldn't have critica uma ação passada."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Você deve me ligar amanhã.",
+            "Você me ligou ontem.",
+            "Você deveria ter me ligado."
+          ],
+          "answer": 2,
+          "explanation": "Should have called avalia o passado.",
+          "audio": "You should have called me."
+        },
+        {
+          "prompt": "Complete: He ___ left earlier; the traffic was terrible.",
+          "options": [
+            "can't have",
+            "might to",
+            "should have"
+          ],
+          "answer": 2,
+          "explanation": "Avaliação do que seria certo: should have left earlier."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "indication",
+      "pt": "indício, sinal",
+      "ipa": "/ˌɪndəˈkeɪʃən/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The indication is clear.",
+      "examplePt": "O indício é claro."
+    },
+    {
+      "en": "clue",
+      "pt": "pista, dica",
+      "ipa": "/klu/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "That clue helped us a lot.",
+      "examplePt": "Aquela pista nos ajudou muito."
+    },
+    {
+      "en": "proof",
+      "pt": "prova (comprovação)",
+      "ipa": "/pruf/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Do you have proof of payment?",
+      "examplePt": "Você tem comprovante de pagamento?"
+    },
+    {
+      "en": "gut feeling",
+      "pt": "intuição, pressentimento",
+      "ipa": "/ɡʌt ˈfilɪŋ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "I have a gut feeling he forgot.",
+      "examplePt": "Tenho a intuição de que ele esqueceu."
+    },
+    {
+      "en": "suspicion",
+      "pt": "suspeita",
+      "ipa": "/səˈspɪʃən/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "My suspicion was correct.",
+      "examplePt": "Minha suspeita estava correta."
+    },
+    {
+      "en": "obvious",
+      "pt": "óbvio",
+      "ipa": "/ˈɑbviəs/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "The answer is obvious.",
+      "examplePt": "A resposta é óbvia."
+    },
+    {
+      "en": "obviously",
+      "pt": "obviamente",
+      "ipa": "/ˈɑbviəsli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "Obviously, she was tired.",
+      "examplePt": "Obviamente, ela estava cansada."
+    },
+    {
+      "en": "seemingly",
+      "pt": "aparentemente",
+      "ipa": "/ˈsimɪŋli/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "Seemingly, the store closed early.",
+      "examplePt": "Aparentemente, a loja fechou mais cedo."
+    },
+    {
+      "en": "in all likelihood",
+      "pt": "com toda a probabilidade",
+      "ipa": "/ɪn ɔl ˈlaɪkliˌhʊd/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "In all likelihood, he is on his way.",
+      "examplePt": "Com toda a probabilidade, ele está a caminho."
+    },
+    {
+      "en": "draw a conclusion",
+      "pt": "tirar uma conclusão",
+      "ipa": "/drɔ ə kənˈkluʒən/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "We drew the conclusion she was right.",
+      "examplePt": "Tiramos a conclusão de que ela estava certa."
+    },
+    {
+      "en": "assumption",
+      "pt": "suposição, pressuposto",
+      "ipa": "/əˈsʌmpʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Don't make assumptions.",
+      "examplePt": "Não faça suposições."
+    },
+    {
+      "en": "assume",
+      "pt": "supor, presumir",
+      "ipa": "/əˈsum/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "I assume you know the way.",
+      "examplePt": "Presumo que você saiba o caminho."
+    },
+    {
+      "en": "deduce",
+      "pt": "deduzir",
+      "ipa": "/dɪˈdus/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "We can deduce the answer from the text.",
+      "examplePt": "Podemos deduzir a resposta do texto."
+    },
+    {
+      "en": "deduction",
+      "pt": "dedução",
+      "ipa": "/dɪˈdʌkʃən/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "That was a smart deduction.",
+      "examplePt": "Aquela foi uma dedução inteligente."
+    },
+    {
+      "en": "logical",
+      "pt": "lógico",
+      "ipa": "/ˈlɑdʒɪkəl/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "It's the logical explanation.",
+      "examplePt": "É a explicação lógica."
+    },
+    {
+      "en": "plausible",
+      "pt": "plausível",
+      "ipa": "/ˈplɔzəbəl/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "That's a plausible explanation.",
+      "examplePt": "Essa é uma explicação plausível."
+    },
+    {
+      "en": "explanation",
+      "pt": "explicação",
+      "ipa": "/ˌɛkspləˈneɪʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "There must be an explanation.",
+      "examplePt": "Deve haver uma explicação."
+    },
+    {
+      "en": "fail to notice",
+      "pt": "não perceber, deixar passar",
+      "ipa": "/feɪl tu ˈnoʊtɪs/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "I failed to notice that detail.",
+      "examplePt": "Eu não percebi aquele detalhe."
+    },
+    {
+      "en": "misplace",
+      "pt": "perder (não lembrar onde pôs)",
+      "ipa": "/ˌmɪsˈpleɪs/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "I misplaced my glasses again.",
+      "examplePt": "Perdi meus óculos de novo."
+    },
+    {
+      "en": "leave behind",
+      "pt": "deixar para trás, esquecer (algo)",
+      "ipa": "/liv bɪˈhaɪnd/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "Don't leave your bag behind.",
+      "examplePt": "Não deixe sua bolsa para trás."
+    },
+    {
+      "en": "unlock",
+      "pt": "destrancar, desbloquear",
+      "ipa": "/ʌnˈlɑk/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "She unlocked her phone.",
+      "examplePt": "Ela desbloqueou o celular dela."
+    },
+    {
+      "en": "alarm",
+      "pt": "alarme; despertador",
+      "ipa": "/əˈlɑrm/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "My alarm didn't ring.",
+      "examplePt": "Meu despertador não tocou."
+    },
+    {
+      "en": "exhausted",
+      "pt": "exausto",
+      "ipa": "/ɪɡˈzɔstɪd/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "After the trip, we were exhausted.",
+      "examplePt": "Depois da viagem, estávamos exaustos."
+    },
+    {
+      "en": "oversleep",
+      "pt": "dormir demais, perder a hora",
+      "ipa": "/ˌoʊvərˈslip/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "I overslept and missed the bus.",
+      "examplePt": "Dormi demais e perdi o ônibus.",
+      "note": "passado: overslept"
+    },
+    {
+      "en": "careless",
+      "pt": "descuidado",
+      "ipa": "/ˈkɛrləs/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "That was a careless mistake.",
+      "examplePt": "Aquilo foi um erro descuidado."
+    },
+    {
+      "en": "thoughtful",
+      "pt": "atencioso, ponderado",
+      "ipa": "/ˈθɔtfəl/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "It was thoughtful of you to call.",
+      "examplePt": "Foi atencioso da sua parte ligar."
+    },
+    {
+      "en": "prepared",
+      "pt": "preparado",
+      "ipa": "/prɪˈpɛrd/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "She was prepared for the interview.",
+      "examplePt": "Ela estava preparada para a entrevista."
+    },
+    {
+      "en": "unprepared",
+      "pt": "despreparado",
+      "ipa": "/ˌʌnprɪˈpɛrd/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "He felt unprepared for the test.",
+      "examplePt": "Ele se sentiu despreparado para a prova."
+    },
+    {
+      "en": "disapproval",
+      "pt": "desaprovação",
+      "ipa": "/ˌdɪsəˈpruvəl/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "She hid her disapproval well.",
+      "examplePt": "Ela escondeu bem a desaprovação dela."
+    },
+    {
+      "en": "pat on the back",
+      "pt": "elogio, reconhecimento",
+      "ipa": "/pæt ɑn ðə bæk/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "The team deserved a pat on the back.",
+      "examplePt": "A equipe merecia um reconhecimento."
+    },
+    {
+      "en": "backup plan",
+      "pt": "plano reserva",
+      "ipa": "/ˈbækʌp plæn/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Always have a backup plan.",
+      "examplePt": "Sempre tenha um plano reserva."
+    }
+  ],
+  "dialogue": {
+    "title": "Onde estão as chaves da Ana?",
+    "setting": "Ana, Tom e Maya tentam descobrir onde Ana deixou as chaves depois do almoço.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "I can't find my keys. I should have checked my bag before we left the restaurant.",
+        "pt": "Não encontro minhas chaves. Eu deveria ter conferido minha bolsa antes de sairmos do restaurante."
+      },
+      {
+        "speaker": "Tom",
+        "en": "You must have left them on the table. You were talking about the project during the whole lunch.",
+        "pt": "Você deve tê-las deixado na mesa. Você estava falando do projeto durante todo o almoço."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Or you might have put them in your coat pocket. Check your jacket first.",
+        "pt": "Ou talvez você as tenha colocado no bolso do casaco. Confira sua jaqueta primeiro."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Not here. I can't have lost them on the street; my bag was closed.",
+        "pt": "Não estão aqui. Não posso tê-las perdido na rua; minha bolsa estava fechada."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Call the restaurant. The server may have found them near our table.",
+        "pt": "Ligue para o restaurante. O atendente talvez as tenha encontrado perto da nossa mesa."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Good idea. And next time, we should have a backup plan: another key at my apartment.",
+        "pt": "Boa ideia. E da próxima vez, deveríamos ter um plano reserva: outra chave no meu apartamento."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Hello? Yes, Ana speaking. Oh, wonderful! You found my keys near the window.",
+        "pt": "Alô? Sim, é a Ana. Ah, maravilha! Vocês encontraram minhas chaves perto da janela."
+      },
+      {
+        "speaker": "Tom",
+        "en": "See? A logical deduction, a phone call, and no panic.",
+        "pt": "Viu? Uma dedução lógica, uma ligação e nada de pânico."
+      },
+      {
+        "speaker": "Maya",
+        "en": "You should have seen your face, Ana. You looked so worried!",
+        "pt": "Você deveria ter visto sua cara, Ana. Você parecia tão preocupada!"
+      },
+      {
+        "speaker": "Ana",
+        "en": "I know. Lesson learned: keys in the bag, bag closed, coffee after.",
+        "pt": "Eu sei. Lição aprendida: chaves na bolsa, bolsa fechada, café depois."
+      },
+      {
+        "speaker": "Tom",
+        "en": "And I will walk with you to get them. The restaurant is near the station.",
+        "pt": "E eu vou com você buscá-las. O restaurante fica perto da estação."
+      }
+    ]
+  }
+}

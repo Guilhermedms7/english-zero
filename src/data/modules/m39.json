@@ -13,13 +13,13 @@
         "speaker": "Ana"
       },
       {
-        "en": "Read the options first. They tell you what to listen for.",
-        "pt": "Leia as opções primeiro. Elas dizem o que você deve procurar ao escutar.",
+        "en": "Read the options first, and match each speaker with the correct option. They tell you what to listen for.",
+        "pt": "Leia as opções primeiro e ligue cada falante à opção correta. Elas dizem o que você deve procurar ao escutar.",
         "speaker": "Ms. Carter"
       },
       {
-        "en": "And the numbers! Thirteen and thirty always confuse me.",
-        "pt": "E os números! Treze e trinta sempre me confundem.",
+        "en": "And the numbers! Thirteen and thirty always confuse me. Prices too!",
+        "pt": "E os números! Treze e trinta sempre me confundem. Os preços também!",
         "speaker": "Tom"
       },
       {
@@ -28,33 +28,33 @@
         "speaker": "Ms. Carter"
       },
       {
-        "en": "What about the writing? My email is always too short.",
-        "pt": "E a escrita? Meu e-mail é sempre curto demais.",
+        "en": "What about the writing? My email to my friend is always too short.",
+        "pt": "E a escrita? Meu e-mail para minha amiga é sempre curto demais.",
         "speaker": "Ana"
       },
       {
-        "en": "Answer every point in the question, and use connectors: and, but, because, then.",
-        "pt": "Responda a todos os pontos da questão e use conectores: and, but, because, then.",
+        "en": "Answer every point, and use connectors: and, but, because, then. Check capital letters and your email address at the end.",
+        "pt": "Responda a todos os pontos e use conectores: and, but, because, then. Confira as letras maiúsculas e seu endereço de e-mail no fim.",
         "speaker": "Ms. Carter"
       },
       {
-        "en": "For the photo, I say what I see and what people are doing.",
-        "pt": "Para a foto, eu digo o que vejo e o que as pessoas estão fazendo.",
+        "en": "For the photo, I say what I see and what people are doing. My classmate practices with me after class.",
+        "pt": "Para a foto, eu digo o que vejo e o que as pessoas estão fazendo. Meu colega de turma pratica comigo depois da aula.",
         "speaker": "Tom"
       },
       {
-        "en": "Exactly. Simple, correct sentences. That is the key at this level.",
-        "pt": "Exatamente. Frases simples e corretas. Essa é a chave neste nível.",
+        "en": "Exactly. Simple, correct sentences. And in true or false, read every word in the notice or message.",
+        "pt": "Exatamente. Frases simples e corretas. E no verdadeiro ou falso, leia cada palavra do aviso ou da mensagem.",
         "speaker": "Ms. Carter"
       },
       {
-        "en": "I feel more confident now. Thank you!",
-        "pt": "Sinto-me mais confiante agora. Obrigada!",
+        "en": "I feel more confident now. I practiced at home yesterday with my brother. Thank you!",
+        "pt": "Sinto-me mais confiante agora. Pratiquei em casa ontem com meu irmão. Obrigada!",
         "speaker": "Ana"
       },
       {
-        "en": "You worked hard all year. Good luck tomorrow, both of you!",
-        "pt": "Vocês trabalharam duro o ano todo. Boa sorte amanhã, vocês dois!",
+        "en": "You worked hard all year, with your family and friends helping you. Good luck tomorrow, both of you!",
+        "pt": "Vocês trabalharam duro o ano todo, com a família e os amigos ajudando vocês. Boa sorte amanhã, vocês dois!",
         "speaker": "Ms. Carter"
       }
     ],
@@ -128,12 +128,16 @@
         {
           "en": "The museum is free for students on Sundays.",
           "pt": "O museu é grátis para estudantes aos domingos."
+        },
+        {
+          "en": "True or false: the museum is free for students on Sundays.",
+          "pt": "Verdadeiro ou falso: o museu é grátis para estudantes aos domingos."
         }
       ],
       "focus": "estratégia de leitura + questões estilo prova",
       "theory": [
         "Provas de nível A2 costumam ter leitura de avisos (signs/notices), anúncios (advertisements), e-mails curtos, mensagens e textos simples com perguntas de múltipla escolha. Este simulado é um treino inspirado nesse formato — não é uma prova oficial nem tem aval de nenhuma instituição.",
-        "Estratégia que funciona: leia primeiro a pergunta, depois procure no texto só a informação pedida (um horário, um preço, um lugar). Não traduza o texto inteiro. As palavras-chave (keywords) da pergunta geralmente aparecem no texto ou têm sinônimo próximo.",
+        "Estratégia que funciona: leia primeiro a pergunta, depois procure no texto só a informação pedida (um horário, um preço, um lugar). Não traduza o texto inteiro. As palavras-chave (keywords) da pergunta geralmente aparecem no texto ou têm sinônimo próximo. Dois formatos comuns de questão: match (ligar, corresponder — Match each heading with the correct paragraph) e true or false (verdadeiro ou falso — True or false: the library is closed on Sundays).",
         "Cuidado com distratores: as opções erradas costumam usar palavras do texto, mas com sentido trocado. Exemplo: o aviso diz 'The library closes at 6 on Fridays' e uma opção diz 'The library opens at 6 on Fridays' — a palavra 6 está lá, mas o sentido é outro. Títulos (headings) também ajudam: eles resumem cada parte do texto."
       ],
       "tip": {
@@ -209,12 +213,16 @@
         {
           "en": "The meeting moved to Friday morning.",
           "pt": "A reunião mudou para sexta de manhã."
+        },
+        {
+          "en": "Match each speaker with the correct option.",
+          "pt": "Ligue cada falante à opção correta."
         }
       ],
       "focus": "listening com perguntas de detalhe",
       "theory": [
         "Na parte de escuta de provas A2, você ouve conversas (conversations) curtas entre dois falantes (speakers) — loja, estação, telefone e responde sobre detalhes: horários, preços, lugares, planos. Normalmente o áudio toca duas vezes — use a primeira para entender a situação e a segunda para confirmar o detalhe.",
-        "Antes de ouvir, leia a pergunta (question) e as opções: elas dizem o que você deve procurar. Se as opções são horários, prepare o ouvido para números. Números são o detalhe mais cobrado — e o mais fácil de confundir: thirteen (13) × thirty (30), fifteen (15) × fifty (50).",
+        "Antes de ouvir, leia cada question (pergunta — palavra que você já conhece) e as opções: elas dizem o que você deve procurar. Se as opções são horários, prepare o ouvido para números. Números são o detalhe mais cobrado — e o mais fácil de confundir: thirteen (13) × thirty (30), fifteen (15) × fifty (50).",
         "Nem tudo que você ouve é a resposta: diálogos de prova costumam mencionar uma informação e depois corrigir. 'The train leaves at five… oh wait, at five thirty.' A resposta certa é a última informação, a corrigida. Preste atenção à voz (voice) de cada falante para saber quem diz o quê."
       ],
       "tip": {
@@ -287,13 +295,17 @@
         {
           "en": "In my free time, I like playing soccer with my friends.",
           "pt": "No meu tempo livre, gosto de jogar futebol com meus amigos."
+        },
+        {
+          "en": "Write your name and email address here, please.",
+          "pt": "Escreva seu nome e seu endereço de e-mail aqui, por favor."
         }
       ],
       "focus": "produção guiada estilo A2",
       "theory": [
-        "Na escrita de nível A2, duas tarefas são clássicas: um e-mail curto (cerca de 25 palavras ou mais) respondendo a um convite ou pedindo informação, e uma historinha curta (cerca de 35 palavras ou mais) a partir de três imagens. O que conta: responder a todos os pontos pedidos, frases simples e corretas, conectores (and, but, because, then). Faça um rascunho (draft) rápido e confira a ortografia (spelling) e a pontuação (punctuation) no fim.",
+        "Na escrita de nível A2, duas tarefas são clássicas: um e-mail curto (cerca de 25 palavras ou mais) respondendo a um convite ou pedindo informação, e uma historinha curta (cerca de 35 palavras ou mais) a partir de três imagens. O que conta: responder a todos os pontos pedidos, frases simples e corretas, conectores (and, but, because, then). Escreva primeiro sem parar e confira no fim a ortografia (spelling) e as letras maiúsculas (capital letters): nomes e começos de frase começam com capital letter. E confira seu endereço de e-mail (email address) antes de enviar.",
         "Modelo de e-mail: 'Hi Maya, Thank you for the invitation! I would love to come to your party on Saturday. Can I bring a cake? See you there! Ana.' Note a estrutura: cumprimento + agradecimento + resposta + pergunta ou detalhe + despedida.",
-        "Na fala, o formato típico é entrevista pessoal (nome, cidade, trabalho, hobbies, planos) e descrição de foto: diga o que vê (There is a family in a park), o que as pessoas estão fazendo (They are having a picnic) e um detalhe ou opinião (They look happy because the weather is sunny). Frases curtas e certas valem mais que frases longas com muitos erros."
+        "Na fala, o formato típico é entrevista pessoal (nome, cidade, trabalho, hobbies, planos) e descrição de foto: diga o que vê (There is a family in a park), o que as pessoas estão fazendo (They are having a picnic) e um detalhe ou opinião (They look happy because the weather is sunny). Frases curtas e certas valem mais que frases longas com muitos erros. Você pode treinar com um colega de turma (classmate): um faz as perguntas da entrevista e o outro responde, depois vocês trocam."
       ],
       "tip": {
         "text": "Escreva e fale só o que você sabe dizer com segurança. No nível A2, frase simples e correta ganha mais pontos que frase ambiciosa cheia de erros.",
@@ -470,13 +482,14 @@
       "pt": "conversa"
     },
     {
-      "en": "question",
-      "exampleEn": "Read the question before the text.",
-      "examplePt": "Leia a pergunta antes do texto.",
-      "ipa": "/ˈkwestʃən/",
-      "lesson": 2,
-      "pos": "substantivo",
-      "pt": "pergunta"
+      "en": "match",
+      "exampleEn": "Match each heading with the correct paragraph.",
+      "examplePt": "Ligue cada título ao parágrafo correto.",
+      "ipa": "/mætʃ/",
+      "lesson": 1,
+      "note": "também substantivo: partida/jogo (a soccer match)",
+      "pos": "verbo",
+      "pt": "ligar; corresponder"
     },
     {
       "en": "level",
@@ -533,22 +546,22 @@
       "pt": "descrição"
     },
     {
-      "en": "examiner",
-      "exampleEn": "The examiner asks you questions.",
-      "examplePt": "O examinador faz perguntas para você.",
-      "ipa": "/ɪɡˈzæmɪnər/",
-      "lesson": 3,
-      "pos": "substantivo",
-      "pt": "examinador"
+      "en": "true or false",
+      "exampleEn": "True or false: the library is closed on Sundays.",
+      "examplePt": "Verdadeiro ou falso: a biblioteca está fechada aos domingos.",
+      "ipa": "/ˌtruː ɔːr ˈfɔːls/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "verdadeiro ou falso"
     },
     {
-      "en": "candidate",
-      "exampleEn": "Each candidate answers questions.",
-      "examplePt": "Cada candidato responde perguntas.",
-      "ipa": "/ˈkændɪdət/",
+      "en": "classmate",
+      "exampleEn": "My classmate helps me with my homework.",
+      "examplePt": "Meu colega de turma me ajuda com a lição de casa.",
+      "ipa": "/ˈklæsmeɪt/",
       "lesson": 3,
       "pos": "substantivo",
-      "pt": "candidato"
+      "pt": "colega de turma"
     },
     {
       "en": "partner",
@@ -578,13 +591,14 @@
       "pt": "pontuação, nota"
     },
     {
-      "en": "draft",
-      "exampleEn": "Write a quick draft first.",
-      "examplePt": "Faça um rascunho rápido primeiro.",
-      "ipa": "/dræft/",
+      "en": "email address",
+      "exampleEn": "What is your email address?",
+      "examplePt": "Qual é o seu endereço de e-mail?",
+      "ipa": "/ˈiːmeɪl əˌdres/",
       "lesson": 3,
+      "note": "address sozinho é endereço (M33); com email, é o e-mail",
       "pos": "substantivo",
-      "pt": "rascunho"
+      "pt": "endereço de e-mail"
     },
     {
       "en": "spelling",
@@ -596,13 +610,13 @@
       "pt": "ortografia"
     },
     {
-      "en": "punctuation",
-      "exampleEn": "Good punctuation makes writing clear.",
-      "examplePt": "Boa pontuação deixa a escrita clara.",
-      "ipa": "/ˌpʌŋktʃuˈeɪʃən/",
+      "en": "capital letter",
+      "exampleEn": "Start with a capital letter: Ana, Brazil, Monday.",
+      "examplePt": "Comece com letra maiúscula: Ana, Brazil, Monday.",
+      "ipa": "/ˌkæpɪtəl ˈletər/",
       "lesson": 3,
       "pos": "substantivo",
-      "pt": "pontuação"
+      "pt": "letra maiúscula"
     }
   ]
 }

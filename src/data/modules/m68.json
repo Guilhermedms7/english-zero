@@ -1,0 +1,613 @@
+{
+  "id": "m68",
+  "section": "B2",
+  "number": 68,
+  "title": "Argumentar com estilo: conectores formais",
+  "subtitle": "However, nevertheless, furthermore e companhia",
+  "goal": "Ligar ideias com conectores formais de contraste, soma, exemplo, consequência e conclusão.",
+  "canDo": [
+    "Contrasto ideias com however, nevertheless, whereas e despite",
+    "Somo argumentos e dou exemplos com furthermore e for instance",
+    "Concluo e cito fontes com consequently, all in all e according to"
+  ],
+  "icon": "🔗",
+  "lessons": [
+    {
+      "title": "However, nevertheless: contraste formal",
+      "focus": "however / nevertheless / whereas / although / despite",
+      "theory": [
+        "However (porém, no entanto) liga duas ideias em contraste e costuma abrir a segunda frase, seguido de vírgula: \"The plan is expensive. However, it will save time.\" Nevertheless (mesmo assim, ainda assim) é mais forte: reconhece o problema e mantém a decisão. \"The deadline is short. Nevertheless, we will finish on time.\"",
+        "Whereas (enquanto, ao passo que) contrasta duas situações dentro da mesma frase: \"Ana works in the office, whereas Tom works from home.\" In contrast (em contraste) e on the other hand (por outro lado) organizam os dois lados de um argumento: \"On the one hand, the city is exciting. On the other hand, it is expensive.\"",
+        "Although (embora) vem antes de uma oração completa: \"Although it rained, we walked to work.\" Despite e in spite of (apesar de) vêm antes de substantivo ou verbo com -ing: \"Despite the rain, we walked to work.\" · \"In spite of being tired, she finished the report.\" Essa diferença é um clássico das provas e dos e-mails formais."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "However não é \"como quer que\" aqui: neste uso, é \"porém\". E não misture as estruturas: \"Despite it rained\" está errado — despite pede substantivo ou -ing (Despite the rain…), enquanto although pede oração (Although it rained…)."
+      },
+      "examples": [
+        {
+          "en": "The new policy is strict. However, it protects everyone's access.",
+          "pt": "A nova política é rígida. Porém, ela protege o acesso de todo mundo."
+        },
+        {
+          "en": "The procedure is long. Nevertheless, we must follow every requirement.",
+          "pt": "O procedimento é longo. Mesmo assim, precisamos seguir cada requisito."
+        },
+        {
+          "en": "Ana prefers the old workflow, whereas Tom prefers the new system.",
+          "pt": "A Ana prefere o fluxo de trabalho antigo, enquanto o Tom prefere o sistema novo."
+        },
+        {
+          "en": "Although the regulation is clear, some teams still ignore the guideline.",
+          "pt": "Embora o regulamento seja claro, algumas equipes ainda ignoram a diretriz."
+        },
+        {
+          "en": "Despite the long inspection, production continued as usual.",
+          "pt": "Apesar da inspeção longa, a produção continuou como de costume."
+        },
+        {
+          "en": "In spite of the objection, the majority will approve the plan.",
+          "pt": "Apesar da objeção, a maioria vai aprovar o plano."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"The plan is expensive. ___, it will save time.\"",
+          "options": [
+            "Because",
+            "So that",
+            "However"
+          ],
+          "answer": 2,
+          "explanation": "However marca contraste: porém."
+        },
+        {
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "Despite the rain, we walked.",
+            "Despite it rained, we walked.",
+            "Although the rain, we walked."
+          ],
+          "answer": 0,
+          "explanation": "Despite + substantivo; although + oração completa."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "O prazo é curto, então desistimos.",
+            "O prazo é curto. Mesmo assim, vamos terminar.",
+            "O prazo é longo e fácil."
+          ],
+          "answer": 1,
+          "explanation": "Nevertheless = mesmo assim.",
+          "audio": "The deadline is short. Nevertheless, we will finish."
+        },
+        {
+          "prompt": "Complete: \"Ana likes coffee, ___ Tom prefers tea.\"",
+          "options": [
+            "whereas",
+            "despite",
+            "nevertheless"
+          ],
+          "answer": 0,
+          "explanation": "Whereas contrasta duas situações na mesma frase."
+        }
+      ]
+    },
+    {
+      "title": "Furthermore, moreover: somar e exemplificar",
+      "focus": "furthermore / moreover / in addition / for instance / in other words",
+      "theory": [
+        "Para somar um argumento mais forte, o inglês formal usa furthermore e moreover (além disso, ademais): \"The course is useful. Furthermore, it is free.\" In addition (além disso) é um pouco mais neutro e aparece muito em textos de trabalho: \"In addition, the team needs a bigger room.\" Besides também soma, mas soa mais conversacional: \"Besides, it's raining.\"",
+        "Para exemplificar, for instance e for example (por exemplo) são equivalentes; for instance é um toque mais formal. Para reformular com outras palavras, in other words (em outras palavras): \"He is punctual. In other words, he is never late.\"",
+        "Similarly e likewise (da mesma forma) comparam situações parecidas: \"Ana studies every day. Similarly, Maya reviews her notes.\" Not to mention (para não mencionar) adiciona um ponto extra com ênfase: \"The trip was long, not to mention expensive.\" Escolha um conector por ideia: empilhar furthermore + moreover + in addition na mesma frase soa artificial."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "Pense numa escada de formalidade: besides (conversa) → in addition (trabalho) → furthermore/moreover (texto formal). O significado é parecido; o que muda é o registro."
+      },
+      "examples": [
+        {
+          "en": "The system is fast. Furthermore, it can archive old files automatically.",
+          "pt": "O sistema é rápido. Além disso, ele pode arquivar arquivos antigos automaticamente."
+        },
+        {
+          "en": "Moreover, only managers can authorize extra spending.",
+          "pt": "Além disso, só gerentes podem autorizar gastos extras."
+        },
+        {
+          "en": "In addition, we need to maintain accurate records.",
+          "pt": "Além disso, precisamos manter registros precisos."
+        },
+        {
+          "en": "One feature, for instance automatic saving, helps new users.",
+          "pt": "Um recurso, por exemplo o salvamento automático, ajuda os usuários novos."
+        },
+        {
+          "en": "The team is adaptable. In other words, it changes plans without panic.",
+          "pt": "A equipe é adaptável. Em outras palavras, ela muda os planos sem pânico."
+        },
+        {
+          "en": "Ana checks quality control every day. Similarly, Maya reviews the final standard.",
+          "pt": "A Ana verifica o controle de qualidade todos os dias. Da mesma forma, a Maya revisa o padrão final."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual conector soma um argumento formal?",
+          "options": [
+            "Whereas",
+            "Furthermore",
+            "Despite"
+          ],
+          "answer": 1,
+          "explanation": "Furthermore = além disso, em registro formal."
+        },
+        {
+          "prompt": "Complete: \"Many fruits, ___ apples, are cheap here.\"",
+          "options": [
+            "in contrast",
+            "for instance",
+            "therefore"
+          ],
+          "answer": 1,
+          "explanation": "For instance introduz um exemplo."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ele se atrasa sempre.",
+            "Ele não é pontual nem organizado.",
+            "Ele é pontual, ou seja, nunca se atrasa."
+          ],
+          "answer": 2,
+          "explanation": "In other words = em outras palavras, ou seja.",
+          "audio": "He is punctual. In other words, he is never late."
+        },
+        {
+          "prompt": "Qual é a opção mais conversacional para somar uma ideia?",
+          "options": [
+            "Besides",
+            "Moreover",
+            "Furthermore"
+          ],
+          "answer": 0,
+          "explanation": "Besides soa mais conversacional; furthermore/moreover são formais."
+        }
+      ]
+    },
+    {
+      "title": "Consequently, overall: concluir com estilo",
+      "focus": "consequently / therefore / as a consequence / in conclusion / according to",
+      "theory": [
+        "Para mostrar consequência em registro formal, use consequently e therefore (portanto, consequentemente) ou as a consequence (como consequência): \"The company grew. Consequently, it needed more people.\" Thus (assim, portanto) é ainda mais formal e aparece em textos acadêmicos. Na conversa, so continua sendo a escolha natural.",
+        "Para fechar um argumento, in conclusion (em conclusão), in short / in summary (em resumo) e all in all / on the whole (no geral) organizam o fim: \"Overall, the project went well.\" From my point of view (do meu ponto de vista) apresenta opinião com educação, útil em reuniões e ensaios.",
+        "According to (de acordo com, segundo) cita uma fonte: \"According to the report, the company grew in June.\" Regarding / as for (quanto a, em relação a) abrem um tópico em e-mails formais: \"Regarding your question, the answer is yes.\" Com esses conectores, você já monta um parágrafo argumentativo completo: ideia, contraste, soma, exemplo e conclusão."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "According to não leva \"me\" nem \"my opinion\": nunca diga \"according to me\". Para opinião própria, use \"in my opinion\" ou \"from my point of view\". According to é só para fontes: segundo o relatório, segundo a gerente."
+      },
+      "examples": [
+        {
+          "en": "The company grew. Consequently, it needed approval for a bigger office.",
+          "pt": "A empresa cresceu. Consequentemente, ela precisou de aprovação para um escritório maior."
+        },
+        {
+          "en": "As a consequence, we must submit the report today.",
+          "pt": "Como consequência, precisamos enviar o relatório hoje."
+        },
+        {
+          "en": "In conclusion, the alternative is cheaper and safer.",
+          "pt": "Em conclusão, a alternativa é mais barata e mais segura."
+        },
+        {
+          "en": "All in all, the plan will ensure a fair process.",
+          "pt": "No geral, o plano vai garantir um processo justo."
+        },
+        {
+          "en": "According to the survey, the workers' preference is a flexible schedule.",
+          "pt": "De acordo com a pesquisa, a preferência dos trabalhadores é um horário flexível."
+        },
+        {
+          "en": "Regarding your proposal, we cannot restrict access to the archive.",
+          "pt": "Quanto à sua proposta, não podemos restringir o acesso ao arquivo."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: \"Sales grew. ___, the company hired more people.\"",
+          "options": [
+            "Whereas",
+            "Consequently",
+            "Although"
+          ],
+          "answer": 1,
+          "explanation": "Consequently mostra a consequência."
+        },
+        {
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "According to me, the plan works.",
+            "According to the report, the company grew.",
+            "According to my opinion, it grew."
+          ],
+          "answer": 1,
+          "explanation": "According to cita fonte, nunca a própria opinião."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "No geral, o projeto foi bem.",
+            "O projeto foi um fracasso total.",
+            "O projeto ainda não começou."
+          ],
+          "answer": 0,
+          "explanation": "All in all = no geral.",
+          "audio": "All in all, the project went well."
+        },
+        {
+          "prompt": "Para fechar um argumento, você pode dizer…",
+          "options": [
+            "In conclusion…",
+            "Whereas…",
+            "For instance…"
+          ],
+          "answer": 0,
+          "explanation": "In conclusion fecha o argumento."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "however",
+      "pt": "porém, no entanto",
+      "ipa": "/haʊˈevər/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "It is expensive. However, it is useful.",
+      "examplePt": "É caro. Porém, é útil."
+    },
+    {
+      "en": "nevertheless",
+      "pt": "mesmo assim, ainda assim",
+      "ipa": "/ˌnevərðəˈles/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "It rained. Nevertheless, we went.",
+      "examplePt": "Choveu. Mesmo assim, fomos."
+    },
+    {
+      "en": "whereas",
+      "pt": "enquanto, ao passo que",
+      "ipa": "/ˌwerˈæz/",
+      "pos": "conjunção",
+      "lesson": 1,
+      "exampleEn": "She likes tea, whereas he likes coffee.",
+      "examplePt": "Ela gosta de chá, enquanto ele gosta de café."
+    },
+    {
+      "en": "in contrast",
+      "pt": "em contraste",
+      "ipa": "/ɪn ˈkɑntræst/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "In contrast, the city is noisy.",
+      "examplePt": "Em contraste, a cidade é barulhenta."
+    },
+    {
+      "en": "on the other hand",
+      "pt": "por outro lado",
+      "ipa": "/ɑn ði ˈʌðər hænd/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "On the other hand, it is cheap.",
+      "examplePt": "Por outro lado, é barato."
+    },
+    {
+      "en": "although",
+      "pt": "embora",
+      "ipa": "/ɔlˈðoʊ/",
+      "pos": "conjunção",
+      "lesson": 1,
+      "exampleEn": "Although she was tired, she worked.",
+      "examplePt": "Embora estivesse cansada, ela trabalhou."
+    },
+    {
+      "en": "despite",
+      "pt": "apesar de",
+      "ipa": "/dɪˈspaɪt/",
+      "pos": "preposição",
+      "lesson": 1,
+      "exampleEn": "Despite the rain, we walked.",
+      "examplePt": "Apesar da chuva, caminhamos."
+    },
+    {
+      "en": "in spite of",
+      "pt": "apesar de",
+      "ipa": "/ɪn spaɪt əv/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "In spite of the noise, I slept.",
+      "examplePt": "Apesar do barulho, dormi."
+    },
+    {
+      "en": "as opposed to",
+      "pt": "em oposição a, em vez de",
+      "ipa": "/æz əˈpoʊzd tə/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "He chose coffee as opposed to tea.",
+      "examplePt": "Ele escolheu café em vez de chá."
+    },
+    {
+      "en": "on the contrary",
+      "pt": "pelo contrário",
+      "ipa": "/ɑn ðə ˈkɑntreri/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "On the contrary, I loved it.",
+      "examplePt": "Pelo contrário, eu adorei."
+    },
+    {
+      "en": "even so",
+      "pt": "mesmo assim",
+      "ipa": "/ˈivən soʊ/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Even so, we continued.",
+      "examplePt": "Mesmo assim, continuamos."
+    },
+    {
+      "en": "furthermore",
+      "pt": "além disso, ademais",
+      "ipa": "/ˌfɜrðərˈmɔr/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "Furthermore, it is free.",
+      "examplePt": "Além disso, é gratuito."
+    },
+    {
+      "en": "moreover",
+      "pt": "além disso, ademais",
+      "ipa": "/mɔrˈoʊvər/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "Moreover, we need time.",
+      "examplePt": "Além disso, precisamos de tempo."
+    },
+    {
+      "en": "in addition",
+      "pt": "além disso",
+      "ipa": "/ɪn əˈdɪʃən/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "In addition, bring a notebook.",
+      "examplePt": "Além disso, traga um caderno."
+    },
+    {
+      "en": "besides",
+      "pt": "além disso (conversacional)",
+      "ipa": "/bɪˈsaɪdz/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "Besides, it is raining.",
+      "examplePt": "Além disso, está chovendo."
+    },
+    {
+      "en": "for instance",
+      "pt": "por exemplo",
+      "ipa": "/fər ˈɪnstəns/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "For instance, apples are cheap.",
+      "examplePt": "Por exemplo, maçãs são baratas."
+    },
+    {
+      "en": "in other words",
+      "pt": "em outras palavras",
+      "ipa": "/ɪn ˈʌðər wɜrdz/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "In other words, be on time.",
+      "examplePt": "Em outras palavras, chegue na hora."
+    },
+    {
+      "en": "similarly",
+      "pt": "da mesma forma",
+      "ipa": "/ˈsɪmələrli/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "Similarly, Maya studies every day.",
+      "examplePt": "Da mesma forma, a Maya estuda todos os dias."
+    },
+    {
+      "en": "likewise",
+      "pt": "igualmente, da mesma forma",
+      "ipa": "/ˈlaɪkwaɪz/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "Likewise, Tom reviews his notes.",
+      "examplePt": "Da mesma forma, o Tom revisa as anotações dele."
+    },
+    {
+      "en": "not to mention",
+      "pt": "para não mencionar",
+      "ipa": "/nɑt tə ˈmenʃən/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "It was long, not to mention expensive.",
+      "examplePt": "Foi longo, para não mencionar caro."
+    },
+    {
+      "en": "as well as",
+      "pt": "bem como, além de",
+      "ipa": "/æz wel æz/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Ana as well as Maya studies every day.",
+      "examplePt": "A Ana, bem como a Maya, estuda todos os dias."
+    },
+    {
+      "en": "consequently",
+      "pt": "consequentemente",
+      "ipa": "/ˈkɑnsəkwentli/",
+      "pos": "advérbio",
+      "lesson": 3,
+      "exampleEn": "Consequently, we needed more people.",
+      "examplePt": "Consequentemente, precisamos de mais pessoas."
+    },
+    {
+      "en": "therefore",
+      "pt": "portanto",
+      "ipa": "/ˈðerfɔr/",
+      "pos": "advérbio",
+      "lesson": 3,
+      "exampleEn": "Therefore, the answer is yes.",
+      "examplePt": "Portanto, a resposta é sim."
+    },
+    {
+      "en": "thus",
+      "pt": "assim, portanto (formal)",
+      "ipa": "/ðʌs/",
+      "pos": "advérbio",
+      "lesson": 3,
+      "exampleEn": "Thus, the plan changed.",
+      "examplePt": "Assim, o plano mudou."
+    },
+    {
+      "en": "as a consequence",
+      "pt": "como consequência",
+      "ipa": "/æz ə ˈkɑnsəkwens/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "As a consequence, we saved money.",
+      "examplePt": "Como consequência, economizamos dinheiro."
+    },
+    {
+      "en": "in conclusion",
+      "pt": "em conclusão",
+      "ipa": "/ɪn kənˈkluʒən/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "In conclusion, it works.",
+      "examplePt": "Em conclusão, funciona."
+    },
+    {
+      "en": "in summary",
+      "pt": "em resumo, resumindo",
+      "ipa": "/ɪn ˈsʌməri/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "In summary, the plan works.",
+      "examplePt": "Resumindo, o plano funciona."
+    },
+    {
+      "en": "in short",
+      "pt": "em resumo",
+      "ipa": "/ɪn ʃɔrt/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "In short, we need time.",
+      "examplePt": "Em resumo, precisamos de tempo."
+    },
+    {
+      "en": "on the whole",
+      "pt": "no geral, em geral",
+      "ipa": "/ɑn ðə hoʊl/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "On the whole, it was good.",
+      "examplePt": "No geral, foi bom."
+    },
+    {
+      "en": "for this reason",
+      "pt": "por esse motivo",
+      "ipa": "/fər ðɪs ˈrizən/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "For this reason, we waited.",
+      "examplePt": "Por esse motivo, esperamos."
+    },
+    {
+      "en": "as for",
+      "pt": "quanto a, no que diz respeito a",
+      "ipa": "/æz fɔr/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "As for the budget, we need more time.",
+      "examplePt": "Quanto ao orçamento, precisamos de mais tempo."
+    },
+    {
+      "en": "from my point of view",
+      "pt": "do meu ponto de vista",
+      "ipa": "/frəm maɪ pɔɪnt əv vju/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "From my point of view, it is good.",
+      "examplePt": "Do meu ponto de vista, é bom."
+    }
+  ],
+  "dialogue": {
+    "title": "Casa ou escritório?",
+    "setting": "Ana, Tom e Maya debatem o trabalho híbrido depois da reunião.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "From my point of view, working from home saves time. However, I miss the team.",
+        "pt": "Do meu ponto de vista, trabalhar de casa economiza tempo. Porém, sinto falta da equipe."
+      },
+      {
+        "speaker": "Tom",
+        "en": "I agree. The bus is slow in the morning; nevertheless, the office helps me focus.",
+        "pt": "Concordo. O ônibus é lento de manhã; mesmo assim, o escritório me ajuda a focar."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Whereas Tom needs silence, I work well with music and coffee.",
+        "pt": "Enquanto o Tom precisa de silêncio, eu trabalho bem com música e café."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Furthermore, our meetings are shorter in the office.",
+        "pt": "Além disso, nossas reuniões são mais curtas no escritório."
+      },
+      {
+        "speaker": "Tom",
+        "en": "On the other hand, at home I have lunch with my family.",
+        "pt": "Por outro lado, em casa eu almoço com minha família."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Although the traffic is bad, I can walk to the office from my apartment.",
+        "pt": "Embora o trânsito seja ruim, posso ir a pé ao escritório do meu apartamento."
+      },
+      {
+        "speaker": "Ana",
+        "en": "I propose two days at home and three in the office.",
+        "pt": "Proponho dois dias em casa e três no escritório."
+      },
+      {
+        "speaker": "Tom",
+        "en": "As a consequence, everyone can plan the week better.",
+        "pt": "Como consequência, todo mundo pode planejar a semana melhor."
+      },
+      {
+        "speaker": "Maya",
+        "en": "In addition, with shared files we can delete old copies and keep one clean archive.",
+        "pt": "Além disso, com arquivos compartilhados, podemos apagar cópias antigas e manter um único arquivo limpo."
+      },
+      {
+        "speaker": "Ana",
+        "en": "All in all, the new plan seems good for the whole team.",
+        "pt": "No geral, o plano novo parece bom para toda a equipe."
+      },
+      {
+        "speaker": "Tom",
+        "en": "In short, we try it next month and review the result; I will summarize everything on Friday.",
+        "pt": "Em resumo, tentamos no mês que vem e revisamos o resultado; eu resumo tudo na sexta."
+      }
+    ]
+  }
+}

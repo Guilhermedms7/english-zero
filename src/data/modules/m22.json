@@ -7,54 +7,54 @@
   "dialogue": {
     "lines": [
       {
+        "speaker": "Tom",
         "en": "Ana, have you finished the presentation yet?",
-        "pt": "Ana, você já terminou a apresentação?",
-        "speaker": "Tom"
+        "pt": "Ana, você já terminou a apresentação?"
       },
       {
-        "en": "Not yet. I've just started the last part.",
-        "pt": "Ainda não. Eu acabei de começar a última parte.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Not yet. I've just started the last part, after breakfast.",
+        "pt": "Ainda não. Acabei de começar a última parte, depois do café da manhã."
       },
       {
-        "en": "I've already sent the document to Ms. Carter.",
-        "pt": "Eu já enviei o documento para a Ms. Carter.",
-        "speaker": "Tom"
+        "speaker": "Tom",
+        "en": "I've already sent the document to Ms. Carter. And I've bought coffee and bread for us.",
+        "pt": "Eu já enviei o documento para a professora Carter. E já comprei café e pão para a gente."
       },
       {
-        "en": "Really? I sent my report yesterday, but I haven't replied to her email yet.",
-        "pt": "Sério? Eu enviei meu relatório ontem, mas ainda não respondi ao e-mail dela.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Great! I sent my report yesterday, but I haven't replied to her email yet.",
+        "pt": "Ótimo! Enviei meu relatório ontem, mas ainda não respondi ao e-mail dela."
       },
       {
+        "speaker": "Tom",
         "en": "How long have you worked on this project?",
-        "pt": "Há quanto tempo você trabalha neste projeto?",
-        "speaker": "Tom"
+        "pt": "Há quanto tempo você trabalha neste projeto?"
       },
       {
-        "en": "I've worked on it for two weeks, since the first class.",
-        "pt": "Eu trabalho nele há duas semanas, desde a primeira aula.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "For two weeks, since the first class in June.",
+        "pt": "Há duas semanas, desde a primeira aula em junho."
       },
       {
-        "en": "I've studied English since 2023, and I still make mistakes.",
-        "pt": "Eu estudo inglês desde 2023 e ainda cometo erros.",
-        "speaker": "Tom"
+        "speaker": "Tom",
+        "en": "I've studied English since 2023, and I still study every day.",
+        "pt": "Eu estudo inglês desde 2023 e ainda estudo todo dia."
       },
       {
-        "en": "Me too. But we've learned a lot lately.",
-        "pt": "Eu também. Mas nós aprendemos muito ultimamente.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Me too. But we've learned a lot lately. I've read three books this month.",
+        "pt": "Eu também. Mas aprendemos muito ultimamente. Já li três livros este mês."
       },
       {
-        "en": "Look, Maya has just arrived. She has already prepared everything!",
-        "pt": "Olha, a Maya acabou de chegar. Ela já preparou tudo!",
-        "speaker": "Tom"
+        "speaker": "Tom",
+        "en": "Look, Maya has just arrived by bus. She has already prepared the photos!",
+        "pt": "Olha, a Maya acabou de chegar de ônibus. Ela já preparou as fotos!"
       },
       {
-        "en": "Great. Now we have finished all our tasks before the deadline.",
-        "pt": "Ótimo. Agora nós terminamos todas as nossas tarefas antes do prazo.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Perfect. Now we have finished all our tasks before the deadline. We can eat lunch together.",
+        "pt": "Perfeito. Agora terminamos todas as nossas tarefas antes do prazo. Podemos almoçar juntos."
       }
     ],
     "setting": "Ana e Tom preparam uma apresentação para a aula de Ms. Carter. O prazo é amanhã.",
@@ -118,12 +118,12 @@
           "pt": "Eu perdi minhas chaves ontem, mas as encontrei."
         },
         {
-          "en": "Have you ever eaten sushi?",
-          "pt": "Você já comeu sushi alguma vez?"
+          "en": "Have you ever eaten chicken and rice?",
+          "pt": "Você já comeu frango com arroz alguma vez?"
         },
         {
-          "en": "Yes, I ate sushi last Friday.",
-          "pt": "Sim, eu comi sushi na sexta passada."
+          "en": "Yes, I ate chicken and rice last Friday.",
+          "pt": "Sim, comi frango com arroz na sexta passada."
         },
         {
           "en": "She has called me twice today.",
@@ -192,8 +192,8 @@
           "pt": "Eu acabei de chegar em casa."
         },
         {
-          "en": "She's already finished the report.",
-          "pt": "Ela já terminou o relatório."
+          "en": "She's already finished her homework.",
+          "pt": "Ela já terminou a lição de casa dela."
         },
         {
           "en": "Have you replied to the email yet?",

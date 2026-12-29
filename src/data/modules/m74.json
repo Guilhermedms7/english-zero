@@ -1,0 +1,610 @@
+{
+  "id": "m74",
+  "section": "B2",
+  "number": 74,
+  "title": "Sociedade, cultura e opinião",
+  "subtitle": "Argumentar e escrever um ensaio de opinião",
+  "goal": "Falar de sociedade e cultura, defender um ponto de vista com prós e contras e estruturar um ensaio de opinião convincente e equilibrado.",
+  "canDo": [
+    "Falo de sociedade, cultura, gerações e valores",
+    "Defendo um ponto de vista e reconheço o lado contrário",
+    "Estruturo um ensaio de opinião: tese, argumentos, contra-argumento e conclusão",
+    "Reconheço textos tendenciosos e escrevo de forma neutra quando é preciso"
+  ],
+  "icon": "🌐",
+  "lessons": [
+    {
+      "title": "Sociedade e cultura",
+      "focus": "society · culture · generation · freedom",
+      "theory": [
+        "Para falar do mundo além da sua rua, o inglês pede palavras grandes e precisas: society (sociedade) · culture (cultura) · community (comunidade). Culture não é só arte: é o conjunto de hábitos, comida, música e valores de um povo. E community é o grupo concreto ao seu redor — o bairro, a escola, a equipe: This tradition is important to our community.",
+        "Cada generation (geração) carrega suas songs e habits, e cada cultura guarda suas traditions (tradições) e customs (costumes): It is a custom to give gifts on birthdays. Por trás dos costumes estão os values (valores) de uma sociedade: Freedom and diversity are important values in this society. Freedom é liberdade; diversity, diversidade — de pessoas, ideias e origens convivendo no mesmo lugar.",
+        "Nem tudo é celebração: poverty (pobreza) e inequality (desigualdade) são desafios sérios para muitas cidades: Poverty and inequality are serious challenges for many cities. Falar desses temas em inglês pede o registro e o hedging que você já aprendeu: afirmações cuidadosas, evidência e respeito por quem vive a realidade que você descreve. Como frase de ensaio: the direction of a society depends on its values (a direção de uma sociedade depende dos seus valores)."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Custom é costume, tradição — mas costume, com e no final, é fantasia ou roupa de época! E culture é incontável quando falamos de cultura em geral (Brazilian culture), mas contável para culturas específicas (different cultures)."
+      },
+      "examples": [
+        {
+          "en": "Every generation has its own songs and habits; a senior citizen and a curious teenager may hear the same song in very different ways.",
+          "pt": "Cada geração tem suas próprias músicas e hábitos; um idoso e um adolescente curioso podem ouvir a mesma música de formas muito diferentes."
+        },
+        {
+          "en": "This tradition is important to our community, and every volunteer and member helps prepare the festival.",
+          "pt": "Esta tradição é importante para a nossa comunidade, e cada voluntário e membro ajuda a preparar o festival."
+        },
+        {
+          "en": "Freedom and diversity are important values in this society, where a kindhearted neighbor and a talkative coworker can both feel welcome.",
+          "pt": "Liberdade e diversidade são valores importantes nesta sociedade, onde um vizinho bondoso e um colega de trabalho falante podem se sentir bem-vindos."
+        },
+        {
+          "en": "Poverty and inequality are serious challenges for many cities, especially in a village with no good school or hospital.",
+          "pt": "Pobreza e desigualdade são desafios sérios para muitas cidades, especialmente numa vila sem uma boa escola ou hospital."
+        },
+        {
+          "en": "It is a custom to give gifts on birthdays and to introduce a new acquaintance to the whole family.",
+          "pt": "É um costume dar presentes em aniversários e apresentar um novo conhecido para a família inteira."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'It is a custom to give gifts' — custom aqui é…",
+          "options": [
+            "uma fantasia",
+            "um costume, uma tradição",
+            "um cliente"
+          ],
+          "answer": 1,
+          "explanation": "Custom é costume/tradição. Fantasia é costume, com e no final — cuidado com a grafia."
+        },
+        {
+          "prompt": "Uma 'generation' é…",
+          "options": [
+            "uma tradição antiga",
+            "um tipo de comunidade",
+            "um grupo de pessoas nascidas mais ou menos na mesma época"
+          ],
+          "answer": 2,
+          "explanation": "Generation é geração: avós, pais e filhos são três gerações diferentes."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "A diversidade torna nossa cidade mais interessante.",
+            "A diversidade é um problema para a cidade.",
+            "Nossa cidade não tem diversidade."
+          ],
+          "answer": 0,
+          "explanation": "Diversity makes our city more interesting. = A diversidade torna nossa cidade mais interessante.",
+          "audio": "Diversity makes our city more interesting."
+        },
+        {
+          "prompt": "'Poverty' é o substantivo de…",
+          "options": [
+            "rico",
+            "pobre",
+            "poderoso"
+          ],
+          "answer": 1,
+          "explanation": "Poverty é pobreza, de poor (pobre). É um tema central ao falar de sociedade."
+        }
+      ]
+    },
+    {
+      "title": "Argumentar com respeito",
+      "focus": "viewpoint · in favor of · pros and cons",
+      "theory": [
+        "Argumentar em inglês tem vocabulário próprio: argument (argumento) · argue (argumentar) · viewpoint (ponto de vista). Você já sabe dizer In my opinion…; agora varie: From my viewpoint, online classes help busy students. Para se posicionar: I am in favor of cheaper buses in the city. (Sou a favor de ônibus mais baratos na cidade — in favor of, com a grafia americana favor) × Some people oppose the plan because of the cost. (Algumas pessoas se opõem ao plano por causa do custo — oppose é opor-se a).",
+        "Toda questão séria tem pros and cons (prós e contras), advantages (vantagens) e disadvantages (desvantagens): The main advantage is time; the main disadvantage is the price. Nomear os dois lados antes de defender o seu não enfraquece o seu argumento — fortalece. E os linking words formais que você já conhece fazem as pontes: however (no entanto), whereas (enquanto, ao passo que), in contrast (em contraste).",
+        "Argumentar não é brigar: We can criticize an idea without criticizing a person. Criticize (criticar, com z americano) ideias, dados e planos — e support (apoiar) pessoas e causas: I support the plan. A frase que desarma qualquer debate: I see your point, but… (Entendo o seu ponto, mas…) — reconhece o outro antes de discordar, polidez estratégica em ação."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Argue e argument enganam: argue é argumentar, mas também pode ser discutir/brigar verbalmente, e an argument pode ser um argumento ou uma discussão. Contexto manda. E 'discutir' um tema em paz é discuss, não argue."
+      },
+      "examples": [
+        {
+          "en": "From my viewpoint, online classes help busy students who share a small apartment with a roommate.",
+          "pt": "Do meu ponto de vista, aulas online ajudam alunos ocupados que dividem um apartamento pequeno com um colega de quarto."
+        },
+        {
+          "en": "I am in favor of cheaper buses in the city, with a safe crosswalk near every station.",
+          "pt": "Sou a favor de ônibus mais baratos na cidade, com uma faixa de pedestres segura perto de cada estação.",
+          "note": "in favor of: grafia americana, sem u"
+        },
+        {
+          "en": "Some people oppose the plan because of the cost, while the owner of the garage supports it.",
+          "pt": "Algumas pessoas se opõem ao plano por causa do custo, enquanto o dono da garagem o apoia."
+        },
+        {
+          "en": "The main advantage of the apartment is time saved; the main disadvantage is the price of furniture for the residence.",
+          "pt": "A principal vantagem do apartamento é o tempo economizado; a principal desvantagem é o preço dos móveis para a residência."
+        },
+        {
+          "en": "We can criticize an idea without criticizing a person, even when a stubborn friend will not nod or listen.",
+          "pt": "Podemos criticar uma ideia sem criticar uma pessoa, mesmo quando um amigo teimoso não quer acenar com a cabeça nem ouvir."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: 'I am in favor ___ free classes for children.'",
+          "options": [
+            "to",
+            "with",
+            "of"
+          ],
+          "answer": 2,
+          "explanation": "A expressão fixa é in favor of: a favor de. O contrário é against, que você já conhece."
+        },
+        {
+          "prompt": "'From my viewpoint' é outra forma de dizer…",
+          "options": [
+            "na minha opinião",
+            "do meu escritório",
+            "segundo o jornal"
+          ],
+          "answer": 0,
+          "explanation": "Viewpoint é ponto de vista: From my viewpoint = do meu ponto de vista, na minha opinião."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Vamos pensar nos prós e contras do plano.",
+            "Vamos aprovar o plano agora.",
+            "O plano não tem desvantagens."
+          ],
+          "answer": 0,
+          "explanation": "Let's think about the pros and cons of the plan. = Vamos pensar nos prós e contras do plano.",
+          "audio": "Let's think about the pros and cons of the plan."
+        },
+        {
+          "prompt": "Quem 'opposes' um plano…",
+          "options": [
+            "apoia o plano",
+            "escreveu o plano",
+            "é contra o plano"
+          ],
+          "answer": 2,
+          "explanation": "Oppose é opor-se a, ser contra. Apoiar é support."
+        }
+      ]
+    },
+    {
+      "title": "O ensaio de opinião",
+      "focus": "essay · thesis · counterargument · in brief",
+      "theory": [
+        "Um essay (ensaio, redação) de opinião tem esqueleto fixo. A introduction apresenta o tema e termina com a thesis (tese): a frase que resume a sua posição. The thesis of my essay is clear in the first paragraph. Tese não é tema: o tema é 'cidades grandes'; a tese é 'a diversidade torna as cidades grandes melhores'. Quem lê a tese já sabe o que você vai defender.",
+        "Cada paragraph do desenvolvimento começa com uma topic sentence (frase-tópico) que anuncia a ideia do parágrafo, seguida de evidence e examples: Each paragraph begins with a topic sentence. Depois vem a marca do ensaio maduro: o counterargument (contra-argumento) — você apresenta o melhor argumento do outro lado e o refute (refuta) com evidência: A good counterargument makes your essay more convincing (convincente).",
+        "A conclusion retoma a tese com outras palavras: In brief, both viewpoints have strong arguments, but I support the plan. In brief é em resumo, em poucas palavras; broadly speaking é de modo geral, falando amplamente. E atenção ao tom: um texto biased (tendencioso, parcial) só mostra um lado; um texto neutral (neutro, imparcial) apresenta os fatos sem empurrar o leitor. No ensaio de opinião você tem lado — mas ganha força quando trata o outro lado com justiça."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não comece toda frase com I think: num ensaio formal, a sua opinião aparece na tese e nas escolhas de evidência. E evite contrações na escrita formal — do not em vez de don't — o registro do Módulo 71 trabalhando a seu favor."
+      },
+      "examples": [
+        {
+          "en": "The thesis of my essay is clear in the first paragraph: every neighborhood needs a yard, a field, and grass where children can play.",
+          "pt": "A tese do meu ensaio está clara no primeiro parágrafo: todo bairro precisa de um quintal, um campo e grama onde as crianças possam brincar."
+        },
+        {
+          "en": "Each paragraph begins with a topic sentence, for example about the distance from home to work.",
+          "pt": "Cada parágrafo começa com uma frase-tópico, por exemplo sobre a distância entre casa e trabalho."
+        },
+        {
+          "en": "A good counterargument makes your essay more convincing, especially when it mentions the horse, cow, and duck on a family farm.",
+          "pt": "Um bom contra-argumento torna seu ensaio mais convincente, especialmente quando menciona o cavalo, a vaca e o pato de uma fazenda familiar."
+        },
+        {
+          "en": "This report is biased; it only shows one viewpoint and ignores the convenient buses west of the river.",
+          "pt": "Este relatório é tendencioso; ele só mostra um ponto de vista e ignora os ônibus convenientes a oeste do rio."
+        },
+        {
+          "en": "In brief, both viewpoints have strong arguments, but I support the plan to protect nature and the valley near our town.",
+          "pt": "Em resumo, os dois pontos de vista têm argumentos fortes, mas eu apoio o plano para proteger a natureza e o vale perto da nossa cidade."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "A 'thesis' de um ensaio é…",
+          "options": [
+            "a frase que resume a posição que você vai defender",
+            "o tema geral do texto",
+            "o último parágrafo"
+          ],
+          "answer": 0,
+          "explanation": "A tese é a sua posição em uma frase. Tema é o assunto; tese é o que você afirma sobre ele."
+        },
+        {
+          "prompt": "Um texto 'biased'…",
+          "options": [
+            "apresenta todos os lados com justiça",
+            "só mostra um lado, de forma tendenciosa",
+            "não tem opinião nenhuma"
+          ],
+          "answer": 1,
+          "explanation": "Biased é tendencioso/parcial. O oposto, neutro e imparcial, é neutral."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Para começar, a cidade precisa de mais parques.",
+            "A cidade não precisa de parques.",
+            "Em resumo, a cidade precisa de mais parques."
+          ],
+          "answer": 2,
+          "explanation": "In brief, the city needs more parks. = Em resumo, a cidade precisa de mais parques.",
+          "audio": "In brief, the city needs more parks."
+        },
+        {
+          "prompt": "Para que serve um 'counterargument' num ensaio?",
+          "options": [
+            "para encher espaço",
+            "para apresentar o outro lado e responder a ele",
+            "para terminar o texto"
+          ],
+          "answer": 1,
+          "explanation": "O contra-argumento mostra o outro lado e a sua resposta a ele — isso torna o ensaio mais convincente."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "society",
+      "pt": "sociedade",
+      "ipa": "/səˈsaɪɪti/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Freedom is an important value in this society.",
+      "examplePt": "A liberdade é um valor importante nesta sociedade."
+    },
+    {
+      "en": "culture",
+      "pt": "cultura",
+      "ipa": "/ˈkʌltʃɚ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Food is part of Brazilian culture.",
+      "examplePt": "A comida faz parte da cultura brasileira."
+    },
+    {
+      "en": "community",
+      "pt": "comunidade",
+      "ipa": "/kəˈmjunɪti/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "This tradition is important to our community.",
+      "examplePt": "Esta tradição é importante para a nossa comunidade."
+    },
+    {
+      "en": "generation",
+      "pt": "geração",
+      "ipa": "/ˌdʒɛnəˈreɪʃən/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Every generation has its own songs.",
+      "examplePt": "Cada geração tem suas próprias músicas."
+    },
+    {
+      "en": "tradition",
+      "pt": "tradição",
+      "ipa": "/trəˈdɪʃən/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The food festival is a family tradition.",
+      "examplePt": "O festival de comida é uma tradição de família."
+    },
+    {
+      "en": "custom",
+      "pt": "costume, tradição",
+      "ipa": "/ˈkʌstəm/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "It is a custom to give gifts on birthdays.",
+      "examplePt": "É um costume dar presentes em aniversários.",
+      "note": "costume, com e, é fantasia"
+    },
+    {
+      "en": "value",
+      "pt": "valor",
+      "ipa": "/ˈvælju/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Freedom is an important value.",
+      "examplePt": "A liberdade é um valor importante.",
+      "note": "values, no plural: valores de uma pessoa ou sociedade"
+    },
+    {
+      "en": "diversity",
+      "pt": "diversidade",
+      "ipa": "/dɪˈvɝsəti/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Diversity makes our city more interesting.",
+      "examplePt": "A diversidade torna nossa cidade mais interessante."
+    },
+    {
+      "en": "inequality",
+      "pt": "desigualdade",
+      "ipa": "/ˌɪnɪˈkwɑlɪti/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Inequality is a serious challenge for many cities.",
+      "examplePt": "A desigualdade é um desafio sério para muitas cidades."
+    },
+    {
+      "en": "poverty",
+      "pt": "pobreza",
+      "ipa": "/ˈpɑvɚti/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Poverty is a serious challenge for many families.",
+      "examplePt": "A pobreza é um desafio sério para muitas famílias."
+    },
+    {
+      "en": "freedom",
+      "pt": "liberdade",
+      "ipa": "/ˈfridəm/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Freedom and diversity are important values.",
+      "examplePt": "Liberdade e diversidade são valores importantes."
+    },
+    {
+      "en": "argument",
+      "pt": "argumento",
+      "ipa": "/ˈɑrɡjəmənt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "She gave a strong argument for the plan.",
+      "examplePt": "Ela apresentou um argumento forte a favor do plano.",
+      "note": "também pode ser uma discussão"
+    },
+    {
+      "en": "argue",
+      "pt": "argumentar, defender um ponto",
+      "ipa": "/ˈɑrɡju/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "I argue that diversity makes a city stronger.",
+      "examplePt": "Defendo que a diversidade torna uma cidade mais forte.",
+      "note": "argue that…; também: discutir verbalmente"
+    },
+    {
+      "en": "viewpoint",
+      "pt": "ponto de vista",
+      "ipa": "/ˈvjupɔɪnt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "From my viewpoint, online classes help busy students.",
+      "examplePt": "Do meu ponto de vista, aulas online ajudam alunos ocupados."
+    },
+    {
+      "en": "in favor of",
+      "pt": "a favor de",
+      "ipa": "/ɪn ˈfeɪvɚ əv/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "I am in favor of cheaper buses.",
+      "examplePt": "Sou a favor de ônibus mais baratos.",
+      "note": "grafia americana: favor, sem u"
+    },
+    {
+      "en": "oppose",
+      "pt": "opor-se a, ser contra",
+      "ipa": "/əˈpoʊz/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "Some people oppose the plan because of the cost.",
+      "examplePt": "Algumas pessoas se opõem ao plano por causa do custo."
+    },
+    {
+      "en": "support",
+      "pt": "apoiar; apoio",
+      "ipa": "/səˈpɔrt/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "I support the plan for cheaper buses.",
+      "examplePt": "Eu apoio o plano de ônibus mais baratos."
+    },
+    {
+      "en": "criticize",
+      "pt": "criticar",
+      "ipa": "/ˈkrɪtɪsaɪz/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "We can criticize an idea without criticizing a person.",
+      "examplePt": "Podemos criticar uma ideia sem criticar uma pessoa.",
+      "note": "grafia americana com z"
+    },
+    {
+      "en": "pros and cons",
+      "pt": "prós e contras",
+      "ipa": "/proʊz ənd kɑnz/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Let's think about the pros and cons of the plan.",
+      "examplePt": "Vamos pensar nos prós e contras do plano."
+    },
+    {
+      "en": "advantage",
+      "pt": "vantagem",
+      "ipa": "/ədˈvæntɪdʒ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The main advantage is time.",
+      "examplePt": "A principal vantagem é o tempo."
+    },
+    {
+      "en": "disadvantage",
+      "pt": "desvantagem",
+      "ipa": "/ˌdɪsədˈvæntɪdʒ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The main disadvantage is the price.",
+      "examplePt": "A principal desvantagem é o preço."
+    },
+    {
+      "en": "essay",
+      "pt": "ensaio, redação",
+      "ipa": "/ˈɛseɪ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "I need to write an essay about big cities.",
+      "examplePt": "Preciso escrever um ensaio sobre cidades grandes."
+    },
+    {
+      "en": "thesis",
+      "pt": "tese, ideia central",
+      "ipa": "/ˈθisɪs/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The thesis of my essay is clear.",
+      "examplePt": "A tese do meu ensaio está clara.",
+      "note": "plural: theses /ˈθisiz/"
+    },
+    {
+      "en": "topic sentence",
+      "pt": "frase-tópico",
+      "ipa": "/ˈtɑpɪk ˈsɛntəns/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Each paragraph begins with a topic sentence.",
+      "examplePt": "Cada parágrafo começa com uma frase-tópico."
+    },
+    {
+      "en": "counterargument",
+      "pt": "contra-argumento",
+      "ipa": "/ˈkaʊntɚˌɑrɡjəmənt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "A good counterargument makes your essay stronger.",
+      "examplePt": "Um bom contra-argumento torna seu ensaio mais forte."
+    },
+    {
+      "en": "refute",
+      "pt": "refutar",
+      "ipa": "/rɪˈfjut/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "She refuted the counterargument with evidence.",
+      "examplePt": "Ela refutou o contra-argumento com evidência."
+    },
+    {
+      "en": "conclude",
+      "pt": "concluir",
+      "ipa": "/kənˈklud/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "How will you conclude your essay?",
+      "examplePt": "Como você vai concluir o seu ensaio?"
+    },
+    {
+      "en": "in brief",
+      "pt": "em resumo, em poucas palavras",
+      "ipa": "/ɪn brif/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "In brief, the city needs more parks.",
+      "examplePt": "Em resumo, a cidade precisa de mais parques."
+    },
+    {
+      "en": "broadly speaking",
+      "pt": "de modo geral",
+      "ipa": "/ˈbrɔdli ˈspikɪŋ/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Broadly speaking, the plan is a good idea.",
+      "examplePt": "De modo geral, o plano é uma boa ideia."
+    },
+    {
+      "en": "convincing",
+      "pt": "convincente",
+      "ipa": "/kənˈvɪnsɪŋ/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "Her argument was very convincing.",
+      "examplePt": "O argumento dela foi muito convincente."
+    },
+    {
+      "en": "biased",
+      "pt": "tendencioso, parcial",
+      "ipa": "/ˈbaɪəst/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "This report is biased; it only shows one viewpoint.",
+      "examplePt": "Este relatório é tendencioso; ele só mostra um ponto de vista."
+    },
+    {
+      "en": "neutral",
+      "pt": "neutro, imparcial",
+      "ipa": "/ˈnutrəl/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "A good journalist stays neutral.",
+      "examplePt": "Um bom jornalista se mantém neutro."
+    }
+  ],
+  "dialogue": {
+    "title": "O ensaio sobre a cidade",
+    "setting": "Ana prepara um ensaio de opinião sobre a vida nas cidades grandes e testa os argumentos com Tom.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Tom, I need to write an essay about life in big cities. From my balcony upstairs, the city looks friendly and calm.",
+        "pt": "Tom, preciso escrever um ensaio sobre a vida nas cidades grandes. Da minha varanda, no andar de cima, a cidade parece acolhedora e calma."
+      },
+      {
+        "speaker": "Tom",
+        "en": "What is your thesis? Will you write about the rooftop garden and the courtyard in your building?",
+        "pt": "Qual é a sua tese? Você vai escrever sobre o jardim no terraço e o pátio do seu prédio?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "I argue that diversity makes a city stronger and more interesting. An easygoing neighbor and a cheerful teacher share our hallway.",
+        "pt": "Defendo que a diversidade torna uma cidade mais forte e mais interessante. Um vizinho tranquilo e uma professora alegre dividem nosso corredor."
+      },
+      {
+        "speaker": "Tom",
+        "en": "I agree, but inequality and poverty are serious challenges. Some families throw away good food while others have very little.",
+        "pt": "Eu concordo, mas desigualdade e pobreza são desafios sérios. Algumas famílias jogam fora comida boa enquanto outras têm muito pouco."
+      },
+      {
+        "speaker": "Ana",
+        "en": "That is a good counterargument. I will write about it in the second paragraph, and mention old buildings with a broken roof.",
+        "pt": "Esse é um bom contra-argumento. Vou escrever sobre ele no segundo parágrafo e mencionar prédios antigos com telhado quebrado."
+      },
+      {
+        "speaker": "Tom",
+        "en": "You can also talk about traditions. In my neighborhood, the food festival brings families together every summer, and the workshop and studio on my street open their doors that day.",
+        "pt": "Você também pode falar de tradições. No meu bairro, o festival de comida reúne as famílias todo verão, e a oficina e o estúdio da minha rua abrem as portas nesse dia."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Great example. Different generations cook, sing, and tell stories there. People smile at strangers; they do not stare.",
+        "pt": "Ótimo exemplo. Gerações diferentes cozinham, cantam e contam histórias lá. As pessoas sorriem para estranhos; elas não ficam encarando."
+      },
+      {
+        "speaker": "Tom",
+        "en": "And what are the pros and cons of city life for you?",
+        "pt": "E quais são os prós e contras da vida na cidade para você?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "The advantage is culture and work near my workplace. The disadvantage is traffic and expensive rent.",
+        "pt": "A vantagem é a cultura e o trabalho perto do meu local de trabalho. A desvantagem é o trânsito e o aluguel caro."
+      },
+      {
+        "speaker": "Tom",
+        "en": "That sounds neutral and convincing. How will you conclude?",
+        "pt": "Isso soa neutro e convincente. Como você vai concluir?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "In brief, a city is not perfect, but its community can make it a better home.",
+        "pt": "Em resumo, uma cidade não é perfeita, mas a sua comunidade pode torná-la um lar melhor."
+      }
+    ]
+  }
+}

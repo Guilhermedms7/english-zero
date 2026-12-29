@@ -1,0 +1,594 @@
+{
+  "id": "m63",
+  "section": "B2",
+  "number": 63,
+  "title": "Está sendo feito",
+  "subtitle": "Passive avançada: processos, regras e resultados",
+  "goal": "Descrever processos em andamento, resultados já concluídos e regras com a voz passiva.",
+  "canDo": [
+    "Uso is being done para processos em andamento",
+    "Uso has been done para resultados com efeito no presente",
+    "Uso modais na passiva: must be done, should be checked",
+    "Reconheço a passiva com get em contextos informais"
+  ],
+  "icon": "🏭",
+  "lessons": [
+    {
+      "title": "Em andamento: is being done",
+      "focus": "present continuous passive",
+      "theory": [
+        "No M44 você aprendeu a passiva básica: The report is written every week; The bridge was built in 1990. Agora, para dizer que algo está sendo feito neste momento, combinamos o present continuous com a passiva: is/are being + particípio. The office is being cleaned right now. The documents are being checked today.",
+        "A mesma lógica vale para o passado em andamento: was/were being + particípio. When I arrived, the room was being painted. Repare no being: é ele que carrega a ideia de 'em andamento'. Sem ele, is cleaned descreve rotina ou regra geral; com ele, descreve o processo acontecendo.",
+        "O agente (by + pessoa) só aparece quando é importante ou surpreendente. Em processos, o foco é a coisa que recebe a ação: Your order is being prepared. Se quiser dizer quem faz, acrescente no fim: …by our team."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não diga 'is being make' nem 'is be made'. A fórmula fixa é be (no tempo certo) + being + particípio: is being made, are being checked, was being painted."
+      },
+      "examples": [
+        {
+          "en": "The wooden table is being repaired; the wood must dry before it is painted.",
+          "pt": "A mesa de madeira está sendo consertada; a madeira precisa secar antes de ser pintada."
+        },
+        {
+          "en": "Your smartphone is being repaired, and its battery is being replaced.",
+          "pt": "Seu smartphone está sendo consertado, e a bateria dele está sendo trocada."
+        },
+        {
+          "en": "The cotton fabric is being cut into shirts at the factory.",
+          "pt": "O tecido de algodão está sendo cortado para fazer camisas na fábrica."
+        },
+        {
+          "en": "Workers assemble metal parts here, and every container is being checked today.",
+          "pt": "Os trabalhadores montam peças de metal aqui, e cada contêiner está sendo verificado hoje."
+        },
+        {
+          "en": "The clay pots are being painted, and the leather bags are being cleaned.",
+          "pt": "Os vasos de argila estão sendo pintados, e as bolsas de couro estão sendo limpas."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: The car ___ right now.",
+          "options": [
+            "is being repaired",
+            "repairs",
+            "is repair"
+          ],
+          "answer": 0,
+          "explanation": "Processo em andamento: is being + particípio (repaired)."
+        },
+        {
+          "prompt": "Qual frase descreve uma rotina, e não algo acontecendo agora?",
+          "options": [
+            "The office was being cleaned at nine.",
+            "The office is being cleaned now.",
+            "The office is cleaned every Friday."
+          ],
+          "answer": 2,
+          "explanation": "Is cleaned every Friday é passiva simples de rotina."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Você preparou o pedido.",
+            "Seu pedido está sendo preparado.",
+            "Seu pedido já chegou."
+          ],
+          "answer": 1,
+          "explanation": "Is being prepared indica processo em andamento.",
+          "audio": "Your order is being prepared."
+        },
+        {
+          "prompt": "Complete: The rooms ___ when we arrived.",
+          "options": [
+            "are paint",
+            "paints",
+            "were being painted"
+          ],
+          "answer": 2,
+          "explanation": "Passado em andamento na passiva: were being + particípio."
+        }
+      ]
+    },
+    {
+      "title": "Já foi feito: has been done",
+      "focus": "present perfect passive",
+      "theory": [
+        "Para ligar um resultado passado ao presente, usamos o present perfect na passiva: has/have been + particípio. The report has been sent. The tickets have been booked. Não dizemos quando exatamente — o que importa é o efeito agora: está enviado, está reservado.",
+        "Compare três tempos: The room is cleaned every day (rotina). The room is being cleaned now (em andamento). The room has been cleaned (já foi limpo; está limpo agora). E no passado fechado, com data: The room was cleaned yesterday. Escolher a forma é escolher o foco da frase.",
+        "Essa estrutura aparece muito em e-mails e avisos: Your application has been received. The meeting has been moved to Friday. The problem has been fixed. Repare que been nunca muda: has been, have been, had been (este último, para um resultado anterior a outro fato passado)."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "Pense em been como a peça fixa do perfect na passiva. Monte: has/have + been + particípio. Se faltar o been, vira outra estrutura."
+      },
+      "examples": [
+        {
+          "en": "The paper forms have been signed, and each label has been printed.",
+          "pt": "Os formulários de papel foram assinados, e cada etiqueta foi impressa."
+        },
+        {
+          "en": "Your parcel has been delivered this morning.",
+          "pt": "Seu pacote foi entregue esta manhã."
+        },
+        {
+          "en": "Engineers invent new tools and create prototypes here, and their latest invention has been tested.",
+          "pt": "Os engenheiros inventam ferramentas novas e criam protótipos aqui, e a invenção mais recente deles foi testada."
+        },
+        {
+          "en": "The handmade table has been polished until its surface is smooth.",
+          "pt": "A mesa feita à mão foi polida até a superfície ficar lisa."
+        },
+        {
+          "en": "They manufacture bikes here, and production has been increased this year.",
+          "pt": "Eles fabricam bicicletas aqui, e a produção foi aumentada este ano."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: The email ___ already.",
+          "options": [
+            "sends",
+            "has been sent",
+            "is send"
+          ],
+          "answer": 1,
+          "explanation": "Resultado com efeito no presente: has been sent."
+        },
+        {
+          "prompt": "Qual frase foca no resultado atual, sem dizer quando?",
+          "options": [
+            "The room has been cleaned.",
+            "They cleaned the room at nine.",
+            "The room was cleaned yesterday."
+          ],
+          "answer": 0,
+          "explanation": "Has been cleaned destaca o estado atual, não o momento."
+        },
+        {
+          "prompt": "Ouça e escolha a frase que você ouviu.",
+          "options": [
+            "The meeting is moving.",
+            "We moved the meeting room.",
+            "The meeting has been moved to Friday."
+          ],
+          "answer": 2,
+          "explanation": "Has been moved é o present perfect na passiva.",
+          "audio": "The meeting has been moved to Friday."
+        },
+        {
+          "prompt": "Complete: The documents ___ by the team.",
+          "options": [
+            "checking",
+            "have been checked",
+            "has check"
+          ],
+          "answer": 1,
+          "explanation": "Documents é plural: have been checked."
+        }
+      ]
+    },
+    {
+      "title": "Regras e obrigações: modais na passiva",
+      "focus": "must be done · should be checked · get passive",
+      "theory": [
+        "Modais também entram na passiva: modal + be + particípio. Forms must be submitted by Friday. Phones should be turned off during the exam. This form can be completed online. É a linguagem de regras, instruções e avisos — clara e impessoal, sem dizer quem obriga.",
+        "Na negativa e nas perguntas, o desenho se mantém: The door must not be opened. Should the report be sent today? E para falar de uma obrigação no passado, usamos had to be + particípio: The form had to be signed twice.",
+        "Por fim, reconheça a passiva com get, comum na fala informal para coisas que acontecem com alguém ou algo: He got promoted last month. The window got broken. Ela soa mais pessoal e menos formal que a passiva com be; em textos oficiais, prefira be. Você só precisa reconhecê-la por enquanto."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Depois de modal, nunca use is: diga 'must be done', não 'must is done'. O modal pede be na forma base, e o particípio vem em seguida."
+      },
+      "examples": [
+        {
+          "en": "You must upload the file, and it must be checked before Friday.",
+          "pt": "Você deve enviar o arquivo, e ele deve ser verificado antes de sexta-feira."
+        },
+        {
+          "en": "Headphones should be removed and your tablet should be turned off during the exam.",
+          "pt": "Os fones de ouvido devem ser retirados e seu tablet deve ser desligado durante a prova."
+        },
+        {
+          "en": "You can download this app, and it can be installed on any device.",
+          "pt": "Você pode baixar este aplicativo, e ele pode ser instalado em qualquer aparelho."
+        },
+        {
+          "en": "Do not delete these files; they must be kept for a year.",
+          "pt": "Não apague estes arquivos; eles devem ser guardados por um ano."
+        },
+        {
+          "en": "My keyboard got damaged, so a new charger was ordered.",
+          "pt": "Meu teclado foi danificado, então um carregador novo foi pedido."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: The report must ___ by Monday.",
+          "options": [
+            "is finished",
+            "finishing",
+            "be finished"
+          ],
+          "answer": 2,
+          "explanation": "Modal na passiva: must be + particípio."
+        },
+        {
+          "prompt": "Qual aviso está correto?",
+          "options": [
+            "Phones should turned off.",
+            "Phones should be turned off.",
+            "Phones should is turned off."
+          ],
+          "answer": 1,
+          "explanation": "Should be turned off segue modal + be + particípio."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Os formulários devem ser entregues até sexta.",
+            "Os formulários já foram entregues.",
+            "Entregue os formulários na sexta passada."
+          ],
+          "answer": 0,
+          "explanation": "Must be submitted expressa obrigação em aviso.",
+          "audio": "Forms must be submitted by Friday."
+        },
+        {
+          "prompt": "Qual frase usa a passiva informal com get?",
+          "options": [
+            "The window got broken yesterday.",
+            "The window is broken now.",
+            "The window was broken by the wind."
+          ],
+          "answer": 0,
+          "explanation": "Got broken é a passiva com get, típica da fala informal."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "workflow",
+      "pt": "fluxo de trabalho",
+      "ipa": "/ˈwɜrkˌfloʊ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The workflow takes two weeks.",
+      "examplePt": "O fluxo de trabalho leva duas semanas."
+    },
+    {
+      "en": "procedure",
+      "pt": "procedimento",
+      "ipa": "/prəˈsidʒər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Follow the procedure carefully.",
+      "examplePt": "Siga o procedimento com cuidado."
+    },
+    {
+      "en": "policy",
+      "pt": "política (regra da empresa)",
+      "ipa": "/ˈpɑləsi/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Our policy is clear.",
+      "examplePt": "Nossa política é clara."
+    },
+    {
+      "en": "regulation",
+      "pt": "regulamento, norma",
+      "ipa": "/ˌrɛɡjəˈleɪʃən/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Safety regulations protect workers.",
+      "examplePt": "Os regulamentos de segurança protegem os trabalhadores."
+    },
+    {
+      "en": "requirement",
+      "pt": "requisito, exigência",
+      "ipa": "/rɪˈkwaɪərmənt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "English is a requirement for the job.",
+      "examplePt": "Inglês é um requisito para o emprego."
+    },
+    {
+      "en": "approval",
+      "pt": "aprovação",
+      "ipa": "/əˈpruvəl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We are waiting for approval.",
+      "examplePt": "Estamos esperando a aprovação."
+    },
+    {
+      "en": "approve",
+      "pt": "aprovar",
+      "ipa": "/əˈpruv/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "The manager approved the plan.",
+      "examplePt": "A gerente aprovou o plano."
+    },
+    {
+      "en": "submit",
+      "pt": "enviar, entregar (formulário/documento)",
+      "ipa": "/səbˈmɪt/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Submit the form by Friday.",
+      "examplePt": "Envie o formulário até sexta-feira."
+    },
+    {
+      "en": "install",
+      "pt": "instalar",
+      "ipa": "/ɪnˈstɔl/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "The software is being installed.",
+      "examplePt": "O software está sendo instalado."
+    },
+    {
+      "en": "substitute",
+      "pt": "substituir",
+      "ipa": "/ˈsʌbstəˌtut/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "You can substitute honey for sugar in this recipe.",
+      "examplePt": "Você pode substituir o açúcar por mel nesta receita."
+    },
+    {
+      "en": "maintain",
+      "pt": "manter, fazer manutenção",
+      "ipa": "/meɪnˈteɪn/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "We maintain the machines every month.",
+      "examplePt": "Fazemos a manutenção das máquinas todo mês."
+    },
+    {
+      "en": "maintenance",
+      "pt": "manutenção",
+      "ipa": "/ˈmeɪntənəns/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The elevator is closed for maintenance.",
+      "examplePt": "O elevador está fechado para manutenção."
+    },
+    {
+      "en": "inspect",
+      "pt": "inspecionar",
+      "ipa": "/ɪnˈspɛkt/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "The rooms are inspected every month.",
+      "examplePt": "Os quartos são inspecionados todo mês."
+    },
+    {
+      "en": "inspection",
+      "pt": "inspeção, vistoria",
+      "ipa": "/ɪnˈspɛkʃən/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The inspection starts at nine.",
+      "examplePt": "A inspeção começa às nove."
+    },
+    {
+      "en": "deliver",
+      "pt": "entregar",
+      "ipa": "/dɪˈlɪvər/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "The package has been delivered.",
+      "examplePt": "O pacote foi entregue."
+    },
+    {
+      "en": "assembly line",
+      "pt": "linha de montagem",
+      "ipa": "/əˈsɛmbli laɪn/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "These bikes are made on an assembly line.",
+      "examplePt": "Estas bicicletas são feitas numa linha de montagem."
+    },
+    {
+      "en": "quality control",
+      "pt": "controle de qualidade",
+      "ipa": "/ˈkwɑləti kənˈtroʊl/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Every product passes quality control.",
+      "examplePt": "Todo produto passa pelo controle de qualidade."
+    },
+    {
+      "en": "put together",
+      "pt": "montar (peças)",
+      "ipa": "/pʊt təˈɡɛðər/",
+      "pos": "verbo frasal",
+      "lesson": 1,
+      "exampleEn": "The bikes are put together here.",
+      "examplePt": "As bicicletas são montadas aqui."
+    },
+    {
+      "en": "package",
+      "pt": "pacote; embalar",
+      "ipa": "/ˈpækɪdʒ/",
+      "pos": "substantivo/verbo",
+      "lesson": 2,
+      "exampleEn": "Your package is being prepared.",
+      "examplePt": "Seu pacote está sendo preparado."
+    },
+    {
+      "en": "tag",
+      "pt": "etiqueta; etiquetar",
+      "ipa": "/tæɡ/",
+      "pos": "substantivo/verbo",
+      "lesson": 2,
+      "exampleEn": "Every box has a tag with a number.",
+      "examplePt": "Toda caixa tem uma etiqueta com um número."
+    },
+    {
+      "en": "shipment",
+      "pt": "remessa, envio de mercadorias",
+      "ipa": "/ˈʃɪpmənt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The shipment arrived yesterday.",
+      "examplePt": "A remessa chegou ontem."
+    },
+    {
+      "en": "standard",
+      "pt": "padrão",
+      "ipa": "/ˈstændərd/",
+      "pos": "substantivo/adjetivo",
+      "lesson": 3,
+      "exampleEn": "Quality standards are high here.",
+      "examplePt": "Os padrões de qualidade são altos aqui."
+    },
+    {
+      "en": "guideline",
+      "pt": "diretriz, orientação",
+      "ipa": "/ˈɡaɪdlaɪn/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Follow the safety guidelines.",
+      "examplePt": "Siga as diretrizes de segurança."
+    },
+    {
+      "en": "ensure",
+      "pt": "garantir, assegurar",
+      "ipa": "/ɪnˈʃʊr/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Check twice to ensure quality.",
+      "examplePt": "Confira duas vezes para garantir a qualidade."
+    },
+    {
+      "en": "prohibit",
+      "pt": "proibir",
+      "ipa": "/proʊˈhɪbɪt/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Smoking is prohibited inside.",
+      "examplePt": "Fumar é proibido aqui dentro."
+    },
+    {
+      "en": "restrict",
+      "pt": "restringir",
+      "ipa": "/rɪˈstrɪkt/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Access is restricted to employees.",
+      "examplePt": "O acesso é restrito a funcionários."
+    },
+    {
+      "en": "authorize",
+      "pt": "autorizar",
+      "ipa": "/ˈɔθəˌraɪz/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Only managers can authorize payments.",
+      "examplePt": "Só gerentes podem autorizar pagamentos."
+    },
+    {
+      "en": "cross-check",
+      "pt": "conferir cruzando informações",
+      "ipa": "/krɔs tʃɛk/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "The data has been cross-checked.",
+      "examplePt": "Os dados foram conferidos."
+    },
+    {
+      "en": "record",
+      "pt": "registro; registrar",
+      "ipa": "/ˈrɛkərd/",
+      "pos": "substantivo/verbo",
+      "lesson": 2,
+      "exampleEn": "Keep a record of every payment.",
+      "examplePt": "Mantenha um registro de cada pagamento.",
+      "note": "como verbo, a pronúncia muda: /rɪˈkɔrd/"
+    },
+    {
+      "en": "archive",
+      "pt": "arquivo (digital); arquivar",
+      "ipa": "/ˈɑrkaɪv/",
+      "pos": "substantivo/verbo",
+      "lesson": 2,
+      "exampleEn": "Old files are archived every year.",
+      "examplePt": "Arquivos antigos são arquivados todo ano."
+    },
+    {
+      "en": "access",
+      "pt": "acesso; acessar",
+      "ipa": "/ˈæksɛs/",
+      "pos": "substantivo/verbo",
+      "lesson": 3,
+      "exampleEn": "You need a password for access.",
+      "examplePt": "Você precisa de uma senha para o acesso."
+    }
+  ],
+  "dialogue": {
+    "title": "A reforma do escritório",
+    "setting": "Ana e Tom conversam com Maya sobre as mudanças no escritório da empresa.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "The office is being painted this week, so our team is working from home.",
+        "pt": "O escritório está sendo pintado esta semana, então nossa equipe está trabalhando de casa."
+      },
+      {
+        "speaker": "Tom",
+        "en": "I know. Our meetings have been moved to a room on the second floor, near the elevator.",
+        "pt": "Eu sei. Nossas reuniões foram mudadas para uma sala no segundo andar, perto do elevador."
+      },
+      {
+        "speaker": "Maya",
+        "en": "And the old computers are being changed. New laptops will be delivered on Friday, and steel shelves are being installed.",
+        "pt": "E os computadores antigos estão sendo substituídos. Laptops novos serão entregues na sexta-feira, e prateleiras de aço estão sendo instaladas."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Every employee must submit a form before Friday. The deadline is in the email.",
+        "pt": "Todo funcionário deve enviar um formulário antes de sexta-feira. O prazo está no e-mail."
+      },
+      {
+        "speaker": "Tom",
+        "en": "My application has already been approved by our manager.",
+        "pt": "Minha solicitação já foi aprovada pela nossa gerente."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Phones should be kept in our bags during the inspection tomorrow.",
+        "pt": "Os celulares devem ser guardados nas nossas bolsas durante a inspeção amanhã."
+      },
+      {
+        "speaker": "Ana",
+        "en": "The safety guidelines have been updated, and the new policy is on the website. Oh, and don't click strange links in emails.",
+        "pt": "As diretrizes de segurança foram atualizadas, e a nova política está no site. Ah, e não clique em links estranhos em e-mails."
+      },
+      {
+        "speaker": "Tom",
+        "en": "If the work had been planned earlier, we wouldn't be in such a hurry now.",
+        "pt": "Se o trabalho tivesse sido planejado mais cedo, não estaríamos com tanta pressa agora."
+      },
+      {
+        "speaker": "Maya",
+        "en": "True, but the result will be great: a bright office, a bigger kitchen, and better chairs.",
+        "pt": "Verdade, mas o resultado será ótimo: um escritório claro, uma cozinha maior e cadeiras melhores."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Coffee first, then work. Our project presentation is at ten, online.",
+        "pt": "Café primeiro, depois trabalho. Nossa apresentação do projeto é às dez, online."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Deal. And on Monday, we celebrate in the new office with the whole team.",
+        "pt": "Combinado. E na segunda-feira, celebramos no novo escritório com a equipe inteira."
+      }
+    ]
+  }
+}

@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
-import { Volume2, Turtle, Eye, EyeOff, Check, X, Lightbulb } from 'lucide-react';
+import { Volume2, Turtle, Eye, EyeOff, Check, X, Lightbulb, Mic } from 'lucide-react';
 import { speak } from '../services/speech';
+import { listenOnce, recognitionSupported, type ListenResult } from '../services/recognition';
 import { useProgress } from '../context/ProgressContext';
 import { shuffle } from '../lib/core';
 import type { Practice } from '../lib/exercises';
@@ -218,3 +219,52 @@ export function ProgressBar({ value, max }: { value: number; max: number }) {
 }
 
 export { EyeOff };
+
+/**
+ * Prática de fala com feedback: ouve o aluno (Web Speech API, en-US) e
+ * mostra o que entendeu + score de similaridade com a frase-alvo.
+ * Sem suporte no navegador, some graciosamente (o shadowing continua).
+ */
+export function SpeakPractice({ target, compact = false }: { target: string; compact?: boolean }) {
+  const [state, setState] = useState<'idle' | 'listening' | 'done' | 'error'>('idle');
+  const [result, setResult] = useState<ListenResult | null>(null);
+  const [error, setError] = useState('');
+  if (!recognitionSupported()) return null;
+
+  const start = async () => {
+    setState('listening'); setResult(null); setError('');
+    try {
+      const r = await listenOnce(target);
+      setResult(r); setState('done');
+    } catch (e) {
+      setError(e instanceof Error ? e.message : 'Algo deu errado. Tente de novo.');
+      setState('error');
+    }
+  };
+
+  const feedback = result === null ? '' : result.score >= 85
+    ? 'Excelente! Soou muito perto do modelo.'
+    : result.score >= 60
+      ? 'Bom! Ouça o modelo de novo e tente fechar as palavrinhas que faltaram.'
+      : 'Quase lá. Ouça devagar, repita junto com o modelo e tente outra vez.';
+
+  return (
+    <div className={compact ? 'mt-2' : 'mt-6'}>
+      <button type="button" onClick={start} disabled={state === 'listening'}
+        className={compact ? 'chip bg-coral-500 px-3 py-1.5 text-xs text-white disabled:opacity-60' : 'btn-primary disabled:opacity-60'}>
+        <Mic size={compact ? 13 : 17} /> {state === 'listening' ? 'Ouvindo… fale agora' : 'Falar e conferir'}
+      </button>
+      {state === 'done' && result && (
+        <div className="pop mx-auto mt-4 max-w-md rounded-2xl bg-mint-100 p-4 text-left text-sm text-ink-800 dark:bg-ink-800 dark:text-ink-100">
+          <p className="font-extrabold">Score de fala: {result.score}/100</p>
+          <p className="mt-1">O navegador entendeu: “{result.transcript}”</p>
+          <p className="mt-1">{feedback}</p>
+          <p className="mt-2 text-xs opacity-70">
+            É uma comparação automática simples com a frase-modelo, não uma nota oficial de pronúncia.
+          </p>
+        </div>
+      )}
+      {state === 'error' && <p className="mx-auto mt-3 max-w-md text-sm font-semibold text-coral-600">{error}</p>}
+    </div>
+  );
+}

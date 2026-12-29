@@ -1,0 +1,595 @@
+{
+  "id": "m64",
+  "section": "B2",
+  "number": 64,
+  "title": "Ele perguntou se…",
+  "subtitle": "Reported speech avançado: perguntas, ordens e exceções",
+  "goal": "Reportar perguntas, pedidos e ordens, e saber quando não fazer o backshift.",
+  "canDo": [
+    "Reporto perguntas de sim/não com if/whether",
+    "Reporto perguntas com wh- mantendo a ordem de afirmação",
+    "Reporto ordens e pedidos com told/asked + to",
+    "Reconheço exceções do backshift: verdades gerais e fatos ainda válidos"
+  ],
+  "icon": "💬",
+  "lessons": [
+    {
+      "title": "Reportando perguntas",
+      "focus": "asked if/whether · asked where…",
+      "theory": [
+        "No M43 você reportou afirmações: 'I am tired' vira She said she was tired. Com perguntas, o verbo é ask e a estrutura vira afirmação: sem inversão, sem do/does/did, sem ponto de interrogação. Perguntas de sim/não usam if ou whether: 'Are you ready?' → He asked if I was ready. 'Do you like coffee?' → She asked whether I liked coffee.",
+        "Perguntas com palavra wh- mantêm a palavra, seguida de sujeito + verbo: 'Where do you live?' → He asked where I lived. 'What time does the train leave?' → She asked what time the train left. Repare que o do/does some e o verbo principal carrega o tempo: lived, left.",
+        "O backshift continua valendo: presente vira passado, will vira would, can vira could. E os pronomes e marcadores de tempo/lugar se ajustam ao novo ponto de vista: 'Will you come tomorrow?' → She asked if I would come the next day. Whether é um pouco mais formal que if e aparece muito na escrita."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não mantenha a ordem de pergunta: diga He asked where I lived, nunca 'He asked where did I live'. Depois de asked where/what/when, a frase anda como afirmação."
+      },
+      "examples": [
+        {
+          "en": "The reporter asked if the story was false.",
+          "pt": "O repórter perguntou se a história era falsa."
+        },
+        {
+          "en": "She asked whether the editor had read the article.",
+          "pt": "Ela perguntou se o editor tinha lido o artigo."
+        },
+        {
+          "en": "He asked where the press conference would be held.",
+          "pt": "Ele perguntou onde a coletiva de imprensa seria realizada."
+        },
+        {
+          "en": "The interviewer asked the interviewee if the news was private.",
+          "pt": "O entrevistador perguntou ao entrevistado se a notícia era privada."
+        },
+        {
+          "en": "She asked if I would double-check the exact numbers.",
+          "pt": "Ela perguntou se eu conferiria de novo os números exatos."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Reporte: 'Are you busy?' → He asked ___ I was busy.",
+          "options": [
+            "that",
+            "if",
+            "what"
+          ],
+          "answer": 1,
+          "explanation": "Pergunta de sim/não reportada usa if ou whether."
+        },
+        {
+          "prompt": "Qual reporte está correto?",
+          "options": [
+            "She asked where I worked.",
+            "She asked where do I work?",
+            "She asked where did I work."
+          ],
+          "answer": 0,
+          "explanation": "Depois de asked where, usamos ordem de afirmação: where I worked."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ele perguntou se eu morava aqui.",
+            "Ele me disse onde morava.",
+            "Ele perguntou onde eu morava."
+          ],
+          "answer": 2,
+          "explanation": "Asked where I lived reporta a pergunta 'Where do you live?'.",
+          "audio": "He asked where I lived."
+        },
+        {
+          "prompt": "Complete: They asked ___ the meeting would start.",
+          "options": [
+            "that",
+            "when",
+            "if did"
+          ],
+          "answer": 1,
+          "explanation": "Pergunta com when mantém a palavra: asked when the meeting would start."
+        }
+      ]
+    },
+    {
+      "title": "Ordens, pedidos e conselhos",
+      "focus": "told me to · asked me to · advised me to",
+      "theory": [
+        "Ordens e pedidos reportados usam a fórmula verbo + pessoa + to + verbo. Ordem: 'Close the door.' → She told me to close the door. Pedido: 'Please help me.' → He asked me to help him. A negativa coloca not antes do to: 'Don't be late.' → She told us not to be late.",
+        "O verbo de reporte mostra a intenção: tell (ordem/instrução), ask (pedido), advise (conselho), warn (aviso), remind (lembrete), invite (convite). 'You should rest.' → The doctor advised me to rest. 'Don't forget your passport.' → Maya reminded me not to forget my passport. Escolher bem esse verbo deixa o reporte preciso e educado.",
+        "Compare com say e tell do M43: say não leva pessoa logo depois (She said she was tired), tell leva (She told me she was tired). Na fórmula com to, a pessoa é obrigatória: told me to wait, asked him to call. Sem pessoa, a frase quebra."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "Pense em seta: told/asked + quem recebe + to + ação. 'Ela me pediu para esperar' = She asked me to wait. O 'para' do português vira to; o 'me' continua na frase."
+      },
+      "examples": [
+        {
+          "en": "She told me not to pass on gossip.",
+          "pt": "Ela me disse para não espalhar fofoca."
+        },
+        {
+          "en": "He asked me to whisper so the baby wouldn't wake up.",
+          "pt": "Ele me pediu para sussurrar para o bebê não acordar."
+        },
+        {
+          "en": "The editor told the reporter to verify every fact before publishing it.",
+          "pt": "O editor disse ao repórter para verificar cada fato antes de publicá-lo."
+        },
+        {
+          "en": "Maya advised me to own up to my mistake.",
+          "pt": "A Maya me aconselhou a admitir meu erro."
+        },
+        {
+          "en": "He reminded me to break the news gently to the team.",
+          "pt": "Ele me lembrou de dar a notícia com delicadeza à equipe."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Reporte: 'Wait here.' → She told me ___ here.",
+          "options": [
+            "wait",
+            "waiting",
+            "to wait"
+          ],
+          "answer": 2,
+          "explanation": "Ordem reportada: told + pessoa + to + verbo."
+        },
+        {
+          "prompt": "Qual frase reporta um pedido educado?",
+          "options": [
+            "He told to call him.",
+            "He asked me to call him.",
+            "He said me to call him."
+          ],
+          "answer": 1,
+          "explanation": "Ask + pessoa + to expressa pedido; say não entra nessa fórmula."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela nos disse para não nos atrasarmos.",
+            "Ela nos pediu para chegar atrasados.",
+            "Ela chegou atrasada."
+          ],
+          "answer": 0,
+          "explanation": "Told us not to be late reporta 'Don't be late'.",
+          "audio": "She told us not to be late."
+        },
+        {
+          "prompt": "Complete: The teacher advised us ___ more.",
+          "options": [
+            "practice to",
+            "practicing to",
+            "to practice"
+          ],
+          "answer": 2,
+          "explanation": "Advise + pessoa + to + verbo: advised us to practice."
+        }
+      ]
+    },
+    {
+      "title": "Quando o backshift não acontece",
+      "focus": "verdades gerais · fatos ainda válidos · reporte imediato",
+      "theory": [
+        "O backshift não é uma lei física: ele mostra distância no tempo. Se o fato continua verdadeiro, podemos manter o presente: 'The Earth goes around the Sun.' → The teacher said the Earth goes around the Sun. Verdades gerais, leis da natureza e horários fixos costumam ficar no presente.",
+        "O mesmo vale para fatos ainda válidos no momento do reporte: 'I live in Austin.' → Ana said she lives in Austin (ela ainda mora lá). Se ela já se mudou, o passado é mais exato: Ana said she lived in Austin. As duas formas existem; a escolha comunica se aquilo ainda vale.",
+        "Também não há backshift quando reportamos na hora, quase repetindo: 'I'm ready.' → She says she's ready (say no presente). E em manchetes e resumos de textos, o presente é comum: The report says prices are rising. Na dúvida em prova, o backshift clássico é a opção segura; na vida real, pense no sentido."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não force passado em verdade geral: 'She said the sun rose in the east' soa estranho. Mantenha rises. O backshift serve ao sentido, não o contrário."
+      },
+      "examples": [
+        {
+          "en": "The article says this channel will broadcast the interview tonight.",
+          "pt": "O artigo diz que este canal vai transmitir a entrevista hoje à noite."
+        },
+        {
+          "en": "The spokesperson said she lives in Austin.",
+          "pt": "A porta-voz disse que mora em Austin."
+        },
+        {
+          "en": "The tabloid claims prices are rising, but every reader should fact-check that claim.",
+          "pt": "O tabloide afirma que os preços estão subindo, mas todo leitor deveria checar essa afirmação."
+        },
+        {
+          "en": "She says the coverage is exclusive.",
+          "pt": "Ela diz que a cobertura é exclusiva."
+        },
+        {
+          "en": "She said every viewer can stream the show online.",
+          "pt": "Ela disse que todo espectador pode assistir ao programa online."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: The teacher said water ___ at 100 degrees Celsius.",
+          "options": [
+            "boils",
+            "boiled yesterday",
+            "will boil yesterday"
+          ],
+          "answer": 0,
+          "explanation": "Verdade geral mantém o presente: water boils (100 °C; nos EUA, 212 °F)."
+        },
+        {
+          "prompt": "Ana ainda mora em Austin. Qual reporte comunica isso melhor?",
+          "options": [
+            "Ana said she had lived in Austin.",
+            "Ana said she will live in Austin yesterday.",
+            "Ana said she lives in Austin."
+          ],
+          "answer": 2,
+          "explanation": "Manter lives indica que o fato continua válido."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ele escreveu um relatório sobre preços.",
+            "O relatório diz que os preços estão subindo.",
+            "Os preços caíram ontem."
+          ],
+          "answer": 1,
+          "explanation": "Says no presente reporta algo atual, sem backshift.",
+          "audio": "The report says prices are rising."
+        },
+        {
+          "prompt": "Complete: She says she ___ ready now.",
+          "options": [
+            "is",
+            "was yesterday",
+            "be"
+          ],
+          "answer": 0,
+          "explanation": "Reporte imediato com says mantém o presente: she is ready."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "quote",
+      "pt": "citar; citação",
+      "ipa": "/kwoʊt/",
+      "pos": "verbo/substantivo",
+      "lesson": 1,
+      "exampleEn": "Quote the exact words, please.",
+      "examplePt": "Cite as palavras exatas, por favor."
+    },
+    {
+      "en": "rumor",
+      "pt": "rumor, boato",
+      "ipa": "/ˈrumər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Don't believe every rumor.",
+      "examplePt": "Não acredite em todo boato.",
+      "note": "grafia americana; no inglês britânico: rumour"
+    },
+    {
+      "en": "claim",
+      "pt": "afirmar, alegar",
+      "ipa": "/kleɪm/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "He claimed he was right.",
+      "examplePt": "Ele afirmou que estava certo."
+    },
+    {
+      "en": "dispute",
+      "pt": "contestar",
+      "ipa": "/dɪˈspjut/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "She disputed the rumor.",
+      "examplePt": "Ela contestou o boato."
+    },
+    {
+      "en": "confess",
+      "pt": "confessar",
+      "ipa": "/kənˈfɛs/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "He confessed his mistake.",
+      "examplePt": "Ele confessou o erro dele."
+    },
+    {
+      "en": "urge",
+      "pt": "insistir para que, pressionar gentilmente",
+      "ipa": "/ɜrdʒ/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "She urged me to apply.",
+      "examplePt": "Ela insistiu para que eu me candidatasse."
+    },
+    {
+      "en": "recommend",
+      "pt": "recomendar",
+      "ipa": "/ˌrɛkəˈmɛnd/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "I recommend this restaurant.",
+      "examplePt": "Eu recomendo este restaurante."
+    },
+    {
+      "en": "warn",
+      "pt": "avisar, alertar",
+      "ipa": "/wɔrn/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "They warned us about the traffic.",
+      "examplePt": "Eles nos alertaram sobre o trânsito."
+    },
+    {
+      "en": "remind",
+      "pt": "lembrar (alguém de algo)",
+      "ipa": "/rɪˈmaɪnd/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "Remind me to call her.",
+      "examplePt": "Lembre-me de ligar para ela."
+    },
+    {
+      "en": "talk into",
+      "pt": "convencer (a fazer algo)",
+      "ipa": "/tɔk ˈɪntu/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "We talked him into staying.",
+      "examplePt": "Nós o convencemos a ficar."
+    },
+    {
+      "en": "win over",
+      "pt": "conquistar, convencer",
+      "ipa": "/wɪn ˈoʊvər/",
+      "pos": "verbo frasal",
+      "lesson": 2,
+      "exampleEn": "She won everyone over with her idea.",
+      "examplePt": "Ela conquistou todo mundo com a ideia dela."
+    },
+    {
+      "en": "make amends",
+      "pt": "reparar o erro, pedir desculpas",
+      "ipa": "/meɪk əˈmɛndz/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "He made amends for being late.",
+      "examplePt": "Ele pediu desculpas e reparou o atraso."
+    },
+    {
+      "en": "point the finger at",
+      "pt": "apontar o dedo para, culpar",
+      "ipa": "/pɔɪnt ðə ˈfɪŋɡər æt/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Don't point the finger at others.",
+      "examplePt": "Não aponte o dedo para os outros."
+    },
+    {
+      "en": "refer to",
+      "pt": "referir-se a, mencionar",
+      "ipa": "/rɪˈfɜr tu/",
+      "pos": "verbo frasal",
+      "lesson": 1,
+      "exampleEn": "She referred to your name.",
+      "examplePt": "Ela se referiu ao seu nome."
+    },
+    {
+      "en": "announce",
+      "pt": "anunciar",
+      "ipa": "/əˈnaʊns/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "They announced the new schedule.",
+      "examplePt": "Eles anunciaram a nova agenda."
+    },
+    {
+      "en": "elaborate",
+      "pt": "explicar em detalhe",
+      "ipa": "/ɪˈlæbəˌreɪt/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Could you elaborate on that point?",
+      "examplePt": "Você poderia explicar esse ponto em detalhe?"
+    },
+    {
+      "en": "repeat",
+      "pt": "repetir",
+      "ipa": "/rɪˈpit/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Please repeat the question.",
+      "examplePt": "Por favor, repita a pergunta."
+    },
+    {
+      "en": "recap",
+      "pt": "resumir, recapitular",
+      "ipa": "/ˈriˌkæp/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Recap the meeting in two lines.",
+      "examplePt": "Resuma a reunião em duas linhas."
+    },
+    {
+      "en": "appeal",
+      "pt": "apelo, solicitação formal",
+      "ipa": "/əˈpil/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "She made a polite appeal.",
+      "examplePt": "Ela fez uma solicitação educada."
+    },
+    {
+      "en": "command",
+      "pt": "comando, ordem",
+      "ipa": "/kəˈmænd/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The command was clear.",
+      "examplePt": "O comando foi claro."
+    },
+    {
+      "en": "off the record",
+      "pt": "extraoficialmente, em off",
+      "ipa": "/ɔf ðə ˈrɛkərd/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Off the record, he disagreed.",
+      "examplePt": "Extraoficialmente, ele discordou."
+    },
+    {
+      "en": "respond",
+      "pt": "responder",
+      "ipa": "/rɪˈspɑnd/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "She responded to my email.",
+      "examplePt": "Ela respondeu ao meu e-mail."
+    },
+    {
+      "en": "response",
+      "pt": "resposta, reação",
+      "ipa": "/rɪˈspɑns/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "His response was quick.",
+      "examplePt": "A resposta dele foi rápida."
+    },
+    {
+      "en": "misunderstand",
+      "pt": "entender mal",
+      "ipa": "/ˌmɪsʌndərˈstænd/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "I misunderstood the instructions.",
+      "examplePt": "Eu entendi mal as instruções.",
+      "note": "passado: misunderstood"
+    },
+    {
+      "en": "interpretation",
+      "pt": "interpretação",
+      "ipa": "/ɪnˌtɜrprəˈteɪʃən/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "That's one possible interpretation.",
+      "examplePt": "Essa é uma interpretação possível."
+    },
+    {
+      "en": "accurately",
+      "pt": "com precisão",
+      "ipa": "/ˈækjərətli/",
+      "pos": "advérbio",
+      "lesson": 3,
+      "exampleEn": "Report his words accurately.",
+      "examplePt": "Reporte as palavras dele com precisão."
+    },
+    {
+      "en": "directly",
+      "pt": "diretamente",
+      "ipa": "/dəˈrɛktli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "Ask her directly.",
+      "examplePt": "Pergunte a ela diretamente."
+    },
+    {
+      "en": "indirectly",
+      "pt": "indiretamente",
+      "ipa": "/ˌɪndəˈrɛktli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "He answered indirectly.",
+      "examplePt": "Ele respondeu indiretamente."
+    },
+    {
+      "en": "as reported by",
+      "pt": "segundo, conforme relatado por",
+      "ipa": "/æz rɪˈpɔrtɪd baɪ/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "As reported by the newspaper, prices rose in June.",
+      "examplePt": "Segundo o jornal, os preços subiram em junho."
+    },
+    {
+      "en": "word of mouth",
+      "pt": "boca a boca",
+      "ipa": "/wɜrd əv maʊθ/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "I heard it by word of mouth.",
+      "examplePt": "Eu soube disso pelo boca a boca."
+    },
+    {
+      "en": "inquiry",
+      "pt": "consulta, pergunta formal",
+      "ipa": "/ɪnˈkwaɪəri/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Send your inquiry by email.",
+      "examplePt": "Envie sua consulta por e-mail."
+    }
+  ],
+  "dialogue": {
+    "title": "O que a gerente disse",
+    "setting": "Ana conta a Tom e Maya o que aconteceu na reunião com a gerente.",
+    "lines": [
+      {
+        "speaker": "Tom",
+        "en": "Ana, what did your manager ask in the meeting this morning?",
+        "pt": "Ana, o que sua gerente perguntou na reunião desta manhã?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "She asked if our project was ready and when the presentation would start.",
+        "pt": "Ela perguntou se nosso projeto estava pronto e quando a apresentação começaria."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Did she tell you to change anything in the report?",
+        "pt": "Ela te disse para mudar alguma coisa no relatório?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "She advised me to check the numbers, asked me to send the file by Friday, and sent a memo explaining the plan in detail.",
+        "pt": "Ela me aconselhou a conferir os números, me pediu para enviar o arquivo até sexta-feira e enviou um memorando explicando o plano em detalhes."
+      },
+      {
+        "speaker": "Tom",
+        "en": "And what about the new schedule? The email said the office opens at eight.",
+        "pt": "E quanto à nova agenda? O e-mail dizia que o escritório abre às oito."
+      },
+      {
+        "speaker": "Ana",
+        "en": "She announced that the office opens at eight every day. That part is still true.",
+        "pt": "Ela anunciou que o escritório abre às oito todos os dias. Essa parte continua verdadeira."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Yesterday, a colleague claimed the team would move to another city. Was that a rumor?",
+        "pt": "Ontem, um colega afirmou que a equipe se mudaria para outra cidade. Isso era um boato?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Yes. She said it was not true and told us not to worry about rumors.",
+        "pt": "Sim. Ela disse que não era verdade e nos disse para não nos preocuparmos com boatos."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Good. If she hadn't explained it, we would have been worried all week.",
+        "pt": "Ótimo. Se ela não tivesse explicado, teríamos ficado preocupados a semana toda."
+      },
+      {
+        "speaker": "Maya",
+        "en": "She also left a voicemail and reminded everyone to update their calendar and check their messages.",
+        "pt": "Ela também deixou uma mensagem de voz e lembrou todo mundo de atualizar o calendário e conferir as mensagens."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Exactly. Now, coffee — and then I recap everything for the team.",
+        "pt": "Exatamente. Agora, café — e depois eu resumo tudo para a equipe."
+      }
+    ]
+  }
+}

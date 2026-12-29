@@ -1,0 +1,597 @@
+{
+  "id": "m77",
+  "section": "B2",
+  "number": 77,
+  "title": "Dinheiro que trabalha: investir com calma",
+  "subtitle": "Risco, juros e aposentadoria",
+  "goal": "Falar de investimentos, risco e aposentadoria usando condicionais e planos de longo prazo.",
+  "canDo": [
+    "Explico o básico de investir",
+    "Comparo risco e retorno",
+    "Falo dos meus planos de aposentadoria"
+  ],
+  "icon": "📈",
+  "lessons": [
+    {
+      "title": "Investir: o vocabulário básico",
+      "focus": "invest · stock market · bond · fund",
+      "theory": [
+        "Guardar dinheiro (save) é diferente de investir (invest): investir é colocar o dinheiro para trabalhar, aceitando algum risco. No stock market, você compra partes de empresas; quem possui essas partes é um shareholder e pode receber dividends, uma parte do lucro.",
+        "Um bond é um empréstimo que você faz a um governo ou empresa, que paga juros (interest) e devolve o valor no fim do prazo. Um fund reúne dinheiro de muita gente e investe em várias coisas ao mesmo tempo. Cada investment (investimento) entra no seu portfolio, o conjunto de tudo o que você investiu.",
+        "A interest rate é a taxa de juros. Nos juros compostos (compound interest), os juros rendem sobre os juros anteriores: por isso começar cedo vale tanto. 'If you start at 25, compound interest will do much of the work.' Hoje, muitos investem sozinhos por aplicativos."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Interest significa 'juros' e também 'interesse'. E money é incontável: 'much money', nunca 'many moneys'."
+      },
+      "examples": [
+        {
+          "en": "She invests a little money every month and keeps her savings separate from her spending account.",
+          "pt": "Ela investe um pouco de dinheiro todo mês e mantém suas economias separadas da conta de gastos."
+        },
+        {
+          "en": "Each shareholder received a dividend this year, and the bank sent a receipt for every payment.",
+          "pt": "Cada acionista recebeu um dividendo este ano, e o banco enviou um recibo para cada pagamento."
+        },
+        {
+          "en": "A fund can hold stocks and bonds, but you should check the balance before you transfer more money.",
+          "pt": "Um fundo pode ter ações e títulos, mas você deve verificar o saldo antes de transferir mais dinheiro."
+        },
+        {
+          "en": "The interest rate went up again, so our landlord raised the rent for the furnished apartment.",
+          "pt": "A taxa de juros subiu de novo, então nosso locador aumentou o aluguel do apartamento mobiliado."
+        },
+        {
+          "en": "Compound interest rewards patience, especially when you save up for a home instead of using a debit card for everything.",
+          "pt": "Os juros compostos recompensam a paciência, especialmente quando você economiza para uma casa em vez de usar um cartão de débito para tudo."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Quem compra parte de uma empresa é um…",
+          "options": [
+            "manager",
+            "shareholder",
+            "customer"
+          ],
+          "answer": 1,
+          "explanation": "Shareholder é o acionista, dono de parte da empresa."
+        },
+        {
+          "prompt": "'Compound interest' são juros que…",
+          "options": [
+            "rendem sobre juros anteriores",
+            "nunca mudam",
+            "só existem em banco"
+          ],
+          "answer": 0,
+          "explanation": "Nos juros compostos, os juros anteriores também rendem."
+        },
+        {
+          "prompt": "Um bond é basicamente…",
+          "options": [
+            "uma conta de luz",
+            "um empréstimo que paga juros",
+            "um tipo de cartão"
+          ],
+          "answer": 1,
+          "explanation": "Bond é título de dívida: você empresta e recebe juros."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela vendeu o fundo.",
+            "Ela gastou tudo no mês.",
+            "Ela investe todo mês."
+          ],
+          "answer": 2,
+          "explanation": "'She invests a little every month' = ela investe um pouco todo mês.",
+          "audio": "She invests a little every month."
+        }
+      ]
+    },
+    {
+      "title": "Risco, retorno e quedas",
+      "focus": "profit · loss · diversify · inflation · payoff",
+      "theory": [
+        "Todo investimento mistura risk (risco) e reward (retorno, recompensa): quanto maior o retorno esperado, maior o risco de loss (perda). Quando os preços sobem em geral, há inflation, e o dinheiro parado perde poder de compra aos poucos.",
+        "Mercados voláteis (volatile) sobem e descem rápido; uma queda forte e longa é um downturn. A defesa clássica é diversify: espalhar o dinheiro entre tipos diferentes de investimento, para uma queda não destruir tudo. Taxas (fees) altas comem o profit, então compare custos — inclusive os de um broker, o corretor que compra e vende por você. E growth, crescimento, raramente é uma linha reta: ele vem com quedas no caminho. No supermercado vale o mesmo cuidado: compare the price on each shelf in the aisle (compare o preço em cada prateleira no corredor).",
+        "Use condicionais para falar de cenários: 'If inflation rises, bonds may lose value.' E o third conditional para arrependimentos: 'If I had diversified, I would have lost less.' Investir não é gamble, apostar no escuro: o payoff, a compensação, vem de método e tempo, não de sorte."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Lose é o verbo (perder), loss é o substantivo (perda) e loose significa 'solto'. 'I don't want to lose money' / 'a big loss'."
+      },
+      "examples": [
+        {
+          "en": "Higher reward usually means higher risk, so never gamble with money you owe for utilities.",
+          "pt": "Retorno maior geralmente significa risco maior, então nunca aposte com dinheiro que você deve pelas contas de serviços."
+        },
+        {
+          "en": "The company made a profit last year and gave each tenant a discount on the lease renewal.",
+          "pt": "A empresa teve lucro no ano passado e deu a cada inquilino um desconto na renovação do contrato de aluguel."
+        },
+        {
+          "en": "Inflation makes everything more expensive, from a coin for the bus to a new appliance for the kitchen.",
+          "pt": "A inflação deixa tudo mais caro, de uma moeda para o ônibus a um eletrodoméstico novo para a cozinha."
+        },
+        {
+          "en": "If you diversify and cut down on fees, one downturn hurts less.",
+          "pt": "Se você diversificar e reduzir as taxas, uma queda machuca menos."
+        },
+        {
+          "en": "Check the fees before you invest, and ask the teller at your branch about overdraft costs.",
+          "pt": "Verifique as taxas antes de investir e pergunte ao caixa da sua agência sobre os custos do cheque especial."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'A big loss' é…",
+          "options": [
+            "um grande lucro",
+            "uma grande perda",
+            "uma taxa alta"
+          ],
+          "answer": 1,
+          "explanation": "Loss é perda/prejuízo; lucro é profit."
+        },
+        {
+          "prompt": "Diversify significa…",
+          "options": [
+            "colocar tudo num lugar só",
+            "vender tudo",
+            "espalhar o dinheiro em vários investimentos"
+          ],
+          "answer": 2,
+          "explanation": "Diversificar é espalhar para reduzir o risco."
+        },
+        {
+          "prompt": "Complete: 'If inflation ___, your money buys less.'",
+          "options": [
+            "rises",
+            "rose yesterday only",
+            "would rise tomorrow"
+          ],
+          "answer": 0,
+          "explanation": "If + presente simples dos dois lados (zero conditional): uma verdade geral — se a inflação sobe, o dinheiro compra menos."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "O mercado está volátil esta semana.",
+            "O mercado caiu e ela vendeu tudo.",
+            "Ela comprou o mercado."
+          ],
+          "answer": 0,
+          "explanation": "'The market is volatile this week' = o mercado está volátil esta semana.",
+          "audio": "The market is volatile this week."
+        }
+      ]
+    },
+    {
+      "title": "Aposentadoria e planos longos",
+      "focus": "pension · emergency fund · nest egg · compound growth",
+      "theory": [
+        "Retire é aposentar-se; retirement é a aposentadoria (o período e o planejamento). Uma pension é um benefício pago regularmente depois de aposentar, comum em empregos públicos e algumas empresas nos EUA.",
+        "A ordem que consultores (advisors) costumam sugerir: primeiro um emergency fund (reserva para imprevistos), depois investir para metas long-term, como a aposentadoria, separando do dinheiro short-term, de metas próximas. A base é simples: income maior que expenses, todo mês.",
+        "Afford é 'ter condições de pagar': 'We can't afford a bigger apartment yet.' Com o future perfect, projete: 'By the time I retire, I will have saved for thirty years.' Wealth, patrimônio, se constrói devagar. Earnings são seus ganhos e spending, seus gastos; a diferença entre os dois constrói seu nest egg, a reserva para o futuro. Early retirement, aposentadoria antecipada, é possível para alguns; para todos, o plano é aproveitar os golden years, os anos dourados. Compound growth, o crescimento composto, recompensa a constância e vence qualquer promessa de get rich quick, enriquecer rápido."
+      ],
+      "tip": {
+        "title": "Macete americano",
+        "text": "Retired é o adjetivo: 'My father is retired.' E 'aposentadoria' como benefício mensal é pension ou retirement income, não só retirement."
+      },
+      "examples": [
+        {
+          "en": "My parents retired at sixty-five and moved to a smaller house after they decided to move out of the city.",
+          "pt": "Meus pais se aposentaram aos sessenta e cinco e se mudaram para uma casa menor depois de decidirem sair da cidade."
+        },
+        {
+          "en": "Her pension arrives every month, usually before the due date of every bill.",
+          "pt": "A pensão dela chega todo mês, geralmente antes da data de vencimento de cada conta."
+        },
+        {
+          "en": "Build an emergency fund before investing, so a debt never becomes overdue.",
+          "pt": "Monte uma reserva de emergência antes de investir, para que uma dívida nunca fique vencida."
+        },
+        {
+          "en": "Our income is higher than our expenses because we pay off the card and make ends meet without stress.",
+          "pt": "Nossa renda é maior que nossas despesas porque quitamos o cartão e fechamos as contas sem estresse."
+        },
+        {
+          "en": "By 2050, I will have saved for decades and may sell the old house to buy a smaller one.",
+          "pt": "Até 2050, terei economizado por décadas e talvez venda a casa antiga para comprar uma menor."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'We can't afford it yet' significa…",
+          "options": [
+            "ainda não temos condições de pagar",
+            "não gostamos disso",
+            "já pagamos"
+          ],
+          "answer": 0,
+          "explanation": "Afford é ter condições financeiras de pagar."
+        },
+        {
+          "prompt": "Um emergency fund serve para…",
+          "options": [
+            "viagens de luxo",
+            "imprevistos",
+            "presentes"
+          ],
+          "answer": 1,
+          "explanation": "A reserva de emergência é para imprevistos, como perder o emprego."
+        },
+        {
+          "prompt": "Complete: 'By the time she retires, she ___ for forty years.'",
+          "options": [
+            "would work now",
+            "works yesterday",
+            "will have worked"
+          ],
+          "answer": 2,
+          "explanation": "Future perfect: will have + particípio, para algo concluído até um ponto futuro."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ele se aposentou ontem.",
+            "Ele quer se aposentar aos sessenta.",
+            "Ele trabalha sessenta horas."
+          ],
+          "answer": 1,
+          "explanation": "'He wants to retire at sixty' = ele quer se aposentar aos sessenta.",
+          "audio": "He wants to retire at sixty."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "invest",
+      "pt": "investir",
+      "ipa": "/ɪnˈvɛst/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Invest early and regularly.",
+      "examplePt": "Invista cedo e com regularidade."
+    },
+    {
+      "en": "investment",
+      "pt": "investimento",
+      "ipa": "/ɪnˈvɛstmənt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Education is a good investment.",
+      "examplePt": "Educação é um bom investimento."
+    },
+    {
+      "en": "stock market",
+      "pt": "mercado de ações",
+      "ipa": "/stɑk ˈmɑrkɪt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The stock market fell today.",
+      "examplePt": "O mercado de ações caiu hoje."
+    },
+    {
+      "en": "bond",
+      "pt": "título de dívida",
+      "ipa": "/bɑnd/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Government bonds are safer.",
+      "examplePt": "Títulos do governo são mais seguros."
+    },
+    {
+      "en": "fund",
+      "pt": "fundo (de investimento)",
+      "ipa": "/fʌnd/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "This fund invests in technology.",
+      "examplePt": "Este fundo investe em tecnologia."
+    },
+    {
+      "en": "portfolio",
+      "pt": "carteira de investimentos",
+      "ipa": "/pɔrtˈfoʊlioʊ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Her portfolio is diversified.",
+      "examplePt": "A carteira dela é diversificada."
+    },
+    {
+      "en": "dividend",
+      "pt": "dividendo",
+      "ipa": "/ˈdɪvəˌdɛnd/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The dividend arrives in June.",
+      "examplePt": "O dividendo chega em junho."
+    },
+    {
+      "en": "shareholder",
+      "pt": "acionista",
+      "ipa": "/ˈʃɛrˌhoʊldər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Shareholders vote every year.",
+      "examplePt": "Os acionistas votam todo ano."
+    },
+    {
+      "en": "interest rate",
+      "pt": "taxa de juros",
+      "ipa": "/ˈɪntrəst reɪt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The interest rate is high.",
+      "examplePt": "A taxa de juros está alta."
+    },
+    {
+      "en": "compound interest",
+      "pt": "juros compostos",
+      "ipa": "/ˈkɑmpaʊnd ˈɪntrəst/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Compound interest grows with time.",
+      "examplePt": "Os juros compostos crescem com o tempo."
+    },
+    {
+      "en": "gamble",
+      "pt": "apostar; aposta",
+      "ipa": "/ˈɡæmbəl/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "Investing is not gambling.",
+      "examplePt": "Investir não é apostar."
+    },
+    {
+      "en": "payoff",
+      "pt": "compensação, retorno",
+      "ipa": "/ˈpeɪˌɔf/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The payoff comes with time.",
+      "examplePt": "A compensação vem com o tempo."
+    },
+    {
+      "en": "loss",
+      "pt": "perda, prejuízo",
+      "ipa": "/lɔs/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "They reported a loss this year.",
+      "examplePt": "Eles registraram prejuízo este ano."
+    },
+    {
+      "en": "profit",
+      "pt": "lucro",
+      "ipa": "/ˈprɑfɪt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The profit grew in March.",
+      "examplePt": "O lucro cresceu em março."
+    },
+    {
+      "en": "inflation",
+      "pt": "inflação",
+      "ipa": "/ɪnˈfleɪʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Inflation hurt poor families.",
+      "examplePt": "A inflação prejudicou famílias pobres."
+    },
+    {
+      "en": "diversify",
+      "pt": "diversificar",
+      "ipa": "/daɪˈvɜrsəˌfaɪ/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "Diversify to reduce risk.",
+      "examplePt": "Diversifique para reduzir o risco."
+    },
+    {
+      "en": "volatile",
+      "pt": "volátil",
+      "ipa": "/ˈvɑlətəl/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "Crypto markets are volatile.",
+      "examplePt": "Mercados de cripto são voláteis."
+    },
+    {
+      "en": "downturn",
+      "pt": "queda, recessão",
+      "ipa": "/ˈdaʊnˌtɜrn/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The downturn lasted a year.",
+      "examplePt": "A queda durou um ano."
+    },
+    {
+      "en": "growth",
+      "pt": "crescimento",
+      "ipa": "/ɡroʊθ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Growth was slow but steady.",
+      "examplePt": "O crescimento foi lento, mas constante."
+    },
+    {
+      "en": "broker",
+      "pt": "corretor(a)",
+      "ipa": "/ˈbroʊkər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "A broker buys and sells for you.",
+      "examplePt": "Um corretor compra e vende por você."
+    },
+    {
+      "en": "early retirement",
+      "pt": "aposentadoria antecipada",
+      "ipa": "/ˈɜrli rɪˈtaɪərmənt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Early retirement takes planning.",
+      "examplePt": "Aposentadoria antecipada exige planejamento."
+    },
+    {
+      "en": "golden years",
+      "pt": "anos dourados, velhice tranquila",
+      "ipa": "/ˈɡoʊldən jɪrz/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Save for your golden years.",
+      "examplePt": "Economize para seus anos dourados."
+    },
+    {
+      "en": "pension",
+      "pt": "pensão, benefício de aposentadoria",
+      "ipa": "/ˈpɛnʃən/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "His pension is small.",
+      "examplePt": "A pensão dele é pequena."
+    },
+    {
+      "en": "compound growth",
+      "pt": "crescimento composto",
+      "ipa": "/ˈkɑmpaʊnd ɡroʊθ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Compound growth needs time.",
+      "examplePt": "Crescimento composto precisa de tempo."
+    },
+    {
+      "en": "get rich quick",
+      "pt": "enriquecer rápido",
+      "ipa": "/ɡɛt rɪtʃ kwɪk/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Get rich quick schemes are risky.",
+      "examplePt": "Esquemas de enriquecer rápido são arriscados."
+    },
+    {
+      "en": "emergency fund",
+      "pt": "reserva de emergência",
+      "ipa": "/ɪˈmɜrdʒənsi fʌnd/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Keep an emergency fund at the bank.",
+      "examplePt": "Mantenha uma reserva de emergência no banco."
+    },
+    {
+      "en": "earnings",
+      "pt": "ganhos",
+      "ipa": "/ˈɜrnɪŋz/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Her earnings grew this year.",
+      "examplePt": "Os ganhos dela cresceram este ano."
+    },
+    {
+      "en": "spending",
+      "pt": "gastos",
+      "ipa": "/ˈspɛndɪŋ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Control your spending first.",
+      "examplePt": "Controle seus gastos primeiro."
+    },
+    {
+      "en": "wealth",
+      "pt": "riqueza, patrimônio",
+      "ipa": "/wɛlθ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Wealth grows slowly.",
+      "examplePt": "O patrimônio cresce devagar."
+    },
+    {
+      "en": "nest egg",
+      "pt": "reserva para o futuro",
+      "ipa": "/nɛst ɛɡ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Build a nest egg for retirement.",
+      "examplePt": "Construa uma reserva para a aposentadoria."
+    },
+    {
+      "en": "advisor",
+      "pt": "consultor(a)",
+      "ipa": "/ædˈvaɪzər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Ask a financial advisor.",
+      "examplePt": "Pergunte a um consultor financeiro."
+    }
+  ],
+  "dialogue": {
+    "title": "Um plano para o futuro",
+    "setting": "Ana pede conselhos a Tom sobre salário, orçamento e investimentos.",
+    "lines": [
+      {
+        "speaker": "Tom",
+        "en": "Ana, you look worried. Is it the rent again, or the price tag on that new sofa?",
+        "pt": "Ana, você parece preocupada. É o aluguel de novo ou a etiqueta de preço daquele sofá novo?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "A little. My salary is good, but my budget never survives the weekend, especially when shoes are on sale and look like a bargain.",
+        "pt": "Um pouco. Meu salário é bom, mas meu orçamento nunca sobrevive ao fim de semana, especialmente quando os sapatos estão em promoção e parecem uma pechincha."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Do you keep all your money in one bank account? Do you deposit your salary and withdraw cash every Friday?",
+        "pt": "Você guarda todo o seu dinheiro numa conta só do banco? Você deposita seu salário e saca dinheiro toda sexta-feira?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Yes, and I spend too much with my credit card. I pay for everything by card, even a coffee at the cashier.",
+        "pt": "Sim, e eu gasto demais com meu cartão de crédito. Pago tudo no cartão, até um café no caixa."
+      },
+      {
+        "speaker": "Tom",
+        "en": "First, build an emergency fund and check each receipt. Then invest a little every month.",
+        "pt": "Primeiro, monte uma reserva de emergência e verifique cada recibo. Depois invista um pouco todo mês."
+      },
+      {
+        "speaker": "Ana",
+        "en": "But the stock market is volatile. What if I lose everything? What about housing costs if I lose my job?",
+        "pt": "Mas o mercado de ações é volátil. E se eu perder tudo? E os custos de moradia se eu perder meu emprego?"
+      },
+      {
+        "speaker": "Tom",
+        "en": "That's why you diversify. Risk never disappears, but you can manage it. You can also take back clothes that still have the guarantee and ask for a refund.",
+        "pt": "É por isso que você diversifica. O risco nunca desaparece, mas dá para administrá-lo. Você também pode devolver roupas que ainda têm garantia e pedir um reembolso."
+      },
+      {
+        "speaker": "Ana",
+        "en": "My goal is to buy a small house someday, with good insulation and a fair lease, not just pay bills forever.",
+        "pt": "Minha meta é comprar uma casinha um dia, com bom isolamento e um contrato de aluguel justo, não só pagar contas para sempre."
+      },
+      {
+        "speaker": "Tom",
+        "en": "If you save a fixed amount every month, compound interest will help you. A raise at work can help too, if you save the extra money.",
+        "pt": "Se você economizar um valor fixo todo mês, os juros compostos vão ajudar. Um aumento no trabalho também pode ajudar, se você guardar o dinheiro extra."
+      },
+      {
+        "speaker": "Ana",
+        "en": "And I should keep my expenses lower than my income, right? And use the basket, not the big cart, at the supermarket?",
+        "pt": "E eu devo manter minhas despesas menores que minha renda, né? E usar a cesta, não o carrinho grande, no supermercado?"
+      },
+      {
+        "speaker": "Tom",
+        "en": "Exactly. A careful plan today means a calmer retirement tomorrow.",
+        "pt": "Exatamente. Um plano cuidadoso hoje significa uma aposentadoria mais tranquila amanhã."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Deal. Tonight I'll check my account, pay my credit card bill, and finally make that plan. Tomorrow I will exchange the shoes in the fitting room instead of keeping them.",
+        "pt": "Fechado. Hoje à noite vou checar minha conta, pagar a fatura do cartão e finalmente fazer esse plano. Amanhã vou trocar os sapatos no provador em vez de ficar com eles."
+      }
+    ]
+  }
+}

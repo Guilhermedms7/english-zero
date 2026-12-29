@@ -1,0 +1,609 @@
+{
+  "id": "m72",
+  "section": "B2",
+  "number": 72,
+  "title": "Liderar, apresentar e negociar",
+  "subtitle": "Persuasão, compromissos e feedback",
+  "goal": "Liderar uma reunião e uma apresentação, negociar prazos e condições buscando um meio-termo, e dar e receber feedback construtivo.",
+  "canDo": [
+    "Apresento um projeto com visão geral, objetivo e pontos principais",
+    "Negocio condições e proponho um compromisso justo para os dois lados",
+    "Persuado com benefícios claros, sem pressionar",
+    "Dou feedback construtivo e específico — e recebo o dos outros"
+  ],
+  "icon": "🤝",
+  "lessons": [
+    {
+      "title": "Liderança e apresentações",
+      "focus": "leadership · overview · objective · underscore",
+      "theory": [
+        "Ana agora lidera projetos, e liderança (leadership) em inglês se constrói com verbos: lead (liderar — passado led) · motivate (motivar) · delegate (delegar). Quem lidera assume responsibility (responsabilidade) pelo resultado, define priorities (prioridades) e deixa o objective (objetivo) claro para todos: Our main objective is to finish the project this month. Delegar não é se livrar do trabalho: é distribuir tarefas conforme os pontos fortes de cada pessoa.",
+        "Uma boa apresentação tem mapa. Comece com um overview (visão geral): First, I will give an overview of the plan. Depois, underscore (destaque, sublinhe) os pontos principais — cada visual aid (recurso visual, como um slide) deve destacar uma ideia, não dez: This visual aid underscores our three priorities. Feche com a conclusion que você já conhece e um próximo passo claro. A audience agradece quando sabe onde está: First… Then… Finally… são as placas do caminho.",
+        "Liderar também é linguagem: troque ordens secas por convites e perguntas. Em vez de Do this today!, tente Could you take this part? ou What do you think about this priority? E use o hedging do módulo anterior: The plan seems possible if we start now, but only with clear priorities."
+      ],
+      "tip": {
+        "title": "Dica de apresentação",
+        "text": "Não leia os recursos visuais palavra por palavra: a plateia lê mais rápido que você. O visual aid mostra a ideia; a sua voz explica o porquê. E delegate não é 'delargar': quem delega continua responsável pelo resultado."
+      },
+      "examples": [
+        {
+          "en": "Ana is the team leader, and her role is to supervise five people in our department.",
+          "pt": "Ana é a líder da equipe, e o papel dela é supervisionar cinco pessoas no nosso departamento."
+        },
+        {
+          "en": "A good presentation can motivate the staff and underscore their dedication.",
+          "pt": "Uma boa apresentação pode motivar a equipe e destacar a dedicação dela."
+        },
+        {
+          "en": "Our main objective is to finish the project this month, little by little, without a nonstop workload for anyone.",
+          "pt": "Nosso objetivo principal é terminar o projeto este mês, pouco a pouco, sem uma carga de trabalho sem parar para ninguém."
+        },
+        {
+          "en": "First, I will give an overview of the plan and assign each action item to a teammate.",
+          "pt": "Primeiro, darei uma visão geral do plano e atribuirei cada item de ação a um colega de equipe."
+        },
+        {
+          "en": "This visual aid underscores our three priorities and helps us concentrate throughout the meeting.",
+          "pt": "Este recurso visual destaca nossas três prioridades e nos ajuda a nos concentrar durante toda a reunião."
+        },
+        {
+          "en": "It is my responsibility to oversee the final document and check the comments from our supervisor.",
+          "pt": "É minha responsabilidade supervisionar o documento final e verificar os comentários da nossa supervisora."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'Delegate' significa…",
+          "options": [
+            "fazer tudo sozinho",
+            "desistir do projeto",
+            "passar uma tarefa para outra pessoa da equipe"
+          ],
+          "answer": 2,
+          "explanation": "Delegate é delegar: distribuir tarefas, continuando responsável pelo resultado."
+        },
+        {
+          "prompt": "Numa apresentação, um 'overview' é…",
+          "options": [
+            "a visão geral do assunto",
+            "o último slide",
+            "uma pergunta da plateia"
+          ],
+          "answer": 0,
+          "explanation": "Overview é a visão geral, o mapa do que será apresentado."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Nosso objetivo principal é ajudar novos clientes.",
+            "Nosso objetivo principal é vender a empresa.",
+            "Nosso cliente principal precisa de ajuda."
+          ],
+          "answer": 0,
+          "explanation": "Our main objective is to help new customers. = Nosso objetivo principal é ajudar novos clientes.",
+          "audio": "Our main objective is to help new customers."
+        },
+        {
+          "prompt": "Complete: 'This visual aid ___ the most important results.'",
+          "options": [
+            "underscoring",
+            "underscores",
+            "underscore yesterday"
+          ],
+          "answer": 1,
+          "explanation": "This visual aid é singular e a frase está no presente: underscores. Underscore é destacar, sublinhar."
+        }
+      ]
+    },
+    {
+      "title": "Negociar e persuadir",
+      "focus": "negotiate · proposal · compromise · persuade",
+      "theory": [
+        "Negociar (negotiate) é buscar um acordo em que os dois lados ganham algo. O processo tem peças nomeadas: uma proposal (proposta), uma counteroffer (contraproposta) e os terms (termos, condições) do acordo: These terms are fair for both teams. A negotiation (negociação) saudável fala de prazos, preços e condições — e usa condicionais que você já domina: If you give us until Monday, we can send the first part on Friday.",
+        "Persuadir tem dois verbos irmãos com padrões diferentes: persuade someone to do something (persuadir alguém a fazer algo) e convince someone that… (convencer alguém de que…): Ana persuaded the manager to give the team more time. · She convinced me that the plan was good. Para persuadir, mostre o benefit (benefício) para o outro lado e reconheça o drawback (desvantagem) da sua ideia antes que o outro aponte — isso gera confiança.",
+        "O desfecho clássico de uma boa negociação é o compromise: o meio-termo em que cada lado cede um pouco: A compromise can benefit everyone. Repare no hedging e na polidez estratégica trabalhando juntos: I was wondering if we could meet in the middle? (Queria saber se poderíamos chegar a um meio-termo?) — meet in the middle é a expressão informal para o mesmo compromise. E quando surge um impasse: if there is an objection, we can vote on the alternative (se houver uma objeção, podemos votar na alternativa)."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Compromise é um falso amigo clássico: não é 'compromisso' de agenda (isso é appointment ou meeting), e sim meio-termo, acordo com concessões dos dois lados. 'Tenho um compromisso às três' = I have a meeting at three."
+      },
+      "examples": [
+        {
+          "en": "We need to negotiate the price and the deadline, because we are currently behind schedule.",
+          "pt": "Precisamos negociar o preço e o prazo, porque atualmente estamos atrasados em relação ao cronograma."
+        },
+        {
+          "en": "Their proposal is interesting, but the price is too high and the terms are not fair enough.",
+          "pt": "A proposta deles é interessante, mas o preço está alto demais e os termos não são justos o bastante."
+        },
+        {
+          "en": "We made a counteroffer and suggested an alternative: a lower price and a longer deadline.",
+          "pt": "Fizemos uma contraproposta e sugerimos uma alternativa: um preço menor e um prazo maior."
+        },
+        {
+          "en": "Ana persuaded the manager to give the team more time and a well-earned bonus.",
+          "pt": "Ana persuadiu a gerente a dar mais tempo à equipe e um bônus bem merecido.",
+          "note": "persuade someone to do something"
+        },
+        {
+          "en": "A compromise can benefit everyone when both sides collaborate and respect each preference.",
+          "pt": "Um meio-termo pode beneficiar todo mundo quando os dois lados colaboram e respeitam cada preferência."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "'We reached a compromise' significa que nós…",
+          "options": [
+            "marcamos um compromisso na agenda",
+            "chegamos a um meio-termo",
+            "desistimos da negociação"
+          ],
+          "answer": 1,
+          "explanation": "Compromise é meio-termo: cada lado cede um pouco. Compromisso de agenda é appointment/meeting."
+        },
+        {
+          "prompt": "Complete: 'She persuaded me ___ stay.'",
+          "options": [
+            "for",
+            "that",
+            "to"
+          ],
+          "answer": 2,
+          "explanation": "O padrão é persuade someone to do something: persuaded me to stay. Com that, o verbo seria convince."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Podemos aceitar a sua proposta se o prazo for maior.",
+            "Recusamos a sua proposta por causa do prazo.",
+            "A sua proposta já foi aceita ontem."
+          ],
+          "answer": 0,
+          "explanation": "We can accept your proposal if the deadline is longer. = Podemos aceitar a sua proposta se o prazo for maior.",
+          "audio": "We can accept your proposal if the deadline is longer."
+        },
+        {
+          "prompt": "Um 'drawback' de um plano é…",
+          "options": [
+            "uma vantagem",
+            "um benefício",
+            "uma desvantagem"
+          ],
+          "answer": 2,
+          "explanation": "Drawback é a desvantagem, o ponto fraco de uma ideia ou plano."
+        }
+      ]
+    },
+    {
+      "title": "Feedback que ajuda",
+      "focus": "constructive feedback · strength · shortcoming · praise",
+      "theory": [
+        "Feedback é o retorno sobre o trabalho de alguém — e a palavra é incontável: some feedback, a piece of feedback, nunca 'feedbacks'. Constructive feedback (feedback construtivo) é specific (específico): aponta um comportamento concreto, o efeito dele e uma sugestão. Compare You are bad at presentations com Your overview was clear, but the last slide was difficult to read. A segunda frase a pessoa consegue usar; a primeira, só machuca.",
+        "Todo feedback equilibrado nomeia strength (ponto forte) e shortcoming (ponto fraco, falha a melhorar): One strength is your clear voice. · My shortcoming is speaking in big meetings. Elogiar também tem verbo próprio: praise (elogiar) — She praised the team for the good work (praise someone for something). Criticism (crítica) em inglês costuma soar negativo; para o retorno que ajuda a crescer, a palavra certa é feedback. Reconhecer progresso importa: recognize (reconhecer) + improvement (melhoria): We recognized her improvement.",
+        "Receber feedback é uma habilidade de liderança: escute sem interromper, agradeça (Thank you, that is helpful), peça um exemplo específico (Could you give me an example?) e decida depois o que mudar. O outcome (resultado, desfecho) de um bom feedback não é vencer a conversa: é a próxima versão do trabalho ser melhor que a anterior."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "'Crítica construtiva' traduzido ao pé da letra, constructive criticism, existe — mas no dia a dia profissional o inglês prefere constructive feedback, porque criticism sozinho carrega um tom de ataque. E lembre: feedback não tem plural."
+      },
+      "examples": [
+        {
+          "en": "One strength of your presentation is your clear voice, and your successful teamwork impressed everyone.",
+          "pt": "Um ponto forte da sua apresentação é a sua voz clara, e seu trabalho em equipe bem-sucedido impressionou todo mundo."
+        },
+        {
+          "en": "Constructive feedback is specific, kind, and direct, and it should give credit where it is due.",
+          "pt": "Feedback construtivo é específico, gentil e direto, e deve dar crédito a quem merece."
+        },
+        {
+          "en": "She praised the team for the good work and their cooperation during a difficult week.",
+          "pt": "Ela elogiou a equipe pelo bom trabalho e pela cooperação durante uma semana difícil.",
+          "note": "praise someone for something"
+        },
+        {
+          "en": "I get nervous in big meetings; that is a shortcoming, so I prepare ahead of time.",
+          "pt": "Fico nervosa em reuniões grandes; esse é um ponto fraco, então me preparo com antecedência."
+        },
+        {
+          "en": "We recognized her improvement, celebrated together, and agreed to summarize the next steps for everyone.",
+          "pt": "Reconhecemos a melhoria dela, celebramos juntos e concordamos em resumir os próximos passos para todo mundo."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual frase é feedback construtivo de verdade?",
+          "options": [
+            "You are bad at presentations.",
+            "Your overview was clear, but the last slide was difficult to read.",
+            "Your presentation was terrible."
+          ],
+          "answer": 1,
+          "explanation": "Feedback construtivo é específico: nomeia o que funcionou e o que melhorar, sem atacar a pessoa."
+        },
+        {
+          "prompt": "'Strength' e 'shortcoming' são, respectivamente…",
+          "options": [
+            "ponto fraco e ponto forte",
+            "ponto forte e ponto fraco",
+            "força física e doença"
+          ],
+          "answer": 1,
+          "explanation": "Strength é ponto forte; shortcoming é ponto fraco — no trabalho, não só no corpo."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Seu trabalho piorou muito este mês.",
+            "Seu trabalho melhorou muito este mês.",
+            "Seu trabalho terminou este mês."
+          ],
+          "answer": 1,
+          "explanation": "Your work improved a lot this month. = Seu trabalho melhorou muito este mês.",
+          "audio": "Your work improved a lot this month."
+        },
+        {
+          "prompt": "Complete: 'The manager praised him ___ his good work.'",
+          "options": [
+            "for",
+            "to",
+            "with"
+          ],
+          "answer": 0,
+          "explanation": "O padrão é praise someone for something: praised him for his good work."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "leadership",
+      "pt": "liderança",
+      "ipa": "/ˈlidɚʃɪp/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Good leadership motivates a team.",
+      "examplePt": "Uma boa liderança motiva uma equipe."
+    },
+    {
+      "en": "lead",
+      "pt": "liderar, conduzir",
+      "ipa": "/lid/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Ana leads a team of five people.",
+      "examplePt": "Ana lidera uma equipe de cinco pessoas.",
+      "note": "passado: led /lɛd/"
+    },
+    {
+      "en": "motivate",
+      "pt": "motivar",
+      "ipa": "/ˈmoʊtɪveɪt/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Good goals motivate people.",
+      "examplePt": "Boas metas motivam as pessoas."
+    },
+    {
+      "en": "delegate",
+      "pt": "delegar",
+      "ipa": "/ˈdɛlɪɡeɪt/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "She delegated the photos to Tom.",
+      "examplePt": "Ela delegou as fotos para o Tom."
+    },
+    {
+      "en": "responsibility",
+      "pt": "responsabilidade",
+      "ipa": "/rɪˌspɑnsəˈbɪlɪti/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "It is my responsibility to check the document.",
+      "examplePt": "É minha responsabilidade verificar o documento."
+    },
+    {
+      "en": "priority",
+      "pt": "prioridade",
+      "ipa": "/praɪˈɑrəti/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Our first priority is the deadline.",
+      "examplePt": "Nossa primeira prioridade é o prazo."
+    },
+    {
+      "en": "objective",
+      "pt": "objetivo",
+      "ipa": "/əbˈdʒɛktɪv/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Our objective is to help new customers.",
+      "examplePt": "Nosso objetivo é ajudar novos clientes."
+    },
+    {
+      "en": "overview",
+      "pt": "visão geral",
+      "ipa": "/ˈoʊvɚvju/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "First, I will give an overview of the plan.",
+      "examplePt": "Primeiro, darei uma visão geral do plano."
+    },
+    {
+      "en": "underscore",
+      "pt": "destacar, sublinhar",
+      "ipa": "/ˌʌndɚˈskɔr/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Underscore the main results in your presentation.",
+      "examplePt": "Destaque os resultados principais na sua apresentação.",
+      "note": "destacar como quem sublinha"
+    },
+    {
+      "en": "visual aid",
+      "pt": "recurso visual (de apresentação)",
+      "ipa": "/ˈvɪʒuəl eɪd/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The last visual aid was difficult to read.",
+      "examplePt": "O último recurso visual estava difícil de ler.",
+      "note": "slide, gráfico ou imagem de apoio"
+    },
+    {
+      "en": "negotiate",
+      "pt": "negociar",
+      "ipa": "/nɪˈɡoʊʃieɪt/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "We need to negotiate the deadline.",
+      "examplePt": "Precisamos negociar o prazo."
+    },
+    {
+      "en": "negotiation",
+      "pt": "negociação",
+      "ipa": "/nɪˌɡoʊʃiˈeɪʃən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The negotiation took two hours.",
+      "examplePt": "A negociação levou duas horas."
+    },
+    {
+      "en": "compromise",
+      "pt": "meio-termo, acordo com concessões",
+      "ipa": "/ˈkɑmprəmaɪz/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We reached a fair compromise.",
+      "examplePt": "Chegamos a um meio-termo justo.",
+      "note": "não é compromisso de agenda"
+    },
+    {
+      "en": "persuade",
+      "pt": "persuadir",
+      "ipa": "/pɚˈsweɪd/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "She persuaded me to stay.",
+      "examplePt": "Ela me persuadiu a ficar.",
+      "note": "persuade someone to do something"
+    },
+    {
+      "en": "convince",
+      "pt": "convencer",
+      "ipa": "/kənˈvɪns/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "He convinced me that the plan was good.",
+      "examplePt": "Ele me convenceu de que o plano era bom.",
+      "note": "convince someone that…"
+    },
+    {
+      "en": "proposal",
+      "pt": "proposta",
+      "ipa": "/prəˈpoʊzəl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Their proposal is interesting.",
+      "examplePt": "A proposta deles é interessante."
+    },
+    {
+      "en": "counteroffer",
+      "pt": "contraproposta",
+      "ipa": "/ˈkaʊntɚˌɔfɚ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We made a counteroffer with a lower price.",
+      "examplePt": "Fizemos uma contraproposta com um preço menor."
+    },
+    {
+      "en": "terms",
+      "pt": "termos, condições",
+      "ipa": "/tɝmz/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "These terms are fair for both teams.",
+      "examplePt": "Estes termos são justos para as duas equipes.",
+      "note": "quase sempre no plural neste sentido"
+    },
+    {
+      "en": "benefit",
+      "pt": "benefício; beneficiar",
+      "ipa": "/ˈbɛnɪfɪt/",
+      "pos": "substantivo/verbo",
+      "lesson": 2,
+      "exampleEn": "A compromise can benefit everyone.",
+      "examplePt": "Um meio-termo pode beneficiar todo mundo."
+    },
+    {
+      "en": "drawback",
+      "pt": "desvantagem",
+      "ipa": "/ˈdrɔbæk/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The main drawback is the price.",
+      "examplePt": "A principal desvantagem é o preço."
+    },
+    {
+      "en": "feedback",
+      "pt": "retorno, avaliação do trabalho",
+      "ipa": "/ˈfidbæk/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Thank you for the feedback.",
+      "examplePt": "Obrigada pelo retorno.",
+      "note": "incontável: some feedback, sem plural"
+    },
+    {
+      "en": "constructive",
+      "pt": "construtivo",
+      "ipa": "/kənˈstrʌktɪv/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "Constructive feedback helps people grow.",
+      "examplePt": "Feedback construtivo ajuda as pessoas a crescer."
+    },
+    {
+      "en": "strength",
+      "pt": "ponto forte",
+      "ipa": "/strɛŋθ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "One strength is your clear voice.",
+      "examplePt": "Um ponto forte é a sua voz clara."
+    },
+    {
+      "en": "shortcoming",
+      "pt": "ponto fraco, falha a melhorar",
+      "ipa": "/ˈʃɔrtˌkʌmɪŋ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "My shortcoming is speaking in big meetings.",
+      "examplePt": "Meu ponto fraco é falar em reuniões grandes."
+    },
+    {
+      "en": "improvement",
+      "pt": "melhoria",
+      "ipa": "/ɪmˈpruvmənt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "We saw a big improvement this month.",
+      "examplePt": "Vimos uma grande melhoria este mês."
+    },
+    {
+      "en": "recognize",
+      "pt": "reconhecer",
+      "ipa": "/ˈrɛkəɡnaɪz/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "We recognized her improvement.",
+      "examplePt": "Reconhecemos a melhoria dela.",
+      "note": "grafia americana com z"
+    },
+    {
+      "en": "praise",
+      "pt": "elogiar; elogio",
+      "ipa": "/preɪz/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "She praised the team for the good work.",
+      "examplePt": "Ela elogiou a equipe pelo bom trabalho.",
+      "note": "praise someone for something"
+    },
+    {
+      "en": "criticism",
+      "pt": "crítica",
+      "ipa": "/ˈkrɪtɪsɪzəm/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Criticism without examples does not help.",
+      "examplePt": "Crítica sem exemplos não ajuda."
+    },
+    {
+      "en": "specific",
+      "pt": "específico",
+      "ipa": "/spɪˈsɪfɪk/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "Please give me a specific example.",
+      "examplePt": "Por favor, me dê um exemplo específico."
+    },
+    {
+      "en": "achievable",
+      "pt": "alcançável, viável",
+      "ipa": "/əˈtʃivəbəl/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "This objective is achievable if we start now.",
+      "examplePt": "Este objetivo é alcançável se começarmos agora."
+    },
+    {
+      "en": "outcome",
+      "pt": "resultado, desfecho",
+      "ipa": "/ˈaʊtkʌm/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The outcome of the negotiation was fair.",
+      "examplePt": "O desfecho da negociação foi justo."
+    }
+  ],
+  "dialogue": {
+    "title": "Ana lidera a reunião",
+    "setting": "Ana apresenta o projeto para um cliente novo e negocia o prazo com Maya e Tom, no escritório.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Good morning, everyone. As team leader, my duty is to keep us focused, so let me give an overview of our project and the main issue.",
+        "pt": "Bom dia, pessoal. Como líder da equipe, meu dever é manter nosso foco, então deixem-me dar uma visão geral do nosso projeto e da questão principal."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Thanks, Ana. I am worried about the deadline. Friday is too soon for my part of the document.",
+        "pt": "Obrigada, Ana. Estou preocupada com o prazo. Sexta-feira é cedo demais para a minha parte do documento."
+      },
+      {
+        "speaker": "Tom",
+        "en": "I understand, but the customer wants the presentation on Friday morning and sent an urgent message today.",
+        "pt": "Eu entendo, mas o cliente quer a apresentação na sexta de manhã e enviou uma mensagem urgente hoje."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Our objective is good work, but we also need to respect the schedule. Let's brainstorm and hear everyone's input.",
+        "pt": "Nosso objetivo é um bom trabalho, mas também precisamos respeitar o cronograma. Vamos fazer um brainstorm e ouvir a contribuição de todos."
+      },
+      {
+        "speaker": "Maya",
+        "en": "I propose Monday for the full document. That gives us the weekend to check everything.",
+        "pt": "Proponho segunda-feira para o documento completo. Isso nos dá o fim de semana para verificar tudo."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Monday is possible if we send the first part on Friday; that approach works for me.",
+        "pt": "Segunda-feira é possível se enviarmos a primeira parte na sexta; essa abordagem funciona para mim."
+      },
+      {
+        "speaker": "Ana",
+        "en": "That sounds like a fair compromise. Maya, can you delegate the photos to Tom? And Tom, can you facilitate our stand-up meeting tomorrow?",
+        "pt": "Isso parece um meio-termo justo. Maya, você pode delegar as fotos para o Tom? E Tom, você pode facilitar nossa reunião rápida de amanhã?"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Yes, and Tom can help me with the last slide. We are dedicated, but we also need sleep!",
+        "pt": "Sim, e o Tom pode me ajudar com o último slide. Somos dedicados, mas também precisamos dormir!"
+      },
+      {
+        "speaker": "Tom",
+        "en": "Deal. Ana, constructive feedback: your overview was clear, but the last slide had no title and was difficult to read.",
+        "pt": "Combinado. Ana, um feedback construtivo: sua visão geral foi clara, mas o último slide não tinha título e estava difícil de ler."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Thank you. I recognize that shortcoming, and I will practice before Monday. With this agreement, we may even finish ahead of schedule.",
+        "pt": "Obrigada. Reconheço esse ponto fraco e vou praticar antes de segunda-feira. Com este acordo, talvez até terminemos antes do prazo."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Great. We have a plan, a fair deadline, a real consensus, and time for coffee before lunch!",
+        "pt": "Ótimo. Temos um plano, um prazo justo, um consenso de verdade e tempo para um café antes do almoço!"
+      }
+    ]
+  }
+}

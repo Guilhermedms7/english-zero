@@ -7,54 +7,54 @@
   "dialogue": {
     "lines": [
       {
+        "speaker": "Maya",
         "en": "Ana, have you ever lived abroad?",
-        "pt": "Ana, você já morou no exterior alguma vez?",
-        "speaker": "Maya"
+        "pt": "Ana, você já morou no exterior alguma vez?"
       },
       {
-        "en": "Yes — this is my first time living abroad, and I love it.",
-        "pt": "Sim — é minha primeira vez morando no exterior, e eu adoro.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Yes, this is my first time. I moved here in August, and I love my small house.",
+        "pt": "Sim, é minha primeira vez. Mudei-me para cá em agosto e adoro minha casa pequena."
       },
       {
-        "en": "Have you ever seen snow?",
-        "pt": "Você já viu neve alguma vez?",
-        "speaker": "Maya"
+        "speaker": "Maya",
+        "en": "Have you ever seen snow in winter?",
+        "pt": "Você já viu neve no inverno alguma vez?"
       },
       {
-        "en": "No, I've never seen snow. But I've swum in the ocean many times.",
-        "pt": "Não, eu nunca vi neve. Mas já nadei no oceano muitas vezes.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "No, I've never seen snow. But I've swum in the ocean many times in summer.",
+        "pt": "Não, nunca vi neve. Mas já nadei no oceano muitas vezes no verão."
       },
       {
-        "en": "I've camped in the mountains twice. It was an amazing adventure.",
-        "pt": "Eu já acampei nas montanhas duas vezes. Foi uma aventura incrível.",
-        "speaker": "Maya"
+        "speaker": "Maya",
+        "en": "I've camped in the mountains twice with my brother.",
+        "pt": "Eu já acampei nas montanhas duas vezes com meu irmão."
       },
       {
-        "en": "I've never camped, but I've climbed a mountain once.",
-        "pt": "Eu nunca acampei, mas já subi uma montanha uma vez.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "That sounds amazing! I've never camped, but I've played soccer with a boy from my class.",
+        "pt": "Parece incrível! Eu nunca acampei, mas já joguei futebol com um menino da minha turma."
       },
       {
-        "en": "Have you ever tasted sushi?",
-        "pt": "Você já provou sushi alguma vez?",
-        "speaker": "Maya"
+        "speaker": "Maya",
+        "en": "Have you ever eaten chocolate cake at a birthday party here?",
+        "pt": "Você já comeu bolo de chocolate numa festa de aniversário aqui alguma vez?"
       },
       {
-        "en": "Yes, I've tried it before. And you? Have you ever eaten feijoada?",
-        "pt": "Sim, já experimentei antes. E você? Já comeu feijoada alguma vez?",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Yes, I have. Tom's mother made one for us last month.",
+        "pt": "Sim, já. A mãe do Tom fez um para a gente no mês passado."
       },
       {
-        "en": "No, never! But Tom has eaten it, and he loved it.",
-        "pt": "Não, nunca! Mas o Tom já comeu, e ele adorou.",
-        "speaker": "Maya"
+        "speaker": "Maya",
+        "en": "Lucky you! Have you ever played the guitar?",
+        "pt": "Que sorte a sua! Você já tocou violão alguma vez?"
       },
       {
-        "en": "Then come to my house on Sunday. It was an unforgettable experience for Tom!",
-        "pt": "Então venha à minha casa no domingo. Foi uma experiência inesquecível para o Tom!",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "No, never. But I've sung with my friends many times. Come to my house on Sunday — we can sing and eat cake together.",
+        "pt": "Não, nunca. Mas já cantei com meus amigos muitas vezes. Venha à minha casa no domingo — a gente pode cantar e comer bolo junto."
       }
     ],
     "setting": "Na aula, Ms. Carter pede que os alunos conversem sobre experiências. Ana fala com Maya.",
@@ -118,8 +118,8 @@
           "pt": "Eu já visitei o Canadá e o México."
         },
         {
-          "en": "Maya has tried Brazilian food.",
-          "pt": "A Maya já experimentou comida brasileira."
+          "en": "Maya has tried Brazilian beans and rice.",
+          "pt": "A Maya já experimentou feijão com arroz brasileiro."
         },
         {
           "en": "Have they ever seen snow?",
@@ -193,8 +193,8 @@
           "pt": "Eu já fui à praia muitas vezes."
         },
         {
-          "en": "Tom has eaten feijoada.",
-          "pt": "O Tom já comeu feijoada."
+          "en": "Tom has eaten chicken and rice.",
+          "pt": "O Tom já comeu frango com arroz."
         },
         {
           "en": "Have you ever flown in a plane?",
@@ -214,7 +214,7 @@
       "theory": [
         "O particípio dos verbos regulares é igual ao passado: visit → visited, try → tried, watch → watched. Fácil! O trabalho está nos irregulares, que você já conhece do passado, mas alguns mudam de novo no particípio: go → went → gone (mas be → was/were → been); see → saw → seen; eat → ate → eaten; do → did → done; write → wrote → written; take → took → taken.",
         "Outros particípios frequentes: have → had, make → made, buy → bought, think → thought, meet → met, speak → spoken, drive → driven, fly → flown, swim → swum, sing → sung, break → broken, choose → chosen, forget → forgotten, wear → worn, win → won, lose → lost, read → read (a escrita não muda, mas a pronúncia é /red/).",
-        "Um caso especial: been × gone. I've been to Canada = eu já fui ao Canadá (e voltei). She has gone to Canada = ela foi para o Canadá (e ainda está lá). Para experiências de vida, o que você vai usar quase sempre é been."
+        "Um caso especial: been × gone. I've been to Canada = eu já fui ao Canadá (e voltei). She has gone to Canada = ela foi para o Canadá (e ainda está lá). Para experiências de vida, o que você vai usar quase sempre é been. E repare nos pronomes objeto depois do verbo: me, you, him, her, it, us, them — She has visited us. (Ela já nos visitou.) · I have seen them. (Eu já os vi.) · Tom has helped him. (O Tom já o ajudou.) O novo aqui é us (= nós/a gente, como objeto): Come with us!"
       ],
       "tip": {
         "text": "Aprenda cada verbo irregular como um trio: go–went–gone, see–saw–seen. Você já sabe duas formas do M17; agora só falta a terceira. Os flashcards desta seção vão reciclar esses trios.",
@@ -280,8 +280,8 @@
           "pt": "Nós já acampamos nas montanhas muitas vezes."
         },
         {
-          "en": "Have you tried this food before?",
-          "pt": "Você já experimentou esta comida antes?"
+          "en": "Have you tried this cheese before?",
+          "pt": "Você já experimentou este queijo antes?"
         },
         {
           "en": "Tom has never surfed.",
@@ -408,13 +408,13 @@
       "pt": "barraca"
     },
     {
-      "en": "waterfall",
-      "exampleEn": "She's seen a big waterfall.",
-      "examplePt": "Ela já viu uma cachoeira grande.",
-      "ipa": "/ˈwɔtərfɔl/",
-      "lesson": 1,
+      "en": "boy",
+      "pt": "menino, garoto",
+      "ipa": "/bɔɪ/",
       "pos": "substantivo",
-      "pt": "cachoeira"
+      "lesson": 1,
+      "exampleEn": "The boy has played soccer many times.",
+      "examplePt": "O menino já jogou futebol muitas vezes."
     },
     {
       "en": "desert",
@@ -426,13 +426,13 @@
       "pt": "deserto"
     },
     {
-      "en": "cave",
-      "exampleEn": "They explored a cave.",
-      "examplePt": "Eles exploraram uma caverna.",
-      "ipa": "/keɪv/",
-      "lesson": 2,
+      "en": "month",
+      "pt": "mês",
+      "ipa": "/mʌnθ/",
       "pos": "substantivo",
-      "pt": "caverna"
+      "lesson": 2,
+      "exampleEn": "July is a hot month.",
+      "examplePt": "Julho é um mês quente."
     },
     {
       "en": "explore",
@@ -482,13 +482,14 @@
       "pt": "mergulhar"
     },
     {
-      "en": "volcano",
-      "exampleEn": "Have you ever seen a volcano?",
-      "examplePt": "Você já viu um vulcão alguma vez?",
-      "ipa": "/vɑlˈkeɪnoʊ/",
+      "en": "us",
+      "pt": "nos; a nós (pronome objeto)",
+      "ipa": "/ʌs/",
+      "pos": "pronome",
       "lesson": 2,
-      "pos": "substantivo",
-      "pt": "vulcão"
+      "exampleEn": "Come with us to the beach!",
+      "examplePt": "Venha com a gente para a praia!",
+      "note": "Pronome objeto de we (we → us). Da mesma família: him (ele) e them (eles/elas)."
     },
     {
       "en": "theater",

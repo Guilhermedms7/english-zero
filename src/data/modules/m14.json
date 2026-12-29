@@ -139,8 +139,8 @@
       ],
       "focus": "play soccer · go swimming · do yoga",
       "theory": [
-        "Para hobbies e esportes, três verbos dividem o trabalho, e cada atividade tem o seu par certo. Play vai com esportes de bola, jogos e instrumentos: play soccer (jogar futebol), play tennis, play basketball, play volleyball, play chess (jogar xadrez), play video games, play the guitar (tocar violão/guitarra), play the piano. Repare no the antes de instrumentos: play the guitar, play the piano.",
-        "Go vai com atividades terminadas em -ing, geralmente fora de casa: go swimming (ir nadar), go running (ir correr), go dancing (ir dançar), go fishing (ir pescar), go camping (ir acampar), go hiking (fazer trilha), go cycling (andar de bicicleta). E do vai com atividades em geral e exercícios: do yoga, do exercise (fazer exercício), do homework (fazer a lição de casa).",
+        "Para hobbies e esportes, três verbos dividem o trabalho, e cada atividade tem o seu par certo. Play vai com esportes (sports) de bola, jogos e instrumentos: play soccer (jogar futebol), play tennis, play basketball, play volleyball, play chess (jogar xadrez), play video games, play the guitar (tocar violão/guitarra), play the piano. Repare no the antes de instrumentos: play the guitar, play the piano.",
+        "Go vai com atividades terminadas em -ing, geralmente fora de casa: go swimming (ir nadar), go running (ir correr), go dancing (ir dançar), go fishing (ir pescar), go camping (ir acampar), go hiking (fazer trilha). E do vai com atividades em geral e exercícios: do yoga, do exercise (fazer exercício), do homework (fazer a lição de casa).",
         "Não existe uma regra perfeita — são combinações para guardar juntas, como blocos: play + esporte/jogo/instrumento, go + atividade-ing, do + yoga/exercise/homework. Quando aprender uma atividade nova, aprenda o verbo junto com ela. E um detalhe cultural: nos Estados Unidos, futebol é soccer; football por lá é o futebol americano. No inglês britânico, futebol é football mesmo."
       ],
       "tip": {
@@ -183,14 +183,14 @@
           "prompt": "Ouça e escolha o significado."
         },
         {
-          "answer": 2,
-          "explanation": "O hobby é photography (fotografia). Photograph é a foto ou fotografar.",
+          "answer": 1,
+          "explanation": "Song é uma canção específica: this song. Music é música em geral.",
           "options": [
-            "My hobby is photograph.",
-            "I hobby photography.",
-            "My hobby is photography."
+            "I like this music song.",
+            "I like this song.",
+            "I song like this."
           ],
-          "prompt": "Como se diz \"Meu hobby é fotografia\"?"
+          "prompt": "Como se diz \"Eu gosto desta canção\"?"
         }
       ],
       "examples": [
@@ -203,8 +203,8 @@
           "pt": "A Ana curte cozinhar comida brasileira."
         },
         {
-          "en": "My hobby is photography.",
-          "pt": "Meu hobby é fotografia."
+          "en": "I like this song. I love singing.",
+          "pt": "Eu gosto desta canção. Amo cantar."
         },
         {
           "en": "Tom is good at chess.",
@@ -218,7 +218,7 @@
       "focus": "like/love/hate/enjoy + -ing · be good at",
       "theory": [
         "Você já conhece like, love e hate com substantivos (I like pizza). Agora eles ganham um parceiro novo: o verbo com -ing, para falar de atividades. I like swimming. (Gosto de nadar.) · I love dancing. (Amo dançar.) · I hate running. (Odeio correr.) O verbo novo deste módulo é enjoy (curtir, aproveitar), que funciona do mesmo jeito: I enjoy cooking. (Curto cozinhar.) Depois de like/love/hate/enjoy, a atividade sempre vem com -ing — nada de \"I enjoy to cook\".",
-        "As atividades com -ing também viram substantivos de hobby: swimming (natação), running (corrida), dancing (dança), singing (canto), cooking (culinária), drawing (desenho), painting (pintura), fishing (pesca), camping (acampamento), hiking (trilha) e cycling (ciclismo). My hobby is photography. (Meu hobby é fotografia.) · Her hobby is painting. (O hobby dela é pintura.)",
+        "As atividades com -ing também viram substantivos de hobby: swimming (natação), running (corrida), dancing (dança), singing (canto), cooking (culinária), drawing (desenho), painting (pintura), fishing (pesca), camping (acampamento), hiking (trilha). My hobby is singing. (Meu hobby é cantar.) · Her hobby is painting. (O hobby dela é pintura.) E song é uma canção: I like this song. (Eu gosto desta canção.)",
         "Para dizer que alguém é bom em algo: be good at + atividade. I'm good at chess. (Sou bom em xadrez.) · She's good at singing. (Ela é boa cantando / em canto.) E o contrário: I'm not good at drawing. (Não sou bom desenhando.) Para fechar, duas palavras de avaliação: fun (divertido) e interesting (interessante): Camping is fun! (Acampar é divertido!)"
       ],
       "tip": {
@@ -297,7 +297,7 @@
       "theory": [
         "Para perguntar a frequência de um hobby: How often do you play soccer? (Com que frequência você joga futebol?). As respostas mais úteis: once a week (uma vez por semana), twice a week (duas vezes por semana), three times a week (três vezes por semana). Once e twice são palavras especiais para uma e duas vezes; de três em diante, é número + times: four times a month (quatro vezes por mês).",
         "Você também pode usar every + período: every day (todo dia), every week (toda semana), every weekend (todo fim de semana), every Saturday (todo sábado). E os advérbios de frequência do módulo 6 continuam valendo: I always go running in the morning. (Sempre vou correr de manhã.) · She sometimes plays tennis. (Às vezes ela joga tênis.) · I never go camping. (Nunca vou acampar.)",
-        "Juntando tudo, você já conversa sobre lazer como um adulto: What do you do in your free time? (O que você faz no seu tempo livre?) · I play soccer twice a week and I go swimming on weekends. (Jogo futebol duas vezes por semana e vou nadar nos fins de semana.) Free time é tempo livre, e weekend é o fim de semana — sábado e domingo."
+        "Juntando tudo, você já conversa sobre lazer como um adulto: What do you do in your free time? (O que você faz no seu tempo livre?) · I play soccer twice a week and I go swimming on weekends. (Jogo futebol duas vezes por semana e vou nadar nos fins de semana.) E para perguntar o esporte: What sport do you play? (Que esporte você pratica?) · I play soccer. Free time é tempo livre, e weekend é o fim de semana — sábado e domingo."
       ],
       "tip": {
         "text": "Once (uma vez) e twice (duas vezes) não seguem o padrão número + times: prefira \"once a week\" para frequência (é a forma padrão). Decore o trio: once a week, twice a week, three times a week.",
@@ -313,8 +313,8 @@
   "vocab": [
     {
       "en": "hobby",
-      "exampleEn": "My hobby is photography.",
-      "examplePt": "Meu hobby é fotografia.",
+      "exampleEn": "My hobby is singing.",
+      "examplePt": "Meu hobby é cantar.",
       "ipa": "/ˈhɑbi/",
       "lesson": 1,
       "pos": "substantivo",
@@ -504,23 +504,24 @@
       "pt": "trilha; fazendo trilha"
     },
     {
-      "en": "cycling",
-      "exampleEn": "I go cycling in the park.",
-      "examplePt": "Ando de bicicleta no parque.",
-      "ipa": "/ˈsaɪklɪŋ/",
-      "lesson": 2,
+      "en": "song",
+      "pt": "canção; música",
+      "ipa": "/sɔŋ/",
       "pos": "substantivo",
-      "pt": "ciclismo; andando de bicicleta"
+      "exampleEn": "I like this song.",
+      "examplePt": "Eu gosto desta canção.",
+      "note": "song é uma canção; music (módulo 5) é música em geral",
+      "lesson": 2
     },
     {
-      "en": "photography",
-      "exampleEn": "My hobby is photography.",
-      "examplePt": "Meu hobby é fotografia.",
-      "ipa": "/fəˈtɑɡrəfi/",
-      "lesson": 3,
-      "note": "A força vai no meio: fə-TÁ-grə-fi.",
+      "en": "sport",
+      "pt": "esporte",
+      "ipa": "/spɔrt/",
       "pos": "substantivo",
-      "pt": "fotografia"
+      "exampleEn": "Tennis is a fun sport.",
+      "examplePt": "Tênis é um esporte divertido.",
+      "note": "play a sport = praticar um esporte; sports = esportes",
+      "lesson": 3
     },
     {
       "en": "yoga",

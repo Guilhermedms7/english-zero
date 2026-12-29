@@ -1,0 +1,616 @@
+{
+  "id": "m73",
+  "section": "B2",
+  "number": 73,
+  "title": "Ciência, tecnologia e dados",
+  "subtitle": "Causa e efeito, processos e gráficos em palavras",
+  "goal": "Explicar causas e efeitos com linguagem formal, descrever processos científicos e tecnológicos na voz passiva e falar de dados e gráficos com precisão.",
+  "canDo": [
+    "Explico causa e efeito com lead to, contribute to e give rise to",
+    "Descrevo um processo na passiva: samples are collected, results are analyzed",
+    "Descrevo gráficos: tendência, média, porcentagem e ritmo de mudança",
+    "Separo evidência de suposição ao falar de ciência"
+  ],
+  "icon": "🔬",
+  "lessons": [
+    {
+      "title": "Causa e efeito formal",
+      "focus": "correlation · impact · lead to · contribute to",
+      "theory": [
+        "Em textos formais, causa e efeito — cause e effect, que você já conhece — ganham precisão: consequence (consequência), impact (impacto) e correlation (correlação, duas coisas variando juntas). Para ligar os dois lados sem repetir because, use verbos de ligação: lead to (levar a, resultar em) · give rise to (dar origem a) · contribute to (contribuir para): Heavy rain can lead to traffic jams. · Too little sleep can contribute to mistakes at work. Repare: contribute to mostra que algo é um fator (factor) entre vários — hedging científico de verdade.",
+        "Dois verbos de ação completam o quadro: trigger (desencadear) para o evento que dispara uma cadeia — One mistake can trigger many messages from customers — e prevent (impedir, prevenir): Regular exercise can prevent some injuries. E para falar de mudança, increase (aumentar; aumento) e decrease (diminuir; diminuição) funcionam como verbo e substantivo: Prices increased last year. · There was an increase in prices. No substantivo, o acento cai na primeira sílaba: an INcrease; no verbo, na segunda: prices inCREASED.",
+        "Você já conhece due to e as a result (causa e efeito) e therefore/consequently (portanto) dos módulos anteriores — agora eles trabalham juntos: The city was noisy due to heavy traffic; consequently, many people moved to quieter neighborhoods. Cuidado com a armadilha clássica da ciência: uma correlation não prova causa: duas coisas variarem juntas não prova que uma causou a outra. É aí que o hedging entra: The results suggest a connection, but more research is needed."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Effect é o substantivo (o efeito) e affect é o verbo (afetar): The effect was strong. · Stress affects sleep. E because of pede substantivo (because of the rain), enquanto because pede uma frase completa (because it rained)."
+      },
+      "examples": [
+        {
+          "en": "Heavy rainfall can lead to a flood in low areas of the city.",
+          "pt": "Chuva forte pode levar a uma enchente em áreas baixas da cidade."
+        },
+        {
+          "en": "Too little sleep can contribute to a bad mood and mistakes at work.",
+          "pt": "Dormir pouco demais pode contribuir para mau humor e erros no trabalho."
+        },
+        {
+          "en": "The number of students increased last year, and healthy eating became more common in the school cafeteria.",
+          "pt": "O número de alunos aumentou no ano passado, e a alimentação saudável ficou mais comum na cantina da escola."
+        },
+        {
+          "en": "A heat wave can trigger a wildfire when the ground has almost no water.",
+          "pt": "Uma onda de calor pode desencadear um incêndio florestal quando o solo quase não tem água."
+        },
+        {
+          "en": "Regular exercise and a balanced diet can prevent some injuries and improve stamina.",
+          "pt": "Exercício regular e uma dieta equilibrada podem prevenir algumas lesões e melhorar a resistência física."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Na frase 'Too much sugar can lead to health problems', 'lead to' significa…",
+          "options": [
+            "liderar uma equipe",
+            "levar a, resultar em",
+            "ler sobre"
+          ],
+          "answer": 1,
+          "explanation": "Lead to aqui é resultar em: açúcar demais pode levar a problemas de saúde. Lead de liderar é do módulo anterior."
+        },
+        {
+          "prompt": "Complete: 'Regular exercise can ___ some injuries.'",
+          "options": [
+            "prevent",
+            "prevention",
+            "preventing to"
+          ],
+          "answer": 0,
+          "explanation": "Depois de can vem o verbo na forma base: can prevent (pode prevenir)."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Os preços diminuíram no ano passado.",
+            "Os preços vão aumentar no ano que vem.",
+            "Os preços aumentaram no ano passado."
+          ],
+          "answer": 2,
+          "explanation": "Prices increased last year. = Os preços aumentaram no ano passado.",
+          "audio": "Prices increased last year."
+        },
+        {
+          "prompt": "'Contribute to' é a escolha certa quando algo…",
+          "options": [
+            "é a única causa de um problema",
+            "impede um problema de acontecer",
+            "é um dos fatores que ajudam a causar algo"
+          ],
+          "answer": 2,
+          "explanation": "Contribute to mostra contribuição parcial: um fator entre vários, não a causa única."
+        }
+      ]
+    },
+    {
+      "title": "Processos na passiva",
+      "focus": "experiment · sample · measure · evidence",
+      "theory": [
+        "Ciência se descreve com um kit de palavras: experiment (experimento) · laboratory (laboratório, ou só lab) · sample (amostra) · method (método) · process (processo). Os verbos do cientista: observe (observar) · measure (medir) · analyze (analisar — com z no inglês americano) · research (pesquisar; pesquisa). E o que sustenta uma conclusão é evidence (evidência, provas): The evidence suggests that the method works. Num estudo de nutrição, por exemplo: the survey measured each portion and calorie in junk food meals (o levantamento mediu cada porção e caloria em refeições de comida não saudável).",
+        "Processos pedem voz passiva, porque o foco é o que acontece com as coisas, não quem faz: The samples are collected in the morning. · The water is measured every day. · The results are analyzed by computer. Você já domina a passiva presente, passada e avançada — aqui ela vira a voz oficial dos manuais, das receitas de laboratório e das descrições de tecnologia: The file is saved automatically. O agente com by só aparece quando ele é informação nova ou importante.",
+        "Descrever um processo é também ordenar etapas: First, the samples are collected. Then, they are measured in the laboratory. Finally, the results are analyzed and shared with the team. Essa sequência — passiva + conectores de ordem — é exatamente o que você precisa para explicar como um aplicativo, uma máquina ou um experimento funciona, sem travar no sujeito de cada frase."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Research e evidence são incontáveis: some research, strong evidence — nunca 'a research' ou 'evidences'. Para uma pesquisa específica, diga a study ou a research project. 'Pesquisa' em português é contável; em inglês, research se comporta como information."
+      },
+      "examples": [
+        {
+          "en": "We observe the plants every morning and measure how much water each species needs.",
+          "pt": "Observamos as plantas todas as manhãs e medimos quanta água cada espécie precisa."
+        },
+        {
+          "en": "The samples are measured in the laboratory to check the carbon level in the water.",
+          "pt": "As amostras são medidas no laboratório para verificar o nível de carbono na água.",
+          "note": "passiva: o foco é nas amostras, não em quem mede"
+        },
+        {
+          "en": "She analyzed the results of the experiment on solar power and wind power.",
+          "pt": "Ela analisou os resultados do experimento sobre energia solar e energia eólica."
+        },
+        {
+          "en": "This method is used in many hospitals to measure blood pressure and check the heart.",
+          "pt": "Este método é usado em muitos hospitais para medir a pressão arterial e verificar o coração."
+        },
+        {
+          "en": "The evidence suggests that the method works and that protein and fiber help people feel full.",
+          "pt": "A evidência sugere que o método funciona e que proteína e fibra ajudam as pessoas a se sentir saciadas."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual frase descreve um processo na passiva?",
+          "options": [
+            "We collect the samples.",
+            "Collect the samples now!",
+            "The samples are collected in the morning."
+          ],
+          "answer": 2,
+          "explanation": "The samples are collected: sujeito que recebe a ação + be + particípio. É a voz típica dos processos."
+        },
+        {
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "I read a research yesterday.",
+            "I read some research yesterday.",
+            "I read researches yesterday."
+          ],
+          "answer": 1,
+          "explanation": "Research é incontável: some research. Para um estudo específico, a study."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "As amostras são coletadas todas as manhãs.",
+            "Coletamos as amostras uma vez por ano.",
+            "As amostras vão ser vendidas de manhã."
+          ],
+          "answer": 0,
+          "explanation": "The samples are collected every morning. = As amostras são coletadas todas as manhãs.",
+          "audio": "The samples are collected every morning."
+        },
+        {
+          "prompt": "'Evidence' é…",
+          "options": [
+            "evidência, provas que sustentam uma conclusão",
+            "uma opinião pessoal",
+            "um tipo de experimento"
+          ],
+          "answer": 0,
+          "explanation": "Evidence é a evidência: o que você observou e mediu para sustentar uma conclusão."
+        }
+      ]
+    },
+    {
+      "title": "Dados e gráficos em palavras",
+      "focus": "dataset · diagram · trend · on average",
+      "theory": [
+        "Um conjunto de dados é um dataset: The dataset includes 500 students. (Data, dados, você já conhece.) Um diagram (diagrama) — como o chart e o graph que você já viu — mostra uma trend (tendência): The diagram shows a steady increase in the number of students. Steady é estável, constante: a steady increase, a steady decline. E quando os dados vêm de perguntas feitas a pessoas, é um survey (levantamento, pesquisa de opinião): The survey asked 500 students about sleep.",
+        "Para descrever o movimento: fluctuate (oscilar, subir e descer) e decline (cair, declínio — outro sentido da palavra que você conheceu como 'recusar um convite'): The rate of recycling fluctuated last year. · There was a significant decline in pollution in the city. Significant é significativo, considerável — o oposto de uma mudança pequena demais para importar. E roughly (aproximadamente) protege a sua precisão: Roughly 60 percent of the team works from home.",
+        "Números pedem três companheiros: proportion (proporção, a parte de um todo) · average (média) · rate (taxa, índice). A large proportion of students work online. E lembre o par que você já conhece: 20 percent (com número, percent) × a high percentage (sem número, percentage). E a expressão pronta on average (em média): On average, people sleep roughly seven hours a night. Com trend, fluctuate, decline, steady e roughly, você descreve qualquer gráfico em palavras — habilidade central em apresentações e provas de nível B2."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não misture percent e percentage: com número é 60 percent; sem número é a large percentage of students. E data não é 'datas': data são dados; datas em inglês é dates."
+      },
+      "examples": [
+        {
+          "en": "The diagram shows a steady increase in sea level and a decline in glacier size.",
+          "pt": "O diagrama mostra um aumento constante no nível do mar e um declínio no tamanho da geleira."
+        },
+        {
+          "en": "On average, people who stretch regularly sleep roughly seven hours a night.",
+          "pt": "Em média, pessoas que se alongam regularmente dormem aproximadamente sete horas por noite."
+        },
+        {
+          "en": "The rate of recycling fluctuated last year, but reusable bags became more common in supermarkets.",
+          "pt": "A taxa de reciclagem oscilou no ano passado, mas sacolas reutilizáveis ficaram mais comuns nos supermercados.",
+          "note": "fluctuate: oscilar, subir e descer"
+        },
+        {
+          "en": "There was a significant decline in pollution after the city reduced fossil fuel use.",
+          "pt": "Houve um declínio significativo da poluição depois que a cidade reduziu o uso de combustíveis fósseis."
+        },
+        {
+          "en": "Roughly 60 percent of the team works from home, so our carbon footprint is smaller this year.",
+          "pt": "Aproximadamente 60 por cento da equipe trabalha de casa, então nossa pegada de carbono está menor este ano."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Complete: 'Roughly 60 ___ of the team works from home.'",
+          "options": [
+            "percentage",
+            "percent",
+            "percents"
+          ],
+          "answer": 1,
+          "explanation": "Com número, usa-se percent: 60 percent. Percentage aparece sem número: a high percentage."
+        },
+        {
+          "prompt": "'A steady increase' é um aumento…",
+          "options": [
+            "rápido e repentino",
+            "que já terminou",
+            "constante, estável"
+          ],
+          "answer": 2,
+          "explanation": "Steady é constante, sem altos e baixos bruscos: a steady increase sobe de forma regular."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Em média, dormimos sete horas por noite.",
+            "Ontem dormimos sete horas.",
+            "Precisamos dormir mais de sete horas."
+          ],
+          "answer": 0,
+          "explanation": "On average, we sleep seven hours a night. = Em média, dormimos sete horas por noite.",
+          "audio": "On average, we sleep seven hours a night."
+        },
+        {
+          "prompt": "Se um diagrama mostra uma 'trend', ele mostra…",
+          "options": [
+            "um único número isolado",
+            "a direção geral de uma mudança ao longo do tempo",
+            "o nome do cientista"
+          ],
+          "answer": 1,
+          "explanation": "Trend é tendência: a direção geral dos dados ao longo do tempo, não um ponto isolado."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "correlation",
+      "pt": "correlação",
+      "ipa": "/ˌkɔrəˈleɪʃən/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "There is a correlation between sleep and memory.",
+      "examplePt": "Há uma correlação entre sono e memória.",
+      "note": "correlação não prova causa"
+    },
+    {
+      "en": "impact",
+      "pt": "impacto",
+      "ipa": "/ˈɪmpækt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "The impact of the new method was clear.",
+      "examplePt": "O impacto do novo método foi claro."
+    },
+    {
+      "en": "consequence",
+      "pt": "consequência",
+      "ipa": "/ˈkɑnsɪkwəns/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Pollution is a consequence of heavy traffic.",
+      "examplePt": "A poluição é uma consequência do trânsito pesado."
+    },
+    {
+      "en": "lead to",
+      "pt": "levar a, resultar em",
+      "ipa": "/lid tə/",
+      "pos": "verbo + preposição",
+      "lesson": 1,
+      "exampleEn": "Too much sugar can lead to health problems.",
+      "examplePt": "Açúcar demais pode levar a problemas de saúde."
+    },
+    {
+      "en": "give rise to",
+      "pt": "dar origem a",
+      "ipa": "/ɡɪv raɪz tə/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "The new software gave rise to new questions.",
+      "examplePt": "O novo software deu origem a novas perguntas.",
+      "note": "passado: gave rise to"
+    },
+    {
+      "en": "contribute to",
+      "pt": "contribuir para",
+      "ipa": "/kənˈtrɪbjut tə/",
+      "pos": "verbo + preposição",
+      "lesson": 1,
+      "exampleEn": "Stress can contribute to mistakes at work.",
+      "examplePt": "O estresse pode contribuir para erros no trabalho."
+    },
+    {
+      "en": "factor",
+      "pt": "fator",
+      "ipa": "/ˈfæktɚ/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Price is an important factor.",
+      "examplePt": "O preço é um fator importante."
+    },
+    {
+      "en": "trigger",
+      "pt": "desencadear; gatilho",
+      "ipa": "/ˈtrɪɡɚ/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "One mistake can trigger many messages.",
+      "examplePt": "Um erro pode desencadear muitas mensagens."
+    },
+    {
+      "en": "prevent",
+      "pt": "impedir, prevenir",
+      "ipa": "/prɪˈvɛnt/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Exercise can prevent some injuries.",
+      "examplePt": "Exercício pode prevenir algumas lesões."
+    },
+    {
+      "en": "increase",
+      "pt": "aumentar; aumento",
+      "ipa": "/ɪnˈkris/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Prices increased last year.",
+      "examplePt": "Os preços aumentaram no ano passado.",
+      "note": "substantivo: an increase /ˈɪnkris/, acento na 1ª sílaba"
+    },
+    {
+      "en": "decrease",
+      "pt": "diminuir; diminuição",
+      "ipa": "/dɪˈkris/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Pollution decreased in the city.",
+      "examplePt": "A poluição diminuiu na cidade.",
+      "note": "substantivo: a decrease /ˈdikris/"
+    },
+    {
+      "en": "process",
+      "pt": "processo",
+      "ipa": "/ˈprɑsɛs/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The process takes two hours.",
+      "examplePt": "O processo leva duas horas."
+    },
+    {
+      "en": "method",
+      "pt": "método",
+      "ipa": "/ˈmɛθəd/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "This method is used in many hospitals.",
+      "examplePt": "Este método é usado em muitos hospitais."
+    },
+    {
+      "en": "experiment",
+      "pt": "experimento",
+      "ipa": "/ɪkˈspɛrɪmənt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The experiment lasted one week.",
+      "examplePt": "O experimento durou uma semana."
+    },
+    {
+      "en": "laboratory",
+      "pt": "laboratório",
+      "ipa": "/ˈlæbrətɔri/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The samples are measured in the laboratory.",
+      "examplePt": "As amostras são medidas no laboratório.",
+      "note": "forma curta comum: lab"
+    },
+    {
+      "en": "sample",
+      "pt": "amostra",
+      "ipa": "/ˈsæmpəl/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We collected ten samples of water.",
+      "examplePt": "Coletamos dez amostras de água."
+    },
+    {
+      "en": "measure",
+      "pt": "medir",
+      "ipa": "/ˈmɛʒɚ/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "We measure the water every morning.",
+      "examplePt": "Medimos a água todas as manhãs."
+    },
+    {
+      "en": "observe",
+      "pt": "observar",
+      "ipa": "/əbˈzɝv/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "We observe the plants every day.",
+      "examplePt": "Observamos as plantas todos os dias."
+    },
+    {
+      "en": "analyze",
+      "pt": "analisar",
+      "ipa": "/ˈænəlaɪz/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "She analyzed the results of the experiment.",
+      "examplePt": "Ela analisou os resultados do experimento.",
+      "note": "grafia americana com z"
+    },
+    {
+      "en": "research",
+      "pt": "pesquisa; pesquisar",
+      "ipa": "/ˈrisɝtʃ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "We need more research on this question.",
+      "examplePt": "Precisamos de mais pesquisa sobre esta questão.",
+      "note": "incontável: some research"
+    },
+    {
+      "en": "evidence",
+      "pt": "evidência, provas",
+      "ipa": "/ˈɛvɪdəns/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "The evidence suggests that the method works.",
+      "examplePt": "A evidência sugere que o método funciona.",
+      "note": "incontável: strong evidence"
+    },
+    {
+      "en": "dataset",
+      "pt": "conjunto de dados",
+      "ipa": "/ˈdeɪtəˌsɛt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The dataset includes 500 students.",
+      "examplePt": "O conjunto de dados inclui 500 alunos."
+    },
+    {
+      "en": "diagram",
+      "pt": "diagrama",
+      "ipa": "/ˈdaɪəˌɡræm/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The diagram shows a steady increase.",
+      "examplePt": "O diagrama mostra um aumento constante."
+    },
+    {
+      "en": "trend",
+      "pt": "tendência",
+      "ipa": "/trɛnd/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The trend is positive this year.",
+      "examplePt": "A tendência é positiva este ano."
+    },
+    {
+      "en": "proportion",
+      "pt": "proporção",
+      "ipa": "/prəˈpɔrʃən/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "A large proportion of students work online.",
+      "examplePt": "Uma grande proporção dos alunos estuda online.",
+      "note": "a parte de um todo"
+    },
+    {
+      "en": "average",
+      "pt": "média",
+      "ipa": "/ˈævɚɪdʒ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "On average, we sleep seven hours a night.",
+      "examplePt": "Em média, dormimos sete horas por noite.",
+      "note": "on average = em média"
+    },
+    {
+      "en": "rate",
+      "pt": "taxa, índice",
+      "ipa": "/reɪt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The rate of recycling fluctuated last year.",
+      "examplePt": "A taxa de reciclagem oscilou no ano passado."
+    },
+    {
+      "en": "fluctuate",
+      "pt": "oscilar, subir e descer",
+      "ipa": "/ˈflʌktʃuˌeɪt/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Prices fluctuated last month.",
+      "examplePt": "Os preços oscilaram no mês passado.",
+      "note": "sem direção fixa"
+    },
+    {
+      "en": "survey",
+      "pt": "levantamento, pesquisa de opinião",
+      "ipa": "/ˈsɝveɪ/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The survey asked 500 students about sleep.",
+      "examplePt": "O levantamento perguntou a 500 alunos sobre o sono.",
+      "note": "pesquisa com perguntas a pessoas; research é pesquisa em geral"
+    },
+    {
+      "en": "steady",
+      "pt": "estável, constante",
+      "ipa": "/ˈstɛdi/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "There was a steady increase in students.",
+      "examplePt": "Houve um aumento constante de alunos."
+    },
+    {
+      "en": "significant",
+      "pt": "significativo, considerável",
+      "ipa": "/sɪɡˈnɪfɪkənt/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "There was a significant decline in pollution.",
+      "examplePt": "Houve um declínio significativo da poluição."
+    },
+    {
+      "en": "roughly",
+      "pt": "aproximadamente",
+      "ipa": "/ˈrʌfli/",
+      "pos": "advérbio",
+      "lesson": 3,
+      "exampleEn": "Roughly 60 percent of the team works from home.",
+      "examplePt": "Aproximadamente 60 por cento da equipe trabalha de casa."
+    }
+  ],
+  "dialogue": {
+    "title": "O experimento das plantas",
+    "setting": "Maya mostra a Ana um experimento com as plantas do escritório, medido por um software novo.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Maya, your experiment with the office plants is interesting. How does it work? Does it also measure the greenhouse gas emission from the office?",
+        "pt": "Maya, seu experimento com as plantas do escritório é interessante. Como ele funciona? Ele também mede a emissão de gás de efeito estufa do escritório?"
+      },
+      {
+        "speaker": "Maya",
+        "en": "We measure the water for each plant every morning, because a drought last summer hurt the small habitat behind our building.",
+        "pt": "Medimos a água de cada planta todas as manhãs, porque uma seca no verão passado prejudicou o pequeno habitat atrás do nosso prédio."
+      },
+      {
+        "speaker": "Ana",
+        "en": "And the samples are analyzed by the software on this computer? Can it also measure waste and litter in the garden?",
+        "pt": "E as amostras são analisadas pelo software neste computador? Ele também consegue medir o lixo e os resíduos jogados no jardim?"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Exactly. The dataset shows a clear trend: the plants grow better with less water. Sustainable choices can protect endangered species in the city.",
+        "pt": "Exatamente. O conjunto de dados mostra uma tendência clara: as plantas crescem melhor com menos água. Escolhas sustentáveis podem proteger espécies ameaçadas na cidade."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Less water leads to healthier plants? That is surprising. I thought global warming always meant more extreme heat for every plant.",
+        "pt": "Menos água leva a plantas mais saudáveis? Isso é surpreendente. Eu achava que o aquecimento global sempre significava calor mais extremo para toda planta."
+      },
+      {
+        "speaker": "Maya",
+        "en": "To some extent, yes. Too much water can hurt the plants. The atmosphere is warmer now, so timing matters more than quantity.",
+        "pt": "Até certo ponto, sim. Água demais pode prejudicar as plantas. A atmosfera está mais quente agora, então o momento certo importa mais que a quantidade."
+      },
+      {
+        "speaker": "Ana",
+        "en": "What does this diagram show? Is that the rainfall line going down?",
+        "pt": "O que este diagrama mostra? Aquela é a linha da chuva descendo?"
+      },
+      {
+        "speaker": "Maya",
+        "en": "On average, water use declined by roughly 20 percent last month. Renewable energy also powers the lights in our small laboratory.",
+        "pt": "Em média, o uso de água caiu aproximadamente 20 por cento no mês passado. Energia renovável também alimenta as luzes do nosso pequeno laboratório."
+      },
+      {
+        "speaker": "Ana",
+        "en": "That is a significant decrease. It could help the environment, save money, and prevent the extinction of the bees that visit our flowers.",
+        "pt": "Isso é uma diminuição significativa. Pode ajudar o meio ambiente, economizar dinheiro e impedir a extinção das abelhas que visitam nossas flores."
+      },
+      {
+        "speaker": "Maya",
+        "en": "The evidence is strong, but we need one more week of research. Then we can share a clear diagram with the team.",
+        "pt": "A evidência é forte, mas precisamos de mais uma semana de pesquisa. Depois podemos compartilhar um diagrama claro com a equipe."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Perfect. Next week, we will show the results to the team, and I will bring a balanced lunch with plenty of nutrition for everyone.",
+        "pt": "Perfeito. Na semana que vem, mostraremos os resultados para a equipe, e eu levarei um almoço equilibrado, com muita nutrição para todo mundo."
+      }
+    ]
+  }
+}

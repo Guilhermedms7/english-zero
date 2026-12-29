@@ -47,13 +47,13 @@
         "speaker": "Ana"
       },
       {
-        "en": "Can you swim? We swim on Saturday.",
-        "pt": "Você sabe nadar? Nós vamos ao parque no sábado.",
+        "en": "Can you swim? My sister and I swim on Saturday.",
+        "pt": "Você sabe nadar? Minha irmã e eu nadamos no sábado.",
         "speaker": "Tom"
       },
       {
-        "en": "Yes, I can! I love swimming.",
-        "pt": "Sim, eu sei! Eu adoro nadar.",
+        "en": "Yes, I can! I love swimming, and I can make sandwiches.",
+        "pt": "Sim, eu sei! Eu adoro nadar, e sei fazer sanduíches.",
         "speaker": "Ana"
       }
     ],
@@ -177,13 +177,13 @@
         },
         {
           "answer": 1,
-          "explanation": "Can I…? pede permissão: Posso sentar aqui?",
+          "explanation": "Can I…? pede permissão: Posso comer aqui?",
           "options": [
-            "Eu sei sentar aqui?",
-            "Posso sentar aqui?",
-            "Você senta aqui?"
+            "Eu sei comer aqui?",
+            "Posso comer aqui?",
+            "Você come aqui?"
           ],
-          "prompt": "O que significa 'Can I sit here?'"
+          "prompt": "O que significa 'Can I eat here?'"
         }
       ],
       "examples": [
@@ -204,15 +204,19 @@
           "pt": "Você pode me ajudar, por favor?"
         },
         {
-          "en": "Can I sit here?",
-          "pt": "Posso sentar aqui?"
+          "en": "Can I eat here?",
+          "pt": "Posso comer aqui?"
+        },
+        {
+          "en": "My mom can make rice and beans.",
+          "pt": "Minha mãe sabe fazer arroz e feijão."
         }
       ],
       "focus": "can/can't para habilidade e permissão",
       "theory": [
-        "Can expressa habilidade (saber/conseguir fazer) e permissão (poder). A estrutura é simples e não muda com a pessoa: I can swim · She can drive · They can speak English. Depois de can, o verbo fica na forma base, sem to e sem -s: She can drive, nunca 'She can drives' nem 'She can to drive'.",
+        "Can expressa habilidade (saber/conseguir fazer) e permissão (poder). A estrutura é simples e não muda com a pessoa: I can swim · She can drive · They can speak English. Depois de can, o verbo fica na forma base, sem to e sem -s: She can drive, nunca 'She can drives' nem 'She can to drive'. Dois verbos muito úteis com can: make (fazer) — She can make a cake. (Ela sabe fazer um bolo.) · say (dizer) — Can you say it in English? (Você consegue dizer isso em inglês?)",
         "A negativa é can't (cannot): I can't swim · He can't drive. A pronúncia de can't em inglês americano é /kænt/, com a vogal bem aberta — diferente de can /kən/ na fala rápida. Preste atenção: a diferença entre 'posso' e 'não posso' mora nesse som e no t final.",
-        "Para perguntar, can vai para o início: Can you swim? — Yes, I can. / No, I can't. Can I sit here? (Posso sentar aqui?) é permissão. E o pedido educado que você usou na loja agora faz sentido: Can I try it on?"
+        "Para perguntar, can vai para o início: Can you swim? — Yes, I can. / No, I can't. Can I eat here? (Posso comer aqui?) é permissão. E o pedido educado que você usou na loja agora faz sentido: Can I try it on?"
       ],
       "tip": {
         "text": "Nada de 'she cans' ou 'he can to drive'. Can é igual para todo mundo e o verbo depois dele fica na forma base: She can drive.",
@@ -266,8 +270,8 @@
       ],
       "examples": [
         {
-          "en": "What do you do?",
-          "pt": "O que você faz? (trabalho)"
+          "en": "What food do you like?",
+          "pt": "Que comida você gosta?"
         },
         {
           "en": "Where does Maya live?",
@@ -292,9 +296,9 @@
       ],
       "focus": "perguntas wh- completas",
       "theory": [
-        "Você já usou várias palavras de pergunta soltas. Agora o mapa completo: what (o quê/qual) · where (onde) · when (quando) · who (quem) · why (por quê) · how (como). Elas abrem a pergunta e o resto segue o padrão que você conhece: What do you do? · Where does she live? · When does the train leave?",
+        "Você já usou várias palavras de pergunta soltas. Agora o mapa completo: what (o quê/qual) · where (onde) · when (quando) · who (quem) · why (por quê) · how (como). Elas abrem a pergunta e o resto segue o padrão que você conhece: What food do you like? · Where does she live? · When does the train leave?",
         "Com o verbo be, a ordem é palavra-wh + be + sujeito: Where is the station? · Who is that man? · How are you? Com verbos comuns, entra do/does: What do you like? · Why does he study English? Repare que a resposta de why começa com because (porque): Why do you study English? — Because I like it.",
-        "How também combina com outras palavras: How old are you? (idade) · How much is it? (preço) · How many…? (quantidade contável). E how do you go…? pergunta o meio: How do you go to school? — By bus."
+        "How também combina com outras palavras: How old are you? (idade) · How much is it? (preço) · How much money do you have? (quanto dinheiro você tem). E how do you go…? pergunta o meio: How do you go to school? — By bus."
       ],
       "tip": {
         "text": "Pergunta com why (por quê) se responde com because (porque): Why do you study English? — Because I like it. Não confunda os dois: why pergunta, because responde.",
@@ -402,11 +406,10 @@
     },
     {
       "en": "driver",
-      "exampleEn": "The bus driver is friendly.",
-      "examplePt": "O motorista do ônibus é simpático.",
+      "exampleEn": "The bus driver is nice.",
+      "examplePt": "O motorista do ônibus é legal.",
       "ipa": "/ˈdraɪvər/",
       "lesson": 3,
-      "note": "Friendly = simpático(a).",
       "pos": "substantivo",
       "pt": "motorista"
     },
@@ -421,8 +424,8 @@
     },
     {
       "en": "travel",
-      "exampleEn": "They travel by train every year.",
-      "examplePt": "Eles viajam de trem todos os anos.",
+      "exampleEn": "They travel by train on weekends.",
+      "examplePt": "Eles viajam de trem nos fins de semana.",
       "ipa": "/ˈtrævəl/",
       "lesson": 3,
       "pos": "verbo",
@@ -467,11 +470,10 @@
     },
     {
       "en": "fly",
-      "exampleEn": "Birds can fly.",
-      "examplePt": "Pássaros sabem voar.",
+      "exampleEn": "I can't fly, but I can swim.",
+      "examplePt": "Eu não sei voar, mas sei nadar.",
       "ipa": "/flaɪ/",
       "lesson": 2,
-      "note": "Bird = pássaro. Passado de fly: flew.",
       "pos": "verbo",
       "pt": "voar; pilotar"
     },
@@ -485,13 +487,14 @@
       "pt": "nadar"
     },
     {
-      "en": "sing",
-      "exampleEn": "Maya can sing very well.",
-      "examplePt": "Maya sabe cantar muito bem.",
-      "ipa": "/sɪŋ/",
+      "en": "make",
+      "exampleEn": "She can make a cake.",
+      "examplePt": "Ela sabe fazer um bolo.",
+      "ipa": "/meɪk/",
       "lesson": 2,
+      "note": "Passado: made (só reconhecer por enquanto).",
       "pos": "verbo",
-      "pt": "cantar"
+      "pt": "fazer"
     },
     {
       "en": "dance",
@@ -503,14 +506,14 @@
       "pt": "dançar"
     },
     {
-      "en": "draw",
-      "exampleEn": "He can draw animals.",
-      "examplePt": "Ele sabe desenhar animais.",
-      "ipa": "/drɔː/",
+      "en": "say",
+      "exampleEn": "Can you say it in English?",
+      "examplePt": "Você consegue dizer isso em inglês?",
+      "ipa": "/seɪ/",
       "lesson": 2,
-      "note": "Animal = animal. Passado de draw: drew.",
+      "note": "Passado: said (só reconhecer por enquanto). Say hello = dizer olá.",
       "pos": "verbo",
-      "pt": "desenhar"
+      "pt": "dizer"
     },
     {
       "en": "language",
@@ -586,11 +589,10 @@
     },
     {
       "en": "difficult",
-      "exampleEn": "This question is difficult.",
-      "examplePt": "Esta pergunta é difícil.",
+      "exampleEn": "English is difficult, but good.",
+      "examplePt": "Inglês é difícil, mas bom.",
       "ipa": "/ˈdɪfɪkəlt/",
       "lesson": 2,
-      "note": "Question = pergunta.",
       "pos": "adjetivo",
       "pt": "difícil"
     },

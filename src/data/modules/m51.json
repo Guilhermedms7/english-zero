@@ -1,0 +1,596 @@
+{
+  "id": "m51",
+  "section": "B1",
+  "number": 51,
+  "title": "Comparando com precisão",
+  "subtitle": "Comparativos avançados: the more…, much/far better, as…as",
+  "goal": "Comparar qualidades com intensidade e dizer que duas coisas mudam juntas.",
+  "canDo": [
+    "Uso the more…, the better para mudanças ligadas",
+    "Reforço comparativos com much, far e a bit",
+    "Comparo igualdade e diferença com as…as e the same as"
+  ],
+  "icon": "⚖️",
+  "lessons": [
+    {
+      "title": "The more…, the better",
+      "focus": "the + comparativo…, the + comparativo…",
+      "theory": [
+        "No A2 você aprendeu comparativos como better, faster e more expensive. Agora ligamos duas mudanças: quando uma aumenta, a outra também muda. A estrutura é the + comparativo + sujeito + verbo, the + comparativo + sujeito + verbo: The more you practice, the better you get. (Quanto mais você pratica, melhor você fica.)",
+        "A mesma ideia funciona com substantivos e com less/fewer: The more experience you have, the more confident you feel. · The less time we have, the more efficient we need to be. Repare que o segundo the também é obrigatório: não diga “The more you study, better you get”.",
+        "Frases curtas e muito comuns dispensam o verbo: The sooner, the better. (Quanto antes, melhor.) · The more, the better. (Quanto mais, melhor.) · The bigger, the better. Use increasingly (cada vez mais) e gradually (gradualmente) para descrever uma mudança que cresce com o tempo: English is becoming increasingly important in my job."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Não traduza “quanto mais” palavra por palavra como “how much more”. A fórmula é the more…, the more… — e os dois the aparecem sempre, mesmo quando em português o segundo “mais” some."
+      },
+      "examples": [
+        {
+          "en": "The more you practice the piano, the better you get.",
+          "pt": "Quanto mais você pratica piano, melhor você fica."
+        },
+        {
+          "en": "The more Ana trusts her staff, the more initiative they show.",
+          "pt": "Quanto mais a Ana confia na equipe dela, mais iniciativa eles mostram."
+        },
+        {
+          "en": "The less time we have, the more efficient we need to be with this workload.",
+          "pt": "Quanto menos tempo temos, mais eficientes precisamos ser com esta carga de trabalho."
+        },
+        {
+          "en": "The sooner we leave, the better: the church is far from here.",
+          "pt": "Quanto antes sairmos, melhor: a igreja fica longe daqui.",
+          "note": "Frase curta, sem verbo: muito comum no dia a dia."
+        },
+        {
+          "en": "Currently, her English is gradually getting better.",
+          "pt": "Atualmente, o inglês dela está melhorando gradualmente."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Como se diz “Quanto mais você estuda, mais você aprende”?",
+          "options": [
+            "How much more you study, more you learn.",
+            "The more you study, the more you learn.",
+            "More you study, the more you learn."
+          ],
+          "answer": 1,
+          "explanation": "A estrutura é the + comparativo…, the + comparativo…, com os dois the."
+        },
+        {
+          "prompt": "Complete: “The more reliable the service is, ___ customers trust it.”",
+          "options": [
+            "the most",
+            "more",
+            "the more"
+          ],
+          "answer": 2,
+          "explanation": "Depois da vírgula vem the + comparativo: the more customers trust it."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "Sooner is better.",
+            "The sooner, the best.",
+            "The sooner, the better."
+          ],
+          "answer": 2,
+          "explanation": "A frase curta é The sooner, the better — comparativo dos dois lados.",
+          "audio": "The sooner, the better."
+        },
+        {
+          "prompt": "“English is becoming increasingly important” significa que o inglês está ficando…",
+          "options": [
+            "importante de repente",
+            "cada vez menos importante",
+            "cada vez mais importante"
+          ],
+          "answer": 2,
+          "explanation": "Increasingly = cada vez mais; a mudança cresce com o tempo."
+        }
+      ]
+    },
+    {
+      "title": "Muito melhor, um pouco melhor",
+      "focus": "much / far / a bit + comparativo; by far + superlativo",
+      "theory": [
+        "Para dizer que a diferença é grande, coloque much, far, a lot ou considerably/significantly antes do comparativo: This modern apartment is much bigger and far more popular. · The new system is far more efficient. · Sales grew significantly faster this year. Far soa um pouco mais forte e formal que much.",
+        "Para uma diferença pequena, use a bit, a little ou slightly: Today is a bit colder than yesterday. · Her second presentation was slightly better. E even reforça uma surpresa: The second hotel was even cheaper than the first. (O segundo hotel era ainda mais barato que o primeiro.)",
+        "Com superlativos, by far marca uma vitória clara: She is by far the most experienced person on the team. (Ela é, de longe, a pessoa mais experiente da equipe.) Atenção: não use very antes de comparativo — very better não existe; o reforço certo é much better."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "“Muito melhor” não é “very better”. Antes de comparativo, use much, far ou a lot: much better, far cheaper. Very só reforça adjetivo normal: very good."
+      },
+      "examples": [
+        {
+          "en": "This spacious apartment, with its balcony, is much bigger than the old one.",
+          "pt": "Este apartamento espaçoso, com sua varanda, é bem maior que o antigo."
+        },
+        {
+          "en": "The new plan is far more effective because it encourages cooperation.",
+          "pt": "O novo plano é bem mais eficaz porque incentiva a cooperação."
+        },
+        {
+          "en": "Today is cloudy and a bit colder than yesterday.",
+          "pt": "Hoje está nublado e um pouco mais frio que ontem."
+        },
+        {
+          "en": "The second option was even more impressive and more convenient.",
+          "pt": "A segunda opção era ainda mais impressionante e mais conveniente."
+        },
+        {
+          "en": "Ana is by far the most qualified team leader for the job.",
+          "pt": "Ana é, de longe, a líder de equipe mais qualificada para o cargo."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "This phone is very better than mine.",
+            "This phone is much better than mine.",
+            "This phone is more better than mine."
+          ],
+          "answer": 1,
+          "explanation": "Antes de comparativo usamos much/far, nunca very nem more + better."
+        },
+        {
+          "prompt": "“The train is slightly faster than the bus” quer dizer que o trem é…",
+          "options": [
+            "bem mais rápido que o ônibus",
+            "um pouco mais rápido que o ônibus",
+            "mais lento que o ônibus"
+          ],
+          "answer": 1,
+          "explanation": "Slightly marca uma diferença pequena: um pouco mais rápido."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "O novo escritório é bem mais prático.",
+            "O novo escritório é um pouco mais prático.",
+            "O novo escritório é o mais prático."
+          ],
+          "answer": 0,
+          "explanation": "Far more practical = bem mais prático, diferença grande.",
+          "audio": "The new office is far more practical."
+        },
+        {
+          "prompt": "Complete: “He is ___ the most talented player on the team.”",
+          "options": [
+            "much",
+            "by far",
+            "a bit"
+          ],
+          "answer": 1,
+          "explanation": "By far acompanha superlativo: by far the most talented (de longe o mais talentoso)."
+        }
+      ]
+    },
+    {
+      "title": "Igual, parecido ou nem de longe",
+      "focus": "as…as, not as…as, the same as, nowhere near",
+      "theory": [
+        "Você já viu as…as no A2 (as tall as). Reforce: para igualdade exata, the same as — This phone is the same as yours. Para semelhança, similar to; para diferença, different from. Identical é idêntico, equal é igual em valor ou quantidade: The two prices are equal.",
+        "Para negar igualdade: not as…as — The movie was not as good as the book; its ending was weak, the worst part. (O filme não foi tão bom quanto o livro; o final era fraco, a pior parte.) E nowhere near as…as é bem mais forte: nem de longe tão… quanto — This hotel is nowhere near as comfortable as the last one.",
+        "Multiplicadores também entram: twice as big as (o dobro do tamanho de), half as expensive as (metade do preço de). Para fechar uma comparação, use compared with e in comparison, e pese lados positivos e negativos: The main upside is the price; the downside is the quality."
+      ],
+      "tip": {
+        "title": "Macete",
+        "text": "Pense em uma régua: nowhere near as good as (nem de longe) → not as good as (não tão bom) → as good as (tão bom quanto) → a bit better (um pouco melhor) → much/far better (bem melhor) → by far the best (de longe o melhor)."
+      },
+      "examples": [
+        {
+          "en": "This smartphone is the same as yours.",
+          "pt": "Este smartphone é igual ao seu."
+        },
+        {
+          "en": "The movie was not as special as the book.",
+          "pt": "O filme não foi tão especial quanto o livro."
+        },
+        {
+          "en": "The upstairs room is nowhere near as quiet as the other one.",
+          "pt": "O quarto de cima não é nem de longe tão silencioso quanto o outro."
+        },
+        {
+          "en": "Their house, with its yard and garage, is twice as big as ours.",
+          "pt": "A casa deles, com seu quintal e sua garagem, tem o dobro do tamanho da nossa."
+        },
+        {
+          "en": "Compared with last year, the service is much more reliable, according to customer comments.",
+          "pt": "Comparado com o ano passado, o serviço é bem mais confiável, segundo os comentários dos clientes."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "“She is not as experienced as Ana” significa que ela…",
+          "options": [
+            "é mais experiente que Ana",
+            "tem exatamente a mesma experiência que Ana",
+            "é menos experiente que Ana"
+          ],
+          "answer": 2,
+          "explanation": "Not as…as nega a igualdade: ela não é tão experiente quanto Ana."
+        },
+        {
+          "prompt": "Complete: “Your answer is ___ mine. We wrote the same words!”",
+          "options": [
+            "identical to",
+            "nowhere near",
+            "far more"
+          ],
+          "answer": 0,
+          "explanation": "Identical to = idêntica a; as respostas são exatamente iguais."
+        },
+        {
+          "prompt": "Ouça e escolha o que você ouviu.",
+          "options": [
+            "This bag is half as expensive as that one.",
+            "This bag is twice as expensive as that one.",
+            "This bag is as expensive as that one."
+          ],
+          "answer": 0,
+          "explanation": "Half as expensive as = metade do preço de.",
+          "audio": "This bag is half as expensive as that one."
+        },
+        {
+          "prompt": "Preço baixo, qualidade ruim: qual frase pesa lado positivo e negativo corretamente?",
+          "options": [
+            "The upside is the price, but the quality is the downside.",
+            "The downside is the price, but the quality is the upside.",
+            "The upside is the quality, but the price is the downside."
+          ],
+          "answer": 0,
+          "explanation": "Upside = lado positivo; downside = desvantagem/lado negativo."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "the more, the better",
+      "pt": "quanto mais, melhor",
+      "ipa": "/ðə mɔːr ðə ˈbɛtər/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Do you want more time? The more, the better.",
+      "examplePt": "Você quer mais tempo? Quanto mais, melhor."
+    },
+    {
+      "en": "increasingly",
+      "pt": "cada vez mais",
+      "ipa": "/ɪnˈkrisɪŋli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "Online meetings are increasingly common.",
+      "examplePt": "Reuniões online são cada vez mais comuns."
+    },
+    {
+      "en": "gradually",
+      "pt": "gradualmente",
+      "ipa": "/ˈɡrædʒuəli/",
+      "pos": "advérbio",
+      "lesson": 1,
+      "exampleEn": "She is gradually becoming more confident.",
+      "examplePt": "Ela está ficando gradualmente mais confiante."
+    },
+    {
+      "en": "efficient",
+      "pt": "eficiente",
+      "ipa": "/ɪˈfɪʃənt/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "The new system is efficient and fast.",
+      "examplePt": "O novo sistema é eficiente e rápido."
+    },
+    {
+      "en": "dependable",
+      "pt": "confiável, com quem se pode contar",
+      "ipa": "/dɪˈpɛndəbəl/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "Tom is a dependable friend.",
+      "examplePt": "Tom é um amigo confiável."
+    },
+    {
+      "en": "adaptable",
+      "pt": "adaptável",
+      "ipa": "/əˈdæptəbəl/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "She is adaptable and learns fast.",
+      "examplePt": "Ela é adaptável e aprende rápido."
+    },
+    {
+      "en": "reasonable",
+      "pt": "razoável, sensato",
+      "ipa": "/ˈrizənəbəl/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "The price is reasonable for this quality.",
+      "examplePt": "O preço é razoável para esta qualidade."
+    },
+    {
+      "en": "accurate",
+      "pt": "preciso, exato",
+      "ipa": "/ˈækjərət/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "Her answers are always accurate.",
+      "examplePt": "As respostas dela são sempre precisas."
+    },
+    {
+      "en": "talented",
+      "pt": "talentoso",
+      "ipa": "/ˈtæləntɪd/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "Maya is a talented singer.",
+      "examplePt": "Maya é uma cantora talentosa."
+    },
+    {
+      "en": "experienced",
+      "pt": "experiente",
+      "ipa": "/ɪkˈspɪriənst/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "We need an experienced teacher.",
+      "examplePt": "Precisamos de uma professora experiente."
+    },
+    {
+      "en": "qualified",
+      "pt": "qualificado",
+      "ipa": "/ˈkwɑːləfaɪd/",
+      "pos": "adjetivo",
+      "lesson": 1,
+      "exampleEn": "He is qualified for the job.",
+      "examplePt": "Ele é qualificado para o cargo."
+    },
+    {
+      "en": "far",
+      "pt": "bem, muito (antes de comparativo)",
+      "ipa": "/fɑːr/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "This city is far bigger than my town.",
+      "examplePt": "Esta cidade é bem maior que a minha cidade.",
+      "note": "Em far better/far more: reforça uma diferença grande."
+    },
+    {
+      "en": "much",
+      "pt": "muito, bem (antes de comparativo)",
+      "ipa": "/mʌtʃ/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "Today is much warmer than yesterday.",
+      "examplePt": "Hoje está bem mais quente que ontem.",
+      "note": "Não use very antes de comparativo: much better, não very better."
+    },
+    {
+      "en": "slightly",
+      "pt": "ligeiramente, um pouco",
+      "ipa": "/ˈslaɪtli/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "This coffee is slightly stronger.",
+      "examplePt": "Este café é um pouco mais forte."
+    },
+    {
+      "en": "considerably",
+      "pt": "consideravelmente",
+      "ipa": "/kənˈsɪdərəbli/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "The new apartment is considerably bigger.",
+      "examplePt": "O novo apartamento é consideravelmente maior."
+    },
+    {
+      "en": "significantly",
+      "pt": "significativamente",
+      "ipa": "/sɪɡˈnɪfɪkəntli/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "Prices are significantly higher this year.",
+      "examplePt": "Os preços estão significativamente mais altos este ano."
+    },
+    {
+      "en": "a bit",
+      "pt": "um pouco",
+      "ipa": "/ə bɪt/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "I am a bit tired today.",
+      "examplePt": "Estou um pouco cansada hoje."
+    },
+    {
+      "en": "even",
+      "pt": "ainda (em even better)",
+      "ipa": "/ˈivən/",
+      "pos": "advérbio",
+      "lesson": 2,
+      "exampleEn": "The second hotel was even cheaper.",
+      "examplePt": "O segundo hotel era ainda mais barato."
+    },
+    {
+      "en": "by far",
+      "pt": "de longe (com superlativo)",
+      "ipa": "/baɪ fɑːr/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "She is by far the best student in the class.",
+      "examplePt": "Ela é, de longe, a melhor aluna da turma."
+    },
+    {
+      "en": "impressive",
+      "pt": "impressionante",
+      "ipa": "/ɪmˈprɛsɪv/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "Her presentation was really impressive.",
+      "examplePt": "A apresentação dela foi realmente impressionante."
+    },
+    {
+      "en": "effective",
+      "pt": "eficaz",
+      "ipa": "/ɪˈfɛktɪv/",
+      "pos": "adjetivo",
+      "lesson": 2,
+      "exampleEn": "This medicine is very effective.",
+      "examplePt": "Este remédio é muito eficaz."
+    },
+    {
+      "en": "nowhere near",
+      "pt": "nem de longe",
+      "ipa": "/ˈnoʊwɛr nɪr/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "This room is nowhere near as quiet as mine.",
+      "examplePt": "Este quarto não é nem de longe tão silencioso quanto o meu."
+    },
+    {
+      "en": "the same as",
+      "pt": "o mesmo que, igual a",
+      "ipa": "/ðə seɪm æz/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Your phone is the same as mine.",
+      "examplePt": "Seu celular é igual ao meu."
+    },
+    {
+      "en": "similar",
+      "pt": "semelhante, parecido",
+      "ipa": "/ˈsɪmələr/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "Our jobs are similar.",
+      "examplePt": "Nossos trabalhos são parecidos.",
+      "note": "Similar to: similar to yours (parecido com o seu)."
+    },
+    {
+      "en": "identical",
+      "pt": "idêntico",
+      "ipa": "/aɪˈdɛntɪkəl/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "The two bags are identical.",
+      "examplePt": "As duas bolsas são idênticas."
+    },
+    {
+      "en": "equal",
+      "pt": "igual (em valor/quantidade)",
+      "ipa": "/ˈikwəl/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "The two prices are equal.",
+      "examplePt": "Os dois preços são iguais."
+    },
+    {
+      "en": "compared with",
+      "pt": "comparado com",
+      "ipa": "/kəmˈpɛrd wɪð/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Compared with last year, sales are higher.",
+      "examplePt": "Comparado com o ano passado, as vendas estão mais altas."
+    },
+    {
+      "en": "in comparison",
+      "pt": "em comparação",
+      "ipa": "/ɪn kəmˈpɛrəsən/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "In comparison, this plan is much simpler.",
+      "examplePt": "Em comparação, este plano é bem mais simples."
+    },
+    {
+      "en": "upside",
+      "pt": "lado positivo",
+      "ipa": "/ˈʌpsaɪd/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The main upside is the price.",
+      "examplePt": "O principal lado positivo é o preço."
+    },
+    {
+      "en": "downside",
+      "pt": "lado negativo, desvantagem",
+      "ipa": "/ˈdaʊnsaɪd/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The downside is the distance.",
+      "examplePt": "O lado negativo é a distância."
+    },
+    {
+      "en": "feature",
+      "pt": "característica, recurso",
+      "ipa": "/ˈfitʃər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The best feature of this phone is the camera.",
+      "examplePt": "O melhor recurso deste celular é a câmera."
+    }
+  ],
+  "dialogue": {
+    "title": "Dois apartamentos, uma decisão",
+    "setting": "Ana e Maya comparam dois apartamentos para Ana, que agora lidera projetos e precisa de um escritório em casa.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "I visited two apartments near the office yesterday. The first one is much bigger and the furniture is new, but it is far more expensive.",
+        "pt": "Visitei dois apartamentos perto do escritório ontem. O primeiro é bem maior e os móveis são novos, mas é bem mais caro."
+      },
+      {
+        "speaker": "Maya",
+        "en": "And the second one? Is it as comfortable as the first, with space for your roommate too?",
+        "pt": "E o segundo? Ele é tão confortável quanto o primeiro, com espaço para sua colega de quarto também?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "It is a bit smaller, but the kitchen is even better, the neighborhood is quieter, and there is a gray wall with a purple curtain.",
+        "pt": "Ele é um pouco menor, mas a cozinha é ainda melhor, o bairro é mais silencioso, e há uma parede cinza com uma cortina roxa."
+      },
+      {
+        "speaker": "Maya",
+        "en": "The more you work from home, the more important a quiet room is. Is your desk between the window and the door?",
+        "pt": "Quanto mais você trabalha de casa, mais importante é um quarto silencioso. Sua mesa fica entre a janela e a porta?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Exactly. I need to concentrate throughout the morning, almost nonstop, while my team has meetings.",
+        "pt": "Exatamente. Preciso me concentrar durante toda a manhã, quase sem parar, enquanto minha equipe faz reuniões."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Compared with the first apartment, the second is nowhere near as expensive, and the distance to the office is shorter, in the right direction.",
+        "pt": "Comparado com o primeiro apartamento, o segundo não é nem de longe tão caro, e a distância até o escritório é menor, na direção certa."
+      },
+      {
+        "speaker": "Ana",
+        "en": "True. The upside is the price; the downside is the small bathroom, with its tiny mirror next to the toilet.",
+        "pt": "Verdade. O lado positivo é o preço; o lado negativo é o banheiro pequeno, com seu espelho minúsculo ao lado do vaso sanitário."
+      },
+      {
+        "speaker": "Maya",
+        "en": "But the quality is the same, the rooms look tidy, and there is a crosswalk right outside, near the subway station.",
+        "pt": "Mas a qualidade é a mesma, os cômodos parecem arrumados, e há uma faixa de pedestres bem na porta, perto da estação de metrô."
+      },
+      {
+        "speaker": "Ana",
+        "en": "You are right. The sooner I decide, the better. I will call the manager today.",
+        "pt": "Você tem razão. Quanto antes eu decidir, melhor. Vou ligar para o gerente hoje."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Great! And I will help you on Saturday. The more friends help, the faster we carry the carpet up the stairs.",
+        "pt": "Ótimo! E eu ajudo você no sábado. Quanto mais amigos ajudarem, mais rápido levamos o tapete escada acima."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Thank you, Maya. Coffee and pizza are on me!",
+        "pt": "Obrigada, Maya. O café e a pizza são por minha conta!"
+      }
+    ]
+  }
+}

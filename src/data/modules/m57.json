@@ -1,0 +1,588 @@
+{
+  "canDo": [
+    "Entendo manchetes e artigos curtos em inglês",
+    "Relato declarações com say, tell, ask e claim",
+    "Avalio se uma fonte é confiável e identifico fake news"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "Tom",
+        "en": "Ana, look at this post! It says the airport will close tomorrow, and the gossip under the post is wild.",
+        "pt": "Ana, olha esta publicação! Diz que o aeroporto vai fechar amanhã, e a fofoca embaixo da publicação está uma loucura."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Wait. Ask yourself: what's the source? That headline looks like fake news.",
+        "pt": "Espera. Pergunte a si mesmo: qual é a fonte? Essa manchete parece notícia falsa."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Hmm, unfortunately it has no source. But it has eventually been shared ten thousand times.",
+        "pt": "Hmm, infelizmente não tem fonte. Mas acabou sendo compartilhada dez mil vezes."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Let me check the newspaper. A reliable reporter wrote about the storm this morning and explained the exact times in detail. According to the article, some flights were delayed, but the airport is open.",
+        "pt": "Deixa eu conferir o jornal. Um repórter confiável escreveu sobre a tempestade hoje de manhã e explicou os horários exatos em detalhe. Segundo o artigo, alguns voos atrasaram, mas o aeroporto está aberto."
+      },
+      {
+        "speaker": "Tom",
+        "en": "So the post claimed something that wasn't true? True or false, it fooled me.",
+        "pt": "Então a publicação afirmou algo que não era verdade? Verdadeiro ou falso, me enganou."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Exactly. The journalist quoted the airport manager word for word, and he denied the rumor.",
+        "pt": "Exatamente. O jornalista citou o gerente do aeroporto palavra por palavra, e ele negou o boato."
+      },
+      {
+        "speaker": "Tom",
+        "en": "He told reporters the rain would bring a traffic jam, not a closing. The origin of the rumor was probably a joke.",
+        "pt": "Ele disse aos repórteres que a chuva traria um engarrafamento, não um fechamento. A origem do boato provavelmente foi uma brincadeira."
+      },
+      {
+        "speaker": "Ana",
+        "en": "See? Fact first, share later. The description in that post was wrong. Now drink your coffee before it gets cold.",
+        "pt": "Viu? Fato primeiro, compartilhar depois. A descrição naquela publicação estava errada. Agora tome seu café antes que esfrie."
+      },
+      {
+        "speaker": "Tom",
+        "en": "You're right. I'll comment on the post with the real news — a correct comment, with careful spelling and every capital letter in place.",
+        "pt": "Você tem razão. Vou comentar na publicação com a notícia de verdade — um comentário correto, com ortografia cuidadosa e cada letra maiúscula no lugar."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Good. One true comment is worth more than a viral rumor. Break the news gently to your friends.",
+        "pt": "Bom. Um comentário verdadeiro vale mais que um boato viral. Dê a notícia aos seus amigos com delicadeza."
+      }
+    ],
+    "setting": "Tom mostra uma publicação chocante para Ana no café da manhã.",
+    "title": "Manchete ou boato?"
+  },
+  "goal": "Ler manchetes, relatar o que foi dito e distinguir fato, boato e notícia falsa.",
+  "icon": "📰",
+  "id": "m57",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Manchetes usam presente simples para fatos recentes e cortam artigos.",
+          "options": [
+            "Uma tempestade vai atingir a costa um dia.",
+            "Uma tempestade atingiu a costa.",
+            "A costa atingiu a tempestade."
+          ],
+          "prompt": "A manchete 'Storm hits coast' significa…"
+        },
+        {
+          "answer": 0,
+          "audio": "She read an article in the newspaper.",
+          "explanation": "Read an article in the newspaper: leu um artigo no jornal.",
+          "options": [
+            "Ela leu o artigo no jornal.",
+            "Ela escreveu o artigo para o jornal.",
+            "Ela comprou o jornal na estação."
+          ],
+          "prompt": "Ouça e escolha o que foi dito."
+        },
+        {
+          "answer": 2,
+          "explanation": "Source é a fonte da informação.",
+          "options": [
+            "channel",
+            "viewer",
+            "source"
+          ],
+          "prompt": "Complete: 'What's the ___ of this information?'"
+        },
+        {
+          "answer": 1,
+          "explanation": "News é incontável; usa-se a piece of news.",
+          "options": [
+            "I heard a news yesterday.",
+            "I heard a piece of news yesterday.",
+            "I heard many news yesterday."
+          ],
+          "prompt": "Qual frase está correta?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I read an article under a big heading about the city in the newspaper this morning.",
+          "pt": "Li um artigo sob um título grande sobre a cidade no jornal hoje de manhã."
+        },
+        {
+          "en": "The reporter asked the mayor about the declaration and the traffic jam.",
+          "pt": "O repórter perguntou ao prefeito sobre a declaração e o engarrafamento."
+        },
+        {
+          "en": "This channel broadcasts the news at seven every evening, and the recording stays online.",
+          "pt": "Este canal transmite o jornal às sete toda noite, e a gravação fica online."
+        },
+        {
+          "en": "Before you share it, check the source and search the keyword.",
+          "pt": "Antes de compartilhar, confira a fonte e pesquise a palavra-chave."
+        },
+        {
+          "en": "Millions of viewers watched the interview with the performer online; every fan was there.",
+          "pt": "Milhões de telespectadores assistiram à entrevista com o artista online; todos os fãs estavam lá."
+        }
+      ],
+      "focus": "article / reporter / broadcast / channel / source / media",
+      "theory": [
+        "Você já conhece news, newspaper, headline e journalist. Agora o resto da redação: o article é o artigo/matéria, o reporter é o repórter que apura na rua, o editor decide o que entra e a press é a imprensa como instituição. Media é o conjunto dos meios de comunicação — atenção: é plural na origem (the media are…), mas no dia a dia muita gente diz the media is.",
+        "Na TV e no streaming: channel é o canal, broadcast é a transmissão (e o verbo transmitir), viewer é o telespectador e reader é o leitor. A source é a fonte da informação — a palavra mais importante deste módulo: sempre pergunte What's the source? Coverage é a cobertura jornalística de um fato — quanto espaço e tempo a mídia dá a ele.",
+        "Manchetes têm gramática própria: cortam artigos e verbos auxiliares para caber. 'Mayor opens new park' = The mayor has opened a new park. 'Storm hits coast' usa presente simples para fato recente — diferente de um advertisement (anúncio), que vende em vez de informar. Lendo a manchete, traduza primeiro para a frase completa, depois para o português."
+      ],
+      "tip": {
+        "text": "News é incontável: 'a news' não existe. Uma notícia é a piece of news ou a news story. E atual em inglês é current — actual significa 'de verdade, real': the actual cost = o custo real.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Quem faz a notícia"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Backshift: are vira were, e we vira they ao relatar.",
+          "options": [
+            "they are ready yesterday",
+            "we were ready",
+            "they were ready"
+          ],
+          "prompt": "'We are ready,' the team said. → The team said that…"
+        },
+        {
+          "answer": 0,
+          "explanation": "Tell pede a pessoa (me); say não combina com me assim.",
+          "options": [
+            "tell",
+            "say",
+            "claim"
+          ],
+          "prompt": "Complete: 'Please ___ me the truth.'"
+        },
+        {
+          "answer": 1,
+          "audio": "The company denied the rumor.",
+          "explanation": "Denied é negou; rumor é boato.",
+          "options": [
+            "A empresa confirmou o boato.",
+            "A empresa negou o boato.",
+            "A empresa espalhou o boato."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Claim marca afirmação sem prova completa.",
+          "options": [
+            "é um fato comprovado",
+            "ele negou a segurança",
+            "ele afirmou, mas sem garantia total"
+          ],
+          "prompt": "'He claimed the bridge was safe' sugere que…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The mayor said that his prediction was that the new park would open in June.",
+          "pt": "O prefeito disse que a previsão dele era que o novo parque abriria em junho."
+        },
+        {
+          "en": "She told reporters that the flight had been delayed by the storm, with thunder and lightning.",
+          "pt": "Ela disse aos repórteres que o voo tinha sido atrasado pela tempestade, com trovões e relâmpagos."
+        },
+        {
+          "en": "According to the magazine article, coffee prices rose last year.",
+          "pt": "Segundo o artigo da revista, os preços do café subiram no ano passado."
+        },
+        {
+          "en": "The company denied the rumor. People should check the facts: it was false, a lie.",
+          "pt": "A empresa negou o boato. As pessoas devem conferir os fatos: era falso, uma mentira."
+        },
+        {
+          "en": "Police warned drivers that the roads, the sidewalk and the path were dangerous.",
+          "pt": "A polícia alertou os motoristas de que as estradas, a calçada e a trilha estavam perigosas."
+        }
+      ],
+      "focus": "reported speech em notícias · press conference / verify / fact-check / reportedly",
+      "theory": [
+        "No M43 você aprendeu o reported speech: 'I am tired,' she said → She said (that) she was tired, com o verbo um passo para trás (backshift). Nas notícias, quatro verbos carregam tudo: say (dizer algo), tell (dizer a alguém: tell me/us/them), ask (perguntar ou pedir) e claim (afirmar sem prova completa — o jornalista não garante).",
+        "Outros verbos de manchete: announce (anunciar oficialmente), confirm (confirmar), deny (negar), warn (alertar) e quote (citar as palavras exatas). According to introduz a fonte: According to the report, prices rose last month. Fact é fato comprovado e rumor é boato; quem fala oficialmente por uma empresa ou governo é o spokesperson, o porta-voz — a escala da certeza.",
+        "Compare: The company said it was sorry. (neutro) · The company claimed the product was safe. (afirmação sem garantia) · The company denied the rumor. (negou) · Police warned drivers about the storm. Escolher o verbo certo é escolher o quanto você acredita — e é exatamente isso que bons jornalistas fazem. No vocabulário da redação: press conference é a coletiva de imprensa, exclusive é a notícia exclusiva de um veículo, reportedly marca 'segundo relatos', um alert avisa do perigo, o interviewee é quem responde à entrevista e tabloid é o jornal sensacionalista. Verify e fact-check são os verbos de quem não compartilha sem checar."
+      ],
+      "tip": {
+        "text": "Tell sempre pede a pessoa: tell me, tell us, tell Ana. Sem pessoa, use say: She said hello. E claim não é 'reclamar' (complain): claim é afirmar/alegar.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Relatando o que foi dito: say, tell, ask, claim"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Go viral é espalhar-se rapidamente pelas redes.",
+          "options": [
+            "foi apagado da internet",
+            "ficou doente",
+            "se espalhou muito rápido"
+          ],
+          "prompt": "'It went viral' significa…"
+        },
+        {
+          "answer": 0,
+          "explanation": "Confiável mostra evidence e sources, não só audiência.",
+          "options": [
+            "Mostra evidências e cita fontes",
+            "Muitos seguidores",
+            "Manchete em letras grandes"
+          ],
+          "prompt": "Qual é o melhor sinal de uma fonte confiável?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Breaking news é a expressão fixa para notícia urgente.",
+          "options": [
+            "Breaking",
+            "Broken",
+            "Break"
+          ],
+          "prompt": "Complete: '___ news: the airport is closed because of the storm.'"
+        },
+        {
+          "answer": 0,
+          "audio": "She published the photo yesterday.",
+          "explanation": "Published the photo: publicou a foto.",
+          "options": [
+            "Ela publicou a foto ontem.",
+            "Ela apagou a foto ontem.",
+            "Ela comentou na foto ontem."
+          ],
+          "prompt": "Ouça e escolha o que foi dito."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Breaking news: an announcement said the airport will close because of the storm.",
+          "pt": "Notícia urgente: um anúncio disse que o aeroporto vai fechar por causa da tempestade."
+        },
+        {
+          "en": "Her post with a picture of the rescued dog went viral in one day.",
+          "pt": "A publicação dela com uma foto do cachorro resgatado viralizou em um dia."
+        },
+        {
+          "en": "Is this website reliable? It never shows its sources and keeps them private.",
+          "pt": "Este site é confiável? Ele nunca mostra as fontes e as mantém privadas."
+        },
+        {
+          "en": "The interviewer asked the singer and dancer about her new album.",
+          "pt": "O entrevistador perguntou à cantora e dançarina sobre o novo álbum dela."
+        },
+        {
+          "en": "Thousands of followers commented on the photo, with applause in every message.",
+          "pt": "Milhares de seguidores comentaram na foto, com aplausos em cada mensagem."
+        }
+      ],
+      "focus": "publish / post / follower / viral / reliable / breaking news",
+      "theory": [
+        "Hoje a notícia nasce no celular: publish é publicar, um post é a publicação, follower é o seguidor e comment é o comentário (e o verbo comentar). Quando algo se espalha muito rápido, it goes viral. Breaking news é a notícia urgente, de última hora, e stream é transmitir/assistir ao vivo pela internet.",
+        "O problema: fake news, notícia falsa feita para parecer verdadeira, e a misinformation, a desinformação que se espalha sem checagem. A defesa é buscar fontes confiáveis. Uma fonte reliable mostra evidence, cita nomes e corrige erros. Antes de compartilhar: Who published this? When? Is there another source? Três perguntas que param a maioria dos boatos — e uma quarta: Does the photo match the story? (A foto combina com a história?)",
+        "O interviewer faz as perguntas; o entrevistado responde — e você relata: The interviewer asked good questions, and the interviewee answered calmly. Junte tudo: leia a manchete, identifique a fonte, relate com o verbo certo (said, claimed, denied) e só então compartilhe. Isso é ler notícias em inglês como adulto."
+      ],
+      "tip": {
+        "text": "Post como substantivo é a publicação; o verbo também é post (post a photo). E 'curtir' é like, mas like também é 'gostar' e 'como' — o contexto manda. Fake news não vira 'fakes news': fake é adjetivo e não ganha s.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Mídia social e fake news"
+    }
+  ],
+  "number": 57,
+  "section": "B1",
+  "subtitle": "Manchetes, discurso indireto e fontes confiáveis",
+  "title": "Notícias e mídia",
+  "vocab": [
+    {
+      "en": "article",
+      "exampleEn": "I read an article about Brazil.",
+      "examplePt": "Li um artigo sobre o Brasil.",
+      "ipa": "/ˈɑːrtɪkəl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "artigo, matéria"
+    },
+    {
+      "en": "editor",
+      "exampleEn": "The editor chose the headline.",
+      "examplePt": "O editor escolheu a manchete.",
+      "ipa": "/ˈedɪtər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "editor"
+    },
+    {
+      "en": "reporter",
+      "exampleEn": "The reporter is at the airport.",
+      "examplePt": "O repórter está no aeroporto.",
+      "ipa": "/rɪˈpɔːrtər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "repórter"
+    },
+    {
+      "en": "broadcast",
+      "exampleEn": "They broadcast the game live.",
+      "examplePt": "Eles transmitem o jogo ao vivo.",
+      "ipa": "/ˈbrɔːdkæst/",
+      "lesson": 1,
+      "note": "passado: broadcast",
+      "pos": "verbo",
+      "pt": "transmitir; transmissão"
+    },
+    {
+      "en": "channel",
+      "exampleEn": "This channel shows the news at seven.",
+      "examplePt": "Este canal mostra o jornal às sete.",
+      "ipa": "/ˈtʃænəl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "canal"
+    },
+    {
+      "en": "viewer",
+      "exampleEn": "Viewers love this program.",
+      "examplePt": "Os telespectadores adoram este programa.",
+      "ipa": "/ˈvjuːər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "telespectador"
+    },
+    {
+      "en": "reader",
+      "exampleEn": "Readers wrote to the newspaper.",
+      "examplePt": "Os leitores escreveram para o jornal.",
+      "ipa": "/ˈriːdər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "leitor"
+    },
+    {
+      "en": "coverage",
+      "pt": "cobertura jornalística",
+      "ipa": "/ˈkʌvərɪdʒ/",
+      "pos": "substantivo",
+      "exampleEn": "The coverage of the storm was excellent.",
+      "examplePt": "A cobertura da tempestade foi excelente.",
+      "lesson": 1
+    },
+    {
+      "en": "media",
+      "exampleEn": "Social media changed the news.",
+      "examplePt": "As redes sociais mudaram as notícias.",
+      "ipa": "/ˈmiːdiə/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "mídia, meios de comunicação"
+    },
+    {
+      "en": "press",
+      "exampleEn": "The press asked many questions.",
+      "examplePt": "A imprensa fez muitas perguntas.",
+      "ipa": "/pres/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "imprensa"
+    },
+    {
+      "en": "press conference",
+      "pt": "coletiva de imprensa",
+      "ipa": "/pres ˈkɑːnfərəns/",
+      "pos": "substantivo",
+      "exampleEn": "The mayor held a press conference.",
+      "examplePt": "O prefeito fez uma coletiva de imprensa.",
+      "lesson": 2
+    },
+    {
+      "en": "exclusive",
+      "pt": "exclusiva (notícia)",
+      "ipa": "/ɪkˈskluːsɪv/",
+      "pos": "adjetivo, substantivo",
+      "exampleEn": "The interview was an exclusive for our channel.",
+      "examplePt": "A entrevista foi uma exclusiva do nosso canal.",
+      "lesson": 2
+    },
+    {
+      "en": "verify",
+      "pt": "verificar, confirmar a verdade",
+      "ipa": "/ˈverɪfaɪ/",
+      "pos": "verbo",
+      "exampleEn": "Verify the story before you share it.",
+      "examplePt": "Verifique a história antes de compartilhar.",
+      "lesson": 2
+    },
+    {
+      "en": "fact-check",
+      "pt": "checar os fatos",
+      "ipa": "/fækt tʃek/",
+      "pos": "verbo",
+      "exampleEn": "Good readers fact-check big claims.",
+      "examplePt": "Bons leitores checam os fatos de afirmações grandes.",
+      "lesson": 2
+    },
+    {
+      "en": "alert",
+      "pt": "alerta; alertar",
+      "ipa": "/əˈlɜːrt/",
+      "pos": "substantivo",
+      "exampleEn": "We received a storm alert.",
+      "examplePt": "Recebemos um alerta de tempestade.",
+      "lesson": 2
+    },
+    {
+      "en": "interviewee",
+      "pt": "entrevistado",
+      "ipa": "/ˌɪntərvjuːˈiː/",
+      "pos": "substantivo",
+      "exampleEn": "The interviewee answered calmly.",
+      "examplePt": "O entrevistado respondeu com calma.",
+      "lesson": 2
+    },
+    {
+      "en": "reportedly",
+      "pt": "segundo relatos",
+      "ipa": "/rɪˈpɔːrtɪdli/",
+      "pos": "advérbio",
+      "exampleEn": "The road is reportedly closed.",
+      "examplePt": "Segundo relatos, a estrada está fechada.",
+      "lesson": 2
+    },
+    {
+      "en": "tabloid",
+      "pt": "jornal sensacionalista",
+      "ipa": "/ˈtæblɔɪd/",
+      "pos": "substantivo",
+      "exampleEn": "Tabloids love famous people.",
+      "examplePt": "Jornais sensacionalistas adoram pessoas famosas.",
+      "lesson": 2
+    },
+    {
+      "en": "spokesperson",
+      "exampleEn": "The spokesperson answered the reporters.",
+      "examplePt": "O porta-voz respondeu aos repórteres.",
+      "ipa": "/ˈspoʊkspɜːrsən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "porta-voz"
+    },
+    {
+      "en": "fact",
+      "exampleEn": "Check the facts first.",
+      "examplePt": "Confira os fatos primeiro.",
+      "ipa": "/fækt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "fato"
+    },
+    {
+      "en": "publish",
+      "exampleEn": "She published a book last year.",
+      "examplePt": "Ela publicou um livro no ano passado.",
+      "ipa": "/ˈpʌblɪʃ/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "publicar"
+    },
+    {
+      "en": "breaking news",
+      "exampleEn": "Breaking news: the road is closed.",
+      "examplePt": "Notícia urgente: a estrada está fechada.",
+      "ipa": "/ˈbreɪkɪŋ nuːz/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "notícia urgente, de última hora"
+    },
+    {
+      "en": "social media",
+      "exampleEn": "He reads news on social media.",
+      "examplePt": "Ele lê notícias nas redes sociais.",
+      "ipa": "/ˈsoʊʃəl ˈmiːdiə/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "redes sociais"
+    },
+    {
+      "en": "follower",
+      "exampleEn": "She has a thousand followers.",
+      "examplePt": "Ela tem mil seguidores.",
+      "ipa": "/ˈfɑːloʊər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "seguidor"
+    },
+    {
+      "en": "post",
+      "exampleEn": "His post got many likes.",
+      "examplePt": "A publicação dele recebeu muitas curtidas.",
+      "ipa": "/poʊst/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "publicação; publicar"
+    },
+    {
+      "en": "comment",
+      "exampleEn": "Read the comments carefully.",
+      "examplePt": "Leia os comentários com cuidado.",
+      "ipa": "/ˈkɑːment/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "comentário; comentar"
+    },
+    {
+      "en": "fake news",
+      "exampleEn": "That story is fake news.",
+      "examplePt": "Essa história é notícia falsa.",
+      "ipa": "/feɪk nuːz/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "notícia falsa"
+    },
+    {
+      "en": "misinformation",
+      "exampleEn": "Misinformation spreads very fast online.",
+      "examplePt": "A desinformação se espalha muito rápido online.",
+      "ipa": "/ˌmɪsɪnfərˈmeɪʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "desinformação"
+    },
+    {
+      "en": "viral",
+      "exampleEn": "The video went viral.",
+      "examplePt": "O vídeo viralizou.",
+      "ipa": "/ˈvaɪrəl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "viral"
+    },
+    {
+      "en": "stream",
+      "exampleEn": "We stream movies at home.",
+      "examplePt": "Assistimos a filmes online em casa.",
+      "ipa": "/striːm/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "transmitir/assistir online"
+    },
+    {
+      "en": "interviewer",
+      "exampleEn": "The interviewer asked good questions.",
+      "examplePt": "O entrevistador fez boas perguntas.",
+      "ipa": "/ˈɪntərvjuːər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "entrevistador"
+    }
+  ]
+}

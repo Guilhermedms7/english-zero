@@ -1,0 +1,597 @@
+{
+  "id": "m80",
+  "section": "B2",
+  "number": 80,
+  "title": "Projeto final: Ana, mentora",
+  "subtitle": "Formatura B2 e revisão A1–B2",
+  "goal": "Mentorar uma recém-chegada, revisar A1–B2 e planejar os próximos passos do inglês.",
+  "canDo": [
+    "Oriento quem está começando",
+    "Reviso o essencial de A1 a B2",
+    "Planejo meu aprendizado contínuo"
+  ],
+  "icon": "🎓",
+  "lessons": [
+    {
+      "title": "Virar mentora: ensinar também aprende",
+      "focus": "mentorship · newcomer · guidance · encourage",
+      "theory": [
+        "Um mentor orienta quem está começando; a pessoa orientada é a mentee, e quem acabou de chegar a um lugar é um newcomer. Guidance é a orientação em si: conselhos, mapa do caminho e presença.",
+        "Encourage é encorajar: 'You can do this; keep going.' Cada milestone, marco alcançado, merece ser nomeado e celebrado. Mentorar pede patience, porque cada pessoa aprende no seu ritmo, step by step. Uma boa mentora também sabe conversar sobre o difícil: a good mentor can bring up difficult topics with care and put forward a simple plan (uma boa mentora pode levantar temas difíceis com cuidado e apresentar um plano simples).",
+        "Ana sabe: quem ensina revisa sem perceber. Explicar o present perfect para Beatriz fez Ana dominar o que antes só usava. Ensinar é a revisão mais honesta que existe. Mentorship, a mentoria, é essa relação de cuidado: um passo de cada vez, one step at a time, com perseverance. A frase que Ana mais repete para Beatriz é simples: don't give up. Cada turning point, ponto de virada, merece ser celebrado."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Advice é incontável: 'some advice', 'a piece of advice', nunca 'advices'. O verbo é advise: 'She advised me to practice.'"
+      },
+      "examples": [
+        {
+          "en": "Ana became a mentor for new students and learned to look after each newcomer with patience.",
+          "pt": "Ana virou mentora de alunos novos e aprendeu a cuidar de cada recém-chegado com paciência."
+        },
+        {
+          "en": "Every newcomer needs guidance, especially when they fall behind with documents or need to clean up a messy schedule.",
+          "pt": "Todo recém-chegado precisa de orientação, especialmente quando fica para trás com documentos ou precisa organizar um horário bagunçado."
+        },
+        {
+          "en": "Encourage her to keep going and to speak up when she does not understand.",
+          "pt": "Encoraje-a a continuar e a falar quando não entender."
+        },
+        {
+          "en": "Finishing the course was a milestone for Ana; she did not give in when lessons got hard.",
+          "pt": "Terminar o curso foi um marco para a Ana; ela não desistiu quando as lições ficaram difíceis."
+        },
+        {
+          "en": "Learning a language happens step by step: carry on, make friends, and celebrate small wins.",
+          "pt": "Aprender uma língua é passo a passo: continue, faça amigos e celebre pequenas vitórias."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Um newcomer é alguém que…",
+          "options": [
+            "acabou de chegar",
+            "ensina há anos",
+            "mora longe"
+          ],
+          "answer": 0,
+          "explanation": "Newcomer é o recém-chegado."
+        },
+        {
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "She gave me advices.",
+            "She gave me some advice.",
+            "She adviced me a advice."
+          ],
+          "answer": 1,
+          "explanation": "Advice é incontável: some advice."
+        },
+        {
+          "prompt": "Um milestone é…",
+          "options": [
+            "um erro",
+            "uma pedra na rua",
+            "um marco importante"
+          ],
+          "answer": 2,
+          "explanation": "Milestone é um marco alcançado no caminho."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela corrigiu a prova.",
+            "Ela encorajou a aluna nova.",
+            "Ela chegou ontem."
+          ],
+          "answer": 1,
+          "explanation": "'She encouraged the new student' = ela encorajou a aluna nova.",
+          "audio": "She encouraged the new student."
+        }
+      ]
+    },
+    {
+      "title": "Revisão A1–B2: o mapa inteiro",
+      "focus": "revise · flashcard · area for improvement · immersion",
+      "theory": [
+        "Revisar com método: revise os pontos fracos (weaknesses), proteja os pontos fortes (strengths) e use flashcards para vocabulário, com repetição espaçada. Shadowing, repetir junto com o áudio, treina ritmo e pronúncia. Antes de uma prova, por exemplo: think through each answer and iron out small grammar problems (pense bem em cada resposta e resolva pequenos problemas de gramática).",
+        "O mapa gramatical que você construiu: A1, presente e passado simples; A2, present perfect, condicionais básicos e comparações; B1, reported speech, passiva, second conditional; B2, third conditional, inversão, cleft sentences e linking words formais. 'What changed everything was daily practice.'",
+        "Immersion e exposure mantêm o inglês vivo: séries com legenda em inglês, leitura, conversa. Track seu progresso, set a goal por trimestre e mantenha uma routine curta e diária. Never have I seen progress without routine — inversão para enfatizar, como você aprendeu. Chame cada weakness de area for improvement, ponto a melhorar, e cada strength de strong point. Um study habit diário, mesmo curto, sustenta tudo."
+      ],
+      "tip": {
+        "title": "Macete americano",
+        "text": "Nos EUA, estudar de novo é review: 'review your notes'. Revise é mais editar um texto. Os dois existem; review é o do estudo."
+      },
+      "examples": [
+        {
+          "en": "Review your flashcards every morning, put away your phone, and think over yesterday's mistakes.",
+          "pt": "Revise seus flashcards toda manhã, guarde o celular e reflita sobre os erros de ontem."
+        },
+        {
+          "en": "Listening was my weakness; now it's a strength because I learned to catch up with fast speakers.",
+          "pt": "Escuta era meu ponto fraco; agora é um ponto forte porque aprendi a acompanhar falantes rápidos."
+        },
+        {
+          "en": "Immersion means living in the language: hang out with speakers and take up a hobby in English.",
+          "pt": "Imersão significa viver na língua: passe tempo com falantes e comece um hobby em inglês."
+        },
+        {
+          "en": "Track your progress in a notebook; the small numbers add up over three months.",
+          "pt": "Acompanhe seu progresso num caderno; os números pequenos somam ao longo de três meses."
+        },
+        {
+          "en": "Set a goal for the next three months, and do not put off speaking practice until you feel ready.",
+          "pt": "Defina uma meta para os próximos três meses e não adie a prática de fala até se sentir pronto."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Shadowing é…",
+          "options": [
+            "estudar no escuro",
+            "repetir junto com o áudio",
+            "traduzir textos"
+          ],
+          "answer": 1,
+          "explanation": "Shadowing é repetir junto com o áudio, como uma sombra."
+        },
+        {
+          "prompt": "Qual frase usa inversão para enfatizar?",
+          "options": [
+            "Never have I seen such progress.",
+            "I have never seen such progress never.",
+            "Seen have I never progress."
+          ],
+          "answer": 0,
+          "explanation": "Never + auxiliar + sujeito: Never have I seen..."
+        },
+        {
+          "prompt": "Uma weakness é…",
+          "options": [
+            "um ponto forte",
+            "um ponto fraco",
+            "uma meta"
+          ],
+          "answer": 1,
+          "explanation": "Weakness é ponto fraco; strength é ponto forte."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela definiu uma meta nova.",
+            "Ela esqueceu a meta.",
+            "A meta era impossível."
+          ],
+          "answer": 0,
+          "explanation": "'She set a new goal' = ela definiu uma meta nova.",
+          "audio": "She set a new goal."
+        }
+      ]
+    },
+    {
+      "title": "Formatura e próximos passos",
+      "focus": "ceremony · thankful · keep learning · pay it forward",
+      "theory": [
+        "A ceremony de formatura celebra o caminho: Ana está grateful, grata, e sente gratitude por professores e amigos. Proud, orgulhosa, ela faz um toast, um brinde, ao next chapter, o próximo capítulo.",
+        "Aprender língua é lifelong, para a vida toda: depois do B2 vêm leitura sem dicionário, trabalho em inglês, talvez um C1. Farewell não é adeus ao inglês; é despedida de uma etapa. Beginning, começo, é a palavra certa para o que vem.",
+        "Give back e pay it forward fecham o arco: Ana recebeu ajuda quando chegou; agora mentora Beatriz. O projeto final é esse: usar o inglês para abrir portas para outra pessoa. Ana também está thankful, grata, por cada pessoa do caminho. Cada etapa que termina é um fresh start, um novo começo. A regra final é keep learning: continuar aprendendo, sempre."
+      ],
+      "tip": {
+        "title": "Cuidado, brasileiro!",
+        "text": "Congratulations é sempre no plural, com s. E proud pede of: 'I'm proud of you', orgulhoso de você."
+      },
+      "examples": [
+        {
+          "en": "The ceremony was small and emotional; Ana tried not to break down when she thanked her teachers.",
+          "pt": "A cerimônia foi pequena e emocionante; Ana tentou não desabar quando agradeceu aos professores."
+        },
+        {
+          "en": "I'm grateful to my teachers, who taught me to get over fear and try out new words.",
+          "pt": "Sou grata aos meus professores, que me ensinaram a superar o medo e experimentar palavras novas."
+        },
+        {
+          "en": "Learning is a lifelong journey: keep on reading, and get in touch with old classmates.",
+          "pt": "Aprender é uma jornada para a vida toda: continue lendo e entre em contato com antigos colegas."
+        },
+        {
+          "en": "Let's make a toast to Ana, who will stand by Beatriz in her first months here!",
+          "pt": "Vamos fazer um brinde à Ana, que vai apoiar a Beatriz nos primeiros meses dela aqui!"
+        },
+        {
+          "en": "Pay it forward: help the next newcomer fill out forms, hand in documents, and deal with daily problems.",
+          "pt": "Passe a ajuda adiante: ajude o próximo recém-chegado a preencher formulários, entregar documentos e lidar com problemas do dia a dia."
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "Congratulation, Ana!",
+            "Congratulations, Ana!",
+            "Congratulate, Ana!"
+          ],
+          "answer": 1,
+          "explanation": "Congratulations é sempre no plural."
+        },
+        {
+          "prompt": "'Pay it forward' significa…",
+          "options": [
+            "pagar adiantado",
+            "passar a ajuda adiante",
+            "pagar com cartão"
+          ],
+          "answer": 1,
+          "explanation": "É retribuir ajudando outra pessoa."
+        },
+        {
+          "prompt": "Complete: 'I'm so proud ___ you.'",
+          "options": [
+            "of",
+            "for",
+            "with"
+          ],
+          "answer": 0,
+          "explanation": "Proud of: orgulhoso de."
+        },
+        {
+          "prompt": "Ouça e escolha o significado.",
+          "options": [
+            "Ela está grata aos amigos.",
+            "Ela está brava com os amigos.",
+            "Ela esqueceu os amigos."
+          ],
+          "answer": 0,
+          "explanation": "'She is grateful to her friends' = ela está grata aos amigos.",
+          "audio": "She is grateful to her friends."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "en": "mentorship",
+      "pt": "mentoria",
+      "ipa": "/ˈmɛntərˌʃɪp/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Mentorship changes lives.",
+      "examplePt": "A mentoria muda vidas."
+    },
+    {
+      "en": "mentee",
+      "pt": "mentorado(a)",
+      "ipa": "/mɛnˈti/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Her mentee is from Brazil.",
+      "examplePt": "A mentorada dela é do Brasil."
+    },
+    {
+      "en": "newcomer",
+      "pt": "recém-chegado(a)",
+      "ipa": "/ˈnuˌkʌmər/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Welcome every newcomer.",
+      "examplePt": "Acolha todo recém-chegado."
+    },
+    {
+      "en": "guidance",
+      "pt": "orientação",
+      "ipa": "/ˈɡaɪdəns/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Thank you for your guidance.",
+      "examplePt": "Obrigado pela sua orientação."
+    },
+    {
+      "en": "encourage",
+      "pt": "encorajar",
+      "ipa": "/ɪnˈkɜrɪdʒ/",
+      "pos": "verbo",
+      "lesson": 1,
+      "exampleEn": "Encourage your classmates.",
+      "examplePt": "Encoraje seus colegas."
+    },
+    {
+      "en": "milestone",
+      "pt": "marco importante",
+      "ipa": "/ˈmaɪlˌstoʊn/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Her first job was a milestone.",
+      "examplePt": "O primeiro emprego dela foi um marco."
+    },
+    {
+      "en": "one step at a time",
+      "pt": "um passo de cada vez",
+      "ipa": "/wʌn stɛp ət ə taɪm/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Learn one step at a time.",
+      "examplePt": "Aprenda um passo de cada vez."
+    },
+    {
+      "en": "perseverance",
+      "pt": "perseverança",
+      "ipa": "/ˌpɜrsəˈvɪrəns/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Perseverance beats talent alone.",
+      "examplePt": "Perseverança vence o talento sozinho."
+    },
+    {
+      "en": "turning point",
+      "pt": "ponto de virada",
+      "ipa": "/ˈtɜrnɪŋ pɔɪnt/",
+      "pos": "substantivo",
+      "lesson": 1,
+      "exampleEn": "Moving abroad was a turning point.",
+      "examplePt": "Mudar para o exterior foi um ponto de virada."
+    },
+    {
+      "en": "don't give up",
+      "pt": "não desista",
+      "ipa": "/doʊnt ɡɪv ʌp/",
+      "pos": "expressão",
+      "lesson": 1,
+      "exampleEn": "Don't give up now.",
+      "examplePt": "Não desista agora."
+    },
+    {
+      "en": "revise",
+      "pt": "revisar, editar",
+      "ipa": "/rɪˈvaɪz/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "Revise your essay before sending it.",
+      "examplePt": "Revise sua redação antes de enviar."
+    },
+    {
+      "en": "flashcard",
+      "pt": "cartão de estudo",
+      "ipa": "/ˈflæʃˌkɑrd/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Make flashcards for new words.",
+      "examplePt": "Faça flashcards para palavras novas."
+    },
+    {
+      "en": "area for improvement",
+      "pt": "ponto a melhorar",
+      "ipa": "/ˈɛriə fər ɪmˈpruvmənt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Listening is my area for improvement.",
+      "examplePt": "Escuta é meu ponto a melhorar."
+    },
+    {
+      "en": "strong point",
+      "pt": "ponto forte",
+      "ipa": "/strɔŋ pɔɪnt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Reading is her strong point.",
+      "examplePt": "Leitura é o ponto forte dela."
+    },
+    {
+      "en": "immersion",
+      "pt": "imersão",
+      "ipa": "/ɪˈmɜrʒən/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Immersion speeds up learning.",
+      "examplePt": "A imersão acelera o aprendizado."
+    },
+    {
+      "en": "exposure",
+      "pt": "exposição, contato",
+      "ipa": "/ɪkˈspoʊʒər/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Daily exposure helps a lot.",
+      "examplePt": "O contato diário ajuda muito."
+    },
+    {
+      "en": "shadowing",
+      "pt": "repetir junto com o áudio",
+      "ipa": "/ˈʃædoʊɪŋ/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "Shadowing improves pronunciation.",
+      "examplePt": "Repetir junto com o áudio melhora a pronúncia."
+    },
+    {
+      "en": "study habit",
+      "pt": "hábito de estudo",
+      "ipa": "/ˈstʌdi ˈhæbɪt/",
+      "pos": "substantivo",
+      "lesson": 2,
+      "exampleEn": "A daily study habit works.",
+      "examplePt": "Um hábito diário de estudo funciona."
+    },
+    {
+      "en": "track",
+      "pt": "acompanhar, registrar",
+      "ipa": "/træk/",
+      "pos": "verbo",
+      "lesson": 2,
+      "exampleEn": "Track your study time.",
+      "examplePt": "Registre seu tempo de estudo."
+    },
+    {
+      "en": "set a goal",
+      "pt": "definir uma meta",
+      "ipa": "/sɛt ə ɡoʊl/",
+      "pos": "expressão",
+      "lesson": 2,
+      "exampleEn": "Set a goal and review it monthly.",
+      "examplePt": "Defina uma meta e revise-a todo mês."
+    },
+    {
+      "en": "ceremony",
+      "pt": "cerimônia",
+      "ipa": "/ˈsɛrəˌmoʊni/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "The ceremony starts at seven.",
+      "examplePt": "A cerimônia começa às sete."
+    },
+    {
+      "en": "thankful",
+      "pt": "grato(a)",
+      "ipa": "/ˈθæŋkfəl/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "I'm thankful for my friends.",
+      "examplePt": "Sou grata aos meus amigos."
+    },
+    {
+      "en": "gratitude",
+      "pt": "gratidão",
+      "ipa": "/ˈɡrætəˌtud/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Show gratitude often.",
+      "examplePt": "Demonstre gratidão com frequência."
+    },
+    {
+      "en": "keep learning",
+      "pt": "continuar aprendendo",
+      "ipa": "/kip ˈlɜrnɪŋ/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Keep learning after the course.",
+      "examplePt": "Continue aprendendo depois do curso."
+    },
+    {
+      "en": "farewell",
+      "pt": "despedida",
+      "ipa": "/ˌfɛrˈwɛl/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "It was a warm farewell.",
+      "examplePt": "Foi uma despedida calorosa."
+    },
+    {
+      "en": "toast",
+      "pt": "brinde",
+      "ipa": "/toʊst/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Make a toast to friendship.",
+      "examplePt": "Faça um brinde à amizade."
+    },
+    {
+      "en": "proud",
+      "pt": "orgulhoso(a)",
+      "ipa": "/praʊd/",
+      "pos": "adjetivo",
+      "lesson": 3,
+      "exampleEn": "We are proud of Ana.",
+      "examplePt": "Estamos orgulhosos da Ana."
+    },
+    {
+      "en": "next chapter",
+      "pt": "próximo capítulo",
+      "ipa": "/nɛkst ˈtʃæptər/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Your next chapter starts now.",
+      "examplePt": "Seu próximo capítulo começa agora."
+    },
+    {
+      "en": "give back",
+      "pt": "retribuir",
+      "ipa": "/ɡɪv bæk/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "Give back to your community.",
+      "examplePt": "Retribua à sua comunidade."
+    },
+    {
+      "en": "pay it forward",
+      "pt": "passar a ajuda adiante",
+      "ipa": "/peɪ ɪt ˈfɔrwərd/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "Pay it forward whenever you can.",
+      "examplePt": "Passe a ajuda adiante sempre que puder."
+    },
+    {
+      "en": "fresh start",
+      "pt": "novo começo",
+      "ipa": "/frɛʃ stɑrt/",
+      "pos": "substantivo",
+      "lesson": 3,
+      "exampleEn": "Every Monday is a fresh start.",
+      "examplePt": "Toda segunda é um novo começo."
+    }
+  ],
+  "dialogue": {
+    "title": "Bem-vinda, Beatriz",
+    "setting": "Ana recebe Beatriz, brasileira recém-chegada, no aeroporto.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "Beatriz, welcome! I'm Ana. Ms. Carter asked me to meet you at the airport. Hold on, let me take out my phone and call Tom; he wants to say hello.",
+        "pt": "Beatriz, bem-vinda! Sou a Ana. A Ms. Carter me pediu para te encontrar no aeroporto. Espera, deixa eu tirar meu celular e ligar para o Tom; ele quer dizer olá."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Thank you! I'm nervous, and my suitcase is heavier than my English. I hope I do not run out of money before I find a job.",
+        "pt": "Obrigada! Estou nervosa, e minha mala é mais pesada que meu inglês. Espero não ficar sem dinheiro antes de encontrar um emprego."
+      },
+      {
+        "speaker": "Ana",
+        "en": "I felt exactly the same when I arrived from Brazil with one bag and a big dream. I had to sort out documents, work out a budget, and calm down every night.",
+        "pt": "Eu me senti exatamente assim quando cheguei do Brasil com uma bolsa e um sonho grande. Eu precisava organizar documentos, montar um orçamento e me acalmar toda noite."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Really? Now you have a good job and speak with so much confidence. Did you ever want to call off the whole plan and go home?",
+        "pt": "Sério? Agora você tem um bom emprego e fala com tanta confiança. Você já quis cancelar o plano inteiro e voltar para casa?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Step by step. I studied every day, made mistakes, and kept going. I learned to come up with simple sentences and not let down my future self.",
+        "pt": "Passo a passo. Estudei todo dia, cometi erros e continuei. Aprendi a criar frases simples e a não decepcionar meu eu do futuro."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "What should I do first: find an apartment or a job? How do I weigh up the options without fear?",
+        "pt": "O que devo fazer primeiro: achar um apartamento ou um emprego? Como avalio as opções sem medo?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Both, slowly. Tomorrow I'll show you the neighborhood, the library, and a great coffee shop. We can talk over each option and rule out the places that are too expensive.",
+        "pt": "Os dois, devagar. Amanhã te mostro o bairro, a biblioteca e uma ótima cafeteria. Podemos conversar sobre cada opção e descartar os lugares caros demais."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "You're so kind. How can I ever thank you? I look forward to the day I can make up for all this help.",
+        "pt": "Você é tão gentil. Como posso te agradecer? Mal posso esperar pelo dia em que poderei retribuir toda essa ajuda."
+      },
+      {
+        "speaker": "Ana",
+        "en": "One day, you'll mentor another newcomer. That's how we pay it forward. You will bring about change for someone else, just by staying kind.",
+        "pt": "Um dia, você vai mentorar outra recém-chegada. É assim que passamos a ajuda adiante. Você vai provocar mudança para outra pessoa, só por continuar sendo gentil."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Deal. But first, can you help me understand this bus schedule? I need to get through this first week without fear.",
+        "pt": "Fechado. Mas primeiro, você pode me ajudar a entender este horário de ônibus? Preciso atravessar esta primeira semana sem medo."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Of course! Welcome home, Beatriz. Tonight, Tom and Maya are cooking dinner to welcome you. They will turn up at seven, and we can wrap up the day with Brazilian music.",
+        "pt": "Claro! Bem-vinda ao seu novo lar, Beatriz. Hoje à noite, Tom e Maya vão cozinhar um jantar para te receber. Eles vão aparecer às sete, e podemos encerrar o dia com música brasileira."
+      },
+      {
+        "speaker": "Beatriz",
+        "en": "Then this is not just a new city. It's the beginning of my next chapter. I will stay in touch with my family and live up to this dream, one day at a time.",
+        "pt": "Então isto não é só uma cidade nova. É o começo do meu próximo capítulo. Vou manter contato com minha família e fazer jus a este sonho, um dia de cada vez."
+      }
+    ]
+  }
+}

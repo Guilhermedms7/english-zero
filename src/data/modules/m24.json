@@ -7,54 +7,54 @@
   "dialogue": {
     "lines": [
       {
+        "speaker": "Maya",
         "en": "Are you doing anything tonight, Ana?",
-        "pt": "Você vai fazer alguma coisa hoje à noite, Ana?",
-        "speaker": "Maya"
+        "pt": "Você vai fazer alguma coisa hoje à noite, Ana?"
       },
       {
-        "en": "I'm meeting Tom at seven. We're going to watch a movie.",
-        "pt": "Eu vou encontrar o Tom às sete. Nós vamos assistir a um filme.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "I'm meeting Tom at seven. We're going to watch a movie at home.",
+        "pt": "Vou encontrar o Tom às sete. Vamos assistir a um filme em casa."
       },
       {
-        "en": "And tomorrow I'm going to visit my parents. I planned it last week.",
-        "pt": "E amanhã eu vou visitar meus pais. Eu planejei isso na semana passada.",
-        "speaker": "Tom"
+        "speaker": "Tom",
+        "en": "And tomorrow we're going on a day trip to the beach by bus.",
+        "pt": "E amanhã vamos fazer um passeio de um dia à praia de ônibus."
       },
       {
+        "speaker": "Maya",
         "en": "The forecast says it will probably rain tomorrow.",
-        "pt": "A previsão diz que provavelmente vai chover amanhã.",
-        "speaker": "Maya"
+        "pt": "A previsão diz que provavelmente vai chover amanhã."
       },
       {
-        "en": "Look at those clouds! It's going to rain tonight, I think.",
-        "pt": "Olhe aquelas nuvens! Vai chover hoje à noite, eu acho.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Look at those clouds! It's going to rain tonight, I think. I'll take my umbrella and my raincoat.",
+        "pt": "Olhe aquelas nuvens! Vai chover hoje à noite, acho. Vou levar meu guarda-chuva e minha capa de chuva."
       },
       {
-        "en": "Don't worry. I'll bring an umbrella for us.",
-        "pt": "Não se preocupe. Eu trago um guarda-chuva para nós.",
-        "speaker": "Tom"
+        "speaker": "Tom",
+        "en": "Don't worry. I'll bring sandwiches and orange juice for us.",
+        "pt": "Não se preocupe. Eu levo sanduíches e suco de laranja para a gente."
       },
       {
+        "speaker": "Maya",
         "en": "I'm having lunch with my sister on Sunday. It's her birthday.",
-        "pt": "Eu vou almoçar com minha irmã no domingo. É o aniversário dela.",
-        "speaker": "Maya"
+        "pt": "Vou almoçar com minha irmã no domingo. É o aniversário dela."
       },
       {
-        "en": "We're going to celebrate together next week. I promise I'll make a cake.",
-        "pt": "Nós vamos comemorar juntos na semana que vem. Eu prometo que faço um bolo.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "My cousin is going to get married in July. We're going to celebrate together.",
+        "pt": "Minha prima vai se casar em julho. Vamos comemorar juntos."
       },
       {
-        "en": "Great! I'll help you carry everything.",
-        "pt": "Ótimo! Eu ajudo você a carregar tudo.",
-        "speaker": "Tom"
+        "speaker": "Tom",
+        "en": "Great! I promise I'll make a chocolate cake for the wedding.",
+        "pt": "Ótimo! Prometo que faço um bolo de chocolate para o casamento."
       },
       {
-        "en": "Perfect. See you tonight, then!",
-        "pt": "Perfeito. Então até hoje à noite!",
-        "speaker": "Maya"
+        "speaker": "Maya",
+        "en": "Perfect. See you tonight, then! I'll buy the bus tickets this afternoon.",
+        "pt": "Perfeito. Até hoje à noite, então! Compro as passagens de ônibus esta tarde."
       }
     ],
     "setting": "Sexta-feira depois da aula. Ana, Tom e Maya combinam o fim de semana.",
@@ -274,8 +274,8 @@
           "pt": "Nós vamos voar para o Canadá na sexta. (passagem comprada)"
         },
         {
-          "en": "She's having lunch with her boss at noon.",
-          "pt": "Ela vai almoçar com o chefe ao meio-dia."
+          "en": "She's having lunch with her sister at noon.",
+          "pt": "Ela vai almoçar com a irmã dela ao meio-dia."
         },
         {
           "en": "Are you doing anything tonight?",
@@ -522,22 +522,23 @@
       "pt": "formatura"
     },
     {
-      "en": "ceremony",
-      "exampleEn": "The ceremony starts at ten.",
-      "examplePt": "A cerimônia começa às dez.",
-      "ipa": "/ˈserəmoʊni/",
+      "en": "get married",
+      "pt": "casar-se",
+      "ipa": "/ɡet ˈmærid/",
+      "pos": "expressão",
       "lesson": 3,
-      "pos": "substantivo",
-      "pt": "cerimônia"
+      "exampleEn": "My cousin is going to get married in July.",
+      "examplePt": "Minha prima vai se casar em julho.",
+      "note": "get married to + pessoa: She got married to Tom. (Ela se casou com o Tom.)"
     },
     {
-      "en": "cruise",
-      "exampleEn": "We're going on a cruise in July.",
-      "examplePt": "Nós vamos fazer um cruzeiro em julho.",
-      "ipa": "/kruz/",
+      "en": "day trip",
+      "pt": "passeio de um dia (bate e volta)",
+      "ipa": "/ˈdeɪ trɪp/",
+      "pos": "expressão",
       "lesson": 3,
-      "pos": "substantivo",
-      "pt": "cruzeiro (viagem de navio)"
+      "exampleEn": "We're going on a day trip to the beach on Saturday.",
+      "examplePt": "Nós vamos fazer um passeio de um dia à praia no sábado."
     },
     {
       "en": "day off",

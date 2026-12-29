@@ -8,23 +8,23 @@
   "dialogue": {
     "lines": [
       {
-        "en": "I love this park. The lake is so clean!",
-        "pt": "Eu amo este parque. O lago é tão limpo!",
+        "en": "I love this park. The lake is so clean, and the trees and flowers are beautiful!",
+        "pt": "Eu amo este parque. O lago é tão limpo, e as árvores e flores são lindas!",
         "speaker": "Ana"
       },
       {
-        "en": "Yes, and you can see ducks and fish in the water.",
-        "pt": "Sim, e você pode ver patos e peixes na água.",
+        "en": "Yes, and you can see ducks and fish in the water. The animals are happy here.",
+        "pt": "Sim, e você pode ver patos e peixes na água. Os animais são felizes aqui.",
         "speaker": "Tom"
       },
       {
-        "en": "Look, someone threw a plastic bottle on the grass.",
-        "pt": "Olha, alguém jogou uma garrafa de plástico na grama.",
+        "en": "Look, someone threw a plastic bottle on the grass, under that tree.",
+        "pt": "Olha, alguém jogou uma garrafa de plástico na grama, embaixo daquela árvore.",
         "speaker": "Ana"
       },
       {
-        "en": "People shouldn't throw trash in the park. Pollution is bad for animals.",
-        "pt": "As pessoas não deveriam jogar lixo no parque. A poluição é ruim para os animais.",
+        "en": "People shouldn't throw trash in the park. Pollution is bad for animals and flowers.",
+        "pt": "As pessoas não deveriam jogar lixo no parque. A poluição é ruim para os animais e as flores.",
         "speaker": "Tom"
       },
       {
@@ -38,8 +38,8 @@
         "speaker": "Tom"
       },
       {
-        "en": "The grass is very green today.",
-        "pt": "A grama está muito verde hoje.",
+        "en": "The grass is very green today, and the flowers are opening.",
+        "pt": "A grama está bem verde hoje, e as flores estão se abrindo.",
         "speaker": "Ana"
       },
       {
@@ -48,18 +48,18 @@
         "speaker": "Tom"
       },
       {
-        "en": "Will it rain tomorrow?",
-        "pt": "Vai chover amanhã?",
+        "en": "Will it rain tomorrow? I want to bring my family here.",
+        "pt": "Vai chover amanhã? Eu quero trazer minha família aqui.",
         "speaker": "Ana"
       },
       {
-        "en": "No, it will be sunny. We can walk near the lake.",
-        "pt": "Não, vai fazer sol. Podemos caminhar perto do lago.",
+        "en": "No, it will be sunny. We can have a picnic near the lake.",
+        "pt": "Não, vai fazer sol. Podemos fazer um piquenique perto do lago.",
         "speaker": "Tom"
       },
       {
-        "en": "Perfect! And we won't throw anything away.",
-        "pt": "Perfeito! E não vamos jogar nada fora.",
+        "en": "Perfect! And we won't throw anything away. We protect the trees, the flowers and the animals.",
+        "pt": "Perfeito! E não vamos jogar nada fora. Nós protegemos as árvores, as flores e os animais.",
         "speaker": "Ana"
       }
     ],
@@ -136,14 +136,14 @@
           "pt": "Há dois peixes no lago."
         },
         {
-          "en": "I love nature and green fields.",
-          "pt": "Eu amo a natureza e campos verdes."
+          "en": "Horses and cows are animals.",
+          "pt": "Cavalos e vacas são animais."
         }
       ],
       "focus": "forest / river / lake / mountain · paisagens e animais",
       "theory": [
         "Para descrever a natureza, você precisa de palavras de paisagem: forest (floresta), river (rio), lake (lago), mountain (montanha), island (ilha), field (campo) e a praia (beach). Junte adjetivos que você já sabe: a big forest, a clean river, a beautiful lake. E para localizar: There is a lake near the mountain.",
-        "Animais comuns neste nível: bird (pássaro), fish (peixe), horse (cavalo), cow (vaca), pig (porco), duck (pato) e bee (abelha), além de dog (cachorro) e cat (gato). Cuidado com fish: o plural geralmente é igual ao singular — one fish, two fish.",
+        "Animal é 'animal' em geral: Horses and cows are animals (cavalos e vacas são animais). Animais comuns neste nível: bird (pássaro), fish (peixe), horse (cavalo), cow (vaca), pig (porco), duck (pato) e bee (abelha), além de dog (cachorro) e cat (gato). Cuidado com fish: o plural geralmente é igual ao singular — one fish, two fish.",
         "Para falar do que existe na natureza, recicle there is/are e can: You can see birds in the forest. There are fish in the river. Descrever um lugar bonito fica fácil: It's a small island with clean beaches and green mountains."
       ],
       "tip": {
@@ -300,13 +300,13 @@
           "pt": "Vai fazer sol amanhã."
         },
         {
-          "en": "It will rain tonight, I think.",
-          "pt": "Vai chover hoje à noite, eu acho."
+          "en": "If it rains, the flowers grow under the trees.",
+          "pt": "Se chove, as flores crescem embaixo das árvores."
         }
       ],
       "focus": "if + present, present · previsões com will",
       "theory": [
-        "Para falar do que sempre acontece — verdades da natureza e rotinas — use o zero conditional: if + present simple, present simple. If it rains, the grass grows (se chove, a grama cresce). If you heat ice, it melts (se você aquece gelo, ele derrete). As duas partes ficam no presente, porque é uma regra geral, não um plano.",
+        "Para falar do que sempre acontece — verdades da natureza e rotinas — use o zero conditional: if + present simple, present simple. If it rains, the grass grows (se chove, a grama cresce). If you heat ice, it melts (se você aquece gelo, ele derrete). As duas partes ficam no presente, porque é uma regra geral, não um plano. Palavras novas aqui: tree (árvore) e flower (flor) — If it rains, the flowers grow under the trees (se chove, as flores crescem embaixo das árvores).",
         "A ordem pode inverter sem mudar o sentido, e aí a vírgula some: The grass grows if it rains. Você também pode usar when no lugar de if para rotinas: When I recycle, I feel good. Repare: nada de will na regra em si — o zero conditional usa presente dos dois lados, para planos e condições reais do futuro.",
         "Para previsões do tempo, recicle o will do M24: It will rain tomorrow. It will be sunny and hot on the weekend. Previsão é opinião sobre o futuro, por isso will; regra da natureza é zero conditional. Comparar os dois ajuda a não confundir: If it rains, the streets get wet (sempre) × It will rain tonight (previsão)."
       ],
@@ -597,6 +597,33 @@
       "lesson": 3,
       "pos": "verbo",
       "pt": "derreter"
+    },
+    {
+      "en": "animal",
+      "exampleEn": "Horses and cows are animals.",
+      "examplePt": "Cavalos e vacas são animais.",
+      "ipa": "/ˈænɪməl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "animal"
+    },
+    {
+      "en": "tree",
+      "exampleEn": "If it rains, the flowers grow under the trees.",
+      "examplePt": "Se chove, as flores crescem embaixo das árvores.",
+      "ipa": "/triː/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "árvore"
+    },
+    {
+      "en": "flower",
+      "exampleEn": "The flowers in the park are beautiful.",
+      "examplePt": "As flores do parque são lindas.",
+      "ipa": "/ˈflaʊər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "flor"
     }
   ]
 }

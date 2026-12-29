@@ -15,8 +15,11 @@ interface Question {
   explanation: string;
 }
 
-function buildExam(kind: 'a1' | 'a2'): Question[] {
-  const mods = MODULES.filter((m) => kind === 'a2' || m.section === 'A1');
+type ExamKind = 'a1' | 'a2' | 'b1' | 'b2';
+const EXAM_MAX_MODULE: Record<ExamKind, number> = { a1: 20, a2: 40, b1: 60, b2: 80 };
+
+function buildExam(kind: ExamKind): Question[] {
+  const mods = MODULES.filter((m) => m.number <= EXAM_MAX_MODULE[kind]);
   const checks = mods.flatMap((m) => m.lessons.flatMap((l) => l.checks.map((c) => ({
     section: c.audio ? 'Escuta' : 'Gramática e vocabulário',
     prompt: c.prompt,
@@ -48,11 +51,19 @@ const WRITING = {
     prompt: 'Write an email to a friend about a trip. (25–40 words) — Conte para onde você foi, o que fez e o que vai fazer no próximo fim de semana.',
     model: 'Hi Tom! Last weekend I went to the beach with Maya. We swam, ate fish and took lots of photos. It was great! Next Saturday, I am going to visit my family. See you soon, Ana.',
   },
+  b1: {
+    prompt: 'Write about a change in your life. (80–100 words) — Conte algo que você costumava fazer, o que mudou e o que você tem feito ultimamente.',
+    model: 'When I lived in Brazil, I used to drive everywhere. Since I moved to the United States, I have been walking to work almost every day. At first it was hard, but now I feel healthier and I have saved a lot of money. I have also been studying English in the evening, and my speaking has improved a lot.',
+  },
+  b2: {
+    prompt: 'Write a short opinion text. (120–150 words) — Working from home: advantages and disadvantages. Dê sua opinião com argumentos e conectores formais.',
+    model: 'Working from home has become common, and in my opinion its advantages outweigh the disadvantages. Firstly, employees save time and money because they do not need to travel every day. Furthermore, many people concentrate better in a quiet environment. However, remote work can make communication harder, and some workers feel isolated. Nevertheless, if companies organize regular meetings and clear goals, these problems can be reduced. In conclusion, working from home is a positive change, as long as it is well managed.',
+  },
 };
 
 export default function ExamPage() {
   const { progress, saveExam, addXp } = useProgress();
-  const [kind, setKind] = useState<'a1' | 'a2' | null>(null);
+  const [kind, setKind] = useState<ExamKind | null>(null);
   const [questions, setQuestions] = useState<Question[]>([]);
   const [answers, setAnswers] = useState<Record<number, string>>({});
   const [seconds, setSeconds] = useState(0);
@@ -67,7 +78,7 @@ export default function ExamPage() {
     return () => window.clearInterval(timer.current);
   }, [kind, finished]);
 
-  const start = (k: 'a1' | 'a2') => {
+  const start = (k: ExamKind) => {
     setKind(k); setQuestions(buildExam(k)); setAnswers({}); setSeconds(0); setFinished(false); setWriting(''); setShowModel(false);
   };
 
@@ -83,11 +94,11 @@ export default function ExamPage() {
         <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500"><ArrowLeft size={16} /> Trilha</Link>
         <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-extrabold"><Trophy className="text-coral-500" /> Simulados</h1>
         <p className="mt-2 max-w-2xl text-ink-500 dark:text-ink-300">
-          20 questões cronometradas (gramática, vocabulário e escuta) + uma escrita curta, no espírito do
-          formato do A2 Key da Cambridge — mas sem aval oficial e sem promessa de nota. É um termômetro honesto.
+          20 questões cronometradas (gramática, vocabulário e escuta) + uma escrita, no espírito dos
+          exames de cada nível — mas sem aval oficial e sem promessa de nota. É um termômetro honesto.
         </p>
         <div className="mt-8 grid gap-4 sm:grid-cols-2">
-          {([['a1', 'Checkpoint A1', 'Módulos 1–20 · Seção 1'], ['a2', 'Simulado final A2', 'Módulos 1–40 · curso inteiro']] as const).map(([k, title, sub]) => (
+          {([['a1', 'Checkpoint A1', 'Módulos 1–20 · Seção 1'], ['a2', 'Simulado A2', 'Módulos 1–40 · Seções 1–2'], ['b1', 'Simulado B1', 'Módulos 1–60 · Seções 1–3'], ['b2', 'Simulado final B2', 'Módulos 1–80 · curso inteiro']] as const).map(([k, title, sub]) => (
             <div key={k} className="card p-6">
               <h2 className="font-display text-2xl font-bold">{title}</h2>
               <p className="mt-1 text-sm text-ink-500 dark:text-ink-300">{sub}</p>
@@ -108,7 +119,7 @@ export default function ExamPage() {
         </button>
         <span className="chip bg-ink-900 px-4 py-2 text-white dark:bg-ink-100 dark:text-ink-900"><Clock size={14} /> {mm}:{ss}</span>
       </div>
-      <h1 className="mt-3 font-display text-3xl font-extrabold">{kind === 'a1' ? 'Checkpoint A1' : 'Simulado final A2'}</h1>
+      <h1 className="mt-3 font-display text-3xl font-extrabold">{{ a1: 'Checkpoint A1', a2: 'Simulado A2', b1: 'Simulado B1', b2: 'Simulado final B2' }[kind]}</h1>
       <div className="mt-4"><ProgressBar value={Object.keys(answers).length} max={questions.length} /></div>
 
       <div className="mt-6 space-y-5">

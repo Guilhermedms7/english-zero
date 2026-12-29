@@ -275,8 +275,8 @@
           "pt": "O Tom está correndo no parque."
         },
         {
-          "en": "Are you wearing sunglasses today?",
-          "pt": "Você está usando óculos de sol hoje?"
+          "en": "Are you wearing a jacket today?",
+          "pt": "Você está usando uma jaqueta hoje?"
         },
         {
           "en": "Maya isn't working now. She's reading.",
@@ -590,14 +590,14 @@
       "pt": "guarda-chuva"
     },
     {
-      "en": "sunglasses",
-      "exampleEn": "Tom is wearing sunglasses.",
-      "examplePt": "O Tom está usando óculos de sol.",
-      "ipa": "/ˈsʌnˌɡlæsɪz/",
-      "lesson": 3,
-      "note": "Sempre no plural, como \"óculos\": these sunglasses.",
-      "pos": "substantivo",
-      "pt": "óculos de sol"
+      "en": "today",
+      "pt": "hoje",
+      "ipa": "/təˈdeɪ/",
+      "pos": "advérbio",
+      "exampleEn": "Today I'm wearing a coat and a hat.",
+      "examplePt": "Hoje estou usando um casaco e um gorro.",
+      "note": "today + present continuous = só hoje, algo temporário",
+      "lesson": 3
     }
   ]
 }

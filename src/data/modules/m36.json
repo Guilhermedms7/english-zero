@@ -12,13 +12,13 @@
         "speaker": "Maya"
       },
       {
-        "en": "I am a bit nervous. My presentation is today.",
-        "pt": "Estou um pouco nervosa. Minha apresentação é hoje.",
+        "en": "I am a bit nervous. My presentation at school is today.",
+        "pt": "Estou um pouco nervosa. Minha apresentação na escola é hoje.",
         "speaker": "Ana"
       },
       {
-        "en": "Don't be afraid of mistakes. Everyone makes mistakes.",
-        "pt": "Não tenha medo de erros. Todo mundo comete erros.",
+        "en": "Don't be afraid of speaking. Everyone in class feels nervous sometimes.",
+        "pt": "Não tenha medo de falar. Todo mundo na turma se sente nervoso às vezes.",
         "speaker": "Maya"
       },
       {
@@ -27,13 +27,13 @@
         "speaker": "Ana"
       },
       {
-        "en": "You are hard-working and independent. Your presentation is interesting!",
-        "pt": "Você é trabalhadora e independente. Sua apresentação é interessante!",
+        "en": "You are hardworking, serious and independent. Your presentation is interesting!",
+        "pt": "Você é trabalhadora, séria e independente. Sua apresentação é interessante!",
         "speaker": "Maya"
       },
       {
-        "en": "Thank you. I practiced at home yesterday.",
-        "pt": "Obrigada. Eu pratiquei em casa ontem.",
+        "en": "Thank you. I practiced at home yesterday with my brother.",
+        "pt": "Obrigada. Eu pratiquei em casa ontem com meu irmão.",
         "speaker": "Ana"
       },
       {
@@ -47,13 +47,13 @@
         "speaker": "Ana"
       },
       {
-        "en": "Yes, he is bringing the photos. Look, he is coming!",
-        "pt": "Sim, ele está trazendo as fotos. Olha, ele está vindo!",
+        "en": "Yes, he is bringing the photos of our class. Look, he is coming!",
+        "pt": "Sim, ele está trazendo as fotos da nossa turma. Olha, ele está vindo!",
         "speaker": "Maya"
       },
       {
-        "en": "Great. I feel excited now, not worried. Let's go!",
-        "pt": "Ótimo. Agora me sinto animada, não preocupada. Vamos!",
+        "en": "Great. My friends are here, and I feel excited now, not worried. Let's go!",
+        "pt": "Ótimo. Meus amigos estão aqui, e agora me sinto animada, não preocupada. Vamos!",
         "speaker": "Ana"
       }
     ],
@@ -181,10 +181,10 @@
         },
         {
           "answer": 1,
-          "explanation": "O adjetivo é hard-working. Cuidado: hardly significa 'quase não', então 'she works hardly' diz o contrário.",
+          "explanation": "O adjetivo é hardworking (também escrito hard-working). Cuidado: hardly significa 'quase não', então 'she works hardly' diz o contrário.",
           "options": [
             "She works hardly.",
-            "She is hard-working.",
+            "She is hardworking.",
             "She is hard work."
           ],
           "prompt": "Qual frase descreve uma pessoa trabalhadora?"
@@ -208,8 +208,8 @@
           "pt": "Cuidado! O chão está molhado."
         },
         {
-          "en": "She is hard-working and never lazy.",
-          "pt": "Ela é trabalhadora e nunca preguiçosa."
+          "en": "She is hardworking and serious at work, but never lazy.",
+          "pt": "Ela é trabalhadora e séria no trabalho, mas nunca preguiçosa."
         },
         {
           "en": "It is rude to look at your phone at dinner.",
@@ -218,7 +218,7 @@
       ],
       "focus": "confident, patient, honest, generous…",
       "theory": [
-        "Para descrever como uma pessoa é, usamos be + adjetivo: She is confident (ela é confiante), He is patient (ele é paciente). Alguns adjetivos úteis: kind (gentil) · polite (educado) · rude (grosseiro) · honest (honesto) · generous (generoso) · shy (tímido) · nervous (nervoso, ansioso) · brave (corajoso) · helpful (prestativo, que ajuda) · lazy (preguiçoso) · hard-working (trabalhador) · independent (independente) · serious (sério).",
+        "Para descrever como uma pessoa é, usamos be + adjetivo: She is confident (ela é confiante), He is patient (ele é paciente). Alguns adjetivos úteis: kind (gentil) · polite (educado) · rude (grosseiro) · honest (honesto) · generous (generoso) · shy (tímido) · nervous (nervoso, ansioso) · brave (corajoso) · helpful (prestativo, que ajuda) · lazy (preguiçoso) · hardworking (trabalhador) · independent (independente) · serious (sério).",
         "Note que alguns adjetivos mudam de sentido conforme o contexto: serious pode ser 'sério' (pessoa) ou 'grave' (problema). E careful é 'cuidadoso'; o oposto, careless, é 'descuidado'. Para suavizar, use quite (bastante) ou a bit (um pouco): He is a bit shy (ele é um pouco tímido).",
         "Para dar exemplos do comportamento, ligue com because: Maya is generous because she always helps her friends. Isso deixa sua descrição muito mais forte do que só listar adjetivos."
       ],
@@ -507,13 +507,14 @@
       "pt": "preguiçoso"
     },
     {
-      "en": "hard-working",
-      "exampleEn": "They are hard-working students.",
-      "examplePt": "Eles são alunos trabalhadores.",
-      "ipa": "/ˌhɑrdˈwɜrkɪŋ/",
+      "en": "serious",
+      "exampleEn": "He is serious at work, but funny with his friends.",
+      "examplePt": "Ele é sério no trabalho, mas engraçado com os amigos.",
+      "ipa": "/ˈsɪriəs/",
       "lesson": 2,
+      "note": "pessoa séria ou problema grave: a serious problem",
       "pos": "adjetivo",
-      "pt": "trabalhador"
+      "pt": "sério(a); grave"
     },
     {
       "en": "independent",

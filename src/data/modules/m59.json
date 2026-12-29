@@ -1,0 +1,587 @@
+{
+  "canDo": [
+    "Descrevo sentimentos como gratidão, alívio e frustração",
+    "Uso so e such para intensificar com naturalidade",
+    "Peço desculpas, perdoo e ofereço apoio em inglês"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "Maya",
+        "en": "Ana, you look so tired. Was it such a tiring day at work?",
+        "pt": "Ana, você parece tão cansada. Foi um dia tão cansativo no trabalho?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "It was such a long day. My boss gave me so many tasks before the deadline. I feel overwhelmed and annoyed with myself, with discomfort in my shoulders, and I miss my family in Brazil so much.",
+        "pt": "Foi um dia tão longo. Meu chefe me deu tantas tarefas antes do prazo. Sinto-me sobrecarregada e irritada comigo mesma, com desconforto nos ombros, e sinto tanta falta da minha família no Brasil."
+      },
+      {
+        "speaker": "Maya",
+        "en": "I'm sorry you're feeling sad. Calm down first — do you want to talk about it over dinner?",
+        "pt": "Sinto muito que você esteja triste. Acalme-se primeiro — quer conversar sobre isso durante o jantar?"
+      },
+      {
+        "speaker": "Ana",
+        "en": "Yes, please. You're such a kind friend, and I know I can depend on you; you always listen to me.",
+        "pt": "Sim, por favor. Você é uma amiga tão gentil, e sei que posso depender de você; você sempre me escuta."
+      },
+      {
+        "speaker": "Maya",
+        "en": "That's what friends are for. Surely you know you can rely on me, always.",
+        "pt": "É para isso que servem os amigos. Certamente você sabe que pode contar comigo, sempre."
+      },
+      {
+        "speaker": "Ana",
+        "en": "I called my mother this morning, but the phone connection was bad and I cried. It is so hard to stay in touch.",
+        "pt": "Liguei para minha mãe hoje de manhã, mas a conexão do telefone estava ruim e eu chorei. É tão difícil manter contato."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Then tonight we cook your favorite food, you put away your phone, no work emails, and I clean up after. That's the plan!",
+        "pt": "Então hoje à noite cozinhamos sua comida favorita, você guarda seu celular, nada de e-mails de trabalho, e eu limpo depois. Esse é o plano!"
+      },
+      {
+        "speaker": "Ana",
+        "en": "You always cheer me up. I'm so grateful we hit it off from day one and get along so well.",
+        "pt": "Você sempre me anima. Sou tão grata por termos nos dado bem desde o primeiro dia e nos entendermos tão bem."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Come here, you need a hug. Rest, feel relaxed, and tomorrow will be a happier day.",
+        "pt": "Vem cá, você precisa de um abraço. Descanse, sinta-se relaxada, e amanhã será um dia mais feliz."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Thank you. With support like this, I feel satisfied, hopeful again, and even a little excitement for tomorrow.",
+        "pt": "Obrigada. Com um apoio assim, sinto-me satisfeita, esperançosa de novo, e até um pouco animada para amanhã."
+      }
+    ],
+    "setting": "Ana chega em casa cansada e Maya percebe que algo está errado.",
+    "title": "Um dia difícil"
+  },
+  "goal": "Nomear sentimentos com precisão, intensificar com so/such e apoiar quem você ama.",
+  "icon": "💛",
+  "id": "m59",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Alone é o fato; lonely é o sentimento.",
+          "options": [
+            "Moro sozinho e me sinto sozinho.",
+            "Moro sozinho, mas não me sinto sozinho.",
+            "Não moro sozinho, mas me sinto sozinho."
+          ],
+          "prompt": "'I live alone, but I'm not lonely' significa…"
+        },
+        {
+          "answer": 0,
+          "explanation": "Relieved é aliviada após uma boa notícia.",
+          "options": [
+            "relieved",
+            "jealous",
+            "ashamed"
+          ],
+          "prompt": "Complete: 'After the good news, she felt ___.'"
+        },
+        {
+          "answer": 2,
+          "audio": "I'm really grateful for your help.",
+          "explanation": "Grateful é grato/grata.",
+          "options": [
+            "ciúme",
+            "vergonha",
+            "gratidão"
+          ],
+          "prompt": "Ouça e escolha o sentimento."
+        },
+        {
+          "answer": 2,
+          "explanation": "Overwhelmed é sobrecarregado.",
+          "options": [
+            "você está muito feliz",
+            "você dormiu bem",
+            "é coisa demais ao mesmo tempo"
+          ],
+          "prompt": "Overwhelmed é quando…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'm so grateful for your kindhearted help with the move.",
+          "pt": "Sou tão grata pela sua ajuda generosa com a mudança."
+        },
+        {
+          "en": "She felt relief when the exam finally ended.",
+          "pt": "Ela sentiu alívio quando a prova finalmente acabou."
+        },
+        {
+          "en": "He's been feeling anxious about his new job, full of insecurity and doubt.",
+          "pt": "Ele tem se sentido ansioso com o novo trabalho, cheio de insegurança e dúvida."
+        },
+        {
+          "en": "I was disappointed with the boring movie, but the dinner was great.",
+          "pt": "Fiquei decepcionada com o filme chato, mas o jantar foi ótimo."
+        },
+        {
+          "en": "Too many emails make me feel overwhelmed and upset.",
+          "pt": "E-mails demais me fazem sentir sobrecarregada e chateada."
+        }
+      ],
+      "focus": "delighted / anxious / lonely / touched / overwhelmed",
+      "theory": [
+        "Você já diz happy, sad, angry, worried e nervous. Agora a precisão emocional: delighted é muito feliz/encantado, anxious é ansioso, lonely é solitário (sentir-se sozinho, mesmo com gente perto), jealous é ciumento/invejoso, ashamed é envergonhado do que fez e uneasy é inquieto, desconfortável sem saber bem por quê. Touched é emocionado, tocado por um gesto, e hopeful é esperançoso.",
+        "Além de excited (animado), dois sentimentos do trabalho moderno: frustrated, frustrado quando algo não anda, e overwhelmed, sobrecarregado quando é coisa demais ao mesmo tempo. Frases que abrem conversa: I've been feeling anxious lately. · I feel overwhelmed with work this week. Repare no present perfect continuous para sentimento que dura.",
+        "Padrões com adjetivo que você já viu no M36 crescem aqui: be afraid of, be proud of, e agora be grateful for (grato por), be disappointed with (decepcionado com) e be jealous of (com ciúme/inveja de). E relieved é aliviado. E o verbo feel continua seu amigo: How do you feel? — I feel relieved, thank you for asking."
+      ],
+      "tip": {
+        "text": "Lonely não é alone: alone é estar sozinho (fato), lonely é sentir-se sozinho (sentimento). 'I live alone, but I'm not lonely' é uma frase perfeita — e muito comum.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Sentimentos com nome e sobrenome"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Adjetivo + substantivo (beautiful day) pede such a.",
+          "options": [
+            "so",
+            "such a",
+            "so much"
+          ],
+          "prompt": "Complete: 'It was ___ beautiful day that we went to the beach.'"
+        },
+        {
+          "answer": 2,
+          "explanation": "Advérbio sozinho (well) pede so.",
+          "options": [
+            "such",
+            "such a",
+            "so"
+          ],
+          "prompt": "Complete: 'She speaks English ___ well!'"
+        },
+        {
+          "answer": 0,
+          "audio": "She is such a kind person.",
+          "explanation": "Such a kind person: uma pessoa tão gentil.",
+          "options": [
+            "Ela é uma pessoa tão gentil.",
+            "Ela é uma pessoa tão cansada.",
+            "Ela tem tantas pessoas gentis."
+          ],
+          "prompt": "Ouça e escolha o que foi dito."
+        },
+        {
+          "answer": 1,
+          "explanation": "Work é incontável: so much work.",
+          "options": [
+            "So many work today!",
+            "So much work today!",
+            "Such much work today!"
+          ],
+          "prompt": "Qual frase está correta?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Maya is such a cheerful, easygoing friend; she always listens to me.",
+          "pt": "Maya é uma amiga tão alegre e tranquila; ela sempre me escuta."
+        },
+        {
+          "en": "I was so tired that I fell asleep on the sofa before midnight.",
+          "pt": "Eu estava tão cansada que dormi no sofá antes da meia-noite."
+        },
+        {
+          "en": "We had such a good time at your mother's house, with my aunt and her daughter.",
+          "pt": "Nós nos divertimos tanto na casa da sua mãe, com minha tia e a filha dela."
+        },
+        {
+          "en": "There is so much work, so much anxiety and so little time this week.",
+          "pt": "Há tanto trabalho, tanta ansiedade e tão pouco tempo esta semana."
+        },
+        {
+          "en": "Thank you so much for the kind message; I am so pleased.",
+          "pt": "Muito obrigada pela mensagem gentil; estou tão contente."
+        }
+      ],
+      "focus": "so + adjetivo/advérbio · such a + adjetivo + substantivo · so much/many",
+      "theory": [
+        "A regra central: so vem antes de adjetivo ou advérbio sozinho — so tired, so kind, so well. Such vem antes de adjetivo + substantivo: such a kind friend, such a long day. Com substantivo contável singular, such pede a/an: such a good time. Sem adjetivo, such + substantivo também funciona: such weather! (que tempo!)",
+        "Quantidade usa so much (incontável) e so many (contável plural): so much work, so many tasks, so much time. E a consequência vem com that: I was so tired that I fell asleep. · It was such a long day that I cried. Na conversa, o that pode sumir: I was so tired I fell asleep.",
+        "Esses intensificadores vivem nos relacionamentos: You're such a kind friend. · Thank you so much! O que sustenta uma relação (relationship): honesty (honestidade), loyalty (lealdade), encouragement (incentivo), empathy (empatia), patience (paciência) e limites claros (boundaries). Quando há tension (tensão) ou um disagreement (desentendimento), o caminho é conversar e reconcile (reconciliar-se) — intensificar o carinho, não o conflito."
+      ],
+      "tip": {
+        "text": "Nada de 'such happy' nem 'so a good friend'. Pergunte: tem substantivo depois do adjetivo? Sim → such (a). Não → so. Such a good friend / so friendly.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "So e such: intensificando sem exagerar"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Miss é sentir falta de alguém.",
+          "options": [
+            "Sinto sua falta.",
+            "Estou bravo com você.",
+            "Eu te vi."
+          ],
+          "prompt": "'I miss you' significa…"
+        },
+        {
+          "answer": 1,
+          "explanation": "Make up é fazer as pazes; break up é terminar.",
+          "options": [
+            "broke",
+            "made",
+            "looked"
+          ],
+          "prompt": "Complete: 'They argued yesterday, but today they ___ up and are friends again.'"
+        },
+        {
+          "answer": 0,
+          "audio": "You can rely on me.",
+          "explanation": "Rely on me: conte comigo.",
+          "options": [
+            "Você pode contar comigo.",
+            "Você pode me ligar amanhã.",
+            "Você pode confiar no banco."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Apologize é pedir desculpas; forgive é perdoar.",
+          "options": [
+            "perdoar",
+            "pedir desculpas",
+            "discutir"
+          ],
+          "prompt": "Apologize é…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "You can trust me; I will always support you, even when you are stubborn.",
+          "pt": "Você pode confiar em mim; eu sempre vou te apoiar, mesmo quando você é teimosa."
+        },
+        {
+          "en": "After a quarrel, he apologized, said sorry and asked for forgiveness, and she forgave him.",
+          "pt": "Depois de uma briga, ele pediu desculpas, disse que sentia muito e pediu perdão, e ela o perdoou."
+        },
+        {
+          "en": "Ana and Maya get along so well; Maya is like a twin sister, and they never argue.",
+          "pt": "Ana e Maya se dão tão bem; Maya é como uma irmã gêmea, e elas nunca discutem."
+        },
+        {
+          "en": "I miss my family, but my close friends and my senior citizen neighbor here comfort me.",
+          "pt": "Sinto falta da minha família, mas meus amigos próximos e minha vizinha idosa aqui me confortam."
+        },
+        {
+          "en": "A warm hug can cheer up a sad, embarrassed friend.",
+          "pt": "Um abraço caloroso pode animar uma amiga triste e envergonhada."
+        }
+      ],
+      "focus": "trust / support / apologize / forgive / get along",
+      "theory": [
+        "Relationship é o relacionamento; o que o sustenta: trust (confiança/confiar), support (apoio/apoiar), patience (paciência) e empathy (empatia — entender o sentimento do outro). Uma pessoa understanding é compreensiva. E boundary é o limite saudável: dizer não também é cuidar da relação.",
+        "Quando algo quebra: argue é discutir/brigar, argument é a discussão. O conserto: apologize (pedir desculpas — I apologize for being late), forgive (perdoar) e make up (fazer as pazes). O oposto triste é break up (terminar um namoro). Entre amigos que se dão bem: get along — We get along really well.",
+        "Frases de empatia para guardar: I'm here for you — às vezes basta nod (acenar com a cabeça) e ouvir, sem stare (encarar) nem julgar. · That sounds really hard. · Do you want to talk about it? · A hug pode dizer o que palavras não dizem, e comfort é confortar/consolo. Cheer up é animar alguém (ou animar-se), affection é o carinho que mostramos em gestos pequenos e rely on é contar com: You can rely on me. Care about é se importar: I care about you. Console é consolar quem chora, e work things out é resolver as coisas conversando, até a relação ficar leve de novo."
+      ],
+      "tip": {
+        "text": "Miss não é só 'senhorita': I miss you é 'sinto sua falta'. E sorry sozinho pede desculpa; para o pedido completo, I'm sorry for + -ing: I'm sorry for shouting.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Empatia: apoiar, desculpar, perdoar"
+    }
+  ],
+  "number": 59,
+  "section": "B1",
+  "subtitle": "So e such, empatia e conversas de verdade",
+  "title": "Relacionamentos e sentimentos",
+  "vocab": [
+    {
+      "en": "delighted",
+      "exampleEn": "I'm delighted with the good news.",
+      "examplePt": "Estou muito feliz com a boa notícia.",
+      "ipa": "/dɪˈlaɪtɪd/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "muito feliz, encantado"
+    },
+    {
+      "en": "anxious",
+      "exampleEn": "She feels anxious before exams.",
+      "examplePt": "Ela se sente ansiosa antes de provas.",
+      "ipa": "/ˈæŋkʃəs/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "ansioso"
+    },
+    {
+      "en": "lonely",
+      "exampleEn": "He felt lonely in the new city.",
+      "examplePt": "Ele se sentiu sozinho na cidade nova.",
+      "ipa": "/ˈloʊnli/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "solitário, sentindo-se sozinho"
+    },
+    {
+      "en": "jealous",
+      "exampleEn": "Don't be jealous of her success.",
+      "examplePt": "Não tenha inveja do sucesso dela.",
+      "ipa": "/ˈdʒeləs/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "ciumento, invejoso"
+    },
+    {
+      "en": "ashamed",
+      "exampleEn": "He felt ashamed of his words.",
+      "examplePt": "Ele se sentiu envergonhado das palavras dele.",
+      "ipa": "/əˈʃeɪmd/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "envergonhado (de algo feito)"
+    },
+    {
+      "en": "uneasy",
+      "exampleEn": "She felt uneasy about the silence.",
+      "examplePt": "Ela se sentiu inquieta com o silêncio.",
+      "ipa": "/ʌnˈiːzi/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "inquieto, desconfortável"
+    },
+    {
+      "en": "touched",
+      "exampleEn": "I was touched by her kind message.",
+      "examplePt": "Fiquei emocionada com a mensagem gentil dela.",
+      "ipa": "/tʌtʃt/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "emocionado, tocado"
+    },
+    {
+      "en": "frustrated",
+      "exampleEn": "The slow computer makes me frustrated.",
+      "examplePt": "O computador lento me deixa frustrada.",
+      "ipa": "/ˈfrʌstreɪtɪd/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "frustrado"
+    },
+    {
+      "en": "overwhelmed",
+      "exampleEn": "She feels overwhelmed with work.",
+      "examplePt": "Ela se sente sobrecarregada de trabalho.",
+      "ipa": "/ˌoʊvərˈwelmd/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "sobrecarregado"
+    },
+    {
+      "en": "hopeful",
+      "exampleEn": "I'm hopeful about the future.",
+      "examplePt": "Estou esperançosa quanto ao futuro.",
+      "ipa": "/ˈhoʊpfəl/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "esperançoso"
+    },
+    {
+      "en": "relationship",
+      "exampleEn": "Trust makes a relationship strong.",
+      "examplePt": "A confiança torna um relacionamento forte.",
+      "ipa": "/rɪˈleɪʃənʃɪp/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "relacionamento"
+    },
+    {
+      "en": "honesty",
+      "exampleEn": "Honesty makes friendships stronger.",
+      "examplePt": "A honestidade torna as amizades mais fortes.",
+      "ipa": "/ˈɑːnəsti/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "honestidade"
+    },
+    {
+      "en": "encouragement",
+      "pt": "incentivo, encorajamento",
+      "ipa": "/ɪnˈkɜːrɪdʒmənt/",
+      "pos": "substantivo",
+      "exampleEn": "Your encouragement helped me a lot.",
+      "examplePt": "Seu incentivo me ajudou muito.",
+      "lesson": 2
+    },
+    {
+      "en": "reconcile",
+      "pt": "reconciliar(-se)",
+      "ipa": "/ˈrekənsaɪl/",
+      "pos": "verbo",
+      "exampleEn": "The brothers reconciled after years.",
+      "examplePt": "Os irmãos se reconciliaram depois de anos.",
+      "lesson": 2
+    },
+    {
+      "en": "loyalty",
+      "exampleEn": "Loyalty is important in a friendship.",
+      "examplePt": "A lealdade é importante numa amizade.",
+      "ipa": "/ˈlɔɪəlti/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "lealdade"
+    },
+    {
+      "en": "disagreement",
+      "exampleEn": "A small disagreement is normal.",
+      "examplePt": "Um pequeno desentendimento é normal.",
+      "ipa": "/ˌdɪsəˈɡriːmənt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "desentendimento, discordância"
+    },
+    {
+      "en": "tension",
+      "pt": "tensão",
+      "ipa": "/ˈtenʃən/",
+      "pos": "substantivo",
+      "exampleEn": "There was tension at dinner.",
+      "examplePt": "Havia tensão no jantar.",
+      "lesson": 2
+    },
+    {
+      "en": "empathy",
+      "exampleEn": "Empathy makes people feel heard.",
+      "examplePt": "A empatia faz as pessoas se sentirem ouvidas.",
+      "ipa": "/ˈempəθi/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "empatia"
+    },
+    {
+      "en": "patience",
+      "exampleEn": "Teaching children takes patience.",
+      "examplePt": "Ensinar crianças exige paciência.",
+      "ipa": "/ˈpeɪʃəns/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "paciência"
+    },
+    {
+      "en": "boundary",
+      "exampleEn": "It's healthy to set a boundary.",
+      "examplePt": "É saudável estabelecer um limite.",
+      "ipa": "/ˈbaʊndəri/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "limite (pessoal)"
+    },
+    {
+      "en": "hug",
+      "exampleEn": "She gave me a warm hug.",
+      "examplePt": "Ela me deu um abraço caloroso.",
+      "ipa": "/hʌɡ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "abraço; abraçar"
+    },
+    {
+      "en": "comfort",
+      "exampleEn": "His words comforted her.",
+      "examplePt": "As palavras dele a confortaram.",
+      "ipa": "/ˈkʌmfərt/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "confortar; consolo"
+    },
+    {
+      "en": "console",
+      "pt": "consolar",
+      "ipa": "/kənˈsoʊl/",
+      "pos": "verbo",
+      "lesson": 3,
+      "exampleEn": "She consoled her crying friend.",
+      "examplePt": "Ela consolou a amiga que chorava."
+    },
+    {
+      "en": "get along",
+      "exampleEn": "We get along really well.",
+      "examplePt": "Nós nos damos muito bem.",
+      "ipa": "/ɡet əˈlɔːŋ/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "dar-se bem"
+    },
+    {
+      "en": "break up",
+      "exampleEn": "They broke up last month.",
+      "examplePt": "Eles terminaram no mês passado.",
+      "ipa": "/breɪk ʌp/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "terminar (relacionamento)"
+    },
+    {
+      "en": "work things out",
+      "pt": "resolver as coisas, acertar-se",
+      "ipa": "/wɜːrk θɪŋz aʊt/",
+      "pos": "expressão",
+      "lesson": 3,
+      "exampleEn": "They talked and worked things out.",
+      "examplePt": "Eles conversaram e resolveram as coisas."
+    },
+    {
+      "en": "affection",
+      "exampleEn": "She shows affection with small gifts.",
+      "examplePt": "Ela mostra carinho com pequenos presentes.",
+      "ipa": "/əˈfekʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "carinho, afeto"
+    },
+    {
+      "en": "care about",
+      "exampleEn": "I care about my friends.",
+      "examplePt": "Eu me importo com meus amigos.",
+      "ipa": "/ker əˈbaʊt/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "importar-se com"
+    },
+    {
+      "en": "rely on",
+      "exampleEn": "You can rely on me.",
+      "examplePt": "Você pode contar comigo.",
+      "ipa": "/rɪˈlaɪ ɑːn/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "contar com, confiar em"
+    },
+    {
+      "en": "close friend",
+      "exampleEn": "Maya is my close friend.",
+      "examplePt": "Maya é minha amiga próxima.",
+      "ipa": "/kloʊs frend/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "amigo próximo, íntimo"
+    },
+    {
+      "en": "understanding",
+      "exampleEn": "My boss is very understanding.",
+      "examplePt": "Meu chefe é muito compreensivo.",
+      "ipa": "/ˌʌndərˈstændɪŋ/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "compreensivo"
+    }
+  ]
+}

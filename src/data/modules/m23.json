@@ -7,54 +7,54 @@
   "dialogue": {
     "lines": [
       {
+        "speaker": "Maya",
         "en": "What were you doing when the storm started?",
-        "pt": "O que você estava fazendo quando a tempestade começou?",
-        "speaker": "Maya"
+        "pt": "O que você estava fazendo quando a tempestade começou?"
       },
       {
-        "en": "I was cooking dinner. The wind was blowing and it was raining hard.",
-        "pt": "Eu estava fazendo o jantar. O vento estava soprando e estava chovendo forte.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "I was cooking dinner in the kitchen. The wind was blowing and it was raining hard.",
+        "pt": "Eu estava cozinhando o jantar na cozinha. O vento estava soprando e estava chovendo forte."
       },
       {
+        "speaker": "Maya",
         "en": "Were you alone?",
-        "pt": "Você estava sozinha?",
-        "speaker": "Maya"
+        "pt": "Você estava sozinha?"
       },
       {
-        "en": "Yes. Suddenly, I heard thunder and the lights went out.",
-        "pt": "Sim. De repente, ouvi um trovão e as luzes apagaram.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Yes. Suddenly, I heard thunder and the lights went out. My sister was calling me on the phone.",
+        "pt": "Estava. De repente, ouvi um trovão e as luzes apagaram. Minha irmã estava me ligando no telefone."
       },
       {
+        "speaker": "Maya",
         "en": "Were you OK?",
-        "pt": "Você estava bem?",
-        "speaker": "Maya"
+        "pt": "Você estava bem?"
       },
       {
-        "en": "Not really. While I was looking for my phone, someone knocked on the door.",
-        "pt": "Nem um pouco. Enquanto eu estava procurando meu celular, alguém bateu na porta.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Not really. While I was making tea, a man knocked on the door.",
+        "pt": "Não muito. Enquanto eu estava fazendo chá, um homem bateu na porta."
       },
       {
+        "speaker": "Maya",
         "en": "Who was it?",
-        "pt": "Quem era?",
-        "speaker": "Maya"
+        "pt": "Quem era?"
       },
       {
-        "en": "It was Tom. He was walking home when the storm started, so he ran to my house.",
-        "pt": "Era o Tom. Ele estava andando para casa quando a tempestade começou, então correu para a minha casa.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "It was Tom. He was walking home in the rain, in his red jacket, so he ran to my house.",
+        "pt": "Era o Tom. Ele estava andando para casa na chuva, com a jaqueta vermelha dele, então correu para a minha casa."
       },
       {
+        "speaker": "Maya",
         "en": "And then?",
-        "pt": "E depois?",
-        "speaker": "Maya"
+        "pt": "E depois?"
       },
       {
-        "en": "We were laughing about it when the lights came back. We ate dinner together.",
-        "pt": "Nós estávamos rindo disso quando as luzes voltaram. Jantamos juntos.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "We were laughing about it when the lights came back. We ate soup and bread together.",
+        "pt": "A gente estava rindo disso quando as luzes voltaram. Comemos sopa e pão juntos."
       }
     ],
     "setting": "Ana conta para Maya o que aconteceu durante a tempestade de ontem à noite.",
@@ -110,8 +110,8 @@
       ],
       "examples": [
         {
-          "en": "At eight last night, I was cooking.",
-          "pt": "Às oito de ontem à noite, eu estava cozinhando."
+          "en": "At eight last night, I was cooking rice and chicken.",
+          "pt": "Às oito de ontem à noite, eu estava cozinhando arroz e frango."
         },
         {
           "en": "They were studying at midnight.",
@@ -282,8 +282,8 @@
           "pt": "Eu estava dirigindo, então não atendi."
         },
         {
-          "en": "While the children were playing, their mother was cooking.",
-          "pt": "Enquanto as crianças estavam brincando, a mãe delas estava cozinhando."
+          "en": "While the children were playing, their mother was cooking dinner.",
+          "pt": "Enquanto as crianças estavam brincando, a mãe delas estava cozinhando o jantar."
         }
       ],
       "focus": "past continuous + past simple em narrativas",

@@ -7,54 +7,54 @@
   "dialogue": {
     "lines": [
       {
-        "en": "How many people are coming on Saturday?",
-        "pt": "Quantas pessoas vêm no sábado?",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "How many people are coming to the park on Saturday?",
+        "pt": "Quantas pessoas vêm ao parque no sábado?"
       },
       {
+        "speaker": "Tom",
         "en": "Several friends. Maybe eight people.",
-        "pt": "Vários amigos. Talvez oito pessoas.",
-        "speaker": "Tom"
+        "pt": "Vários amigos. Talvez oito pessoas."
       },
       {
-        "en": "We have a lot of sandwiches, but not much juice.",
-        "pt": "Temos muitos sanduíches, mas pouco suco.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "We have a lot of sandwiches and cheese, but not much juice.",
+        "pt": "Temos muitos sanduíches e queijo, mas pouco suco."
       },
       {
-        "en": "I can buy a few bottles of juice and some fruit.",
-        "pt": "Posso comprar algumas garrafas de suco e umas frutas.",
-        "speaker": "Tom"
+        "speaker": "Tom",
+        "en": "I can buy a few bottles of juice and some fruit — apples and bananas.",
+        "pt": "Posso comprar algumas garrafas de suco e umas frutas — maçãs e bananas."
       },
       {
-        "en": "Good. Do we have any water?",
-        "pt": "Bom. Temos copos?",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Good. Do we have any water or coffee?",
+        "pt": "Bom. Temos água ou café?"
       },
       {
-        "en": "We have a few, but not enough for everyone.",
-        "pt": "Temos alguns, mas não o suficiente para todo mundo.",
-        "speaker": "Tom"
+        "speaker": "Tom",
+        "en": "We have a little water, but not enough for everyone.",
+        "pt": "Temos um pouco de água, mas não o suficiente para todo mundo."
       },
       {
-        "en": "I'll bring some more. Is there anything else?",
-        "pt": "Vou trazer mais alguns. Tem mais alguma coisa?",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "I'll bring some more. Is there anything else? Do we have a cake?",
+        "pt": "Eu levo mais um pouco. Tem mais alguma coisa? Temos bolo?"
       },
       {
-        "en": "Someone should bring food. Maya has one.",
-        "pt": "Alguém deveria trazer uma bola. A Maya tem uma.",
-        "speaker": "Tom"
+        "speaker": "Tom",
+        "en": "Someone is bringing a chocolate cake. Maya has plenty of bread.",
+        "pt": "Alguém vai trazer um bolo de chocolate. A Maya tem pão de sobra."
       },
       {
-        "en": "Perfect. Then we have everything we need.",
-        "pt": "Perfeito. Então temos tudo de que precisamos.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Perfect. Then we have everything we need for lunch.",
+        "pt": "Perfeito. Então temos tudo de que precisamos para o almoço."
       },
       {
+        "speaker": "Tom",
         "en": "Great! Nothing can stop our picnic now.",
-        "pt": "Ótimo! Nada pode parar nosso piquenique agora.",
-        "speaker": "Tom"
+        "pt": "Ótimo! Nada pode parar nosso piquenique agora."
       }
     ],
     "setting": "Ana e Tom conferem o que levar para o piquenique de sábado.",
@@ -192,8 +192,8 @@
           "pt": "Tenho algumas perguntas sobre a lição de casa."
         },
         {
-          "en": "There is a little milk in the fridge.",
-          "pt": "Tem um pouco de leite na geladeira."
+          "en": "There is a little milk in the kitchen.",
+          "pt": "Tem um pouco de leite na cozinha."
         },
         {
           "en": "Do you have any brothers or sisters?",
@@ -270,8 +270,8 @@
           "pt": "Alguém está esperando você lá fora."
         },
         {
-          "en": "Did you buy anything at the market?",
-          "pt": "Você comprou alguma coisa no mercado?"
+          "en": "Did you buy anything at the supermarket?",
+          "pt": "Você comprou alguma coisa no supermercado?"
         },
         {
           "en": "Nothing is impossible with practice.",

@@ -7,54 +7,64 @@
   "dialogue": {
     "lines": [
       {
+        "speaker": "Ana",
         "en": "Good evening. I have a reservation under the name Ana Silva.",
-        "pt": "Boa noite. Tenho uma reserva no nome de Ana Silva.",
-        "speaker": "Ana"
+        "pt": "Boa noite. Tenho uma reserva no nome de Ana Silva."
       },
       {
+        "speaker": "Receptionist",
         "en": "Welcome, Ms. Silva. A single room for three nights, right?",
-        "pt": "Bem-vinda, sra. Silva. Um quarto individual por três noites, certo?",
-        "speaker": "Receptionist"
+        "pt": "Bem-vinda, Sra. Silva. Um quarto individual por três noites, certo?"
       },
       {
+        "speaker": "Ana",
         "en": "That's right. Is breakfast included?",
-        "pt": "Isso mesmo. O café da manhã está incluído?",
-        "speaker": "Ana"
+        "pt": "Isso mesmo. O café da manhã está incluído?"
       },
       {
+        "speaker": "Receptionist",
         "en": "Yes, from seven to ten. Your room is on the fourth floor.",
-        "pt": "Sim, das sete às dez. Seu quarto fica no quarto andar.",
-        "speaker": "Receptionist"
+        "pt": "Sim, das sete às dez. Seu quarto fica no quarto andar."
       },
       {
-        "en": "Great. My flight was delayed, so I'm very tired.",
-        "pt": "Ótimo. Meu voo atrasou, então estou muito cansada.",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Great. The plane was late, so I'm very tired and hungry.",
+        "pt": "Ótimo. O avião atrasou, então estou muito cansada e com fome."
       },
       {
-        "en": "I'm sorry to hear that. The elevator is over there.",
-        "pt": "Sinto muito. O elevador fica logo ali.",
-        "speaker": "Receptionist"
+        "speaker": "Receptionist",
+        "en": "I'm sorry to hear that. Many travelers arrived late today. The elevator is over there.",
+        "pt": "Sinto muito. Muitos viajantes chegaram tarde hoje. O elevador fica ali."
       },
       {
-        "en": "Thank you. Could you wake me up at six tomorrow?",
-        "pt": "Obrigada. Você poderia me acordar às seis amanhã?",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "The flight attendant was very kind and gave me water and a sandwich.",
+        "pt": "A comissária de bordo foi muito gentil e me deu água e um sanduíche."
       },
       {
+        "speaker": "Receptionist",
+        "en": "Good. Breakfast is in the restaurant, next to the elevator.",
+        "pt": "Que bom. O café da manhã é no restaurante, ao lado do elevador."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Could you wake me up at six tomorrow? I want to visit my sister.",
+        "pt": "Você poderia me acordar às seis amanhã? Quero visitar minha irmã."
+      },
+      {
+        "speaker": "Receptionist",
         "en": "Of course. And check-out is before eleven on Sunday.",
-        "pt": "Claro. E o check-out é antes das onze no domingo.",
-        "speaker": "Receptionist"
+        "pt": "Claro. E o check-out é antes das onze no domingo."
       },
       {
-        "en": "Perfect. I've never been to Chicago before!",
-        "pt": "Perfeito. Nunca estive em Chicago antes!",
-        "speaker": "Ana"
+        "speaker": "Ana",
+        "en": "Perfect. I've never been to Chicago before! I want to walk in the park and take photos.",
+        "pt": "Perfeito. Nunca estive em Chicago antes! Quero andar no parque e tirar fotos."
       },
       {
+        "speaker": "Receptionist",
         "en": "Then enjoy your stay, and sleep well tonight.",
-        "pt": "Então aproveite sua estadia e durma bem esta noite.",
-        "speaker": "Receptionist"
+        "pt": "Então aproveite sua estadia e durma bem hoje à noite."
       }
     ],
     "setting": "Depois de um voo atrasado, Ana faz check-in num hotel em Chicago.",
@@ -212,7 +222,7 @@
       "theory": [
         "A jornada no aeroporto tem palavras próprias: passport (passaporte), boarding pass (cartão de embarque), gate (portão), departure (partida), arrival (chegada) e baggage claim (retirada de bagagem). Sua mala é suitcase e a bagagem no geral é luggage — palavra incontável: How much luggage do you have?",
         "Os phrasal verbs de transporte: get on (entrar em ônibus/trem/avião) e get off (descer): We got on the train at nine. Para carro, é get in / get out. O avião decola: take off; e pousa: land. The plane took off late but landed on time.",
-        "Imprevistos: delay é atraso (There is a delay of two hours) e delayed é 'atrasado': Our flight is delayed. Cancel é cancelar: They canceled the flight. Para procurar algo perdido: look for — I'm looking for my passport. E customs é a alfândega, onde podem perguntar: Anything to declare? (Algo a declarar?)"
+        "Imprevistos: delay é atraso (There is a delay of two hours) e delayed é 'atrasado': Our flight is delayed. Cancel é cancelar: They canceled the flight. Para procurar algo perdido: look for — I'm looking for my passport. E quem trabalha no avião atendendo os passageiros é o flight attendant (comissário/a de bordo): The flight attendant gave us water."
       ],
       "tip": {
         "text": "Transporte grande, você 'sobe': get on the bus/train/plane. Carro pequeno, você 'entra': get in the car. Descer é o par: get off (grande) e get out of (carro).",
@@ -278,8 +288,8 @@
           "pt": "O Tom foi ao aeroporto buscar a Maya (e está lá)."
         },
         {
-          "en": "She bought a souvenir for her mother.",
-          "pt": "Ela comprou uma lembrancinha para a mãe."
+          "en": "She bought a gift for her mother.",
+          "pt": "Ela comprou um presente para a mãe dela."
         },
         {
           "en": "Can you drop me off at the station?",
@@ -290,7 +300,7 @@
       "theory": [
         "Viagem é o tema perfeito para o present perfect de experiência: Have you ever been to the United States? (Você já foi aos Estados Unidos?) · I've never flown before. (Nunca voei antes.) · She has visited three countries. Sem data marcada, só a experiência na vida — exatamente o que você aprendeu nos módulos 21 e 22.",
         "Um detalhe que muda tudo: been to significa 'foi e voltou' (experiência), gone to significa 'foi e ainda está lá': Ana has been to New York. (Ela já esteve em Nova York e voltou.) · Ana has gone to New York. (Ela foi para Nova York e está lá agora.) Para perguntar da experiência de alguém, use been: Have you been to Brazil?",
-        "Para buscar e deixar pessoas: pick up (buscar/pegar) e drop off (deixar): I'll pick you up at the airport. · Can you drop me off at the hotel? E abroad significa 'no exterior / para o exterior': She wants to study abroad. (Ela quer estudar no exterior.) Souvenir é a lembrancinha da viagem."
+        "Para buscar e deixar pessoas: pick up (buscar/pegar) e drop off (deixar): I'll pick you up at the airport. · Can you drop me off at the hotel? E abroad significa 'no exterior / para o exterior': She wants to study abroad. (Ela quer estudar no exterior.) E traveler é o viajante: Many travelers visit Chicago in summer. (Muitos viajantes visitam Chicago no verão.)"
       ],
       "tip": {
         "text": "Have you ever been to…? é a pergunta de experiência. Se a pessoa ainda está no lugar, é gone to. Trocar os dois muda a história: 'He has gone to work' = ele foi trabalhar e está lá.",
@@ -531,13 +541,13 @@
       "pt": "procurar"
     },
     {
-      "en": "customs",
-      "exampleEn": "We waited a long time at customs.",
-      "examplePt": "Esperamos muito tempo na alfândega.",
-      "ipa": "/ˈkʌstəmz/",
-      "lesson": 3,
+      "en": "flight attendant",
+      "pt": "comissário(a) de bordo",
+      "ipa": "/ˈflaɪt əˈtendənt/",
       "pos": "substantivo",
-      "pt": "alfândega"
+      "lesson": 2,
+      "exampleEn": "The flight attendant gave us water and coffee.",
+      "examplePt": "A comissária de bordo nos deu água e café."
     },
     {
       "en": "baggage claim",
@@ -576,13 +586,14 @@
       "pt": "no exterior; para o exterior"
     },
     {
-      "en": "souvenir",
-      "exampleEn": "I bought a souvenir for my sister.",
-      "examplePt": "Comprei uma lembrancinha para minha irmã.",
-      "ipa": "/ˌsuvəˈnɪr/",
-      "lesson": 3,
+      "en": "traveler",
+      "pt": "viajante",
+      "ipa": "/ˈtrævələr/",
       "pos": "substantivo",
-      "pt": "lembrancinha"
+      "lesson": 3,
+      "exampleEn": "Many travelers visit the beach in summer.",
+      "examplePt": "Muitos viajantes visitam a praia no verão.",
+      "note": "Grafia americana: traveler (no Reino Unido, traveller)."
     }
   ]
 }

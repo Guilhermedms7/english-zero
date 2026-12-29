@@ -1,0 +1,592 @@
+{
+  "canDo": [
+    "Uso if + past simple + would para situações imaginárias",
+    "Dou conselhos com If I were you…",
+    "Falo de desejos e planos de faz de conta"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "OK, a silly question: if you had a superpower, what would you choose?",
+        "pt": "Tá, uma pergunta boba: se você tivesse um superpoder, qual escolheria?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "If I could fly, I would visit a different city every weekend, like a pilot with no plane. So much independence!",
+        "pt": "Se eu pudesse voar, visitaria uma cidade diferente todo fim de semana, como um piloto sem avião. Tanta independência!",
+        "speaker": "Tom"
+      },
+      {
+        "en": "If I were invisible, I would listen to meetings in Japanese and learn faster.",
+        "pt": "Se eu fosse invisível, escutaria reuniões em japonês e aprenderia mais rápido.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "That is so Ana! Even in a fantasy, you would study. If I were rich, I would buy a castle and keep an animal in every room.",
+        "pt": "Isso é tão Ana! Até numa fantasia, você estudaria. Se eu fosse rica, compraria um castelo e teria um animal em cada cômodo.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "A castle is not very practical. Who would clean it and throw away all the old things?",
+        "pt": "Um castelo não é muito prático. Quem limparia ele e jogaria fora todas as coisas velhas?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "You are right. Maybe a small house near the beach would be ideal, with a guest room for you two.",
+        "pt": "Você tem razão. Talvez uma casa pequena perto da praia fosse o ideal, com um quarto de hóspedes para vocês dois.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Can I ask for real advice? Ms. Carter said I could lead a bigger project next year.",
+        "pt": "Posso pedir um conselho de verdade? A Ms. Carter disse que eu poderia liderar um projeto maior no ano que vem.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "If I were you, I would accept. You have the bravery and the experience.",
+        "pt": "Se eu fosse você, aceitaria. Você tem a bravura e a experiência.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I agree. Think about the good side: a better salary, a quiet space to work, new skills.",
+        "pt": "Concordo. Pense no lado bom: um salário melhor, um espaço tranquilo para trabalhar, novas habilidades.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "You are right. There is uncertainty, but the plan is sensible. I don't want to say no just because I am afraid.",
+        "pt": "Vocês têm razão. Há incerteza, mas o plano é sensato. Não quero dizer não só porque estou com medo.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Then it is decided. And if you spoke Japanese like a native speaker, you could teach us — in Maya's castle!",
+        "pt": "Então está decidido. E se você falasse japonês como uma falante nativa, poderia nos ensinar — no castelo da Maya!",
+        "speaker": "Tom"
+      }
+    ],
+    "setting": "Sábado à tarde no parque. Ana, Tom e Maya brincam de imaginar vidas diferentes — e Ana pede um conselho de verdade.",
+    "title": "E se a gente pudesse…?"
+  },
+  "goal": "Imaginar situações diferentes da realidade e dar conselhos com if + past + would.",
+  "icon": "🔮",
+  "id": "m45",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Second conditional: if + past simple; com be, usamos were.",
+          "options": [
+            "am",
+            "were",
+            "would be"
+          ],
+          "prompt": "Complete: 'If I ___ rich, I would travel.'"
+        },
+        {
+          "answer": 1,
+          "explanation": "If + past simple (had), would + verbo base (help).",
+          "options": [
+            "If I would have time, I would help.",
+            "If I had time, I would help.",
+            "If I have time, I would help."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 0,
+          "audio": "If I were you, I would rest today.",
+          "explanation": "If I were you, I would rest = se eu fosse você, descansaria.",
+          "options": [
+            "Se eu fosse você, descansaria hoje.",
+            "Se eu for você, descanso hoje.",
+            "Você deveria descansar ontem."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "If I were you… é a fórmula clássica de conselho.",
+          "options": [
+            "If I am you…",
+            "If I would be you…",
+            "If I were you…"
+          ],
+          "prompt": "Para dar um conselho imaginário, dizemos…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "If I were rich, I would travel the world and sleep in a quiet valley under the stars.",
+          "pt": "Se eu fosse rico, viajaria o mundo e dormiria num vale tranquilo sob as estrelas."
+        },
+        {
+          "en": "If I were you, I would talk to Ms. Carter. Your idea is already popular with the team.",
+          "pt": "Se eu fosse você, falaria com a Ms. Carter. Sua ideia já é popular com a equipe."
+        },
+        {
+          "en": "What would you do if you had a free month? I would hike in nature with only a guidebook and a small bag.",
+          "pt": "O que você faria se tivesse um mês livre? Eu faria trilhas na natureza só com um guia de viagem e uma bolsa pequena."
+        },
+        {
+          "en": "What if you lived in another country? I would keep a horse in a field behind my house.",
+          "pt": "E se você morasse em outro país? Eu teria um cavalo num campo atrás da minha casa."
+        },
+        {
+          "en": "If Ana had more time, she would study music and play modern songs at a special concert.",
+          "pt": "Se a Ana tivesse mais tempo, estudaria música e tocaria músicas modernas num concerto especial."
+        }
+      ],
+      "focus": "imaginary, what if, make-believe, if I were you",
+      "theory": [
+        "E se você fosse rico? If I were rich, I would travel the world. (Se eu fosse rico, viajaria o mundo.) Essa é a second conditional: if + past simple, would + verbo base. Ela fala de um mundo imaginary (imaginário), diferente da realidade — você não é rico (ainda!), mas imagina como seria.",
+        "Repare no were para todas as pessoas depois de if: If I were you… (Se eu fosse você…), If she were here… Na fala informal, was também aparece, mas were é a forma clássica e a que você deve usar, principalmente em If I were you, a frase perfeita para dar conselhos: If I were you, I would rest today.",
+        "What if…? (E se…?) abre a porta da imaginação: What if you had a free month? What would you do? Crianças adoram make-believe (faz de conta): In make-believe, this box is a castle. E a pergunta clássica da second conditional é What would you do if…?"
+      ],
+      "tip": {
+        "text": "Nunca coloque would dos dois lados: 'If I would be rich, I would travel' está errado. O lado do if usa past simple (If I were rich), e o would fica só no resultado (I would travel).",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "If I were rich…"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Can vira could no lado do if da second conditional.",
+          "options": [
+            "can",
+            "could",
+            "will"
+          ],
+          "prompt": "Complete: 'If I ___ fly, I would visit Brazil.'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Ser invisível é imaginário: if + past, would + verbo.",
+          "options": [
+            "If it rains, I will stay home.",
+            "If I were invisible, I would listen to every meeting.",
+            "If you study, you will pass."
+          ],
+          "prompt": "Qual frase é imaginária (second conditional)?"
+        },
+        {
+          "answer": 2,
+          "audio": "If I had a castle, I would invite everyone.",
+          "explanation": "If I had… I would invite…: second conditional completa.",
+          "options": [
+            "If I have a castle, I invite everyone yesterday.",
+            "I had a castle and invited everyone.",
+            "If I had a castle, I would invite everyone."
+          ],
+          "prompt": "Ouça e escolha a frase que você ouviu."
+        },
+        {
+          "answer": 0,
+          "explanation": "Personal = pessoal: a personal space = um espaço pessoal.",
+          "options": [
+            "um espaço pessoal, só seu",
+            "um espaço público",
+            "um espaço alugado"
+          ],
+          "prompt": "O que significa 'a personal space'?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "If I could fly, I would visit my family every month and choose a new route over the mountains each time.",
+          "pt": "Se eu pudesse voar, visitaria minha família todo mês e escolheria uma rota nova sobre as montanhas a cada vez."
+        },
+        {
+          "en": "If Ana spoke Japanese like a native speaker, she would travel to Japan as a tourist and send us a postcard from every city.",
+          "pt": "Se a Ana falasse japonês como uma falante nativa, viajaria para o Japão como turista e nos mandaria um cartão-postal de cada cidade."
+        },
+        {
+          "en": "If I had a time machine, I would go back to my childhood on my grandmother's farm, with the cow and the duck by the lake.",
+          "pt": "Se eu tivesse uma máquina do tempo, voltaria à minha infância na fazenda da minha avó, com a vaca e o pato perto do lago."
+        },
+        {
+          "en": "I wouldn't live in a big castle. Who would cut all that grass in the garden?",
+          "pt": "Eu não moraria num castelo grande. Quem cortaria toda aquela grama no jardim?"
+        },
+        {
+          "en": "Would you live abroad if you had more independence? I would invite every visitor to a barbecue on Sundays.",
+          "pt": "Você moraria fora se tivesse mais independência? Eu convidaria cada visitante para um churrasco aos domingos."
+        }
+      ],
+      "focus": "native speaker, independence, invisible, time machine",
+      "theory": [
+        "Com a second conditional, qualquer desejo vira frase: If I could fly, I would visit Brazil every month. (Se eu pudesse voar, visitaria o Brasil todo mês.) Repare: can vira could no lado do if. E com um superpower (superpoder) como ser invisible (invisível) ou ter uma time machine (máquina do tempo), a imaginação não tem limite.",
+        "Desejos mais reais também entram: If I spoke English like a native speaker (falante nativo), I would run bigger meetings. (Se eu falasse inglês como uma falante nativa, conduziria reuniões maiores.) Ana sonha com mais independence (independência) para viajar e com um espaço só dela — a personal space to read and rest.",
+        "A negativa usa wouldn't: If I had a castle, I wouldn't clean it all! (Se eu tivesse um castelo, não limparia tudo!) E a pergunta pode vir primeiro ou depois: Would you live abroad if you had the chance? A vírgula aparece quando a frase começa com if."
+      ],
+      "tip": {
+        "text": "First × second conditional: If it rains, I will stay home (possível, plano real). If I were rich, I would buy a castle (imaginário). Pergunte: 'isso pode acontecer de verdade?' Se não pode ou é bem improvável, é second conditional.",
+        "title": "Macete rápido"
+      },
+      "title": "Superpoderes e desejos"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Conselho imaginário: If I were you, I would + verbo base.",
+          "options": [
+            "will take",
+            "would take",
+            "take"
+          ],
+          "prompt": "Complete o conselho: 'If I were you, I ___ the job.'"
+        },
+        {
+          "answer": 0,
+          "explanation": "Give advice = dar conselho; advice não tem plural.",
+          "options": [
+            "Can you give me some advice?",
+            "Can you give me an advices?",
+            "Can you advice me some?"
+          ],
+          "prompt": "Qual frase pede um conselho corretamente?"
+        },
+        {
+          "answer": 0,
+          "audio": "If you had more bravery, what would you try?",
+          "explanation": "If you had more bravery, what would you try? — second conditional em pergunta.",
+          "options": [
+            "Se você tivesse mais bravura, o que tentaria?",
+            "Você teve bravura ontem?",
+            "Tente ter bravura amanhã."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Sensible = sensato, com bom senso. Sensível é sensitive.",
+          "options": [
+            "sensível",
+            "sensato",
+            "sentimental"
+          ],
+          "prompt": "O que significa 'sensible'?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "If I were you, I would take the new job, unless the salary were very low. Hopefully, it is a good offer.",
+          "pt": "Se eu fosse você, aceitaria o novo trabalho, a menos que o salário fosse muito baixo. Tomara que seja uma boa oferta."
+        },
+        {
+          "en": "Can you give me some advice about the trip? Take sunscreen, and always have a plan B for rainy days.",
+          "pt": "Você pode me dar um conselho sobre a viagem? Leve protetor solar e sempre tenha um plano B para dias de chuva."
+        },
+        {
+          "en": "Think about the good side before you decide. Even the worst day can teach you something, and weak coffee is still coffee!",
+          "pt": "Pense no lado bom antes de decidir. Até o pior dia pode te ensinar algo, e café fraco ainda é café!"
+        },
+        {
+          "en": "If you had more bravery, what would you try? I would learn to ski, even if I might get lost in the snow.",
+          "pt": "Se você tivesse mais bravura, o que tentaria? Eu aprenderia a esquiar, mesmo que pudesse me perder na neve."
+        },
+        {
+          "en": "A sensible plan is better than a perfect dream. Make a plan in case the weather changes; otherwise, the dream stays a dream.",
+          "pt": "Um plano sensato é melhor que um sonho perfeito. Faça um plano caso o tempo mude; senão, o sonho continua sendo só um sonho."
+        }
+      ],
+      "focus": "bravery, realistic, sensible, good side",
+      "theory": [
+        "Dar conselho em inglês fica mais suave com a imaginação: If I were you, I would… Em vez de ordenar, você se coloca no lugar da pessoa. Para dar conselho, give advice: Here is my advice: rest today. E think about é pensar sobre: Think about the good side before you decide. (Pense no lado bom antes de decidir.)",
+        "Nem todo plano precisa ser realistic (realista) para ser útil: imaginar o ideal (ideal) ou o perfect (perfeito) ajuda a escolher o próximo passo practical (prático) e sensible (sensato). If everything were perfect, what would your week look like? Depois, volte para a realidade com um passo pequeno e possível.",
+        "Bravery (bravura, coragem) é a palavra que fecha o módulo: If you had more bravery, what would you try? Ana já respondeu com a própria história — estudou, mudou de país, foi promovida. E você: What would you do if you spoke English well? Responda em voz alta, sem medo de sonhar."
+      ],
+      "tip": {
+        "text": "Give advice (dar conselho) é a expressão completa: Can you give me some advice? (Você pode me dar um conselho?) Advice, palavra que você já conhece, não tem plural. E uncertainty (incerteza) faz parte de toda mudança: A new job brings uncertainty, and that is normal.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Conselhos com imaginação"
+    }
+  ],
+  "number": 45,
+  "section": "B1",
+  "subtitle": "Second conditional: conselhos e mundos imaginários",
+  "title": "E se…?",
+  "vocab": [
+    {
+      "en": "imaginary",
+      "exampleEn": "It is an imaginary world.",
+      "examplePt": "É um mundo imaginário.",
+      "ipa": "/ɪˈmædʒəˌneri/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "imaginário"
+    },
+    {
+      "en": "imagination",
+      "exampleEn": "Children have a great imagination.",
+      "examplePt": "As crianças têm uma imaginação ótima.",
+      "ipa": "/ɪˌmædʒəˈneɪʃən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "imaginação"
+    },
+    {
+      "en": "hypothetical",
+      "exampleEn": "It is a hypothetical question.",
+      "examplePt": "É uma pergunta hipotética.",
+      "ipa": "/ˌhaɪpəˈθetɪkəl/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "hipotético"
+    },
+    {
+      "en": "what if",
+      "exampleEn": "What if you had a free month?",
+      "examplePt": "E se você tivesse um mês livre?",
+      "ipa": "/wʌt ɪf/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "e se…?"
+    },
+    {
+      "en": "make-believe",
+      "exampleEn": "In make-believe, this box is a castle.",
+      "examplePt": "No faz de conta, esta caixa é um castelo.",
+      "ipa": "/ˈmeɪk bɪˌliv/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "faz de conta"
+    },
+    {
+      "en": "fantasy",
+      "exampleEn": "It is just a fantasy.",
+      "examplePt": "É só uma fantasia.",
+      "ipa": "/ˈfæntəsi/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "fantasia"
+    },
+    {
+      "en": "desire",
+      "exampleEn": "Her desire is to travel more.",
+      "examplePt": "O desejo dela é viajar mais.",
+      "ipa": "/dɪˈzaɪər/",
+      "lesson": 1,
+      "pos": "substantivo/verbo",
+      "pt": "desejo; desejar"
+    },
+    {
+      "en": "give advice",
+      "exampleEn": "Can you give me some advice?",
+      "examplePt": "Você pode me dar um conselho?",
+      "ipa": "/ɡɪv ədˈvaɪs/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "dar conselho"
+    },
+    {
+      "en": "think about",
+      "exampleEn": "Think about the good side first.",
+      "examplePt": "Pense no lado bom primeiro.",
+      "ipa": "/θɪŋk əˈbaʊt/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "pensar sobre"
+    },
+    {
+      "en": "if I were you",
+      "exampleEn": "If I were you, I would rest.",
+      "examplePt": "Se eu fosse você, descansaria.",
+      "ipa": "/ɪf aɪ wɜr ju/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "se eu fosse você"
+    },
+    {
+      "en": "wealthy",
+      "exampleEn": "If I were wealthy, I would travel.",
+      "examplePt": "Se eu fosse rico, viajaria.",
+      "ipa": "/ˈwelθi/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "rico; abastado"
+    },
+    {
+      "en": "native speaker",
+      "exampleEn": "She speaks like a native speaker.",
+      "examplePt": "Ela fala como uma falante nativa.",
+      "ipa": "/ˈneɪtɪv ˈspikər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "falante nativo"
+    },
+    {
+      "en": "multilingual",
+      "exampleEn": "Ana wants to be multilingual one day.",
+      "examplePt": "A Ana quer ser multilíngue um dia.",
+      "ipa": "/ˌmʌltiˈlɪŋɡwəl/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "multilíngue"
+    },
+    {
+      "en": "independence",
+      "exampleEn": "Independence is wonderful when you travel.",
+      "examplePt": "A independência é maravilhosa quando você viaja.",
+      "ipa": "/ˌɪndɪˈpendəns/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "independência"
+    },
+    {
+      "en": "personal",
+      "exampleEn": "She wants a personal space to read.",
+      "examplePt": "Ela quer um espaço pessoal para ler.",
+      "ipa": "/ˈpɜrsənəl/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "pessoal"
+    },
+    {
+      "en": "castle",
+      "exampleEn": "The castle was built long ago.",
+      "examplePt": "O castelo foi construído há muito tempo.",
+      "ipa": "/ˈkæsəl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "castelo"
+    },
+    {
+      "en": "superpower",
+      "exampleEn": "What superpower would you choose?",
+      "examplePt": "Que superpoder você escolheria?",
+      "ipa": "/ˈsupərˌpaʊər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "superpoder"
+    },
+    {
+      "en": "invisible",
+      "exampleEn": "If I were invisible, I would listen.",
+      "examplePt": "Se eu fosse invisível, escutaria.",
+      "ipa": "/ɪnˈvɪzəbəl/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "invisível"
+    },
+    {
+      "en": "magic",
+      "exampleEn": "It was a magic moment.",
+      "examplePt": "Foi um momento mágico.",
+      "ipa": "/ˈmædʒɪk/",
+      "lesson": 2,
+      "pos": "adjetivo/substantivo",
+      "pt": "mágico; magia"
+    },
+    {
+      "en": "time machine",
+      "exampleEn": "A time machine is just a fantasy.",
+      "examplePt": "Uma máquina do tempo é só uma fantasia.",
+      "ipa": "/taɪm məˈʃin/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "máquina do tempo"
+    },
+    {
+      "en": "bravery",
+      "exampleEn": "You need bravery to move abroad.",
+      "examplePt": "Você precisa de bravura para morar fora.",
+      "ipa": "/ˈbreɪvəri/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "bravura; coragem"
+    },
+    {
+      "en": "uncertainty",
+      "exampleEn": "Every change brings uncertainty.",
+      "examplePt": "Toda mudança traz incerteza.",
+      "ipa": "/ʌnˈsɜrtənti/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "incerteza"
+    },
+    {
+      "en": "luxury",
+      "exampleEn": "A free weekend is a luxury.",
+      "examplePt": "Um fim de semana livre é um luxo.",
+      "ipa": "/ˈlʌkʃəri/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "luxo"
+    },
+    {
+      "en": "perfect",
+      "exampleEn": "Nobody is perfect.",
+      "examplePt": "Ninguém é perfeito.",
+      "ipa": "/ˈpɜrfɪkt/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "perfeito"
+    },
+    {
+      "en": "ideal",
+      "exampleEn": "It is the ideal job for her.",
+      "examplePt": "É o trabalho ideal para ela.",
+      "ipa": "/aɪˈdil/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "ideal"
+    },
+    {
+      "en": "realistic",
+      "exampleEn": "Be realistic about the plan.",
+      "examplePt": "Seja realista sobre o plano.",
+      "ipa": "/ˌriəˈlɪstɪk/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "realista"
+    },
+    {
+      "en": "practical",
+      "exampleEn": "She gave me practical advice.",
+      "examplePt": "Ela me deu um conselho prático.",
+      "ipa": "/ˈpræktɪkəl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "prático"
+    },
+    {
+      "en": "sensible",
+      "exampleEn": "That was a sensible decision.",
+      "examplePt": "Aquela foi uma decisão sensata.",
+      "ipa": "/ˈsensəbəl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "sensato"
+    },
+    {
+      "en": "silly",
+      "exampleEn": "It was a silly question.",
+      "examplePt": "Foi uma pergunta boba.",
+      "ipa": "/ˈsɪli/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "bobo"
+    },
+    {
+      "en": "wonderful",
+      "exampleEn": "What a wonderful day!",
+      "examplePt": "Que dia maravilhoso!",
+      "ipa": "/ˈwʌndərfəl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "maravilhoso"
+    },
+    {
+      "en": "good side",
+      "exampleEn": "Think about the good side of the plan.",
+      "examplePt": "Pense no lado bom do plano.",
+      "ipa": "/ɡʊd saɪd/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "lado bom"
+    }
+  ]
+}

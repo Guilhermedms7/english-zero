@@ -1,0 +1,594 @@
+{
+  "canDo": [
+    "Relato afirmações com said e told",
+    "Faço o backshift: am vira was, will vira would",
+    "Passo recados do trabalho com confiança"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Did you hear the gossip? Someone said our office would move next month. Help yourself to some coffee, and I will tell you.",
+        "pt": "Vocês ouviram a fofoca? Alguém disse que nosso escritório mudaria no mês que vem. Sirva-se de café, e eu conto para vocês.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I heard that story too. Maya told me she had read it in an email.",
+        "pt": "Também ouvi essa história. A Maya me disse que tinha lido isso num e-mail.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Wait — I said I had seen a memo about a new building. I didn't say we would move. The memo didn't even have my name with a capital letter!",
+        "pt": "Espera — eu disse que tinha visto um recado interno sobre um prédio novo. Não disse que mudaríamos. O recado nem tinha meu nome com letra maiúscula!",
+        "speaker": "Maya"
+      },
+      {
+        "en": "A colleague from the other team said Ms. Carter had broken the news about the move the day before.",
+        "pt": "Um colega da outra equipe disse que a Ms. Carter tinha dado a notícia da mudança no dia anterior.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "That is not exactly true. Ms. Carter said she was studying new offices. The colleague didn't double-check it, and his words don't match the recording of the meeting.",
+        "pt": "Isso não é exatamente verdade. A Ms. Carter disse que estava estudando escritórios novos. O colega não conferiu, e as palavras dele não combinam com a gravação da reunião.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "A trustworthy colleague told me the same thing. The story started in a chat at lunch and spread fast.",
+        "pt": "Um colega confiável me disse a mesma coisa. A história começou num bate-papo no almoço e se espalhou rápido.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "So nobody owned up to starting it, and nobody rejected it. I ask myself what will happen.",
+        "pt": "Então ninguém admitiu ter começado a história, e ninguém a rejeitou. Pergunto-me o que vai acontecer.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Ms. Carter gave us a heads-up last week: 'Please double-check a story before you pass it on.' Remember?",
+        "pt": "A Ms. Carter nos deu um aviso na semana passada: 'Por favor, confiram uma história duas vezes antes de passá-la adiante.' Lembram?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "She is right. If we forward a false message, we hurt the whole team.",
+        "pt": "Ela tem razão. Se encaminharmos uma mensagem falsa, machucamos a equipe inteira.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "OK, I will text my colleague. I will select the exact words Ms. Carter said and send only those.",
+        "pt": "Tá bom, vou mandar uma mensagem para meu colega. Vou selecionar as palavras exatas que a Ms. Carter disse e enviar só essas.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Perfect. And if she breaks real news about a change, we will hear it from her first.",
+        "pt": "Perfeito. E se ela der uma notícia de verdade sobre uma mudança, ouviremos dela primeiro.",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Hora do café no escritório. Ana, Tom e Maya tentam separar fato de fofoca sobre uma possível mudança de prédio.",
+    "title": "O boato do escritório"
+  },
+  "goal": "Relatar o que outra pessoa disse, com said/told e as mudanças de tempo verbal.",
+  "icon": "💬",
+  "id": "m43",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Told pede pessoa depois: told me.",
+          "options": [
+            "said",
+            "told",
+            "spoke"
+          ],
+          "prompt": "Complete: 'She ___ me she was tired.'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Backshift: am/is vira was no relato.",
+          "options": [
+            "is",
+            "was",
+            "be"
+          ],
+          "prompt": "Relate: 'I am busy.' → She said she ___ busy."
+        },
+        {
+          "answer": 0,
+          "audio": "He said he would help us.",
+          "explanation": "He said he would help = ele disse que ajudaria (will vira would).",
+          "options": [
+            "Ele disse que ajudaria.",
+            "Ele disse que não queria ajuda.",
+            "Ele pediu ajuda ontem."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Told + pessoa + recado: She told me the news.",
+          "options": [
+            "She said me the news.",
+            "She told that she was late.",
+            "She told me the news."
+          ],
+          "prompt": "Qual frase está correta?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ana said she was busy on Monday because she had to arrange a dinner party for her team.",
+          "pt": "A Ana disse que estava ocupada na segunda-feira porque tinha que organizar um jantar para a equipe dela."
+        },
+        {
+          "en": "Tom told me he would help us host the get-together at his house.",
+          "pt": "O Tom me disse que nos ajudaria a receber o encontro na casa dele."
+        },
+        {
+          "en": "Ms. Carter broke the news that two colleagues were going to get married after their graduation.",
+          "pt": "A Ms. Carter deu a notícia de que dois colegas iam se casar depois da formatura deles."
+        },
+        {
+          "en": "Please don't whisper during the announcement. Everyone needs to hear it.",
+          "pt": "Por favor, não sussurre durante o anúncio. Todo mundo precisa ouvir."
+        },
+        {
+          "en": "That story is not true, so don't spread it. It was only a guess, not a prediction.",
+          "pt": "Aquela história não é verdade, então não a espalhe. Foi só um palpite, não uma previsão."
+        }
+      ],
+      "focus": "gossip, spread, whisper, break the news",
+      "theory": [
+        "No escritório, recado vai e recado volta. Para relatar o que alguém disse, usamos said ou told. A diferença: told pede uma pessoa depois dele — She told me… (Ela me disse…); said não pede — She said… (Ela disse…). Nunca diga 'She said me' nem 'She told that…' sem pessoa.",
+        "Quando relatamos depois, o verbo costuma voltar um passo no tempo — o famoso backshift. Direto: 'I am busy.' Relatado: She said she was busy. Direto: 'I will help you.' Relatado: He said he would help me. Present simple vira past simple, present continuous vira past continuous, will vira would, can vira could.",
+        "E cuidado com gossip (fofoca): nem tudo que sussurram no corredor é verdade, e histórias se espalham rápido — stories spread fast. Whisper é sussurrar; break the news é dar uma notícia (geralmente importante ou difícil). Antes de passar um recado adiante, confira duas vezes a origem."
+      ],
+      "tip": {
+        "text": "Said × told: told + pessoa (told me, told Ana, told us); said + frase (said she was tired) ou said to + pessoa. A frase 'He told that he was busy' está errada — falta a pessoa depois de told.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Said ou told? A base do recado"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Tomorrow vira the next day no relato.",
+          "options": [
+            "tomorrow",
+            "the next day",
+            "yesterday"
+          ],
+          "prompt": "Relate: 'I will call you tomorrow.' → He said he would call me ___."
+        },
+        {
+          "answer": 0,
+          "explanation": "It is said that = diz-se que, com cautela.",
+          "options": [
+            "It is said that",
+            "It says that",
+            "They said me that"
+          ],
+          "prompt": "Complete: '___ the office closes early on Friday.'"
+        },
+        {
+          "answer": 0,
+          "audio": "She said she was tired that day.",
+          "explanation": "Was tired that day: backshift de am/is e de today.",
+          "options": [
+            "She said she was tired that day.",
+            "She said she is tired tomorrow.",
+            "She told tired that day."
+          ],
+          "prompt": "Ouça e escolha a frase que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Forward = encaminhar a mensagem para outra pessoa.",
+          "options": [
+            "apagar",
+            "encaminhar",
+            "imprimir"
+          ],
+          "prompt": "O que significa 'forward' num e-mail?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "It is said that the new office will open in June, but people only predict that date. It is still a possibility.",
+          "pt": "Diz-se que o escritório novo abrirá em junho, mas as pessoas só preveem essa data. Ainda é uma possibilidade."
+        },
+        {
+          "en": "She said she would send the report the next day and asked for my email address.",
+          "pt": "Ela disse que enviaria o relatório no dia seguinte e pediu meu endereço de e-mail."
+        },
+        {
+          "en": "Can you forward this email to the team with the correct heading and keyword?",
+          "pt": "Você pode encaminhar este e-mail para a equipe com o título e a palavra-chave corretos?"
+        },
+        {
+          "en": "This memo is private, so don't share it. The first instruction says to check the spelling of every name.",
+          "pt": "Este recado interno é privado, então não compartilhe. A primeira instrução diz para conferir a ortografia de cada nome."
+        },
+        {
+          "en": "A trustworthy colleague double-checked the news because the description in the advertisement was wrong.",
+          "pt": "Um colega confiável conferiu a notícia duas vezes porque a descrição no anúncio estava errada."
+        }
+      ],
+      "focus": "it is said, trustworthy, forward, memo",
+      "theory": [
+        "Além do verbo, as palavras de tempo e lugar também mudam no relato: today vira that day, tomorrow vira the next day, yesterday vira the day before, here vira there, this vira that. Direto: 'I will finish this report tomorrow.' Relatado: She said she would finish that report the next day.",
+        "It is said that… (Diz-se que…) abre um recado com cautela: It is said that the meeting starts at nine. Uma pessoa trustworthy (confiável) vale ouro; uma história falsa (false) pode criar um problema grande. No trabalho, recados importantes vão por escrito: um memo (recado interno) ou um e-mail que você pode forward (encaminhar) para a equipe.",
+        "Se a informação ainda é verdade agora, o backshift é opcional no inglês do dia a dia: She said she lives near the office (ela ainda mora lá). Mas na dúvida, faça o backshift — ele é a escolha segura num relato sobre o passado."
+      ],
+      "tip": {
+        "text": "Pense como um repórter: quem disse, para quem, e o que mudou desde então? Tempo, lugar e pronomes acompanham o seu ponto de vista: 'I will call you tomorrow' vira He said he would call me the next day.",
+        "title": "Macete do recado"
+      },
+      "title": "Mudanças de tempo e lugar"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "O erro veio antes da admissão: past perfect, had made.",
+          "options": [
+            "had made",
+            "has made",
+            "makes"
+          ],
+          "prompt": "Complete: 'He owned up yesterday: he ___ a mistake the week before.'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Pass on = transmitir, passar adiante.",
+          "options": [
+            "apagar um recado",
+            "passar um recado adiante",
+            "escrever um recado novo"
+          ],
+          "prompt": "O que significa 'pass on a message'?"
+        },
+        {
+          "answer": 0,
+          "audio": "She rejected the story.",
+          "explanation": "Rejected = rejeitou.",
+          "options": [
+            "Ela rejeitou a história.",
+            "Ela verificou a história.",
+            "Ela inventou a história."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Are moving vira were moving; next month vira the next month.",
+          "options": [
+            "They said we are move yesterday.",
+            "They told that moving next month.",
+            "They said they were moving the next month."
+          ],
+          "prompt": "Qual frase relata corretamente 'We are moving next month'?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can you pass on this message to your partner, please? She needs it today.",
+          "pt": "Você pode passar este recado para sua parceira, por favor? Ela precisa dele hoje."
+        },
+        {
+          "en": "He owned up to his mistake and did not refuse to help fix it.",
+          "pt": "Ele admitiu o erro dele e não se recusou a ajudar a corrigi-lo."
+        },
+        {
+          "en": "She rejected the story that same day and said it was unlikely to be true.",
+          "pt": "Ela rejeitou a história naquele mesmo dia e disse que era improvável que fosse verdade."
+        },
+        {
+          "en": "I ask myself if Tom and Maya will come along on the day trip this Saturday.",
+          "pt": "Pergunto-me se o Tom e a Maya vão junto no passeio de um dia neste sábado."
+        },
+        {
+          "en": "They quarreled about the schedule, but when they had to describe the problem to Ms. Carter, they finally agreed.",
+          "pt": "Eles discutiram sobre a agenda, mas quando tiveram que descrever o problema para a Ms. Carter, finalmente concordaram."
+        }
+      ],
+      "focus": "chat, quarrel, declaration, pass on",
+      "theory": [
+        "Na hora do café, o chat (bate-papo) esquenta: alguém ouviu que o escritório vai mudar de prédio, outro jura que houve um conflict (conflito) com um cliente. Relatar bem é separar fato de fofoca: Maya said the office would move, but nobody double-checked it. (A Maya disse que o escritório mudaria, mas ninguém conferiu.)",
+        "Verbos que enriquecem o relato: own up (admitir o erro), reject (rejeitar), mention (mencionar), double-check (conferir duas vezes) — e heads-up (aviso) para alertar alguém. He owned up: he had made a mistake. (Ele admitiu: tinha cometido um erro.) Repare no past perfect: o erro veio antes da admissão.",
+        "Pass on é passar adiante um recado: Can you pass on this message to Ana? E ask yourself é perguntar-se: I ask myself if the story is true. Relatar com precisão — nem mais, nem menos que o exact (exato) que foi dito, word for word (palavra por palavra) — é uma habilidade de ouro no trabalho."
+      ],
+      "tip": {
+        "text": "Reject (rejeitar) combina com uma história, ideia ou proposta: He rejected the story. E own up costuma vir com to: She owned up to her mistake. (Ela admitiu o erro dela.) E quarrel é discutir/brigar por algo pequeno: They quarreled about the schedule.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Fofoca de escritório (com cuidado)"
+    }
+  ],
+  "number": 43,
+  "section": "B1",
+  "subtitle": "Reported speech: passar recados sem perder o sentido",
+  "title": "Ele disse que…",
+  "vocab": [
+    {
+      "en": "gossip",
+      "exampleEn": "Office gossip can hurt people.",
+      "examplePt": "A fofoca de escritório pode machucar pessoas.",
+      "ipa": "/ˈɡɑsəp/",
+      "lesson": 1,
+      "pos": "substantivo/verbo",
+      "pt": "fofoca; fofocar"
+    },
+    {
+      "en": "spread",
+      "exampleEn": "Stories spread fast in an office.",
+      "examplePt": "Histórias se espalham rápido num escritório.",
+      "ipa": "/spred/",
+      "lesson": 1,
+      "note": "passado: spread",
+      "pos": "verbo",
+      "pt": "espalhar(-se)"
+    },
+    {
+      "en": "whisper",
+      "exampleEn": "Please don't whisper in class.",
+      "examplePt": "Por favor, não sussurre na aula.",
+      "ipa": "/ˈwɪspər/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "sussurrar"
+    },
+    {
+      "en": "break the news",
+      "exampleEn": "Ms. Carter broke the news yesterday.",
+      "examplePt": "A Ms. Carter deu a notícia ontem.",
+      "ipa": "/breɪk ðə nuz/",
+      "lesson": 1,
+      "note": "passado: broke the news",
+      "pos": "expressão",
+      "pt": "dar a notícia"
+    },
+    {
+      "en": "mention",
+      "exampleEn": "Did she mention the meeting?",
+      "examplePt": "Ela mencionou a reunião?",
+      "ipa": "/ˈmenʃən/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "mencionar"
+    },
+    {
+      "en": "double-check",
+      "exampleEn": "Please double-check the information first.",
+      "examplePt": "Por favor, confira a informação duas vezes primeiro.",
+      "ipa": "/ˌdʌbəl ˈtʃek/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "conferir duas vezes"
+    },
+    {
+      "en": "reject",
+      "exampleEn": "He rejected the story.",
+      "examplePt": "Ele rejeitou a história.",
+      "ipa": "/rɪˈdʒekt/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "rejeitar"
+    },
+    {
+      "en": "own up",
+      "exampleEn": "She owned up to her mistake.",
+      "examplePt": "Ela admitiu o erro dela.",
+      "ipa": "/oʊn ʌp/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "admitir (o erro)"
+    },
+    {
+      "en": "heads-up",
+      "exampleEn": "Thanks for the heads-up about the traffic.",
+      "examplePt": "Obrigado pelo aviso sobre o trânsito.",
+      "ipa": "/ˌhedz ˈʌp/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "aviso (antecipado)"
+    },
+    {
+      "en": "inform",
+      "exampleEn": "Please inform the team about the change.",
+      "examplePt": "Por favor, informe a equipe sobre a mudança.",
+      "ipa": "/ɪnˈfɔrm/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "informar"
+    },
+    {
+      "en": "it is said",
+      "exampleEn": "It is said that the train is late.",
+      "examplePt": "Diz-se que o trem está atrasado.",
+      "ipa": "/ɪt ɪz sed/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "diz-se que"
+    },
+    {
+      "en": "origin",
+      "exampleEn": "What is the origin of this story?",
+      "examplePt": "Qual é a origem desta história?",
+      "ipa": "/ˈɔrədʒɪn/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "origem"
+    },
+    {
+      "en": "trustworthy",
+      "exampleEn": "Tom is a trustworthy friend.",
+      "examplePt": "O Tom é um amigo confiável.",
+      "ipa": "/ˈtrʌstˌwɜrði/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "confiável"
+    },
+    {
+      "en": "false",
+      "exampleEn": "That story is false.",
+      "examplePt": "Aquela história é falsa.",
+      "ipa": "/fɔls/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "falso"
+    },
+    {
+      "en": "lie",
+      "exampleEn": "That was a lie, not a mistake.",
+      "examplePt": "Aquilo foi uma mentira, não um erro.",
+      "ipa": "/laɪ/",
+      "lesson": 2,
+      "pos": "substantivo/verbo",
+      "pt": "mentira; mentir"
+    },
+    {
+      "en": "private",
+      "exampleEn": "This message is private.",
+      "examplePt": "Esta mensagem é privada.",
+      "ipa": "/ˈpraɪvət/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "privado; particular"
+    },
+    {
+      "en": "forward",
+      "exampleEn": "Forward this email to the team.",
+      "examplePt": "Encaminhe este e-mail para a equipe.",
+      "ipa": "/ˈfɔrwərd/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "encaminhar"
+    },
+    {
+      "en": "text",
+      "exampleEn": "Text me when you arrive.",
+      "examplePt": "Me mande uma mensagem quando chegar.",
+      "ipa": "/tekst/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "enviar mensagem de texto"
+    },
+    {
+      "en": "voicemail",
+      "exampleEn": "She left a voicemail for Ana.",
+      "examplePt": "Ela deixou um correio de voz para a Ana.",
+      "ipa": "/ˈvɔɪsˌmeɪl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "correio de voz"
+    },
+    {
+      "en": "memo",
+      "exampleEn": "The memo is on your desk.",
+      "examplePt": "O recado interno está na sua mesa.",
+      "ipa": "/ˈmemoʊ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "recado interno; memorando"
+    },
+    {
+      "en": "chat",
+      "exampleEn": "We had a nice chat at lunch.",
+      "examplePt": "Tivemos um bate-papo gostoso no almoço.",
+      "ipa": "/tʃæt/",
+      "lesson": 3,
+      "pos": "substantivo/verbo",
+      "pt": "bate-papo; conversar"
+    },
+    {
+      "en": "discussion",
+      "exampleEn": "The discussion lasted an hour.",
+      "examplePt": "A discussão durou uma hora.",
+      "ipa": "/dɪˈskʌʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "discussão; conversa"
+    },
+    {
+      "en": "quarrel",
+      "exampleEn": "They quarreled about money.",
+      "examplePt": "Eles discutiram sobre dinheiro.",
+      "ipa": "/ˈkwɔrəl/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "discutir; brigar"
+    },
+    {
+      "en": "conflict",
+      "exampleEn": "There was a conflict at work yesterday.",
+      "examplePt": "Houve um conflito no trabalho ontem.",
+      "ipa": "/ˈkɑnflɪkt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "conflito"
+    },
+    {
+      "en": "accept",
+      "exampleEn": "She accepted the new job.",
+      "examplePt": "Ela aceitou o novo trabalho.",
+      "ipa": "/əkˈsept/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "aceitar"
+    },
+    {
+      "en": "declaration",
+      "exampleEn": "The company made a short declaration about the change.",
+      "examplePt": "A empresa fez uma declaração curta sobre a mudança.",
+      "ipa": "/ˌdekləˈreɪʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "declaração"
+    },
+    {
+      "en": "word for word",
+      "exampleEn": "Tell me her words, word for word.",
+      "examplePt": "Me diga as palavras dela, palavra por palavra.",
+      "ipa": "/wɜrd fɔr wɜrd/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "palavra por palavra"
+    },
+    {
+      "en": "exact",
+      "exampleEn": "What were her exact words?",
+      "examplePt": "Quais foram as palavras exatas dela?",
+      "ipa": "/ɪɡˈzækt/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "exato"
+    },
+    {
+      "en": "in detail",
+      "exampleEn": "She explained the plan in detail.",
+      "examplePt": "Ela explicou o plano em detalhe.",
+      "ipa": "/ɪn dɪˈteɪl/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "em detalhe"
+    },
+    {
+      "en": "pass on",
+      "exampleEn": "Can you pass on this message?",
+      "examplePt": "Você pode passar este recado adiante?",
+      "ipa": "/pæs ɑn/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "passar adiante (recado)"
+    },
+    {
+      "en": "ask yourself",
+      "exampleEn": "I ask myself if the story is true.",
+      "examplePt": "Pergunto-me se a história é verdade.",
+      "ipa": "/æsk jɔrˈself/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "perguntar-se"
+    }
+  ]
+}
