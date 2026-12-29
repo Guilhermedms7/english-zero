@@ -47,9 +47,9 @@ body { @apply antialiased font-sans; background: var(--ez-bg); color: var(--ez-t
 /* Slider (velocidade do áudio): trilho arredondado + thumb grande apertável */
 input[type='range'] { -webkit-appearance: none; appearance: none; height: 14px; border-radius: 999px; background: #dde5ef; outline: none; cursor: pointer; }
 .dark input[type='range'] { background: #2a3a52; }
-input[type='range']::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 30px; height: 30px; border-radius: 999px; background: #6366f1; border: 3px solid #fff; box-shadow: 0 3px 0 0 #312e81; cursor: grab; transition: transform .1s; }
+input[type='range']::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 30px; height: 30px; border-radius: 999px; background: #4f46e5; border: 3px solid #fff; box-shadow: 0 3px 0 0 #312e81; cursor: grab; transition: transform .1s; }
 input[type='range']::-webkit-slider-thumb:active { cursor: grabbing; transform: translateY(2px); box-shadow: 0 1px 0 0 #312e81; }
-input[type='range']::-moz-range-thumb { width: 26px; height: 26px; border-radius: 999px; background: #6366f1; border: 3px solid #fff; box-shadow: 0 3px 0 0 #312e81; cursor: grab; }
+input[type='range']::-moz-range-thumb { width: 26px; height: 26px; border-radius: 999px; background: #4f46e5; border: 3px solid #fff; box-shadow: 0 3px 0 0 #312e81; cursor: grab; }
 input[type='range']::-moz-range-track { height: 14px; border-radius: 999px; background: #dde5ef; }
 .dark input[type='range']::-moz-range-track { background: #2a3a52; }
 input[type='range']:focus-visible { outline: 3px solid #818cf8; outline-offset: 3px; }
@@ -60,7 +60,7 @@ input[type='range']:focus-visible { outline: 3px solid #818cf8; outline-offset: 
 :root {
   --ez-bg: #f4f6fb; --ez-surface: #ffffff; --ez-surface-2: #eef1f7;
   --ez-border: rgb(15 17 23 / .12); --ez-text: #101218; --ez-muted: #454c5c;
-  --ez-accent: #4f46e5; --ez-accent-hover: #4338ca; --ez-accent-soft: rgb(99 102 241 / .1);
+  --ez-accent: #4f46e5; --ez-accent-hover: #6366f1; --ez-accent-soft: rgb(99 102 241 / .1);
   --ez-accent-light: #4338ca; --ez-icon: #4b5563; --ez-label: #1f2430;
   --ez-track: #e3e6ec; --ez-inner: #eef1f7; --ez-sidebar: #ffffff;
   --ez-hero-from: #ffffff; --ez-hero-to: #f7f8fc; --ez-expanded: #f7f8fc; --ez-inner-box: #ffffff;
@@ -68,7 +68,7 @@ input[type='range']:focus-visible { outline: 3px solid #818cf8; outline-offset: 
 .dark {
   --ez-bg: #0b0d13; --ez-surface: #151926; --ez-surface-2: #181d2b;
   --ez-border: rgb(255 255 255 / .09); --ez-text: #ffffff; --ez-muted: #b6bcc9;
-  --ez-accent: #6366f1; --ez-accent-hover: #818cf8; --ez-accent-soft: rgb(99 102 241 / .15);
+  --ez-accent: #4f46e5; --ez-accent-hover: #6366f1; --ez-accent-soft: rgb(99 102 241 / .15);
   --ez-accent-light: #a5b4fc; --ez-icon: #d7dce6; --ez-label: #ffffff;
   --ez-track: #232936; --ez-inner: #0f131d; --ez-sidebar: #0f121b;
   --ez-hero-from: #181d2b; --ez-hero-to: #151926; --ez-expanded: #10141f; --ez-inner-box: #0f131d;
@@ -110,6 +110,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ez-accent); out
 .ez-btn-dark:hover { border-color: var(--ez-accent); }
 .dark .ez-btn-dark { background: #262b38; }
 .ez-btn-quiet { background: transparent; }
+/* Receita da referência: secundário neutro escuro, borda sutil, texto claro */
+.dark .ez-btn-quiet, .dark .ez-btn-dark, .dark .btn-soft { background: rgb(255 255 255 / .03); border: 1px solid rgb(255 255 255 / .12); color: #e2e8f0; }
+.dark .ez-btn-quiet:hover, .dark .ez-btn-dark:hover, .dark .btn-soft:hover { background: #10141f; border-color: rgb(129 140 248 / .25); }
 
 /* Tema claro: mesmo acabamento editorial — cartões brancos com sombra suave,
    sidebar branca, pílulas claras (ofensiva em âmbar suave). */
@@ -125,4 +128,4 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ez-accent); out
 .ez-hero { background: linear-gradient(135deg, var(--ez-hero-from), var(--ez-hero-to)); }
 .ez-expanded { background: var(--ez-expanded); }
 .ez-inner-box { background: var(--ez-inner-box); }
-.dark .ez-seal, .dark .ez-current-seal, .dark .ez-nav-badge { box-shadow: inset 0 0 0 1px rgb(129 140 248 / .25); }
+.ez-seal, .ez-current-seal, .ez-nav-badge { box-shadow: inset 0 0 0 1px rgb(129 140 248 / .25); }

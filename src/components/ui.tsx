@@ -19,7 +19,7 @@ export function AudioBtn({ text, sequence, slow = false, label }: { text?: strin
         if (sequence) speakSequence(sequence, opts);
         else if (text) speak(text, opts);
       }}
-      className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-grape-500 text-white shadow-[0_3px_0_0_#3730a3] transition hover:bg-grape-400 active:translate-y-0.5 active:shadow-none"
+      className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-grape-600 hover:bg-grape-500 text-white shadow-[0_3px_0_0_#3730a3] transition  active:translate-y-0.5 active:shadow-none"
     >
       {slow ? <Turtle size={17} /> : <Volume2 size={17} />}
     </button>

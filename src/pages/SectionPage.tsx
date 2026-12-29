@@ -140,7 +140,7 @@ export default function SectionPage() {
           done
             ? 'bg-emerald-500 text-white'
             : current
-              ? 'bg-grape-500 text-white shadow-[0_3px_0_0_#3730a3]'
+              ? 'bg-grape-600 hover:bg-grape-500 text-white shadow-[0_3px_0_0_#3730a3]'
               : unlocked
                 ? 'bg-grape-100 text-grape-600 dark:bg-grape-500/15 dark:text-grape-200'
                 : 'bg-ink-100 text-ink-400 dark:bg-ink-800 dark:text-ink-500'
@@ -214,7 +214,7 @@ export default function SectionPage() {
               state.done
                 ? 'bg-emerald-500 text-white'
                 : state.current
-                  ? 'bg-grape-500 text-white shadow-[0_4px_0_0_#3730a3]'
+                  ? 'bg-grape-600 hover:bg-grape-500 text-white shadow-[0_4px_0_0_#3730a3]'
                   : state.unlocked
                     ? 'bg-grape-100 text-grape-700 dark:bg-grape-500/20 dark:text-grape-200'
                     : 'bg-ink-100 text-ink-400 dark:bg-ink-800 dark:text-ink-500'
@@ -343,7 +343,7 @@ export default function SectionPage() {
                 onClick={() => setFilter(item.id)}
                 className={`rounded-full px-4 py-2.5 text-sm font-semibold transition ${
                   filter === item.id
-                    ? 'bg-grape-500 text-white shadow-[0_3px_0_0_#3730a3]'
+                    ? 'bg-grape-600 hover:bg-grape-500 text-white shadow-[0_3px_0_0_#3730a3]'
                     : 'border border-[var(--ez-border)] bg-[var(--ez-surface)] text-[var(--ez-muted)] hover:border-grape-400 hover:text-grape-600 dark:hover:text-grape-300'
                 }`}
               >
