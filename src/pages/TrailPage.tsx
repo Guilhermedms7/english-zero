@@ -35,12 +35,13 @@ export default function TrailPage() {
   const next = nextStep(progress);
 
   return (
-    <div className="mx-auto max-w-2xl px-4 pb-28">
-      <header className="relative overflow-hidden rounded-[2rem] bg-grape-600 px-6 py-7 text-white shadow-[0_6px_0_0_#4c1d95]">
-        <div className="absolute -right-8 -top-10 select-none text-[9rem] opacity-10 floaty" aria-hidden>🇺🇸</div>
+    <div className="mx-auto max-w-3xl px-4 pb-28">
+      <header className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-ink-900 via-[#2a1a5e] to-grape-700 px-6 py-7 text-white shadow-[0_6px_0_0_#101b2e] sm:px-8">
+        <div className="pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full border-[2.5rem] border-white/[0.07]" aria-hidden />
+        <div className="pointer-events-none absolute -bottom-24 right-32 h-48 w-48 rounded-full bg-coral-500/15" aria-hidden />
         <p className="chip bg-white/25 text-white">Do zero ao B2 · teoria em português</p>
         <h1 className="mt-3 font-display text-4xl font-black leading-none">english-zero</h1>
-        <p className="mt-2 max-w-md font-semibold text-grape-100">
+        <p className="mt-2 max-w-md font-semibold text-white/85">
           {STATS.modules} módulos, {STATS.lessons} lições e {STATS.vocab} palavras com áudio —
           sem ser cobrado por nada que ainda não foi ensinado.
         </p>
@@ -54,9 +55,12 @@ export default function TrailPage() {
           <span className="text-xs font-extrabold">{doneLessons}/{STATS.lessons} lições</span>
         </div>
         {next && (
-          <Link to={next.to} className="btn mt-5 w-full bg-coral-500 text-white shadow-[0_4px_0_0_#b21e36] hover:bg-coral-400 active:translate-y-1 active:shadow-none">
-            <Play size={18} fill="currentColor" /> Continuar de onde parei
-            <span className="hidden font-semibold normal-case tracking-normal opacity-90 sm:inline">· {next.label}</span>
+          <Link to={next.to} className="btn mt-5 w-full !justify-start bg-coral-500 px-6 py-4 text-left text-white shadow-[0_4px_0_0_#b21e36] hover:bg-coral-400 active:translate-y-1 active:shadow-none">
+            <Play size={22} fill="currentColor" className="shrink-0" />
+            <span className="min-w-0">
+              <span className="block text-base leading-tight">Continuar de onde parei</span>
+              <span className="block truncate text-xs font-bold normal-case tracking-normal text-white/85">{next.label}</span>
+            </span>
           </Link>
         )}
       </header>
