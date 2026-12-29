@@ -94,9 +94,9 @@ export default function TrailPage() {
                     <article key={s.id} className="ez-card flex items-center justify-between gap-4 px-6 py-5">
                       <div className="min-w-0">
                         <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                          <span className="ez-seal">Seção {s.num} · {s.id}</span>
+                          <span className="ez-section-label">Seção {s.num} · {s.id}</span>
                           <span className="inline-flex items-center gap-1.5 text-xs text-[var(--ez-muted)]">
-                            <Lock size={13} aria-hidden /> Bloqueada
+                            <Lock size={13} strokeWidth={1.7} aria-hidden /> Bloqueada
                           </span>
                         </p>
                         <h3 className="mt-2 font-semibold text-[var(--ez-text)]">{s.title}</h3>
@@ -105,7 +105,7 @@ export default function TrailPage() {
                         </p>
                       </div>
                       <Link to={sectionPath(s.id)} className="ez-btn-quiet ez-btn-sm shrink-0">
-                        Prévia <ArrowRight size={15} aria-hidden />
+                        Prévia <ArrowRight size={15} strokeWidth={1.7} aria-hidden />
                       </Link>
                     </article>
                   );
@@ -115,16 +115,13 @@ export default function TrailPage() {
                   <article key={s.id} className="ez-card p-6">
                     <div className="flex items-start justify-between gap-4">
                       <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                        <span className="ez-seal">Seção {s.num} · {s.id}</span>
+                        <span className="ez-section-label">Seção {s.num} · {s.id}</span>
                         {isCurrent && (
-                          <span className="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-500">
-                            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden />
-                            Você está aqui
-                          </span>
+                          <span className="ez-current-seal">Você está aqui</span>
                         )}
                         {p.complete && (
                           <span className="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-500">
-                            <Check size={14} aria-hidden /> Seção concluída
+                            <Check size={14} strokeWidth={1.7} aria-hidden /> Seção concluída
                           </span>
                         )}
                       </p>
@@ -144,7 +141,7 @@ export default function TrailPage() {
                         <Link to={step.to} className="ez-btn-dark ez-btn-sm">Continuar</Link>
                       )}
                       <Link to={sectionPath(s.id)} className="ez-btn-quiet ez-btn-sm">
-                        Abrir seção <ArrowRight size={15} aria-hidden />
+                        Abrir seção <ArrowRight size={15} strokeWidth={1.7} aria-hidden />
                       </Link>
                     </div>
                   </article>
@@ -177,7 +174,7 @@ export default function TrailPage() {
               ].map(({ to, label }) => (
                 <li key={to} className="border-t border-[var(--ez-border)] first:border-t-0">
                   <Link to={to} className="ez-row-link">
-                    {label} <ArrowRight size={15} aria-hidden />
+                    {label} <ArrowRight size={15} strokeWidth={1.7} aria-hidden />
                   </Link>
                 </li>
               ))}
@@ -244,7 +241,7 @@ function QuickReview() {
       <div className="flex items-center justify-between gap-3">
         <h2 className="text-base font-semibold text-[var(--ez-text)]">Revisão rápida</h2>
         <Link to="/flashcards" className="ez-link inline-flex items-center gap-1 text-sm">
-          Ver deck <ArrowRight size={14} aria-hidden />
+          Ver deck <ArrowRight size={14} strokeWidth={1.7} aria-hidden />
         </Link>
       </div>
 
@@ -262,7 +259,7 @@ function QuickReview() {
             Revisão do dia completa — volte amanhã para os próximos vencimentos.
           </p>
           <Link to="/flashcards" className="ez-link mt-3 inline-flex items-center gap-1.5 text-sm">
-            <RotateCcw size={14} aria-hidden /> Praticar tudo nos flashcards
+            <RotateCcw size={14} strokeWidth={1.7} aria-hidden /> Praticar tudo nos flashcards
           </Link>
         </>
       ) : !card ? (
@@ -294,7 +291,7 @@ function QuickReview() {
             <button type="button" aria-label={`Ouvir ${card.en}`}
               className="absolute right-3 top-3 rounded-full p-2 text-[var(--ez-muted)] transition-colors hover:text-[var(--ez-accent)]"
               onClick={() => speak(card.en, { voice: progress.settings.voice, rate: progress.settings.rate })}>
-              <Volume2 size={17} aria-hidden />
+              <Volume2 size={17} strokeWidth={1.6} aria-hidden />
             </button>
           </div>
 
@@ -317,11 +314,11 @@ function QuickReview() {
 
           <div className="mt-4 flex items-center justify-between gap-3">
             <span className="inline-flex items-center gap-1.5 text-xs tabular-nums text-[var(--ez-muted)]">
-              <Layers size={13} aria-hidden /> {pos + 1} de {queue.length}
+              <Layers size={13} strokeWidth={1.7} aria-hidden /> {pos + 1} de {queue.length}
             </span>
             <button type="button" onClick={nextCard} disabled={!grade}
               className="ez-btn-quiet ez-btn-sm disabled:cursor-not-allowed disabled:opacity-40">
-              Próximo <ArrowRight size={15} aria-hidden />
+              Próximo <ArrowRight size={15} strokeWidth={1.7} aria-hidden />
             </button>
           </div>
         </>

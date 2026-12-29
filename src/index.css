@@ -63,21 +63,25 @@ input[type='range']:focus-visible { outline: 3px solid #b07dff; outline-offset: 
   --ez-bg: #f4f6fb; --ez-surface: #ffffff; --ez-surface-2: #eef1f7;
   --ez-border: rgb(15 17 23 / .1); --ez-text: #14161c; --ez-muted: #5b6270;
   --ez-accent: #4f46e5; --ez-accent-hover: #4338ca; --ez-accent-soft: rgb(99 102 241 / .1);
+  --ez-accent-light: #4f46e5; --ez-icon: #6b7280; --ez-label: #374151;
   --ez-track: #e3e6ec; --ez-inner: #eef1f7;
 }
 .dark {
   --ez-bg: #0f1117; --ez-surface: #181b24; --ez-surface-2: #1c202b;
   --ez-border: rgb(255 255 255 / .08); --ez-text: #f3f4f6; --ez-muted: #9ca3af;
   --ez-accent: #6366f1; --ez-accent-hover: #7c7ff5; --ez-accent-soft: rgb(99 102 241 / .16);
+  --ez-accent-light: #a5b4fc; --ez-icon: #c3c9d4; --ez-label: #e5e7eb;
   --ez-track: #262b38; --ez-inner: #10131b;
 }
 .ez-card { border-radius: 16px; background: var(--ez-surface); border: 1px solid var(--ez-border); }
 .ez-sidebar { background: var(--ez-surface); border-right: 1px solid var(--ez-border); }
 .ez-topbar { background: color-mix(in srgb, var(--ez-bg) 88%, transparent); border-bottom: 1px solid var(--ez-border); backdrop-filter: blur(8px); }
 .ez-bottombar { background: color-mix(in srgb, var(--ez-surface) 94%, transparent); border-top: 1px solid var(--ez-border); backdrop-filter: blur(8px); }
-.ez-logo { @apply inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] text-sm font-extrabold text-white; background: linear-gradient(135deg, #7c3aed, #6366f1); }
 .ez-nav-item { @apply relative flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-[15px] transition-colors; color: var(--ez-muted); }
 .ez-nav-item:hover { background: var(--ez-surface-2); color: var(--ez-text); }
+.ez-nav-item svg { color: var(--ez-icon); }
+.ez-nav-item:hover svg { color: var(--ez-text); }
+.ez-nav-active svg { color: var(--ez-accent-light); }
 .ez-nav-active { background: var(--ez-accent-soft); color: var(--ez-text); font-weight: 600; }
 .ez-nav-active::before { content: ''; position: absolute; left: -12px; top: 20%; height: 60%; width: 3px; border-radius: 999px; background: var(--ez-accent); }
 .ez-btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 text-base font-semibold text-white transition-colors; background: var(--ez-accent); }
@@ -94,9 +98,14 @@ input[type='range']:focus-visible { outline: 3px solid #b07dff; outline-offset: 
 a:focus-visible, button:focus-visible { outline: 2px solid var(--ez-accent); outline-offset: 2px; border-radius: 6px; }
 
 .ez-nav-group { @apply px-3.5 pb-1.5 text-[11px] font-semibold uppercase tracking-widest; color: var(--ez-muted); }
-.ez-nav-badge { @apply ml-auto inline-flex min-w-6 items-center justify-center rounded-md px-1.5 py-0.5 text-xs font-semibold tabular-nums; background: var(--ez-accent-soft); color: var(--ez-accent); }
+.ez-nav-badge { @apply ml-auto inline-flex min-w-6 items-center justify-center rounded-md px-1.5 py-0.5 text-xs font-semibold tabular-nums; background: var(--ez-accent-soft); color: var(--ez-accent-light); }
 .ez-pill { @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px]; border: 1px solid var(--ez-border); background: var(--ez-surface); }
-.ez-seal { @apply inline-flex items-center rounded-md px-2 py-1 text-[11px] font-semibold uppercase tracking-wider; background: var(--ez-accent-soft); color: var(--ez-accent); }
+.ez-seal { @apply inline-flex items-center rounded-md px-2 py-1 text-[11px] font-semibold uppercase tracking-wider; background: var(--ez-accent-soft); color: var(--ez-accent-light); }
+/* Rótulo de seção neutro (branco/cinza claro no escuro) + selo atual em roxo claro suave */
+.ez-section-label { @apply text-[11px] font-semibold uppercase tracking-wider; color: var(--ez-label); }
+.ez-current-seal { @apply inline-flex items-center rounded-md px-2 py-1 text-[11px] font-semibold; background: var(--ez-accent-soft); color: var(--ez-accent-light); }
+/* Ícones leves da home/sidebar: traço fino e cor clara, sem peso nem apagamento */
+.ez-card svg, .ez-pill svg, .ez-bottombar svg { stroke-width: 1.7; }
 .ez-btn-dark { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-base font-semibold transition-colors; background: var(--ez-surface-2); color: var(--ez-text); border: 1px solid var(--ez-border); }
 .ez-btn-dark:hover { border-color: var(--ez-accent); }
 .dark .ez-btn-dark { background: #262b38; }
