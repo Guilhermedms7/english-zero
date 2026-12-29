@@ -31,11 +31,12 @@ beforeEach(() => localStorage.clear());
 afterEach(() => cleanup());
 
 describe('diagnóstico, desbloqueio e painel', () => {
-  it('tela inicial mostra progresso de palavras e índice de módulos', async () => {
+  it('tela inicial mostra hero, seções do curso e meta diária', async () => {
     renderAt('/');
-    expect(await screen.findByText('Hello! Welcome!')).toBeInTheDocument();
-    expect(screen.getByText(/de 3\.098 palavras/)).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: /Seção 1 · A1/ })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'english-zero' })).toBeInTheDocument();
+    expect(screen.getByText(/0\/291 lições/)).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Seções do curso' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Meta diária' })).toBeInTheDocument();
   });
 
   it('diagnóstico responde 20 questões e sugere começar do A1 sem acertos', () => {
