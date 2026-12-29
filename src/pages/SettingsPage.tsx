@@ -36,7 +36,7 @@ export default function SettingsPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-sky2-600"><ArrowLeft size={16} /> Trilha</Link>
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-grape-600"><ArrowLeft size={16} /> Trilha</Link>
       <h1 className="mt-3 font-display text-4xl font-black">Configurações</h1>
       <p className="mt-2 text-ink-500 dark:text-ink-300">Tudo fica salvo neste navegador (localStorage). Faça backup de vez em quando.</p>
 
@@ -119,7 +119,7 @@ export default function SettingsPage() {
           <Link to="/diagnostico" className="btn-soft">Fazer diagnóstico</Link>
         </div>
 
-        {msg && <p className="rounded-2xl bg-honey-100 p-4 font-semibold text-ink-800">{msg}</p>}
+        {msg && <p className="rounded-2xl border border-grape-300 bg-grape-100 p-4 font-semibold text-ink-800 dark:border-grape-700 dark:bg-grape-700/20 dark:text-ink-100">{msg}</p>}
       </div>
     </div>
   );

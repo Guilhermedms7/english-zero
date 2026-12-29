@@ -114,7 +114,7 @@ export default function SectionPage() {
         </div>
         <p className="mt-3 text-xs font-bold text-white/80">{mod.vocabCount} palavras novas · {mod.subtitle}</p>
         {!unlocked && (
-          <Link to={`/desbloquear-modulo/${mod.id}`} className="btn mt-4 w-full bg-honey-400 text-ink-900 shadow-[0_4px_0_0_#b45309] hover:bg-honey-300 active:translate-y-1 active:shadow-none">
+          <Link to={`/desbloquear-modulo/${mod.id}`} className="btn-primary mt-4 w-full">
             <Lock size={15} /> Fazer teste para desbloquear este módulo
           </Link>
         )}
@@ -237,7 +237,7 @@ export default function SectionPage() {
       </header>
 
       {section !== 'A1' && !progress.sectionUnlocks.includes(section) && !progress.settings.unlockAll && p.done === 0 && (
-        <div className="mt-5 rounded-[1.75rem] border-2 border-b-4 border-honey-300 bg-honey-100 p-5 text-center dark:border-honey-500/40 dark:bg-honey-500/10">
+        <div className="mt-5 rounded-[1.75rem] border-2 border-b-4 border-grape-300 bg-grape-100 dark:border-grape-700 dark:bg-grape-700/20 p-5 text-center ">
           <p className="text-sm font-semibold">
             <strong>Seção ainda bloqueada?</strong> Você pode ver todos os módulos no mapa abaixo.
             Para abrir as lições direto, faça a prova do nível anterior (20 questões, nota mínima de 75% — até 5 erros).
