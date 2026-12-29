@@ -54,8 +54,9 @@ describe('diagnóstico, desbloqueio e painel', () => {
   it('módulo bloqueado continua visível e oferece teste para desbloquear', () => {
     renderAt('/trilha/a2');
     expect(screen.getByText(/Fazer prova para desbloquear o A2/)).toBeInTheDocument();
-    fireEvent.click(screen.getAllByRole('button', { name: /bloqueado/ })[0]);
-    expect(screen.getByRole('link', { name: /Fazer teste para desbloquear este módulo/ })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Bloqueados/ }));
+    expect(screen.getByRole('link', { name: /Fazer teste para desbloquear este módulo/ }))
+      .toHaveAttribute('href', '/desbloquear-modulo/m21');
   });
 
   it('prova de módulo mostra critérios antes de começar (20 questões, 75%, máx. 5 erros)', async () => {

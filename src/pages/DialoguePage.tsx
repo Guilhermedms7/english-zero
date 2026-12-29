@@ -71,7 +71,7 @@ export default function DialoguePage() {
               <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-grape-300 bg-grape-100 dark:border-grape-700 dark:bg-grape-700/30 text-2xl " aria-hidden>
                 {AVATARS[line.speaker] ?? '🗣️'}
               </span>
-              <div className={`max-w-[80%] rounded-3xl p-4 ${isAna ? 'rounded-tr-md border-2 border-grape-700 bg-grape-600 text-white shadow-[0_3px_0_0_#4c1d95]' : 'card rounded-tl-md'}`}>
+              <div className={`max-w-[80%] rounded-3xl p-4 ${isAna ? 'rounded-tr-md border-2 border-grape-700 bg-grape-600 text-white shadow-[0_3px_0_0_#312e81]' : 'card rounded-tl-md'}`}>
                 <p className={`text-xs font-extrabold uppercase tracking-wide ${isAna ? 'text-grape-200' : 'text-grape-600 dark:text-grape-300'}`}>{line.speaker}</p>
                 <p className="mt-1 font-bold leading-relaxed">{line.en}</p>
                 <div className="mt-2 flex items-center gap-3">
@@ -137,7 +137,7 @@ export default function DialoguePage() {
       )}
 
       {!allRevealed && (
-        <div className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-ink-200 bg-[#f1f0fb]/95 backdrop-blur dark:border-ink-800 dark:bg-ink-950/95">
+        <div className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-ink-200 bg-[#eef2ff]/95 backdrop-blur dark:border-ink-800 dark:bg-ink-950/95">
           <div className="mx-auto max-w-2xl px-4 py-4">
             <button type="button" className="btn-primary w-full py-4 text-base" onClick={() => setRevealed(revealed + 1)}>
               Próxima fala <ArrowRight size={18} strokeWidth={3} />
