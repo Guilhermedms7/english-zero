@@ -76,10 +76,10 @@ export default function LessonPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-24 pt-6">
-      <Link to={`/trilha/${mod.section.toLowerCase()}`} className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
+      <Link to={`/trilha/${mod.section.toLowerCase()}`} className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-sky2-600">
         <ArrowLeft size={16} /> Seção {mod.section} · Módulo {mod.number}
       </Link>
-      <h1 className="mt-3 font-display text-3xl font-extrabold">{lesson.title}</h1>
+      <h1 className="mt-3 font-display text-3xl font-black">{lesson.title}</h1>
       <p className="mt-1 text-ink-500 dark:text-ink-300">{lesson.focus}</p>
       <div className="mt-5 flex items-center gap-3">
         <div className="flex-1"><ProgressBar value={stepIdx} max={steps.length - 1} /></div>
@@ -90,14 +90,14 @@ export default function LessonPage() {
         {step.kind === 'theory' && (
           <div className="pop space-y-4">
             {lesson.theory.map((p, i) => <p key={i} className="leading-relaxed">{p}</p>)}
-            <div className="rounded-2xl bg-honey-100 p-4 text-ink-800">
+            <div className="rounded-2xl border-2 border-honey-200 bg-honey-100 p-4 text-ink-800 dark:border-honey-500/30 dark:bg-honey-500/10 dark:text-ink-100">
               <p className="flex items-center gap-2 font-extrabold"><Lightbulb size={17} /> {lesson.tip.title}</p>
               <p className="mt-1 text-sm leading-relaxed">{lesson.tip.text}</p>
             </div>
             <div className="space-y-3 pt-2">
-              <h2 className="font-display text-xl font-bold">Exemplos</h2>
+              <h2 className="font-display text-xl font-black">Exemplos</h2>
               {lesson.examples.map((ex, i) => (
-                <div key={i} className="flex items-start gap-3 rounded-2xl bg-ink-50 p-4 dark:bg-ink-800">
+                <div key={i} className="flex items-start gap-3 rounded-2xl border-2 border-ink-100 bg-white p-4 dark:border-ink-800 dark:bg-ink-800/60">
                   <AudioBtn text={ex.en} />
                   <div>
                     <p className="font-bold">{ex.en}</p>
@@ -112,15 +112,15 @@ export default function LessonPage() {
 
         {step.kind === 'vocab' && (
           <div className="pop">
-            <h2 className="font-display text-2xl font-bold">Palavras novas ({vocab.length})</h2>
+            <h2 className="font-display text-2xl font-black">Palavras novas ({vocab.length})</h2>
             <p className="mt-1 text-sm text-ink-500 dark:text-ink-300">Toque no alto-falante, repita em voz alta e leia o exemplo. Elas voltam nos flashcards.</p>
             <div className="mt-5 grid gap-3 sm:grid-cols-2">
               {vocab.map((v) => (
-                <div key={v.en} className="rounded-2xl border border-ink-100 p-4 dark:border-ink-700">
+                <div key={v.en} className="rounded-2xl border-2 border-b-4 border-ink-200 p-4 dark:border-ink-700">
                   <div className="flex items-start justify-between gap-2">
                     <div>
                       <p className="text-lg font-extrabold">{v.en} <span className="text-sm font-semibold text-ink-400">{v.ipa}</span></p>
-                      <p className="text-sm"><span className="font-bold text-coral-600">{v.pt}</span> · <span className="text-ink-400">{v.pos}</span></p>
+                      <p className="text-sm"><span className="font-extrabold text-leaf-600 dark:text-leaf-300">{v.pt}</span> · <span className="text-ink-400">{v.pos}</span></p>
                     </div>
                     <AudioBtn text={v.en} />
                   </div>
@@ -151,8 +151,8 @@ export default function LessonPage() {
 
         {step.kind === 'shadowing' && shadow && (
           <div className="pop text-center">
-            <Mic className="mx-auto text-coral-500" size={36} />
-            <h2 className="mt-3 font-display text-2xl font-bold">Agora é sua voz</h2>
+            <Mic className="mx-auto text-sky2-500" size={40} />
+            <h2 className="mt-3 font-display text-2xl font-black">Agora é sua voz</h2>
             <p className="mx-auto mt-2 max-w-md text-sm text-ink-500 dark:text-ink-300">
               Ouça a frase devagar e depois no ritmo normal. Repita em voz alta imitando o ritmo —
               e, se o navegador deixar, toque em “Falar e conferir” para receber um score da sua fala.
@@ -169,12 +169,12 @@ export default function LessonPage() {
 
         {step.kind === 'done' && (
           <div className="pop text-center">
-            <PartyPopper className="mx-auto text-coral-500" size={44} />
-            <h2 className="mt-3 font-display text-3xl font-extrabold">Lição concluída!</h2>
+            <PartyPopper className="mx-auto text-honey-500" size={52} />
+            <h2 className="mt-3 font-display text-3xl font-black">Lição concluída!</h2>
             <p className="mt-2 text-ink-500 dark:text-ink-300">
               Você ganhou <strong>{xpEarned + 20} XP</strong> e desbloqueou {vocab.length} palavras nos flashcards.
             </p>
-            <div className="mx-auto mt-5 max-w-sm rounded-2xl bg-ink-50 p-4 text-left dark:bg-ink-800">
+            <div className="mx-auto mt-5 max-w-sm rounded-2xl border-2 border-leaf-200 bg-leaf-50 p-4 text-left dark:border-leaf-800 dark:bg-leaf-800/20">
               <p className="text-sm font-extrabold">Neste módulo você aprende a:</p>
               <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
                 {mod.canDo.map((c) => <li key={c}>{c}</li>)}
@@ -184,7 +184,7 @@ export default function LessonPage() {
         )}
       </div>
 
-      <div className="mt-6 flex justify-between gap-3">
+      <div className="sticky bottom-20 z-20 mt-6 flex justify-between gap-3 rounded-3xl border-2 border-ink-200 bg-white/95 p-3 shadow-card backdrop-blur dark:border-ink-800 dark:bg-ink-900/95 md:bottom-4">
         <button type="button" className="btn-soft" disabled={stepIdx === 0} onClick={() => setStepIdx(stepIdx - 1)}>
           <ArrowLeft size={17} /> Voltar
         </button>

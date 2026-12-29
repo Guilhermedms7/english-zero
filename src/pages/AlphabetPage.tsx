@@ -37,10 +37,10 @@ export default function AlphabetPage() {
 
   return (
     <div className="mx-auto max-w-5xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-sky2-600">
         <ArrowLeft size={16} /> Trilha
       </Link>
-      <h1 className="mt-3 font-display text-4xl font-extrabold">O alfabeto em inglês</h1>
+      <h1 className="mt-3 font-display text-4xl font-black">O alfabeto em inglês</h1>
       <p className="mt-2 max-w-2xl text-ink-500 dark:text-ink-300">
         Toque numa letra para ouvir o <strong>nome</strong> dela: A é “êi”, E é “í”, H é “êitch”, W é “dâbol-iú”.
         É assim que você soletra seu nome, e-mail e endereço em inglês.
@@ -90,7 +90,7 @@ export default function AlphabetPage() {
       </div>
 
       <section className="card mt-10 p-6 sm:p-8">
-        <h2 className="flex items-center gap-2 font-display text-2xl font-bold"><SpellCheck className="text-coral-500" /> Treino de soletração</h2>
+        <h2 className="flex items-center gap-2 font-display text-2xl font-black"><SpellCheck className="text-coral-500" /> Treino de soletração</h2>
         <p className="mt-1 text-sm text-ink-500 dark:text-ink-300">Ouça as letras e descubra a palavra — como soletrar um nome ao telefone.</p>
         <div className="mt-5">
           <ChoiceExercise
