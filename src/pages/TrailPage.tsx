@@ -31,7 +31,7 @@ export default function TrailPage() {
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
         {/* ── Coluna principal ─────────────────────────────── */}
         <div className="min-w-0">
-          <section aria-label="Continuar estudando" className="ez-card p-6 sm:p-8">
+          <section aria-label="Continuar estudando" className="ez-card ez-hero p-6 sm:p-8">
             <p className="ez-seal tracking-[0.14em]">Do zero ao B2 · teoria em português</p>
             <h1 className="mt-4 text-4xl font-bold tracking-tight text-[var(--ez-text)]">english-zero</h1>
             <p className="mt-2.5 max-w-xl leading-relaxed text-[var(--ez-muted)]">
