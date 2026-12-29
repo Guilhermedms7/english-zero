@@ -115,11 +115,11 @@ export default function DiagnosticPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-24 pt-6">
-      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-sky2-600">
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-grape-600">
         <ArrowLeft size={16} /> Trilha
       </Link>
       <h1 className="mt-3 flex items-center gap-3 font-display text-4xl font-black">
-        {isUnlock ? <Lock className="text-coral-500" /> : <Compass className="text-coral-500" />}
+        {isUnlock ? <Lock className="text-grape-500" /> : <Compass className="text-grape-500" />}
         {title}
       </h1>
 
@@ -199,7 +199,7 @@ export default function DiagnosticPage() {
           <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
             {SECTION_ORDER.map((s) => (
               <div key={s} className="rounded-2xl bg-ink-50 p-4 text-center dark:bg-ink-800">
-                <p className="text-xs font-extrabold uppercase tracking-wider text-coral-500">{s}</p>
+                <p className="text-xs font-extrabold uppercase tracking-wider text-grape-500">{s}</p>
                 <p className="mt-1 text-2xl font-extrabold">{placement.perSection[s].correct}/{placement.perSection[s].total}</p>
               </div>
             ))}
@@ -235,7 +235,7 @@ export default function DiagnosticPage() {
         <div className="card pop mt-8 p-6 sm:p-8">
           <h2 className="flex items-center gap-3 font-display text-3xl font-extrabold">
             {passed
-              ? <><CheckCircle2 className="text-mint-600" /> Você passou: {correct}/{activeItems.length} ({pct}%)</>
+              ? <><CheckCircle2 className="text-leaf-600" /> Você passou: {correct}/{activeItems.length} ({pct}%)</>
               : <><XCircle className="text-coral-500" /> Ainda não: {correct}/{activeItems.length} ({pct}%)</>}
           </h2>
           <p className="mt-3 leading-relaxed">

@@ -68,11 +68,11 @@ export default function DialoguePage() {
           const isAna = line.speaker === 'Ana';
           return (
             <div key={i} className={`pop flex gap-3 ${isAna ? 'flex-row-reverse' : ''}`}>
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-honey-200 bg-honey-100 text-2xl dark:border-honey-500/40" aria-hidden>
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-grape-300 bg-grape-100 dark:border-grape-700 dark:bg-grape-700/30 text-2xl " aria-hidden>
                 {AVATARS[line.speaker] ?? '🗣️'}
               </span>
               <div className={`max-w-[80%] rounded-3xl p-4 ${isAna ? 'rounded-tr-md border-2 border-grape-700 bg-grape-600 text-white shadow-[0_3px_0_0_#4c1d95]' : 'card rounded-tl-md'}`}>
-                <p className={`text-xs font-extrabold uppercase tracking-wide ${isAna ? 'text-grape-200' : 'text-sky2-600 dark:text-sky2-300'}`}>{line.speaker}</p>
+                <p className={`text-xs font-extrabold uppercase tracking-wide ${isAna ? 'text-grape-200' : 'text-grape-600 dark:text-grape-300'}`}>{line.speaker}</p>
                 <p className="mt-1 font-bold leading-relaxed">{line.en}</p>
                 <div className="mt-2 flex items-center gap-3">
                   <AudioBtn text={line.en} />
@@ -107,7 +107,7 @@ export default function DialoguePage() {
             return (
               <>
                 <div className="pop flex flex-row-reverse gap-3">
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-honey-200 bg-honey-100 text-2xl dark:border-honey-500/40" aria-hidden>🙋‍♀️</span>
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-grape-300 bg-grape-100 dark:border-grape-700 dark:bg-grape-700/30 text-2xl " aria-hidden>🙋‍♀️</span>
                   <div className="max-w-[80%] rounded-3xl rounded-tr-md bg-ink-900 p-4 text-white">
                     <p className="text-xs font-extrabold uppercase tracking-wide text-grape-200">Ana (sua escolha)</p>
                     <p className="mt-1 font-bold leading-relaxed">{opt.en}</p>
@@ -118,11 +118,11 @@ export default function DialoguePage() {
                   </div>
                 </div>
                 <div className="pop flex gap-3">
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-honey-200 bg-honey-100 text-2xl dark:border-honey-500/40" aria-hidden>
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-grape-300 bg-grape-100 dark:border-grape-700 dark:bg-grape-700/30 text-2xl " aria-hidden>
                     {AVATARS[opt.replySpeaker] ?? '🗣️'}
                   </span>
                   <div className="card max-w-[80%] rounded-3xl rounded-tl-md p-4">
-                    <p className="text-xs font-extrabold uppercase tracking-wide text-sky2-600 dark:text-sky2-300">{opt.replySpeaker}</p>
+                    <p className="text-xs font-extrabold uppercase tracking-wide text-grape-600 dark:text-grape-300">{opt.replySpeaker}</p>
                     <p className="mt-1 font-bold leading-relaxed">{opt.replyEn}</p>
                     <div className="mt-2 flex items-center gap-3">
                       <AudioBtn text={opt.replyEn} /><AudioBtn text={opt.replyEn} slow />
@@ -167,7 +167,7 @@ export default function DialoguePage() {
 
       {finished && (
         <div className="pop mt-10 text-center">
-          <PartyPopper className="mx-auto text-honey-500" size={52} />
+          <PartyPopper className="mx-auto text-grape-500" size={52} />
           <h2 className="mt-3 font-display text-3xl font-black">Módulo {mod.number} concluído!</h2>
           <p className="mt-2 text-ink-500 dark:text-ink-300">{mod.goal}</p>
           <button type="button" className="btn-primary mt-6" onClick={() => navigate(`/trilha/${mod.section.toLowerCase()}`)}>Voltar à seção {mod.section}</button>
