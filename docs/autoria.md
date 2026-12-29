@@ -249,8 +249,8 @@ e a história é Ana mentorando Beatriz, brasileira recém-chegada. Resultado:
   marca lições como concluídas.
 - **Provas de desbloqueio** (critérios em `src/lib/exam.ts`): módulo = 20 itens
   dos módulos anteriores necessários, nota mínima de 75% (até 5 erros, como
-  no Duolingo); seção = 30 itens da seção anterior inteira, nota mínima de
-  83% (até 5 erros). Itens sorteados de banco maior (checks reais dos módulos + banco
+  no Duolingo); seção = 20 itens da seção anterior inteira, nota mínima de
+  75% (até 5 erros). Itens sorteados de banco maior (checks reais dos módulos + banco
   diagnóstico + produção digitada de vocabulário), ~25% escuta e ~25%
   produção, sem feedback durante a prova, correção com
   temas para revisar só no fim. Refazer sorteia itens novos. Seção/módulo

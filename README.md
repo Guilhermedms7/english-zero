@@ -45,8 +45,8 @@ ninguém é cobrado por nada que ainda não foi ensinado.
 - **Diagnóstico inicial** (20 questões A1–B2) que sugere onde começar, sem apagar
   progresso, e **provas de desbloqueio** estilo Duolingo: módulo bloqueado oferece
   teste de 20 questões dos módulos anteriores (nota mínima de 75%, até
-  5 erros, como no Duolingo) e seção bloqueada, prova de 30 questões da
-  seção anterior inteira (83%, até 5 erros) — itens sorteados de um banco
+  5 erros, como no Duolingo) e seção bloqueada, prova de 20 questões da
+  seção anterior inteira (75%, até 5 erros) — itens sorteados de um banco
   maior (gramática, vocabulário, escuta e produção digitada), sem feedback
   durante a prova. Módulos pulados não são marcados como concluídos.
 - **Progresso por habilidade**: painel de leitura, escuta, escrita guiada, fala,

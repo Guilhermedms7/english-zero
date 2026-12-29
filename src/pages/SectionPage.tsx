@@ -141,7 +141,7 @@ export default function SectionPage() {
         <div className="card mt-6 flex flex-wrap items-center justify-between gap-4 p-5">
           <p className="max-w-xl text-sm">
             <strong>Seção ainda bloqueada?</strong> Você pode ver todos os módulos abaixo.
-            Para abrir as lições direto, faça a prova do nível anterior (30 questões, nota mínima de 83% — até 5 erros).
+            Para abrir as lições direto, faça a prova do nível anterior (20 questões, nota mínima de 75% — até 5 erros).
           </p>
           <Link to={`/desbloquear/${section.toLowerCase()}`} className="btn-primary">
             Fazer prova para desbloquear o {section}

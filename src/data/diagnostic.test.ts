@@ -39,11 +39,11 @@ describe('diagnóstico e provas de desbloqueio', () => {
 
   it('provas de desbloqueio: rigor, tamanho e mistura de habilidades', async () => {
     // Calibração (como no Duolingo): até 5 erros nas duas provas, com
-    // questões a mais para manter o rigor — módulo 20/75%, seção 30/83%.
+    // questões a mais para manter o rigor — módulo e seção 20/75%.
     expect(MODULE_EXAM_ITEMS).toBe(20);
     expect(MODULE_EXAM_PASS_PCT).toBe(75);
-    expect(SECTION_EXAM_ITEMS).toBe(30);
-    expect(SECTION_EXAM_PASS_PCT).toBe(83);
+    expect(SECTION_EXAM_ITEMS).toBe(20);
+    expect(SECTION_EXAM_PASS_PCT).toBe(75);
     expect(MODULE_EXAM_ITEMS - Math.ceil(MODULE_EXAM_PASS_PCT / 100 * MODULE_EXAM_ITEMS)).toBe(5);
     expect(SECTION_EXAM_ITEMS - Math.ceil(SECTION_EXAM_PASS_PCT / 100 * SECTION_EXAM_ITEMS)).toBe(5);
     // Fonte da prova de seção = seção anterior inteira; a de módulo, os
@@ -55,8 +55,8 @@ describe('diagnóstico e provas de desbloqueio', () => {
 
     const sectionMods = await loadModules(sectionExamSourceIds('B1'));
     const sectionExam = buildExam(sectionMods, 'A2', SECTION_EXAM_ITEMS);
-    expect(sectionExam).toHaveLength(30);
-    expect(new Set(sectionExam.map((i) => i.id)).size).toBe(30);
+    expect(sectionExam).toHaveLength(20);
+    expect(new Set(sectionExam.map((i) => i.id)).size).toBe(20);
     const skills = new Set(sectionExam.map((i) => i.skill));
     expect(skills.has('escuta')).toBe(true);
     expect(skills.has('produção')).toBe(true);
