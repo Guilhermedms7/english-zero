@@ -3,23 +3,23 @@
 @tailwind utilities;
 
 html { scroll-behavior: smooth; }
-body { @apply bg-[#FAFBFD] text-ink-900 antialiased font-sans; overflow-x: clip; }
+body { @apply antialiased font-sans; background: var(--ez-bg); color: var(--ez-text); overflow-x: clip; }
 /* Amplitude do zigue-zague do mapa: contida no celular, curva marcada no desktop */
 :root { --zig-scale: .5; }
 @media (min-width: 640px) { :root { --zig-scale: .85; } }
 @media (min-width: 1024px) { :root { --zig-scale: 1.2; } }
-.dark body { @apply bg-[#0D1424] text-ink-50; }
+
 ::selection { background: #ffd166; }
 
 /* Cartão: borda grossa arredondada, sombra sólida discreta */
-.card { @apply rounded-3xl bg-white dark:bg-ink-900 border-2 border-ink-200 dark:border-ink-800 shadow-card; }
+.card { border-radius: 16px; background: var(--ez-surface); border: 1px solid var(--ez-border); }
 
 /* Botões chunky apertáveis: sombra inferior sólida que some ao apertar */
 .btn { @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 font-extrabold uppercase tracking-wide text-sm transition-all disabled:opacity-40 disabled:pointer-events-none select-none; }
-.btn-primary { @apply btn bg-grape-600 text-white shadow-[0_4px_0_0_#4c1d95] hover:bg-grape-500 active:translate-y-1 active:shadow-[0_0_0_0_#4c1d95]; }
+.btn-primary { @apply btn text-white; background: var(--ez-accent); } .btn-primary:hover { background: var(--ez-accent-hover); }
 .btn-coral { @apply btn bg-coral-500 text-white shadow-[0_4px_0_0_#b21e36] hover:bg-coral-400 active:translate-y-1 active:shadow-[0_0_0_0_#b21e36]; }
 .btn-blue { @apply btn bg-sky2-500 text-white shadow-[0_4px_0_0_#0369a1] hover:bg-sky2-400 active:translate-y-1 active:shadow-[0_0_0_0_#0369a1]; }
-.btn-soft { @apply btn bg-white dark:bg-ink-900 text-sky2-600 dark:text-sky2-300 border-2 border-ink-200 dark:border-ink-700 shadow-[0_4px_0_0_#dde5ef] dark:shadow-[0_4px_0_0_#2a3a52] hover:bg-ink-50 dark:hover:bg-ink-800 active:translate-y-1 active:shadow-none normal-case tracking-normal; }
+.btn-soft { @apply btn normal-case tracking-normal; background: var(--ez-surface); color: var(--ez-text); border: 1px solid var(--ez-border); } .btn-soft:hover { background: var(--ez-surface-2); }
 .chip { @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-extrabold; }
 
 /* Opção de exercício: cartão selecionável com borda grossa e base 3D */
@@ -56,39 +56,39 @@ input[type='range']::-moz-range-track { height: 14px; border-radius: 999px; back
 .dark input[type='range']::-moz-range-track { background: #2a3a52; }
 input[type='range']:focus-visible { outline: 3px solid #b07dff; outline-offset: 3px; }
 
-/* ── Conceito dicionário (home + menu): papel, tinta, azul caneta e o
-   marca-texto amarelo como único enfeite. Escopo .dict/.font-ui para não
-   mexer nas outras telas nesta branch de teste. ── */
-.font-en { font-family: 'Literata', Georgia, serif; }
-.font-ui { font-family: 'Atkinson Hyperlegible Next', 'Noto Sans', system-ui, sans-serif; }
-.dict { color: #16213E; }
-.dark .dict { color: #E8ECF5; }
-/* Marca-texto: faixa amarela na metade inferior do texto, como caneta real */
-.marker {
-  background-image: linear-gradient(to top, transparent 12%, #FFE14D 12%, #FFE14D 52%, transparent 52%);
-  padding: 0 .08em; margin: 0 -.08em; border-radius: .1em;
-  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+/* ── Tema escuro neutro editorial (home + sidebar/topbar) ──
+   Ardósia/carvão, cartões um tom acima com borda fina, accent índigo
+   sóbrio só em ativos/progresso/CTA. Claro coerente como opção. */
+:root {
+  --ez-bg: #f6f7f9; --ez-surface: #ffffff; --ez-surface-2: #eef0f4;
+  --ez-border: rgb(15 17 23 / .1); --ez-text: #14161c; --ez-muted: #5b6270;
+  --ez-accent: #4f46e5; --ez-accent-hover: #4338ca; --ez-accent-soft: rgb(99 102 241 / .1);
+  --ez-track: #e3e6ec;
 }
-.dark .marker { color: #16213E; background-image: linear-gradient(to top, transparent 8%, #FFE14D 8%, #FFE14D 88%, transparent 88%); }
-.dict-btn-primary {
-  @apply inline-flex items-center gap-2 rounded-lg bg-[#2342C0] px-6 py-3 text-base font-bold text-white transition-colors hover:bg-[#1B3396];
+.dark {
+  --ez-bg: #0f1117; --ez-surface: #181b24; --ez-surface-2: #1c202b;
+  --ez-border: rgb(255 255 255 / .08); --ez-text: #f3f4f6; --ez-muted: #9ca3af;
+  --ez-accent: #6366f1; --ez-accent-hover: #7c7ff5; --ez-accent-soft: rgb(99 102 241 / .16);
+  --ez-track: #262b38;
 }
-.dark .dict-btn-primary { @apply bg-[#3555D6] hover:bg-[#4464E4]; }
-.dict-btn-quiet {
-  @apply inline-flex items-center gap-2 rounded-lg border border-[#B9C2D8] px-5 py-3 text-base font-bold text-[#2342C0] transition-colors hover:bg-[#EEF1F9];
-}
-.dark .dict-btn-quiet { @apply border-[#33436B] text-[#8FA8FF] hover:bg-[#141D33]; }
-.dict-link { @apply font-bold text-[#2342C0] underline decoration-[#B9C2D8] underline-offset-4 hover:decoration-current; }
-.dark .dict-link { @apply text-[#8FA8FF] decoration-[#33436B]; }
-.dict-row { @apply rounded-md transition-colors hover:bg-[#F1F4FA]; }
-.dark .dict-row:hover { background: #141D33; }
-.dict-nav { @apply rounded-md px-4 py-2 text-base text-[#33436B] transition-colors hover:bg-[#EEF1F9] hover:text-[#16213E]; }
-.dark .dict-nav { @apply text-[#A7B2CC] hover:bg-[#141D33] hover:text-white; }
-.dict-nav-active { @apply font-bold text-[#16213E]; box-shadow: inset 0 -0.55em 0 #FFE14D; }
-.dark .dict-nav-active { @apply text-white; box-shadow: inset 0 -0.55em 0 rgb(255 225 77 / .85); color: #16213E; }
-/* Foco visível no teclado em toda a home/menu */
-.dict a:focus-visible, .dict button:focus-visible, header a:focus-visible, header button:focus-visible,
-nav[aria-label='Menu principal'] a:focus-visible, nav[aria-label='Menu principal'] button:focus-visible {
-  outline: 3px solid #2342C0; outline-offset: 2px; border-radius: 4px;
-}
-.dark .dict a:focus-visible, .dark .dict button:focus-visible { outline-color: #8FA8FF; }
+.ez-card { border-radius: 16px; background: var(--ez-surface); border: 1px solid var(--ez-border); }
+.ez-sidebar { background: var(--ez-surface); border-right: 1px solid var(--ez-border); }
+.ez-topbar { background: color-mix(in srgb, var(--ez-bg) 88%, transparent); border-bottom: 1px solid var(--ez-border); backdrop-filter: blur(8px); }
+.ez-bottombar { background: color-mix(in srgb, var(--ez-surface) 94%, transparent); border-top: 1px solid var(--ez-border); backdrop-filter: blur(8px); }
+.ez-logo { @apply inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] text-sm font-bold text-white; background: var(--ez-accent); }
+.ez-nav-item { @apply relative flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-[15px] transition-colors; color: var(--ez-muted); }
+.ez-nav-item:hover { background: var(--ez-surface-2); color: var(--ez-text); }
+.ez-nav-active { background: var(--ez-accent-soft); color: var(--ez-text); font-weight: 600; }
+.ez-nav-active::before { content: ''; position: absolute; left: -12px; top: 20%; height: 60%; width: 3px; border-radius: 999px; background: var(--ez-accent); }
+.ez-btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 text-base font-semibold text-white transition-colors; background: var(--ez-accent); }
+.ez-btn-primary:hover { background: var(--ez-accent-hover); }
+.ez-btn-quiet { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-base font-medium transition-colors; background: var(--ez-surface-2); color: var(--ez-text); border: 1px solid var(--ez-border); }
+.ez-btn-quiet:hover { border-color: var(--ez-accent); }
+.ez-btn-sm { @apply px-4 py-2.5 text-sm; }
+.ez-link { @apply font-medium underline-offset-4 transition-colors; color: var(--ez-accent); }
+.ez-link:hover { text-decoration: underline; }
+.ez-row-link { @apply flex items-center justify-between gap-3 py-3 transition-colors; color: var(--ez-text); }
+.ez-row-link:hover { color: var(--ez-accent); }
+.ez-progress { @apply h-1.5 overflow-hidden rounded-full; background: var(--ez-track); }
+.ez-progress-fill { @apply h-full rounded-full transition-[width] duration-500; background: var(--ez-accent); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--ez-accent); outline-offset: 2px; border-radius: 6px; }
