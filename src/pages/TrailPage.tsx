@@ -1,29 +1,28 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Check, Flame, Layers, RotateCcw, Volume2 } from 'lucide-react';
+import { ArrowRight, Check, Layers, Lock, RotateCcw, Volume2 } from 'lucide-react';
 import { MODULE_META, STATS, lessonKey } from '../data/curriculum';
 import { loadModule } from '../data/content';
 import { useProgress } from '../context/ProgressContext';
-import { buildQueue, isNew, streakDays, todayISO } from '../lib/core';
+import { buildQueue, isNew, todayISO } from '../lib/core';
 import { SECTIONS, nextStep, sectionPath, sectionProgress } from '../lib/trail';
 import { speak } from '../services/speech';
 import type { ReviewGrade, VocabItem } from '../types';
 
 /**
  * Tela inicial — tema escuro neutro, limpo e editorial.
- * Coluna principal: hero enxuto + seções do curso.
- * Painel lateral: meta diária e revisão rápida (flashcard real do SRS).
+ * Coluna principal: hero calmo + seções do curso (atual em card completo,
+ * bloqueadas em linha compacta com prévia).
+ * Painel lateral: revisão rápida (flashcard real do SRS) e atalhos.
  * Só visual/organização — lógica, dados e rotas são os mesmos.
  */
 export default function TrailPage() {
   const { progress } = useProgress();
   const next = nextStep(progress);
-  const streak = streakDays(progress.studyDays);
-  const todayXp = progress.xpByDay[todayISO()] ?? 0;
-  const goal = progress.settings.dailyGoalXp;
-  const goalPct = Math.min(100, Math.round((todayXp / Math.max(1, goal)) * 100));
   const lessonsDone = progress.completedLessons.length;
   const lessonsPct = Math.round((lessonsDone / STATS.lessons) * 1000) / 10;
+  const currentSection = next?.section;
+  const [nextWhere, nextTitle] = next ? next.label.split(' — ') : [null, null];
 
   return (
     <div className="mx-auto max-w-[1200px] px-4 pb-28 pt-6 sm:px-6 md:pb-12">
@@ -31,98 +30,122 @@ export default function TrailPage() {
         {/* ── Coluna principal ─────────────────────────────── */}
         <div className="min-w-0">
           <section aria-label="Continuar estudando" className="ez-card p-6 sm:p-8">
-            <h1 className="text-3xl font-semibold tracking-tight text-[var(--ez-text)]">english-zero</h1>
-            <p className="mt-1.5 text-[var(--ez-muted)]">Do zero ao B2 · teoria em português</p>
+            <p className="ez-seal">Do zero ao B2 · teoria em português</p>
+            <h1 className="mt-4 text-4xl font-semibold tracking-tight text-[var(--ez-text)]">english-zero</h1>
+            <p className="mt-2.5 max-w-xl leading-relaxed text-[var(--ez-muted)]">
+              {STATS.modules} módulos, {STATS.lessons} lições e {STATS.vocab.toLocaleString('pt-BR')} palavras
+              com áudio — sem ser cobrado por nada que ainda não foi ensinado.
+            </p>
 
-            <div className="mt-7">
-              <div className="flex items-baseline justify-between text-sm">
-                <span className="text-[var(--ez-muted)]">Progresso do curso</span>
-                <span className="tabular-nums text-[var(--ez-text)]">
-                  {lessonsDone}/{STATS.lessons} lições
+            <div className="mt-8">
+              <div className="flex items-baseline justify-between gap-4 text-sm">
+                <span className="text-[var(--ez-muted)]">Progresso geral do curso</span>
+                <span className="shrink-0 tabular-nums text-[var(--ez-muted)]">
+                  {lessonsDone} / {STATS.lessons} lições
                 </span>
               </div>
-              <div className="ez-progress mt-2" role="progressbar" aria-valuenow={lessonsDone}
+              <div className="ez-progress mt-2.5" role="progressbar" aria-valuenow={lessonsDone}
                 aria-valuemin={0} aria-valuemax={STATS.lessons} aria-label="Lições concluídas">
                 <div className="ez-progress-fill" style={{ width: `${Math.max(lessonsPct, lessonsDone > 0 ? 1 : 0)}%` }} />
               </div>
             </div>
 
-            <dl className="mt-7 grid grid-cols-3 gap-4 border-t border-[var(--ez-border)] pt-5">
-              {[
-                { label: 'XP', value: progress.xp.toLocaleString('pt-BR') },
-                { label: 'Ofensiva', value: `${streak} ${streak === 1 ? 'dia' : 'dias'}` },
-                { label: 'Lições', value: `${lessonsDone} de ${STATS.lessons}` },
-              ].map(({ label, value }) => (
-                <div key={label}>
-                  <dt className="text-xs uppercase tracking-wide text-[var(--ez-muted)]">{label}</dt>
-                  <dd className="mt-1 text-xl font-semibold tabular-nums text-[var(--ez-text)]">{value}</dd>
-                </div>
-              ))}
-            </dl>
-
-            <div className="mt-7 border-t border-[var(--ez-border)] pt-6">
-              <p className="text-sm text-[var(--ez-muted)]">
-                {next ? next.label : 'Curso concluído — revise quando quiser.'}
-              </p>
+            <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
               {next ? (
-                <Link to={next.to} className="ez-btn-primary mt-3">
-                  Continuar lição <ArrowRight size={18} aria-hidden />
-                </Link>
+                <>
+                  <Link to={next.to} className="ez-btn-primary">
+                    Continuar lição
+                  </Link>
+                  <p className="min-w-0">
+                    <span className="block text-[11px] font-semibold uppercase tracking-wider text-[var(--ez-muted)]">
+                      {nextWhere}
+                    </span>
+                    <span className="mt-0.5 block font-medium text-[var(--ez-text)]">{nextTitle}</span>
+                  </p>
+                </>
               ) : (
-                <Link to={sectionPath('A1')} className="ez-btn-primary mt-3">
-                  Revisar desde o A1 <ArrowRight size={18} aria-hidden />
-                </Link>
+                <>
+                  <Link to={sectionPath('A1')} className="ez-btn-primary">Revisar desde o A1</Link>
+                  <p className="text-[var(--ez-muted)]">Curso concluído — revise quando quiser.</p>
+                </>
               )}
             </div>
           </section>
 
-          <section aria-label="Seções do curso" className="mt-8">
-            <h2 className="text-xl font-semibold tracking-tight text-[var(--ez-text)]">Seções do curso</h2>
-            <p className="mt-1 text-sm text-[var(--ez-muted)]">Escolha uma seção para ver os módulos dela.</p>
-            <div className="mt-5 flex flex-col gap-5">
+          <section aria-label="Seções do curso" className="mt-10">
+            <div className="flex items-end justify-between gap-4">
+              <div>
+                <h2 className="text-xl font-semibold tracking-tight text-[var(--ez-text)]">Seções do curso</h2>
+                <p className="mt-1 text-sm text-[var(--ez-muted)]">Escolha uma seção para explorar o mapa de módulos.</p>
+              </div>
+              <p className="shrink-0 text-sm text-[var(--ez-muted)]">4 níveis CEFR</p>
+            </div>
+
+            <div className="mt-5 flex flex-col gap-4">
               {SECTIONS.map((s) => {
                 const p = sectionProgress(progress, s.id);
                 const step = nextStep(progress, s.id);
                 const locked = s.id !== 'A1' && !progress.sectionUnlocks.includes(s.id)
                   && !progress.settings.unlockAll && p.done === 0;
+                const isCurrent = s.id === currentSection && !p.complete;
+
+                if (locked) {
+                  return (
+                    <article key={s.id} className="ez-card flex items-center justify-between gap-4 px-6 py-5">
+                      <div className="min-w-0">
+                        <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                          <span className="ez-seal">Seção {s.num} · {s.id}</span>
+                          <span className="inline-flex items-center gap-1.5 text-xs text-[var(--ez-muted)]">
+                            <Lock size={13} aria-hidden /> Bloqueada
+                          </span>
+                        </p>
+                        <h3 className="mt-2 font-semibold text-[var(--ez-text)]">{s.title}</h3>
+                        <p className="mt-1 truncate text-sm tabular-nums text-[var(--ez-muted)]">
+                          {p.modulesDone}/{p.modulesTotal} módulos · {s.desc}
+                        </p>
+                      </div>
+                      <Link to={sectionPath(s.id)} className="ez-btn-quiet ez-btn-sm shrink-0">
+                        Prévia <ArrowRight size={15} aria-hidden />
+                      </Link>
+                    </article>
+                  );
+                }
+
                 return (
                   <article key={s.id} className="ez-card p-6">
                     <div className="flex items-start justify-between gap-4">
-                      <div className="min-w-0">
-                        <p className="text-xs font-semibold uppercase tracking-wider text-[var(--ez-accent)]">
-                          Seção {s.num} · {s.id}
-                        </p>
-                        <h3 className="mt-1.5 text-lg font-semibold text-[var(--ez-text)]">{s.title}</h3>
-                      </div>
+                      <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                        <span className="ez-seal">Seção {s.num} · {s.id}</span>
+                        {isCurrent && (
+                          <span className="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-500">
+                            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden />
+                            Você está aqui
+                          </span>
+                        )}
+                        {p.complete && (
+                          <span className="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-500">
+                            <Check size={14} aria-hidden /> Seção concluída
+                          </span>
+                        )}
+                      </p>
                       <span className="shrink-0 text-sm tabular-nums text-[var(--ez-muted)]">{p.pct}%</span>
                     </div>
-                    <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[var(--ez-muted)]">{s.desc}</p>
-                    <div className="ez-progress mt-4" role="progressbar" aria-valuenow={p.done}
+                    <h3 className="mt-3 text-lg font-semibold text-[var(--ez-text)]">{s.title}</h3>
+                    <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-[var(--ez-muted)]">{s.desc}</p>
+                    <div className="ez-progress mt-5" role="progressbar" aria-valuenow={p.done}
                       aria-valuemin={0} aria-valuemax={p.total} aria-label={`Progresso da seção ${s.id}`}>
                       <div className="ez-progress-fill" style={{ width: `${p.pct}%` }} />
                     </div>
                     <p className="mt-2.5 text-sm tabular-nums text-[var(--ez-muted)]">
-                      {p.modulesDone} de {p.modulesTotal} módulos concluídos · {p.done} de {p.total} passos (lições + diálogos)
+                      {p.modulesDone}/{p.modulesTotal} módulos concluídos · {p.done}/{p.total} passos
                     </p>
                     <div className="mt-5 flex flex-wrap items-center gap-3">
-                      {step && !locked && (
-                        <Link to={step.to} className="ez-btn-primary ez-btn-sm">
-                          Continuar <ArrowRight size={16} aria-hidden />
-                        </Link>
+                      {step && (
+                        <Link to={step.to} className="ez-btn-dark ez-btn-sm">Continuar</Link>
                       )}
                       <Link to={sectionPath(s.id)} className="ez-btn-quiet ez-btn-sm">
-                        Abrir seção <ArrowRight size={16} aria-hidden />
+                        Abrir seção <ArrowRight size={15} aria-hidden />
                       </Link>
-                      {locked && (
-                        <Link to={`/desbloquear/${s.id.toLowerCase()}`} className="ez-link text-sm">
-                          Fazer a prova para desbloquear
-                        </Link>
-                      )}
-                      {p.complete && (
-                        <span className="inline-flex items-center gap-1.5 text-sm font-medium text-emerald-500">
-                          <Check size={16} aria-hidden /> Seção concluída
-                        </span>
-                      )}
                     </div>
                   </article>
                 );
@@ -142,30 +165,11 @@ export default function TrailPage() {
 
         {/* ── Painel lateral ───────────────────────────────── */}
         <aside className="flex min-w-0 flex-col gap-6 lg:sticky lg:top-20">
-          <section aria-label="Meta diária" className="ez-card p-6">
-            <h2 className="text-base font-semibold text-[var(--ez-text)]">Meta diária</h2>
-            <div className="mt-4 flex items-center gap-5">
-              <GoalRing pct={goalPct} />
-              <div className="min-w-0">
-                <p className="text-2xl font-semibold tabular-nums text-[var(--ez-text)]">
-                  {todayXp}<span className="text-base font-normal text-[var(--ez-muted)]">/{goal} XP</span>
-                </p>
-                <p className="mt-1 text-sm text-[var(--ez-muted)]">
-                  {todayXp >= goal ? 'Meta de hoje batida. Bom trabalho.' : `Faltam ${goal - todayXp} XP para a meta de hoje.`}
-                </p>
-                <p className="mt-2 inline-flex items-center gap-1.5 text-sm text-[var(--ez-muted)]">
-                  <Flame size={15} className="text-orange-400" aria-hidden />
-                  Ofensiva de {streak} {streak === 1 ? 'dia' : 'dias'}
-                </p>
-              </div>
-            </div>
-          </section>
-
           <QuickReview />
 
           <section aria-label="Outras ferramentas" className="ez-card p-6">
             <h2 className="text-base font-semibold text-[var(--ez-text)]">Também por aqui</h2>
-            <ul className="mt-3 flex flex-col text-sm">
+            <ul className="mt-2 flex flex-col text-sm">
               {[
                 { to: '/diagnostico', label: 'Diagnóstico: onde começo?' },
                 { to: '/leitura', label: 'Leitura e escuta graduadas' },
@@ -185,37 +189,18 @@ export default function TrailPage() {
   );
 }
 
-/** Anel de progresso da meta diária (SVG, accent índigo). */
-function GoalRing({ pct }: { pct: number }) {
-  const r = 30;
-  const c = 2 * Math.PI * r;
-  return (
-    <div className="relative h-[76px] w-[76px] shrink-0" role="progressbar" aria-valuenow={pct}
-      aria-valuemin={0} aria-valuemax={100} aria-label="Meta diária">
-      <svg viewBox="0 0 76 76" className="h-full w-full -rotate-90">
-        <circle cx="38" cy="38" r={r} fill="none" strokeWidth="7" className="stroke-[var(--ez-track)]" />
-        <circle cx="38" cy="38" r={r} fill="none" strokeWidth="7" strokeLinecap="round"
-          className="stroke-[var(--ez-accent)] transition-[stroke-dashoffset] duration-500"
-          strokeDasharray={c} strokeDashoffset={c - (c * pct) / 100} />
-      </svg>
-      <span className="absolute inset-0 flex items-center justify-center text-sm font-semibold tabular-nums text-[var(--ez-text)]">
-        {pct}%
-      </span>
-    </div>
-  );
-}
-
 /**
  * Revisão rápida: um flashcard real da fila do SRS (vencidos primeiro,
  * depois novos dentro do teto diário — mesma buildQueue da página de
- * flashcards). Virar mostra a tradução; responder usa gradeCard, então o
- * agendamento é idêntico ao da revisão completa. Só carrega o módulo do
- * cartão atual, não o curso inteiro.
+ * flashcards). Clicar no cartão vira; responder (Lembrei/Não lembrei) e
+ * tocar em Próximo usa gradeCard, então o agendamento é idêntico ao da
+ * revisão completa. Só carrega o módulo do cartão atual.
  */
 function QuickReview() {
   const { progress, gradeCard } = useProgress();
   const [pos, setPos] = useState(0);
   const [revealed, setRevealed] = useState(false);
+  const [grade, setGrade] = useState<ReviewGrade | null>(null);
   const [card, setCard] = useState<(VocabItem & { id: string }) | null>(null);
 
   // IDs aprendidos a partir do índice leve (mesmo formato da página de flashcards).
@@ -246,9 +231,10 @@ function QuickReview() {
     return () => { alive = false; };
   }, [currentId]);
 
-  const grade = (g: ReviewGrade) => {
-    if (!card) return;
-    gradeCard(card.id, g, isNew(progress.srs[card.id]));
+  const nextCard = () => {
+    if (!card || !grade) return;
+    gradeCard(card.id, grade, isNew(progress.srs[card.id]));
+    setGrade(null);
     setRevealed(false);
     setPos(pos + 1);
   };
@@ -256,12 +242,10 @@ function QuickReview() {
   return (
     <section aria-label="Revisão rápida" className="ez-card p-6">
       <div className="flex items-center justify-between gap-3">
-        <h2 className="inline-flex items-center gap-2 text-base font-semibold text-[var(--ez-text)]">
-          <Layers size={17} className="text-[var(--ez-accent)]" aria-hidden /> Revisão rápida
-        </h2>
-        {queue.length > 0 && pos < queue.length && (
-          <span className="text-xs tabular-nums text-[var(--ez-muted)]">{pos + 1} de {queue.length}</span>
-        )}
+        <h2 className="text-base font-semibold text-[var(--ez-text)]">Revisão rápida</h2>
+        <Link to="/flashcards" className="ez-link inline-flex items-center gap-1 text-sm">
+          Ver deck <ArrowRight size={14} aria-hidden />
+        </Link>
       </div>
 
       {learnedIds.length === 0 ? (
@@ -285,37 +269,61 @@ function QuickReview() {
         <p className="mt-3 text-sm text-[var(--ez-muted)]" aria-hidden>…</p>
       ) : (
         <>
-          <div className="mt-4 rounded-xl border border-[var(--ez-border)] bg-[var(--ez-surface-2)] px-5 py-6 text-center">
-            <p lang="en" className="text-2xl font-semibold text-[var(--ez-text)]">{card.en}</p>
-            {card.ipa && <p className="mt-1 text-sm text-[var(--ez-muted)]">{card.ipa}</p>}
-            {revealed ? (
-              <>
-                <p className="mt-4 border-t border-[var(--ez-border)] pt-4 text-lg text-[var(--ez-text)]">{card.pt}</p>
-                {card.exampleEn && (
-                  <p lang="en" className="mt-2 text-sm italic text-[var(--ez-muted)]">{card.exampleEn}</p>
-                )}
-              </>
-            ) : (
-              <p className="mt-4 text-sm text-[var(--ez-muted)]">Tente lembrar o significado antes de virar.</p>
-            )}
-          </div>
-          <div className="mt-4 flex flex-wrap items-center gap-2">
-            <button type="button" className="ez-btn-quiet ez-btn-sm"
-              onClick={() => speak(card.en, { voice: progress.settings.voice, rate: progress.settings.rate })}>
-              <Volume2 size={15} aria-hidden /> Ouvir
+          <div className="relative mt-4">
+            <button type="button" onClick={() => setRevealed(true)} disabled={revealed}
+              aria-label={revealed ? undefined : 'Virar cartão'}
+              className="block w-full rounded-2xl border border-[var(--ez-border)] bg-[var(--ez-inner)] px-5 py-7 text-center transition-colors enabled:hover:border-[var(--ez-accent)]">
+              <span className="block text-[11px] font-semibold uppercase tracking-wider text-[var(--ez-muted)]">
+                {revealed ? 'Português' : 'Inglês · clique para virar'}
+              </span>
+              {revealed ? (
+                <>
+                  <span className="mt-3 block text-2xl font-semibold text-[var(--ez-text)]">{card.pt}</span>
+                  <span lang="en" className="mt-1.5 block text-sm text-[var(--ez-muted)]">{card.en}</span>
+                  {card.exampleEn && (
+                    <span lang="en" className="mt-3 block text-sm italic text-[var(--ez-muted)]">{card.exampleEn}</span>
+                  )}
+                </>
+              ) : (
+                <>
+                  <span lang="en" className="mt-3 block text-2xl font-semibold text-[var(--ez-text)]">{card.en}</span>
+                  {card.ipa && <span className="mt-1.5 block text-sm text-[var(--ez-muted)]">{card.ipa}</span>}
+                </>
+              )}
             </button>
-            {!revealed ? (
-              <button type="button" className="ez-btn-primary ez-btn-sm" onClick={() => setRevealed(true)}>
-                Virar cartão
-              </button>
-            ) : (
-              <>
-                <button type="button" className="ez-btn-quiet ez-btn-sm" onClick={() => grade('again')}>Não lembrei</button>
-                <button type="button" className="ez-btn-primary ez-btn-sm" onClick={() => grade('good')}>Lembrei</button>
-              </>
-            )}
+            <button type="button" aria-label={`Ouvir ${card.en}`}
+              className="absolute right-3 top-3 rounded-full p-2 text-[var(--ez-muted)] transition-colors hover:text-[var(--ez-accent)]"
+              onClick={() => speak(card.en, { voice: progress.settings.voice, rate: progress.settings.rate })}>
+              <Volume2 size={17} aria-hidden />
+            </button>
           </div>
-          <Link to="/flashcards" className="ez-link mt-4 inline-block text-sm">Abrir flashcards</Link>
+
+          {revealed && (
+            <div className="mt-4 grid grid-cols-2 gap-2" role="group" aria-label="Você lembrou?">
+              <button type="button" aria-pressed={grade === 'again'} onClick={() => setGrade('again')}
+                className={`ez-btn-sm rounded-xl border px-4 py-2.5 text-sm font-medium transition-colors ${grade === 'again'
+                  ? 'border-[var(--ez-accent)] bg-[var(--ez-accent-soft)] text-[var(--ez-text)]'
+                  : 'border-[var(--ez-border)] text-[var(--ez-muted)] hover:text-[var(--ez-text)]'}`}>
+                Não lembrei
+              </button>
+              <button type="button" aria-pressed={grade === 'good'} onClick={() => setGrade('good')}
+                className={`ez-btn-sm rounded-xl border px-4 py-2.5 text-sm font-medium transition-colors ${grade === 'good'
+                  ? 'border-[var(--ez-accent)] bg-[var(--ez-accent-soft)] text-[var(--ez-text)]'
+                  : 'border-[var(--ez-border)] text-[var(--ez-muted)] hover:text-[var(--ez-text)]'}`}>
+                Lembrei
+              </button>
+            </div>
+          )}
+
+          <div className="mt-4 flex items-center justify-between gap-3">
+            <span className="inline-flex items-center gap-1.5 text-xs tabular-nums text-[var(--ez-muted)]">
+              <Layers size={13} aria-hidden /> {pos + 1} de {queue.length}
+            </span>
+            <button type="button" onClick={nextCard} disabled={!grade}
+              className="ez-btn-quiet ez-btn-sm disabled:cursor-not-allowed disabled:opacity-40">
+              Próximo <ArrowRight size={15} aria-hidden />
+            </button>
+          </div>
         </>
       )}
     </section>
