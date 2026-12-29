@@ -1,10 +1,11 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle2, Flame, Zap, Layers, Type, AudioLines, Trophy, Play } from 'lucide-react';
+import { ArrowRight, BookOpen, CheckCircle2, Compass, Flame, Zap, Layers, Type, AudioLines, Trophy, Play } from 'lucide-react';
 import { MODULE_META, STATS, lessonKey } from '../data/curriculum';
 import { useProgress } from '../context/ProgressContext';
 import { ProgressBar } from '../components/ui';
 import { streakDays, todayISO, isDue, isNew } from '../lib/core';
 import { SECTIONS, nextStep, sectionPath, sectionProgress } from '../lib/trail';
+import SkillPanel from '../components/SkillPanel';
 
 /**
  * Tela de seções: um card grande por nível (A1–B2). Os módulos de cada seção
@@ -49,13 +50,15 @@ export default function TrailPage() {
         )}
       </header>
 
-      <nav className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4" aria-label="Atalhos">
+      <nav className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3" aria-label="Atalhos">
         <Link to="/alfabeto" className="card flex items-center gap-3 p-4 font-bold hover:border-coral-300"><Type className="text-coral-500" /> Alfabeto com som</Link>
         <Link to="/sons" className="card flex items-center gap-3 p-4 font-bold hover:border-coral-300"><AudioLines className="text-coral-500" /> Sons difíceis</Link>
         <Link to="/flashcards" className="card flex items-center gap-3 p-4 font-bold hover:border-coral-300">
           <Layers className="text-coral-500" /> Flashcards {dueCount > 0 && <span className="chip bg-coral-500 text-white">{dueCount} vencidos</span>}
         </Link>
         <Link to="/simulado" className="card flex items-center gap-3 p-4 font-bold hover:border-coral-300"><Trophy className="text-coral-500" /> Simulados</Link>
+        <Link to="/diagnostico" className="card flex items-center gap-3 p-4 font-bold hover:border-coral-300"><Compass className="text-coral-500" /> Diagnóstico: onde começo?</Link>
+        <Link to="/leitura" className="card flex items-center gap-3 p-4 font-bold hover:border-coral-300"><BookOpen className="text-coral-500" /> Leitura e escuta graduadas</Link>
       </nav>
 
       <h2 className="mt-10 font-display text-3xl font-extrabold">Seções do curso</h2>
@@ -108,6 +111,8 @@ export default function TrailPage() {
           );
         })}
       </div>
+
+      <SkillPanel />
 
       <footer className="mt-14 rounded-3xl bg-honey-100 p-6 text-sm text-ink-800">
         <p className="font-bold">Um selo honesto</p>

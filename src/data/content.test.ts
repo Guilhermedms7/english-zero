@@ -135,3 +135,24 @@ describe('índice leve (moduleIndex.json)', () => {
     expect(STATS.vocab).toBe(ALL_VOCAB.length);
   });
 });
+
+describe('escolhas em diálogos (variedade)', () => {
+  it('pelo menos um diálogo por seção tem escolha com ramificação que converge', () => {
+    for (const section of ['A1', 'A2', 'B1', 'B2'] as const) {
+      const withChoice = MODULES.filter((m) => m.section === section && m.dialogue.choice);
+      expect(withChoice.length, section).toBeGreaterThanOrEqual(1);
+      for (const m of withChoice) {
+        const c = m.dialogue.choice!;
+        expect(c.afterLine).toBeGreaterThanOrEqual(0);
+        expect(c.afterLine).toBeLessThan(m.dialogue.lines.length);
+        expect(c.options.length).toBeGreaterThanOrEqual(2);
+        for (const o of c.options) {
+          expect(o.en.length).toBeGreaterThan(5);
+          expect(o.pt.length).toBeGreaterThan(5);
+          expect(o.replyEn.length).toBeGreaterThan(5);
+          expect(o.replyPt.length).toBeGreaterThan(5);
+        }
+      }
+    }
+  });
+});

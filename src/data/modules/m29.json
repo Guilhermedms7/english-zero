@@ -68,7 +68,27 @@
       }
     ],
     "setting": "Depois de um voo atrasado, Ana faz check-in num hotel em Chicago.",
-    "title": "Ana chega ao hotel"
+    "title": "Ana chega ao hotel",
+    "choice": {
+      "afterLine": 7,
+      "prompt": "Sua vez: o que a Ana pede na recepção?",
+      "options": [
+        {
+          "en": "Could you wake me up at six tomorrow? I want to visit my sister.",
+          "pt": "Você poderia me acordar às seis amanhã? Quero visitar minha irmã.",
+          "replySpeaker": "Receptionist",
+          "replyEn": "Of course. And check-out is before eleven on Sunday.",
+          "replyPt": "Claro. E o check-out é antes das onze no domingo."
+        },
+        {
+          "en": "Is there a restaurant near the hotel? I am very hungry.",
+          "pt": "Há um restaurante perto do hotel? Estou com muita fome.",
+          "replySpeaker": "Receptionist",
+          "replyEn": "Yes, there is a small restaurant next to the hotel. It closes at ten.",
+          "replyPt": "Sim, há um restaurante pequeno ao lado do hotel. Ele fecha às dez."
+        }
+      ]
+    }
   },
   "goal": "Reservar hotel, passar pelo aeroporto e falar de viagens com o present perfect.",
   "icon": "✈️",

@@ -233,6 +233,7 @@ export { EyeOff };
  * Sem suporte no navegador, some graciosamente (o shadowing continua).
  */
 export function SpeakPractice({ target, compact = false }: { target: string; compact?: boolean }) {
+  const { recordSpeaking } = useProgress();
   const [state, setState] = useState<'idle' | 'listening' | 'done' | 'error'>('idle');
   const [result, setResult] = useState<ListenResult | null>(null);
   const [error, setError] = useState('');
@@ -242,7 +243,7 @@ export function SpeakPractice({ target, compact = false }: { target: string; com
     setState('listening'); setResult(null); setError('');
     try {
       const r = await listenOnce(target);
-      setResult(r); setState('done');
+      setResult(r); setState('done'); recordSpeaking(r.score);
     } catch (e) {
       setError(e instanceof Error ? e.message : 'Algo deu errado. Tente de novo.');
       setState('error');

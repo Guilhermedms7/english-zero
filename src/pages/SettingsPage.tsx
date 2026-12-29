@@ -114,6 +114,11 @@ export default function SettingsPage() {
           </button>
         </div>
 
+        <div className={row}>
+          <div><p className="font-bold">Diagnóstico inicial</p><p className="text-sm text-ink-500">Teste curto para sugerir onde começar (não apaga seu progresso).</p></div>
+          <Link to="/diagnostico" className="btn-soft">Fazer diagnóstico</Link>
+        </div>
+
         {msg && <p className="rounded-2xl bg-honey-100 p-4 font-semibold text-ink-800">{msg}</p>}
       </div>
     </div>

@@ -240,3 +240,28 @@ incremento dele e não recebeu expansão. Cada módulo segue o formato padrão
 e a história é Ana mentorando Beatriz, brasileira recém-chegada. Resultado:
 925 A1, 828 A2, 720 B1, 625 B2 = 3.098 itens únicos (cumulativo
 925/1.753/2.473/3.098). Os simulados continuam cobrindo os módulos 1–80.
+
+## Diagnóstico, desbloqueio, leitura e projetos (2026-12-29)
+
+- **Diagnóstico inicial** (`/diagnostico`): 20 itens (5 por seção) do banco em
+  `src/data/diagnostic.ts`; sugere a primeira seção sem domínio (≥4/5).
+  Estimativa de partida, não certificado. Aplicar não apaga progresso nem
+  marca lições como concluídas.
+- **Provas de desbloqueio** (critérios em `src/lib/exam.ts`): módulo = 14 itens
+  dos módulos anteriores necessários; seção = 28 itens da seção anterior
+  inteira. Itens sorteados de banco maior (checks reais dos módulos + banco
+  diagnóstico + produção digitada de vocabulário), ~25% escuta e ~25%
+  produção, nota mínima de 85%, sem feedback durante a prova, correção com
+  temas para revisar só no fim. Refazer sorteia itens novos. Seção/módulo
+  bloqueados continuam visíveis (títulos e objetivos); só as lições travam.
+- **Leitura graduada** (`src/data/reading/{a1,a2,b1,b2}.json`): 8 textos por
+  seção (A1 ~60–100, A2 ~120–180, B1 ~220–320, B2 ~350–500 palavras), só
+  vocabulário/gramática já ensinados até a seção, tradução oculta por
+  parágrafo, glossário, 4–6 perguntas (ideia principal/detalhe/inferência/
+  vocabulário). Frases ≤180 caracteres para o MP3 frase a frase.
+- **Projetos de seção** (`src/data/projects.ts`): tarefa concreta + roteiro +
+  rubrica de autoavaliação + modelo oculto. Sem correção automática fingida.
+- **Escolhas em diálogos**: campo opcional `dialogue.choice` (1 diálogo por
+  seção: m10, m29, m53, m72), ramificação simples que converge.
+- **Progresso por habilidade** (`src/lib/skills.ts`): métricas derivadas só
+  de dados coletados, cada uma documentando o que mede e não mede.

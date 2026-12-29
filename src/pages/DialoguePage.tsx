@@ -18,6 +18,7 @@ export default function DialoguePage() {
   const [revealed, setRevealed] = useState(1);
   const [quizDone, setQuizDone] = useState<Record<number, boolean>>({});
   const [finished, setFinished] = useState(false);
+  const [choiceIdx, setChoiceIdx] = useState<number | null>(null);
 
   // Perguntas de compreensão geradas das falas: "O que X disse?" com falas do próprio diálogo.
   const quiz = useMemo(() => {
@@ -79,6 +80,56 @@ export default function DialoguePage() {
           );
         })}
       </div>
+
+{mod.dialogue.choice && revealed > mod.dialogue.choice.afterLine && choiceIdx === null && (
+        <div className="card pop mt-6 p-5">
+          <p className="font-bold">{mod.dialogue.choice.prompt}</p>
+          <div className="mt-4 grid gap-3">
+            {mod.dialogue.choice.options.map((opt, i) => (
+              <button key={opt.en} type="button" onClick={() => setChoiceIdx(i)}
+                className="rounded-2xl border-2 border-ink-100 bg-white px-5 py-4 text-left font-semibold transition hover:border-ink-900 dark:border-ink-700 dark:bg-ink-900 dark:hover:border-ink-100">
+                {opt.en}
+                <span className="mt-1 block text-sm font-medium text-ink-400">{opt.pt}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+      {mod.dialogue.choice && choiceIdx !== null && (
+        <div className="mt-6 space-y-4">
+          {(() => {
+            const opt = mod.dialogue.choice.options[choiceIdx];
+            return (
+              <>
+                <div className="pop flex flex-row-reverse gap-3">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-honey-100 text-2xl" aria-hidden>🙋‍♀️</span>
+                  <div className="max-w-[80%] rounded-3xl rounded-tr-md bg-ink-900 p-4 text-white">
+                    <p className="text-xs font-extrabold uppercase tracking-wide text-honey-300">Ana (sua escolha)</p>
+                    <p className="mt-1 font-bold leading-relaxed">{opt.en}</p>
+                    <div className="mt-2 flex items-center gap-3">
+                      <AudioBtn text={opt.en} /><AudioBtn text={opt.en} slow />
+                      <RevealTranslation pt={opt.pt} />
+                    </div>
+                  </div>
+                </div>
+                <div className="pop flex gap-3">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-honey-100 text-2xl" aria-hidden>
+                    {AVATARS[opt.replySpeaker] ?? '🗣️'}
+                  </span>
+                  <div className="card max-w-[80%] rounded-3xl rounded-tl-md p-4">
+                    <p className="text-xs font-extrabold uppercase tracking-wide text-coral-500">{opt.replySpeaker}</p>
+                    <p className="mt-1 font-bold leading-relaxed">{opt.replyEn}</p>
+                    <div className="mt-2 flex items-center gap-3">
+                      <AudioBtn text={opt.replyEn} /><AudioBtn text={opt.replyEn} slow />
+                      <RevealTranslation pt={opt.replyPt} />
+                    </div>
+                  </div>
+                </div>
+              </>
+            );
+          })()}
+        </div>
+      )}
 
       {!allRevealed && (
         <button type="button" className="btn-primary mt-6 w-full" onClick={() => setRevealed(revealed + 1)}>

@@ -58,7 +58,27 @@
       }
     ],
     "setting": "Ana e Tom conversam no ponto de ônibus de manhã.",
-    "title": "Como você vai para a escola?"
+    "title": "Como você vai para a escola?",
+    "choice": {
+      "afterLine": 7,
+      "prompt": "Sua vez: o que a Ana responde ao Tom?",
+      "options": [
+        {
+          "en": "The bus is slow, but I can read on the bus.",
+          "pt": "O ônibus é lento, mas consigo ler no ônibus.",
+          "replySpeaker": "Tom",
+          "replyEn": "Good idea! I can't read on my bike.",
+          "replyPt": "Boa ideia! Não consigo ler na minha bicicleta."
+        },
+        {
+          "en": "I want to ride a bike too. Can you teach me?",
+          "pt": "Quero andar de bicicleta também. Você pode me ensinar?",
+          "replySpeaker": "Tom",
+          "replyEn": "Of course! We can practice on Saturday.",
+          "replyPt": "Claro! Podemos praticar no sábado."
+        }
+      ]
+    }
   },
   "goal": "Falar de transporte, dizer o que você sabe ou pode fazer e fazer perguntas completas com what, where, when, who, why e how.",
   "icon": "🚌",

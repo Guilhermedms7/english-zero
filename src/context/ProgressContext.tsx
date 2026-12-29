@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
-import type { Progress, ReviewGrade, Settings } from '../types';
+import type { Placement, Progress, ReviewGrade, Section, Settings } from '../types';
 import { scheduleReview, todayISO } from '../lib/core';
 import { MODULE_META, lessonKey } from '../data/curriculum';
 import { DEFAULT_SETTINGS, emptyProgress, normalizeProgress } from '../lib/progress';
@@ -26,6 +26,12 @@ interface Ctx {
   gradeCard: (id: string, grade: ReviewGrade, wasNew: boolean) => void;
   setSettings: (patch: Partial<Settings>) => void;
   saveExam: (kind: string, pct: number) => void;
+  applyPlacement: (p: Placement) => void;
+  unlockSection: (section: Section) => void;
+  unlockModule: (moduleId: string) => void;
+  completeReading: (textId: string) => void;
+  completeProject: (section: Section) => void;
+  recordSpeaking: (score: number) => void;
   resetAll: () => void;
   importProgress: (p: Progress) => void;
   isLessonDone: (moduleId: string, lessonIdx: number) => boolean;
@@ -80,6 +86,29 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     saveExam: (kind, pct) => setProgress((p) => touch({
       ...p, examBest: { ...p.examBest, [kind]: Math.max(p.examBest[kind] ?? 0, pct) },
     })),
+    // Diagnóstico/prova de desbloqueio NUNCA apagam progresso: só registram
+    // o ponto de partida e liberam seções. Módulos pulados não são marcados
+    // como concluídos — ficam disponíveis para revisar quando quiser.
+    applyPlacement: (placement) => setProgress((p) => touch({
+      ...p, placement,
+      sectionUnlocks: [...new Set([...p.sectionUnlocks, placement.section])],
+    })),
+    unlockSection: (section) => setProgress((p) => touch({
+      ...p, sectionUnlocks: [...new Set([...p.sectionUnlocks, section])],
+    })),
+    unlockModule: (moduleId) => setProgress((p) => touch({
+      ...p, moduleUnlocks: [...new Set([...p.moduleUnlocks, moduleId])],
+    })),
+    completeReading: (textId) => setProgress((p) => p.readingDone.includes(textId)
+      ? touch(p)
+      : touch({ ...p, readingDone: [...p.readingDone, textId] }, 15)),
+    completeProject: (section) => setProgress((p) => p.projectsDone.includes(section)
+      ? touch(p)
+      : touch({ ...p, projectsDone: [...p.projectsDone, section] }, 40)),
+    recordSpeaking: (score) => setProgress((p) => ({
+      ...p,
+      speaking: { attempts: p.speaking.attempts + 1, best: Math.max(p.speaking.best, score) },
+    })),
     resetAll: () => setProgress({ ...EMPTY, settings: progress.settings }),
     importProgress: (p) => { const n = normalizeProgress(p); if (n) setProgress(n); },
     isLessonDone: (moduleId, lessonIdx) => progress.completedLessons.includes(lessonKey(moduleId, lessonIdx)),
@@ -90,6 +119,15 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     },
     isModuleUnlocked: (index) => {
       if (progress.settings.unlockAll || index === 0) return true;
+      const mod = MODULE_META[index];
+      // Seção liberada por prova/diagnóstico: lições dela abrem direto.
+      if (mod && progress.sectionUnlocks.includes(mod.section)) return true;
+      if (mod && progress.moduleUnlocks.includes(mod.id)) return true;
+      // Ponto de partida do diagnóstico: tudo até ele fica acessível.
+      if (progress.placement) {
+        const startIdx = MODULE_META.findIndex((m) => m.id === progress.placement!.moduleId);
+        if (startIdx >= 0 && index <= startIdx) return true;
+      }
       const prev = MODULE_META[index - 1];
       if (!prev) return true;
       return prev.lessonTitles.every((_, i) => progress.completedLessons.includes(lessonKey(prev.id, i)));

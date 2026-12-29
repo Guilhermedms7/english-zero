@@ -1,0 +1,774 @@
+[
+  {
+    "id": "a1-1",
+    "section": "A1",
+    "title": "Ana's Day",
+    "genre": "história",
+    "minutes": 2,
+    "paragraphs": [
+      {
+        "en": "Ana is a student. She lives in a small apartment near the park. Every day, she gets up at six. She brushes her teeth and eats bread, cheese, and fruit for breakfast. She drinks tea, not coffee.",
+        "pt": "Ana é uma estudante. Ela mora em um apartamento pequeno perto do parque. Todos os dias, ela se levanta às seis. Ela escova os dentes e come pão, queijo e fruta no café da manhã. Ela bebe chá, não café."
+      },
+      {
+        "en": "Ana goes to school by bus. Her classes start at eight. She studies English and math, and she likes her teacher, Ms. Carter.",
+        "pt": "Ana vai para a escola de ônibus. As aulas dela começam às oito. Ela estuda inglês e matemática, e gosta da professora dela, a Sra. Carter."
+      },
+      {
+        "en": "In the evening, Ana cooks dinner and listens to music. She does her homework and goes to bed at ten. She is tired, but she is happy.",
+        "pt": "À noite, Ana prepara o jantar e ouve música. Ela faz a lição de casa e vai para a cama às dez. Ela está cansada, mas está feliz."
+      }
+    ],
+    "glossary": [
+      {
+        "en": "gets up",
+        "pt": "levanta-se"
+      },
+      {
+        "en": "breakfast",
+        "pt": "café da manhã"
+      },
+      {
+        "en": "homework",
+        "pt": "lição de casa"
+      },
+      {
+        "en": "tired",
+        "pt": "cansado(a)"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 1,
+        "explanation": "O texto descreve o dia de Ana, de manhã até a noite: \"Every day, she gets up at six\" e \"goes to bed at ten\".",
+        "kind": "ideia principal",
+        "options": [
+          "Ana viaja para uma cidade nova com a família.",
+          "O texto mostra a rotina de Ana durante o dia.",
+          "Ana trabalha em um café perto do parque."
+        ],
+        "prompt": "Qual é a ideia principal do texto?"
+      },
+      {
+        "answer": 0,
+        "explanation": "O texto diz: \"Every day, she gets up at six.\"",
+        "kind": "detalhe",
+        "options": [
+          "Às seis.",
+          "Às oito.",
+          "Às dez."
+        ],
+        "prompt": "A que horas Ana se levanta?"
+      },
+      {
+        "answer": 2,
+        "explanation": "O texto diz: \"Ana goes to school by bus.\"",
+        "kind": "detalhe",
+        "options": [
+          "De carro.",
+          "A pé.",
+          "De ônibus."
+        ],
+        "prompt": "Como Ana vai para a escola?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ela gosta da professora (\"she likes her teacher\") e, no fim do dia, \"She is tired, but she is happy.\"",
+        "kind": "inferência",
+        "options": [
+          "Ela não gosta da escola nem da professora.",
+          "Ela gosta da rotina dela, mesmo cansada no fim do dia.",
+          "Ela dorme durante as aulas de inglês."
+        ],
+        "prompt": "O que podemos concluir sobre Ana?"
+      },
+      {
+        "answer": 2,
+        "explanation": "Ana come pão, queijo e fruta de manhã: \"eats bread, cheese, and fruit for breakfast\".",
+        "kind": "vocabulário",
+        "options": [
+          "Jantar.",
+          "Almoço.",
+          "Café da manhã."
+        ],
+        "prompt": "O que significa \"breakfast\" no texto?"
+      }
+    ]
+  },
+  {
+    "id": "a1-2",
+    "section": "A1",
+    "title": "A Trip to the Beach",
+    "genre": "e-mail",
+    "minutes": 2,
+    "paragraphs": [
+      {
+        "en": "Dear Maya, How are you? I am fine. This weekend, I am going to visit the beach with my family. Do you want to come with us?",
+        "pt": "Querida Maya, como você está? Eu estou bem. Neste fim de semana, vou visitar a praia com a minha família. Você quer vir com a gente?"
+      },
+      {
+        "en": "We are going to leave home at nine on Saturday. My father is going to drive the car. At the beach, we can swim, play soccer, and eat sandwiches. My mother is going to make a chocolate cake.",
+        "pt": "Vamos sair de casa às nove no sábado. Meu pai vai dirigir o carro. Na praia, podemos nadar, jogar futebol e comer sanduíches. Minha mãe vai fazer um bolo de chocolate."
+      },
+      {
+        "en": "Please bring your hat and sunglasses. The weather is going to be sunny and hot. Please reply soon. See you soon, Tom",
+        "pt": "Por favor, traga seu chapéu e seus óculos de sol. O tempo vai estar ensolarado e quente. Por favor, responda logo. Até logo, Tom"
+      }
+    ],
+    "glossary": [
+      {
+        "en": "beach",
+        "pt": "praia"
+      },
+      {
+        "en": "leave",
+        "pt": "sair, partir"
+      },
+      {
+        "en": "bring",
+        "pt": "trazer"
+      },
+      {
+        "en": "sunglasses",
+        "pt": "óculos de sol"
+      },
+      {
+        "en": "reply",
+        "pt": "responder"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 2,
+        "explanation": "Tom pergunta: \"Do you want to come with us?\" sobre a ida à praia no fim de semana.",
+        "kind": "ideia principal",
+        "options": [
+          "Pedir ajuda com a lição de casa.",
+          "Contar sobre uma viagem que ele já fez.",
+          "Convidar Maya para ir à praia com a família dele."
+        ],
+        "prompt": "Qual é o objetivo do e-mail de Tom?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto diz: \"We are going to leave home at nine on Saturday.\"",
+        "kind": "detalhe",
+        "options": [
+          "Às oito.",
+          "Às nove.",
+          "Às dez."
+        ],
+        "prompt": "A que horas eles vão sair de casa no sábado?"
+      },
+      {
+        "answer": 0,
+        "explanation": "O texto diz: \"My father is going to drive the car.\"",
+        "kind": "detalhe",
+        "options": [
+          "O pai de Tom.",
+          "A mãe de Tom.",
+          "Maya."
+        ],
+        "prompt": "Quem vai dirigir o carro?"
+      },
+      {
+        "answer": 2,
+        "explanation": "Logo depois do pedido, Tom explica: \"The weather is going to be sunny and hot.\"",
+        "kind": "inferência",
+        "options": [
+          "Porque vai chover na praia.",
+          "Porque a praia é longe da casa dela.",
+          "Porque o tempo vai estar ensolarado e quente."
+        ],
+        "prompt": "Por que Tom pede para Maya trazer chapéu e óculos de sol?"
+      },
+      {
+        "answer": 0,
+        "explanation": "Tom pede: \"Please bring your hat and sunglasses\", itens para um dia ensolarado na praia.",
+        "kind": "vocabulário",
+        "options": [
+          "Óculos de sol.",
+          "Chapéu.",
+          "Sanduíches."
+        ],
+        "prompt": "O que significa \"sunglasses\" no texto?"
+      }
+    ]
+  },
+  {
+    "id": "a1-3",
+    "section": "A1",
+    "title": "New Cafe in Town!",
+    "genre": "anúncio",
+    "minutes": 2,
+    "paragraphs": [
+      {
+        "en": "Our new cafe is open every day! We open at seven in the morning and close at eight in the evening. We have coffee, tea, juice, cakes, and sandwiches.",
+        "pt": "Nosso novo café está aberto todos os dias! Abrimos às sete da manhã e fechamos às oito da noite. Temos café, chá, suco, bolos e sanduíches."
+      },
+      {
+        "en": "Our food is delicious and cheap. A coffee is two dollars, and a sandwich is five dollars. On weekends, we have pancakes, fruit salad, and chocolate cake.",
+        "pt": "Nossa comida é deliciosa e barata. Um café custa dois dólares, e um sanduíche custa cinco dólares. Nos fins de semana, temos panquecas, salada de frutas e bolo de chocolate."
+      },
+      {
+        "en": "Come with your friends and family. We are on Green Street, near the park and opposite the library. We have comfortable chairs and wifi.",
+        "pt": "Venha com seus amigos e sua família. Estamos na Rua Green, perto do parque e em frente à biblioteca. Temos cadeiras confortáveis e wifi."
+      }
+    ],
+    "glossary": [
+      {
+        "en": "cheap",
+        "pt": "barato(a)"
+      },
+      {
+        "en": "delicious",
+        "pt": "delicioso(a)"
+      },
+      {
+        "en": "opposite",
+        "pt": "em frente a"
+      },
+      {
+        "en": "comfortable",
+        "pt": "confortável"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 0,
+        "explanation": "O anúncio começa com \"Our new cafe is open every day!\" e convida: \"Come with your friends and family.\"",
+        "kind": "ideia principal",
+        "options": [
+          "Apresentar um café novo e convidar as pessoas a visitá-lo.",
+          "Explicar como fazer panquecas em casa.",
+          "Anunciar o fechamento de uma biblioteca."
+        ],
+        "prompt": "Qual é a ideia principal do anúncio?"
+      },
+      {
+        "answer": 2,
+        "explanation": "O texto diz: \"a sandwich is five dollars\".",
+        "kind": "detalhe",
+        "options": [
+          "Dois dólares.",
+          "Sete dólares.",
+          "Cinco dólares."
+        ],
+        "prompt": "Quanto custa um sanduíche no café?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto diz: \"We are on Green Street, near the park and opposite the library.\"",
+        "kind": "detalhe",
+        "options": [
+          "Dentro da biblioteca.",
+          "Na Rua Green, perto do parque e em frente à biblioteca.",
+          "Na estação, entre o banco e o supermercado."
+        ],
+        "prompt": "Onde fica o café?"
+      },
+      {
+        "answer": 0,
+        "explanation": "A comida é \"delicious and cheap\" e o anúncio convida: \"Come with your friends and family.\"",
+        "kind": "inferência",
+        "options": [
+          "É um lugar acessível para ir com amigos e família.",
+          "É um restaurante caro e fechado nos fins de semana.",
+          "Só vende café, sem comida."
+        ],
+        "prompt": "O que podemos concluir sobre o café?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto diz que a comida é \"delicious and cheap\" e mostra preços baixos, como \"A coffee is two dollars\".",
+        "kind": "vocabulário",
+        "options": [
+          "Caro.",
+          "Barato.",
+          "Quente."
+        ],
+        "prompt": "O que significa \"cheap\" no texto?"
+      }
+    ]
+  },
+  {
+    "id": "a1-4",
+    "section": "A1",
+    "title": "Ms. Carter, the Teacher",
+    "genre": "entrevista",
+    "minutes": 2,
+    "paragraphs": [
+      {
+        "en": "Ms. Carter is a teacher at a big school. She teaches English to children and teenagers. Ana asks her questions about her job.",
+        "pt": "A Sra. Carter é professora em uma escola grande. Ela ensina inglês para crianças e adolescentes. Ana faz perguntas a ela sobre o trabalho dela."
+      },
+      {
+        "en": "Ana: Why do you like your job? Ms. Carter: I like my students. They are friendly and funny. I also love books and languages. My job is difficult, but it is fun and important.",
+        "pt": "Ana: Por que você gosta do seu trabalho? Sra. Carter: Eu gosto dos meus alunos. Eles são amigáveis e engraçados. Eu também amo livros e idiomas. Meu trabalho é difícil, mas é divertido e importante."
+      },
+      {
+        "en": "Ana: What do you do on weekends? Ms. Carter: I read, cook, and go for a walk in the park. Sometimes I visit my sister in a small town.",
+        "pt": "Ana: O que você faz nos fins de semana? Sra. Carter: Eu leio, cozinho e faço uma caminhada no parque. Às vezes, visito minha irmã em uma cidade pequena."
+      }
+    ],
+    "glossary": [
+      {
+        "en": "teenagers",
+        "pt": "adolescentes"
+      },
+      {
+        "en": "friendly",
+        "pt": "amigável"
+      },
+      {
+        "en": "difficult",
+        "pt": "difícil"
+      },
+      {
+        "en": "sometimes",
+        "pt": "às vezes"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 1,
+        "explanation": "Ana faz perguntas \"about her job\" e também pergunta: \"What do you do on weekends?\"",
+        "kind": "ideia principal",
+        "options": [
+          "Ana quer mudar de escola.",
+          "A Sra. Carter fala do trabalho dela e dos fins de semana.",
+          "Os alunos da Sra. Carter vão fazer uma viagem."
+        ],
+        "prompt": "Qual é a ideia principal da entrevista?"
+      },
+      {
+        "answer": 2,
+        "explanation": "O texto diz: \"She teaches English to children and teenagers.\"",
+        "kind": "detalhe",
+        "options": [
+          "Para médicos e enfermeiros.",
+          "Só para adultos.",
+          "Para crianças e adolescentes."
+        ],
+        "prompt": "Para quem a Sra. Carter ensina inglês?"
+      },
+      {
+        "answer": 0,
+        "explanation": "Ela responde: \"I read, cook, and go for a walk in the park.\"",
+        "kind": "detalhe",
+        "options": [
+          "Ela lê, cozinha e caminha no parque.",
+          "Ela trabalha na escola o dia todo.",
+          "Ela joga futebol com os alunos."
+        ],
+        "prompt": "O que a Sra. Carter faz nos fins de semana?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Ela diz \"I like my students\" e \"I also love books and languages\", e que o trabalho é \"fun and important\".",
+        "kind": "inferência",
+        "options": [
+          "Ela acha o trabalho fácil e chato.",
+          "Ela gosta de pessoas e de livros, e acha o trabalho importante.",
+          "Ela quer morar na cidade pequena da irmã."
+        ],
+        "prompt": "O que podemos concluir sobre a Sra. Carter?"
+      },
+      {
+        "answer": 0,
+        "explanation": "A Sra. Carter descreve os alunos: \"They are friendly and funny\" (amigáveis e engraçados).",
+        "kind": "vocabulário",
+        "options": [
+          "Amigável.",
+          "Cansado.",
+          "Engraçado."
+        ],
+        "prompt": "O que significa \"friendly\" no texto?"
+      }
+    ]
+  },
+  {
+    "id": "a1-5",
+    "section": "A1",
+    "title": "Weather in Our City",
+    "genre": "artigo",
+    "minutes": 2,
+    "paragraphs": [
+      {
+        "en": "Our city is hot in summer and cold in winter. In summer, the days are sunny and long. People go to the park and swim in the pool.",
+        "pt": "Nossa cidade é quente no verão e fria no inverno. No verão, os dias são ensolarados e longos. As pessoas vão ao parque e nadam na piscina."
+      },
+      {
+        "en": "In winter, it is rainy and windy. People wear coats, gloves, and boots. They stay at home and drink hot tea and soup. Summer is hotter than winter, but winter is quieter than summer.",
+        "pt": "No inverno, é chuvoso e ventoso. As pessoas usam casacos, luvas e botas. Elas ficam em casa e bebem chá quente e sopa. O verão é mais quente que o inverno, mas o inverno é mais silencioso que o verão."
+      },
+      {
+        "en": "In spring, roses are beautiful. Fall is cool and comfortable. It is the best season for a walk. Today it is cloudy, but tomorrow is going to be sunny.",
+        "pt": "Na primavera, as rosas são bonitas. O outono é fresco e confortável. É a melhor estação para uma caminhada. Hoje está nublado, mas amanhã vai estar ensolarado."
+      }
+    ],
+    "glossary": [
+      {
+        "en": "rainy",
+        "pt": "chuvoso(a)"
+      },
+      {
+        "en": "windy",
+        "pt": "ventoso(a), com vento"
+      },
+      {
+        "en": "gloves",
+        "pt": "luvas"
+      },
+      {
+        "en": "season",
+        "pt": "estação (do ano)"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 2,
+        "explanation": "O artigo fala do verão, do inverno, da primavera e do outono, começando com \"Our city is hot in summer and cold in winter\".",
+        "kind": "ideia principal",
+        "options": [
+          "Como fazer sopa no inverno.",
+          "Uma viagem para uma cidade quente.",
+          "Como é o tempo na cidade em cada estação do ano."
+        ],
+        "prompt": "Qual é a ideia principal do artigo?"
+      },
+      {
+        "answer": 0,
+        "explanation": "O texto diz: \"People go to the park and swim in the pool.\"",
+        "kind": "detalhe",
+        "options": [
+          "Vão ao parque e nadam na piscina.",
+          "Usam casacos, luvas e botas.",
+          "Ficam em casa bebendo sopa."
+        ],
+        "prompt": "O que as pessoas fazem no verão?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto diz: \"Today it is cloudy, but tomorrow is going to be sunny.\"",
+        "kind": "detalhe",
+        "options": [
+          "Nublado.",
+          "Ensolarado.",
+          "Chuvoso e ventoso."
+        ],
+        "prompt": "Como vai estar o tempo amanhã?"
+      },
+      {
+        "answer": 2,
+        "explanation": "Sobre o outono, o texto diz: \"It is the best season for a walk.\"",
+        "kind": "inferência",
+        "options": [
+          "O inverno.",
+          "O verão.",
+          "O outono."
+        ],
+        "prompt": "Segundo o artigo, qual estação é boa para caminhar?"
+      },
+      {
+        "answer": 1,
+        "explanation": "No inverno, \"it is rainy and windy\", e as pessoas ficam em casa com chá quente e sopa.",
+        "kind": "vocabulário",
+        "options": [
+          "Ensolarado.",
+          "Chuvoso.",
+          "Nublado."
+        ],
+        "prompt": "O que significa \"rainy\" no texto?"
+      }
+    ]
+  },
+  {
+    "id": "a1-6",
+    "section": "A1",
+    "title": "A Great Saturday",
+    "genre": "diário",
+    "minutes": 2,
+    "paragraphs": [
+      {
+        "en": "Dear Diary, I am Maya. Yesterday was Saturday. In the morning, I played soccer with my friends in the park. We were tired, but we were happy.",
+        "pt": "Querido diário, eu sou a Maya. Ontem foi sábado. De manhã, eu joguei futebol com meus amigos no parque. Estávamos cansados, mas estávamos felizes."
+      },
+      {
+        "en": "After lunch, I practiced guitar at home. I love music, and my favorite song is in English. In the evening, my family watched a movie and ate pizza. My brother made a salad.",
+        "pt": "Depois do almoço, eu pratiquei violão em casa. Eu amo música, e minha música favorita é em inglês. À noite, minha família assistiu a um filme e comeu pizza. Meu irmão fez uma salada."
+      },
+      {
+        "en": "It was a great day. Tomorrow, I am going to read a book and visit my grandmother. She lives near our house, and she makes delicious cakes.",
+        "pt": "Foi um ótimo dia. Amanhã, vou ler um livro e visitar minha avó. Ela mora perto da nossa casa e faz bolos deliciosos."
+      }
+    ],
+    "glossary": [
+      {
+        "en": "diary",
+        "pt": "diário"
+      },
+      {
+        "en": "practiced",
+        "pt": "praticou, treinou"
+      },
+      {
+        "en": "favorite",
+        "pt": "favorito(a)"
+      },
+      {
+        "en": "great",
+        "pt": "ótimo(a)"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 0,
+        "explanation": "Ela conta o sábado (\"Yesterday was Saturday\") e diz: \"Tomorrow, I am going to read a book and visit my grandmother.\"",
+        "kind": "ideia principal",
+        "options": [
+          "Maya conta como foi o sábado dela e os planos para amanhã.",
+          "Maya explica como jogar futebol.",
+          "Maya escreve uma receita de bolo."
+        ],
+        "prompt": "Qual é a ideia principal do texto?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto diz: \"After lunch, I practiced guitar at home.\"",
+        "kind": "detalhe",
+        "options": [
+          "Visitou a avó.",
+          "Praticou violão em casa.",
+          "Assistiu a um filme sozinha."
+        ],
+        "prompt": "O que Maya fez depois do almoço?"
+      },
+      {
+        "answer": 2,
+        "explanation": "O texto diz: \"My brother made a salad.\"",
+        "kind": "detalhe",
+        "options": [
+          "A avó de Maya.",
+          "Maya.",
+          "O irmão de Maya."
+        ],
+        "prompt": "Quem fez a salada à noite?"
+      },
+      {
+        "answer": 0,
+        "explanation": "Ela jogou futebol \"with my friends\", diz \"I love music\" e passou a noite com a família: \"my family watched a movie\".",
+        "kind": "inferência",
+        "options": [
+          "Ela gosta de música, dos amigos e da família.",
+          "Ela não gosta de esportes nem de filmes.",
+          "Ela passou o sábado inteiro sozinha em casa."
+        ],
+        "prompt": "O que podemos concluir sobre Maya?"
+      },
+      {
+        "answer": 2,
+        "explanation": "Maya começa escrevendo \"Dear Diary\" e conta como foi o dia dela, como em um diário.",
+        "kind": "vocabulário",
+        "options": [
+          "Carta.",
+          "Jornal.",
+          "Diário."
+        ],
+        "prompt": "O que significa \"diary\" no texto?"
+      }
+    ]
+  },
+  {
+    "id": "a1-7",
+    "section": "A1",
+    "title": "Grandmother's Birthday",
+    "genre": "história",
+    "minutes": 2,
+    "paragraphs": [
+      {
+        "en": "Last Sunday, Ana's grandmother was seventy years old. Ana and her family had a party at home. Her mother cooked chicken, rice, and beans. Her father made a big chocolate cake.",
+        "pt": "No domingo passado, a avó de Ana fez setenta anos. Ana e a família dela fizeram uma festa em casa. A mãe dela preparou frango, arroz e feijão. O pai dela fez um bolo de chocolate grande."
+      },
+      {
+        "en": "Tom and Maya came to the party. They gave Grandmother a book and red roses. Grandmother smiled and laughed. She danced with the children and sang old songs.",
+        "pt": "Tom e Maya vieram para a festa. Eles deram para a avó um livro e rosas vermelhas. A avó sorriu e riu. Ela dançou com as crianças e cantou músicas antigas."
+      },
+      {
+        "en": "Ana was happy. It was a special day for her family. Grandmother said, 'Thank you. I love you all.'",
+        "pt": "Ana estava feliz. Foi um dia especial para a família dela. A avó disse: \"Obrigada. Eu amo todos vocês.\""
+      }
+    ],
+    "glossary": [
+      {
+        "en": "party",
+        "pt": "festa"
+      },
+      {
+        "en": "gave",
+        "pt": "deram (passado de give)"
+      },
+      {
+        "en": "smiled",
+        "pt": "sorriu"
+      },
+      {
+        "en": "special",
+        "pt": "especial"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 1,
+        "explanation": "A avó fez setenta anos e \"Ana and her family had a party at home\".",
+        "kind": "ideia principal",
+        "options": [
+          "Ana aprende a fazer bolo de chocolate.",
+          "A família de Ana faz uma festa de aniversário para a avó.",
+          "Tom e Maya viajam no domingo."
+        ],
+        "prompt": "Qual é a ideia principal da história?"
+      },
+      {
+        "answer": 0,
+        "explanation": "O texto diz: \"Ana's grandmother was seventy years old.\"",
+        "kind": "detalhe",
+        "options": [
+          "Setenta anos.",
+          "Sessenta anos.",
+          "Sete anos."
+        ],
+        "prompt": "Quantos anos a avó de Ana fez?"
+      },
+      {
+        "answer": 2,
+        "explanation": "O texto diz: \"They gave Grandmother a book and red roses.\"",
+        "kind": "detalhe",
+        "options": [
+          "Um bolo e um chapéu.",
+          "Um violão e uma salada.",
+          "Um livro e rosas vermelhas."
+        ],
+        "prompt": "O que Tom e Maya deram para a avó?"
+      },
+      {
+        "answer": 0,
+        "explanation": "Ela \"smiled and laughed\", dançou com as crianças e disse: \"Thank you. I love you all.\"",
+        "kind": "inferência",
+        "options": [
+          "Feliz e agradecida.",
+          "Cansada e triste.",
+          "Com raiva das crianças."
+        ],
+        "prompt": "Como a avó se sentiu na festa?"
+      },
+      {
+        "answer": 1,
+        "explanation": "A família fez uma comemoração em casa: \"Ana and her family had a party at home\".",
+        "kind": "vocabulário",
+        "options": [
+          "Presente.",
+          "Festa.",
+          "Domingo."
+        ],
+        "prompt": "O que significa \"party\" no texto?"
+      }
+    ]
+  },
+  {
+    "id": "a1-8",
+    "section": "A1",
+    "title": "Visit the City Library!",
+    "genre": "anúncio",
+    "minutes": 2,
+    "paragraphs": [
+      {
+        "en": "The city library is big and quiet. There are books, magazines, and newspapers. There is a room for children and a room with computers. You can read, study, and use the wifi.",
+        "pt": "A biblioteca da cidade é grande e silenciosa. Há livros, revistas e jornais. Há uma sala para crianças e uma sala com computadores. Você pode ler, estudar e usar o wifi."
+      },
+      {
+        "en": "We open at nine in the morning and close at seven in the evening. On Saturdays, we close at two in the afternoon. The library is closed on Sundays.",
+        "pt": "Abrimos às nove da manhã e fechamos às sete da noite. Aos sábados, fechamos às duas da tarde. A biblioteca é fechada aos domingos."
+      },
+      {
+        "en": "Come and visit us! We are near the station, between the bank and the supermarket. Reading is fun, and books are free here.",
+        "pt": "Venha nos visitar! Estamos perto da estação, entre o banco e o supermercado. Ler é divertido, e os livros são gratuitos aqui."
+      }
+    ],
+    "glossary": [
+      {
+        "en": "quiet",
+        "pt": "silencioso(a), tranquilo(a)"
+      },
+      {
+        "en": "closed",
+        "pt": "fechado(a)"
+      },
+      {
+        "en": "between",
+        "pt": "entre"
+      },
+      {
+        "en": "here",
+        "pt": "aqui"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 2,
+        "explanation": "O anúncio convida: \"Come and visit us!\" e mostra o que há na biblioteca.",
+        "kind": "ideia principal",
+        "options": [
+          "Vender computadores para estudantes.",
+          "Explicar como chegar à estação.",
+          "Convidar as pessoas a visitar a biblioteca da cidade."
+        ],
+        "prompt": "Qual é a ideia principal do anúncio?"
+      },
+      {
+        "answer": 1,
+        "explanation": "O texto diz: \"The library is closed on Sundays.\"",
+        "kind": "detalhe",
+        "options": [
+          "Aos sábados.",
+          "Aos domingos.",
+          "Às segundas-feiras."
+        ],
+        "prompt": "Em que dia a biblioteca é fechada?"
+      },
+      {
+        "answer": 0,
+        "explanation": "O texto diz: \"We are near the station, between the bank and the supermarket.\"",
+        "kind": "detalhe",
+        "options": [
+          "Perto da estação, entre o banco e o supermercado.",
+          "Na Rua Green, em frente ao parque.",
+          "Dentro da escola da Sra. Carter."
+        ],
+        "prompt": "Onde fica a biblioteca?"
+      },
+      {
+        "answer": 2,
+        "explanation": "Lá, \"You can read, study, and use the wifi\" e \"books are free here\".",
+        "kind": "inferência",
+        "options": [
+          "É um lugar só para adultos.",
+          "É preciso pagar para ler os livros.",
+          "É um bom lugar para estudar e ler sem pagar."
+        ],
+        "prompt": "O que podemos concluir sobre a biblioteca?"
+      },
+      {
+        "answer": 0,
+        "explanation": "O texto diz: \"The library is closed on Sundays\", ou seja, não abre aos domingos.",
+        "kind": "vocabulário",
+        "options": [
+          "Fechado.",
+          "Aberto.",
+          "Silencioso."
+        ],
+        "prompt": "O que significa \"closed\" no texto?"
+      }
+    ]
+  }
+]

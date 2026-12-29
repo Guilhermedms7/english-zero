@@ -610,6 +610,26 @@
         "en": "Perfect. We have an agreement. Let's wrap up — coffee is on me!",
         "pt": "Perfeito. Temos um acordo. Vamos encerrar — o café é por minha conta!"
       }
-    ]
+    ],
+    "choice": {
+      "afterLine": 5,
+      "prompt": "Sua vez: como a Ana responde à sugestão da Maya?",
+      "options": [
+        {
+          "en": "Absolutely. The more feedback we get, the better the result will be.",
+          "pt": "Com certeza. Quanto mais feedback recebermos, melhor será o resultado.",
+          "replySpeaker": "Tom",
+          "replyEn": "My only concern is the deadline next week. It is urgent, but we can deal with it together.",
+          "replyPt": "Minha única preocupação é o prazo da semana que vem. É urgente, mas podemos lidar com isso juntos."
+        },
+        {
+          "en": "I see your point, but Friday is already very close. Let's ask for feedback on Monday.",
+          "pt": "Entendo seu ponto, mas sexta já está muito perto. Vamos pedir feedback na segunda.",
+          "replySpeaker": "Maya",
+          "replyEn": "You're right. Let's make the deadline our top priority this week.",
+          "replyPt": "Você tem razão. Vamos fazer do prazo nossa prioridade máxima esta semana."
+        }
+      ]
+    }
   }
 }
