@@ -25,7 +25,7 @@ import type { Section } from '../types';
  *
  * Provas com rigor: itens sorteados de um banco grande (checks dos módulos
  * anteriores + banco diagnóstico + produção digitada), nota mínima de 75%
- * no módulo (20 questões, máx. 5 erros) e 83% na seção (30 questões,
+ * no módulo (20 questões, máx. 5 erros) e 75% na seção (20 questões,
  * máx. 5 erros), sem feedback durante a prova. Reprovar não pune: mostra o que revisar e
  * refazer sorteia itens novos. Nada apaga progresso nem marca lições como
  * concluídas.
