@@ -4,7 +4,7 @@
  * instalada no sistema. Sem os MP3, o site usa a voz do navegador.
  *
  * Uso: npm run audio
- * Depois, commite public/audio/ e src/data/audioManifest.json.
+ * Depois, commite public/audio/ e src/data/audioManifest-*.json.
  */
 const fs = require('fs');
 const path = require('path');
@@ -35,6 +35,8 @@ for (const m of alphabet.matchAll(/\{ en: '([^']+)', pt:/g)) texts.add(m[1].trim
 for (const m of alphabet.matchAll(/a: '([^']+)', aPt:/g)) texts.add(m[1].trim());
 for (const m of alphabet.matchAll(/b: '([^']+)', bPt:/g)) texts.add(m[1].trim());
 for (const letter of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ') texts.add(letter);
+// Frase de teste de voz das Configurações (SettingsPage)
+texts.add('Hello! This is my voice.');
 texts.delete('');
 
 const list = [...texts].filter((t) => t.length <= 180);
@@ -73,10 +75,23 @@ async function fetchAudio(text) {
     if (done % 100 === 0) console.log(`Progresso: ${done}/${list.length}`);
     await new Promise((r) => setTimeout(r, 60));
   }
-  fs.writeFileSync(
-    path.join(root, 'src', 'data', 'audioManifest.json'),
-    JSON.stringify(manifest, null, 0),
-  );
+  // Manifesto dividido em 8 partes (hash idêntico ao de speech.ts): o site
+  // carrega só a parte do texto pedido, sem chunk gigante.
+  const shardOf = (text) => {
+    let h = 5381;
+    for (let i = 0; i < text.length; i++) h = ((h * 33) + text.charCodeAt(i)) >>> 0;
+    return h % 8;
+  };
+  const shards = Array.from({ length: 8 }, () => ({}));
+  for (const [text, file] of Object.entries(manifest)) shards[shardOf(text)][text] = file;
+  shards.forEach((shard, i) => {
+    fs.writeFileSync(
+      path.join(root, 'src', 'data', `audioManifest-${i}.json`),
+      JSON.stringify(shard, null, 0),
+    );
+  });
+  const oldManifest = path.join(root, 'src', 'data', 'audioManifest.json');
+  if (fs.existsSync(oldManifest)) fs.unlinkSync(oldManifest);
   console.log(`Pronto: ${done}/${list.length} áudios. Falhas: ${failures.length} (o site usa a voz do navegador nesses casos).`);
-  console.log('Commite public/audio/ e src/data/audioManifest.json.');
+  console.log('Commite public/audio/ e src/data/audioManifest-*.json.');
 })();
