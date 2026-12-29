@@ -8,8 +8,8 @@ import { ProgressProvider } from './context/ProgressContext';
 beforeEach(() => localStorage.clear());
 afterEach(() => cleanup());
 
-describe('navegação mobile', () => {
-  it('menu Mais dá acesso a Configurações e aos demais destinos', async () => {
+describe('menu de quatro itens', () => {
+  it('Praticar e Consultar agrupam os destinos e Ajustes abre as configurações', async () => {
     render(
       <MemoryRouter>
         <ProgressProvider>
@@ -17,14 +17,21 @@ describe('navegação mobile', () => {
         </ProgressProvider>
       </MemoryRouter>,
     );
-    const more = screen.getByRole('button', { name: 'Mais destinos' });
-    expect(more).toHaveAttribute('aria-expanded', 'false');
-    fireEvent.click(more);
-    expect(more).toHaveAttribute('aria-expanded', 'true');
-    for (const label of ['Gramática', 'Sons', 'Simulados', 'Config.']) {
-      expect(screen.getAllByRole('link', { name: new RegExp(label.replace('.', '\\.')) }).length).toBeGreaterThan(0);
+    for (const label of ['Estudar', 'Praticar', 'Consultar', 'Ajustes']) {
+      expect(screen.getAllByText(label).length).toBeGreaterThan(0);
     }
-    fireEvent.click(screen.getAllByRole('link', { name: /Config\./ }).at(-1)!);
+    const praticar = screen.getAllByRole('button', { name: /Praticar/ })[0];
+    expect(praticar).toHaveAttribute('aria-expanded', 'false');
+    fireEvent.click(praticar);
+    expect(praticar).toHaveAttribute('aria-expanded', 'true');
+    for (const label of ['Flashcards', 'Leitura e escuta', 'Simulados', 'Diagnóstico']) {
+      expect(screen.getAllByRole('menuitem', { name: label }).length).toBeGreaterThan(0);
+    }
+    fireEvent.click(screen.getAllByRole('button', { name: /Consultar/ })[0]);
+    for (const label of ['Alfabeto', 'Sons', 'Vocabulário', 'Gramática']) {
+      expect(screen.getAllByRole('menuitem', { name: label }).length).toBeGreaterThan(0);
+    }
+    fireEvent.click(screen.getAllByRole('link', { name: /Ajustes/ })[0]);
     expect(await screen.findByRole('heading', { name: 'Configurações' })).toBeInTheDocument();
   });
 });

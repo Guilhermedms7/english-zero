@@ -3,12 +3,12 @@
 @tailwind utilities;
 
 html { scroll-behavior: smooth; }
-body { @apply bg-[#f1f0fb] text-ink-900 antialiased font-sans; overflow-x: clip; }
+body { @apply bg-[#FAFBFD] text-ink-900 antialiased font-sans; overflow-x: clip; }
 /* Amplitude do zigue-zague do mapa: contida no celular, curva marcada no desktop */
 :root { --zig-scale: .5; }
 @media (min-width: 640px) { :root { --zig-scale: .85; } }
 @media (min-width: 1024px) { :root { --zig-scale: 1.2; } }
-.dark body { @apply bg-ink-950 text-ink-50; }
+.dark body { @apply bg-[#0D1424] text-ink-50; }
 ::selection { background: #ffd166; }
 
 /* Cartão: borda grossa arredondada, sombra sólida discreta */
@@ -55,3 +55,40 @@ input[type='range']::-moz-range-thumb { width: 26px; height: 26px; border-radius
 input[type='range']::-moz-range-track { height: 14px; border-radius: 999px; background: #dde5ef; }
 .dark input[type='range']::-moz-range-track { background: #2a3a52; }
 input[type='range']:focus-visible { outline: 3px solid #b07dff; outline-offset: 3px; }
+
+/* ── Conceito dicionário (home + menu): papel, tinta, azul caneta e o
+   marca-texto amarelo como único enfeite. Escopo .dict/.font-ui para não
+   mexer nas outras telas nesta branch de teste. ── */
+.font-en { font-family: 'Literata', Georgia, serif; }
+.font-ui { font-family: 'Atkinson Hyperlegible Next', 'Noto Sans', system-ui, sans-serif; }
+.dict { color: #16213E; }
+.dark .dict { color: #E8ECF5; }
+/* Marca-texto: faixa amarela na metade inferior do texto, como caneta real */
+.marker {
+  background-image: linear-gradient(to top, transparent 12%, #FFE14D 12%, #FFE14D 52%, transparent 52%);
+  padding: 0 .08em; margin: 0 -.08em; border-radius: .1em;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.dark .marker { color: #16213E; background-image: linear-gradient(to top, transparent 8%, #FFE14D 8%, #FFE14D 88%, transparent 88%); }
+.dict-btn-primary {
+  @apply inline-flex items-center gap-2 rounded-lg bg-[#2342C0] px-6 py-3 text-base font-bold text-white transition-colors hover:bg-[#1B3396];
+}
+.dark .dict-btn-primary { @apply bg-[#3555D6] hover:bg-[#4464E4]; }
+.dict-btn-quiet {
+  @apply inline-flex items-center gap-2 rounded-lg border border-[#B9C2D8] px-5 py-3 text-base font-bold text-[#2342C0] transition-colors hover:bg-[#EEF1F9];
+}
+.dark .dict-btn-quiet { @apply border-[#33436B] text-[#8FA8FF] hover:bg-[#141D33]; }
+.dict-link { @apply font-bold text-[#2342C0] underline decoration-[#B9C2D8] underline-offset-4 hover:decoration-current; }
+.dark .dict-link { @apply text-[#8FA8FF] decoration-[#33436B]; }
+.dict-row { @apply rounded-md transition-colors hover:bg-[#F1F4FA]; }
+.dark .dict-row:hover { background: #141D33; }
+.dict-nav { @apply rounded-md px-4 py-2 text-base text-[#33436B] transition-colors hover:bg-[#EEF1F9] hover:text-[#16213E]; }
+.dark .dict-nav { @apply text-[#A7B2CC] hover:bg-[#141D33] hover:text-white; }
+.dict-nav-active { @apply font-bold text-[#16213E]; box-shadow: inset 0 -0.55em 0 #FFE14D; }
+.dark .dict-nav-active { @apply text-white; box-shadow: inset 0 -0.55em 0 rgb(255 225 77 / .85); color: #16213E; }
+/* Foco visível no teclado em toda a home/menu */
+.dict a:focus-visible, .dict button:focus-visible, header a:focus-visible, header button:focus-visible,
+nav[aria-label='Menu principal'] a:focus-visible, nav[aria-label='Menu principal'] button:focus-visible {
+  outline: 3px solid #2342C0; outline-offset: 2px; border-radius: 4px;
+}
+.dark .dict a:focus-visible, .dark .dict button:focus-visible { outline-color: #8FA8FF; }
