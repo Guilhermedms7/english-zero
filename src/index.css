@@ -3,15 +3,40 @@
 @tailwind utilities;
 
 html { scroll-behavior: smooth; }
-body { @apply bg-ink-50 text-ink-900 antialiased; }
+body { @apply bg-white text-ink-900 antialiased font-sans; }
 .dark body { @apply bg-ink-950 text-ink-50; }
-::selection { background: #f8cb72; }
-.card { @apply rounded-3xl bg-white dark:bg-ink-900 border border-ink-100 dark:border-ink-800 shadow-card; }
-.btn { @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 font-bold transition active:scale-[.98] disabled:opacity-40 disabled:pointer-events-none; }
-.btn-primary { @apply btn bg-coral-500 text-white hover:bg-coral-600; }
-.btn-soft { @apply btn bg-ink-100 dark:bg-ink-800 text-ink-800 dark:text-ink-100 hover:bg-ink-200 dark:hover:bg-ink-700; }
-.chip { @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold; }
+::selection { background: #ffd166; }
+
+/* Cartão: borda grossa arredondada, sombra sólida discreta */
+.card { @apply rounded-3xl bg-white dark:bg-ink-900 border-2 border-ink-200 dark:border-ink-800 shadow-card; }
+
+/* Botões chunky apertáveis: sombra inferior sólida que some ao apertar */
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 font-extrabold uppercase tracking-wide text-sm transition-all disabled:opacity-40 disabled:pointer-events-none select-none; }
+.btn-primary { @apply btn bg-leaf-500 text-white shadow-[0_4px_0_0_#0f803c] hover:bg-leaf-400 active:translate-y-1 active:shadow-[0_0_0_0_#0f803c]; }
+.btn-blue { @apply btn bg-sky2-500 text-white shadow-[0_4px_0_0_#0369a1] hover:bg-sky2-400 active:translate-y-1 active:shadow-[0_0_0_0_#0369a1]; }
+.btn-soft { @apply btn bg-white dark:bg-ink-900 text-sky2-600 dark:text-sky2-300 border-2 border-ink-200 dark:border-ink-700 shadow-[0_4px_0_0_#dde5ef] dark:shadow-[0_4px_0_0_#2a3a52] hover:bg-ink-50 dark:hover:bg-ink-800 active:translate-y-1 active:shadow-none normal-case tracking-normal; }
+.chip { @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-extrabold; }
+
+/* Opção de exercício: cartão selecionável com borda grossa e base 3D */
+.option { @apply flex w-full items-center justify-between rounded-2xl border-2 border-b-4 border-ink-200 bg-white px-5 py-4 text-left font-bold text-ink-800 transition-all hover:bg-ink-50 active:translate-y-0.5 dark:border-ink-700 dark:bg-ink-900 dark:text-ink-100 dark:hover:bg-ink-800; }
+.option-right { @apply border-leaf-500 bg-leaf-100 text-leaf-800 dark:bg-leaf-800/40 dark:text-leaf-200; }
+.option-wrong { @apply border-coral-300 bg-coral-50 text-ink-400 line-through dark:bg-ink-800; }
+
+/* Nó da trilha */
+.node { @apply relative flex shrink-0 items-center justify-center rounded-full text-white transition-transform; }
+.node-done { @apply shadow-[0_6px_0_0_rgb(0_0_0/0.22)] active:translate-y-1; }
+.node-locked { @apply bg-ink-200 text-ink-400 shadow-[0_6px_0_0_#b9c6d8] dark:bg-ink-800 dark:text-ink-500 dark:shadow-[0_6px_0_0_#1c2b42]; }
+
 @keyframes pop { from { transform: scale(.96); opacity: 0 } to { transform: scale(1); opacity: 1 } }
 .pop { animation: pop .25s ease both; }
 @keyframes floaty { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
 .floaty { animation: floaty 5s ease-in-out infinite; }
+@keyframes bounce-soft { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-6px) } }
+.bounce-soft { animation: bounce-soft 1.6s ease-in-out infinite; }
+@keyframes ring-pulse { 0% { box-shadow: 0 6px 0 0 rgb(0 0 0 / .22), 0 0 0 0 rgb(31 196 92 / .45) } 70% { box-shadow: 0 6px 0 0 rgb(0 0 0 / .22), 0 0 0 14px rgb(31 196 92 / 0) } 100% { box-shadow: 0 6px 0 0 rgb(0 0 0 / .22), 0 0 0 0 rgb(31 196 92 / 0) } }
+.node-current { animation: ring-pulse 1.8s ease-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .pop, .floaty, .bounce-soft, .node-current { animation: none; }
+  html { scroll-behavior: auto; }
+}
