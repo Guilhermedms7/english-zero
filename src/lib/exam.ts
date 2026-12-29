@@ -8,19 +8,21 @@ import type { CourseModule, Section } from '../types';
  * Duolingo): nada de prova decorativa.
  *
  * Critérios adotados:
- * - Teste de MÓDULO: 14 itens sorteados de um banco grande (checks dos
+ * - Teste de MÓDULO: 20 itens sorteados de um banco grande (checks dos
  *   módulos anteriores + banco diagnóstico do nível + produção digitada de
- *   vocabulário), nota mínima de 85% (máx. 2 erros).
- * - Teste de SEÇÃO: 28 itens sorteados cobrindo a seção anterior inteira,
- *   nota mínima de 85% (máx. 4 erros).
+ *   vocabulário), nota mínima de 75% (máx. 5 erros, como no Duolingo) —
+ *   margem para não frustrar quem sabe o conteúdo, sem virar formalidade.
+ * - Teste de SEÇÃO: 30 itens sorteados cobrindo a seção anterior inteira,
+ *   nota mínima de 83% (máx. 5 erros).
  * - Habilidades: gramática, vocabulário, escuta (itens com áudio) e
  *   produção digitada (escrever a palavra/expressão em inglês).
  * - Sem feedback durante a prova: correção e temas para revisar só no fim.
  * - Reprovar não pune: mostra o que revisar e refazer sorteia itens novos.
  */
-export const MODULE_EXAM_ITEMS = 14;
-export const SECTION_EXAM_ITEMS = 28;
-export const EXAM_PASS_PCT = 85;
+export const MODULE_EXAM_ITEMS = 20;
+export const SECTION_EXAM_ITEMS = 30;
+export const MODULE_EXAM_PASS_PCT = 75;
+export const SECTION_EXAM_PASS_PCT = 83;
 
 export interface ExamItem {
   id: string;

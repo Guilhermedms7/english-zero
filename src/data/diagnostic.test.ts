@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { DIAGNOSTIC_ITEMS, placementItems, scorePlacement } from './diagnostic';
 import {
-  EXAM_PASS_PCT, MODULE_EXAM_ITEMS, SECTION_EXAM_ITEMS, buildExam,
+  MODULE_EXAM_ITEMS, MODULE_EXAM_PASS_PCT, SECTION_EXAM_ITEMS,
+  SECTION_EXAM_PASS_PCT, buildExam,
   moduleExamSourceIds, sectionExamSourceIds,
 } from '../lib/exam';
 import { loadModules } from './content';
@@ -37,9 +38,14 @@ describe('diagnóstico e provas de desbloqueio', () => {
   });
 
   it('provas de desbloqueio: rigor, tamanho e mistura de habilidades', async () => {
-    expect(EXAM_PASS_PCT).toBe(85);
-    expect(MODULE_EXAM_ITEMS).toBe(14);
-    expect(SECTION_EXAM_ITEMS).toBe(28);
+    // Calibração (como no Duolingo): até 5 erros nas duas provas, com
+    // questões a mais para manter o rigor — módulo 20/75%, seção 30/83%.
+    expect(MODULE_EXAM_ITEMS).toBe(20);
+    expect(MODULE_EXAM_PASS_PCT).toBe(75);
+    expect(SECTION_EXAM_ITEMS).toBe(30);
+    expect(SECTION_EXAM_PASS_PCT).toBe(83);
+    expect(MODULE_EXAM_ITEMS - Math.ceil(MODULE_EXAM_PASS_PCT / 100 * MODULE_EXAM_ITEMS)).toBe(5);
+    expect(SECTION_EXAM_ITEMS - Math.ceil(SECTION_EXAM_PASS_PCT / 100 * SECTION_EXAM_ITEMS)).toBe(5);
     // Fonte da prova de seção = seção anterior inteira; a de módulo, os
     // módulos anteriores necessários (nunca conteúdo futuro).
     expect(sectionExamSourceIds('A2')).toHaveLength(28);
@@ -49,8 +55,8 @@ describe('diagnóstico e provas de desbloqueio', () => {
 
     const sectionMods = await loadModules(sectionExamSourceIds('B1'));
     const sectionExam = buildExam(sectionMods, 'A2', SECTION_EXAM_ITEMS);
-    expect(sectionExam).toHaveLength(28);
-    expect(new Set(sectionExam.map((i) => i.id)).size).toBe(28);
+    expect(sectionExam).toHaveLength(30);
+    expect(new Set(sectionExam.map((i) => i.id)).size).toBe(30);
     const skills = new Set(sectionExam.map((i) => i.skill));
     expect(skills.has('escuta')).toBe(true);
     expect(skills.has('produção')).toBe(true);
@@ -59,7 +65,11 @@ describe('diagnóstico e provas de desbloqueio', () => {
 
     const moduleMods = await loadModules(moduleExamSourceIds('m30'));
     const moduleExam = buildExam(moduleMods, 'A2', MODULE_EXAM_ITEMS);
-    expect(moduleExam).toHaveLength(14);
+    expect(moduleExam).toHaveLength(20);
+    expect(new Set(moduleExam.map((i) => i.id)).size).toBe(20);
+    // Mistura garantida: ~25% escuta e ~25% produção digitada.
+    expect(moduleExam.filter((i) => i.skill === 'escuta')).toHaveLength(5);
+    expect(moduleExam.filter((i) => i.skill === 'produção')).toHaveLength(5);
     expect(new Set(moduleExam.map((i) => i.skill)).size).toBeGreaterThanOrEqual(3);
   });
 

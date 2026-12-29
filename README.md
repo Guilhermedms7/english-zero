@@ -44,10 +44,11 @@ ninguém é cobrado por nada que ainda não foi ensinado.
 - **Simulados** cronometrados de A1, A2, B1 e B2 com escuta e escrita guiada.
 - **Diagnóstico inicial** (20 questões A1–B2) que sugere onde começar, sem apagar
   progresso, e **provas de desbloqueio** estilo Duolingo: módulo bloqueado oferece
-  teste de 14 questões dos módulos anteriores e seção bloqueada, prova de 28
-  questões da seção anterior inteira — itens sorteados de um banco maior
-  (gramática, vocabulário, escuta e produção digitada), nota mínima de 85%, sem
-  feedback durante a prova. Módulos pulados não são marcados como concluídos.
+  teste de 20 questões dos módulos anteriores (nota mínima de 75%, até
+  5 erros, como no Duolingo) e seção bloqueada, prova de 30 questões da
+  seção anterior inteira (83%, até 5 erros) — itens sorteados de um banco
+  maior (gramática, vocabulário, escuta e produção digitada), sem feedback
+  durante a prova. Módulos pulados não são marcados como concluídos.
 - **Progresso por habilidade**: painel de leitura, escuta, escrita guiada, fala,
   vocabulário e gramática, com o que cada métrica mede e não mede.
 - **Leitura e escuta graduadas**: 32 textos (8 por seção, de ~60 a ~500 palavras)
