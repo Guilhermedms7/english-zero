@@ -57,15 +57,16 @@ describe('diagnóstico, desbloqueio e painel', () => {
     expect(screen.getAllByText(/Fazer teste para desbloquear este módulo/).length).toBeGreaterThan(0);
   });
 
-  it('prova de módulo mostra critérios antes de começar (14 questões, 85%)', async () => {
+  it('prova de módulo mostra critérios antes de começar (20 questões, 75%, máx. 5 erros)', async () => {
     renderAt('/desbloquear-modulo/m30');
     expect(screen.getByRole('heading', { name: /Teste para desbloquear o Módulo 30/ })).toBeInTheDocument();
-    expect(screen.getByText(/14 questões/)).toBeInTheDocument();
-    expect(screen.getByText(/85%/)).toBeInTheDocument();
+    expect(screen.getByText(/20 questões/)).toBeInTheDocument();
+    expect(screen.getByText(/75%/)).toBeInTheDocument();
+    expect(screen.getByText(/no máximo 5 erros/)).toBeInTheDocument();
     expect(screen.getByText(/Sem feedback durante a prova/)).toBeInTheDocument();
     const start = await screen.findByRole('button', { name: 'Começar a prova' });
     fireEvent.click(start);
-    expect(screen.getByText(/Questão 1 de 14/)).toBeInTheDocument();
+    expect(screen.getByText(/Questão 1 de 20/)).toBeInTheDocument();
   });
 });
 

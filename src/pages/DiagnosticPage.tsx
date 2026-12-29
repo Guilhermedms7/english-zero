@@ -5,7 +5,8 @@ import {
   SECTION_ORDER, placementItems, scorePlacement,
 } from '../data/diagnostic';
 import {
-  EXAM_PASS_PCT, MODULE_EXAM_ITEMS, SECTION_EXAM_ITEMS, buildExam,
+  MODULE_EXAM_ITEMS, MODULE_EXAM_PASS_PCT, SECTION_EXAM_ITEMS,
+  SECTION_EXAM_PASS_PCT, buildExam,
   examDiagnosticSection, moduleExamSourceIds, sectionExamSourceIds,
   type ExamItem,
 } from '../lib/exam';
@@ -23,8 +24,9 @@ import type { Section } from '../types';
  * (/desbloquear-modulo/:moduleId) — mesma infraestrutura de itens.
  *
  * Provas com rigor: itens sorteados de um banco grande (checks dos módulos
- * anteriores + banco diagnóstico + produção digitada), nota mínima de 85%,
- * sem feedback durante a prova. Reprovar não pune: mostra o que revisar e
+ * anteriores + banco diagnóstico + produção digitada), nota mínima de 75%
+ * no módulo (20 questões, máx. 5 erros) e 83% na seção (30 questões,
+ * máx. 5 erros), sem feedback durante a prova. Reprovar não pune: mostra o que revisar e
  * refazer sorteia itens novos. Nada apaga progresso nem marca lições como
  * concluídas.
  */
@@ -49,6 +51,7 @@ export default function DiagnosticPage() {
   const [attempt, setAttempt] = useState(0);
 
   const totalItems = isModuleUnlock ? MODULE_EXAM_ITEMS : SECTION_EXAM_ITEMS;
+  const passPct = isModuleUnlock ? MODULE_EXAM_PASS_PCT : SECTION_EXAM_PASS_PCT;
 
   useEffect(() => {
     if (!isUnlock) return;
@@ -89,9 +92,9 @@ export default function DiagnosticPage() {
     : answers[i.id] === i.answer;
   const correct = activeItems.filter(isCorrect).length;
   const pct = activeItems.length ? Math.round((correct / activeItems.length) * 100) : 0;
-  const passed = pct >= EXAM_PASS_PCT;
+  const passed = pct >= passPct;
   const hasProgress = progress.completedLessons.length > 0 || progress.xp > 0;
-  const maxErrors = activeItems.length - Math.ceil((EXAM_PASS_PCT / 100) * activeItems.length);
+  const maxErrors = activeItems.length - Math.ceil((passPct / 100) * activeItems.length);
 
   const answer = (value: number | string) => {
     if (!item) return;
@@ -128,7 +131,7 @@ export default function DiagnosticPage() {
             <li>Cobre <strong>gramática, vocabulário, escuta e produção digitada</strong> (escrever em inglês) {isModuleUnlock
               ? 'dos módulos anteriores necessários para este módulo'
               : `da seção anterior inteira (${SECTION_ORDER[SECTION_ORDER.indexOf(unlockTarget!) - 1]})`}.</li>
-            <li>Nota mínima de <strong>{EXAM_PASS_PCT}%</strong> (no máximo {totalItems - Math.ceil((EXAM_PASS_PCT / 100) * totalItems)} erros). É para provar que você sabe o conteúdo anterior, não uma formalidade.</li>
+            <li>Nota mínima de <strong>{passPct}%</strong> (no máximo {totalItems - Math.ceil((passPct / 100) * totalItems)} erros). É para provar que você sabe o conteúdo anterior, não uma formalidade.</li>
             <li><strong>Sem feedback durante a prova</strong> — a correção, com exatamente o que revisar, aparece só no fim.</li>
             <li>Reprovar não pune: seu progresso fica intacto e você pode refazer quando quiser. Passar libera {isModuleUnlock ? 'só este módulo' : `as lições do ${unlockTarget}`}, sem marcar nada como concluído.</li>
           </ul>
@@ -240,7 +243,7 @@ export default function DiagnosticPage() {
               ? isModuleUnlock
                 ? `O ${moduleLabel(targetModule!)} está liberado. Os módulos anteriores continuam como estavam — nada foi marcado como concluído.`
                 : `A Seção ${unlockTarget} está liberada. Os módulos anteriores continuam abertos para revisar quando quiser — eles não foram marcados como concluídos.`
-              : `A nota mínima é ${EXAM_PASS_PCT}% (máximo de ${maxErrors} erros). Veja abaixo exatamente o que revisar e tente de novo quando quiser — a próxima tentativa sorteia questões novas, sem punição.`}
+              : `A nota mínima é ${passPct}% (máximo de ${maxErrors} erros). Veja abaixo exatamente o que revisar e tente de novo quando quiser — a próxima tentativa sorteia questões novas, sem punição.`}
           </p>
           <div className="mt-6 space-y-3">
             {activeItems.map((i) => {
