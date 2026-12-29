@@ -1,0 +1,601 @@
+{
+  "canDo": [
+    "Planejo uma viagem com datas, orçamento e roteiro",
+    "Faço uma apresentação curta e organizada",
+    "Reviso meu progresso com a checklist can-do do A1+A2"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Hello, everyone. Today I am going to talk about my dream trip.",
+        "pt": "Olá, pessoal. Hoje vou falar sobre a viagem dos meus sonhos.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Our destination is Lisbon. We are going to travel in July for ten days.",
+        "pt": "Nosso destino é Lisboa. Vamos viajar em julho por dez dias.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "First, we will visit the old town. Then we are going to take a train to the beach.",
+        "pt": "Primeiro, visitaremos a cidade velha. Depois, pegaremos um trem para a praia.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "If it rains, we will visit a museum. In conclusion, this trip is my dream. Thank you for listening!",
+        "pt": "Se chover, visitaremos um museu. Para concluir, esta viagem é meu sonho. Obrigada por escutar!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Well done, Ana! One year ago, you said only 'hello'. Look at you now.",
+        "pt": "Muito bem, Ana! Um ano atrás, você dizia só 'hello'. Olhe para você agora.",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "Congratulations! Your presentation was exciting, and I was not bored for a second.",
+        "pt": "Parabéns! Sua apresentação foi empolgante, e não fiquei entediado nem por um segundo.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I am so proud of you. Can I come on this adventure?",
+        "pt": "Estou tão orgulhosa de você. Posso ir nessa aventura?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Of course! You and Tom are in the itinerary already.",
+        "pt": "Claro! Você e o Tom já estão no roteiro.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Ana, here is your certificate. Keep practicing, and keep in touch.",
+        "pt": "Ana, aqui está seu certificado. Continue praticando e mantenha contato.",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "Thank you, Ms. Carter. I started from zero, and now English is part of my life. This is just the beginning!",
+        "pt": "Obrigada, Ms. Carter. Comecei do zero, e agora o inglês faz parte da minha vida. Isso é só o começo!",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Último dia do curso. Ana apresenta o projeto final, recebe o certificado e se despede dos amigos.",
+    "title": "A formatura de Ana"
+  },
+  "goal": "Juntar tudo o que você aprendeu em um projeto final: planejar uma viagem ou apresentação e mostrar o que já consegue fazer em inglês.",
+  "icon": "🎓",
+  "id": "m40",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Itinerary é o roteiro. Budget é orçamento e luggage é bagagem.",
+          "options": [
+            "itinerary",
+            "luggage",
+            "budget"
+          ],
+          "prompt": "O roteiro dia a dia de uma viagem se chama…"
+        },
+        {
+          "answer": 1,
+          "explanation": "Plano futuro com going to: We are going to visit…",
+          "options": [
+            "went to",
+            "are going to",
+            "go yesterday"
+          ],
+          "prompt": "Complete o plano: 'We ___ visit three cities in July.'"
+        },
+        {
+          "answer": 2,
+          "audio": "If it rains, we will visit a museum.",
+          "explanation": "First conditional: If it rains (presente), we will visit (futuro).",
+          "options": [
+            "Quando choveu, visitamos um museu.",
+            "Está chovendo no museu.",
+            "Se chover, vamos visitar um museu."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 0,
+          "explanation": "Budget é orçamento: quanto dinheiro o plano pode gastar.",
+          "options": [
+            "Our budget is two thousand dollars.",
+            "Our luggage is very heavy.",
+            "Our destination is Lisbon."
+          ],
+          "prompt": "Qual frase fala do orçamento?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our destination is a small town by the sea.",
+          "pt": "Nosso destino é uma cidadezinha à beira-mar."
+        },
+        {
+          "en": "We are going to travel in July.",
+          "pt": "Vamos viajar em julho."
+        },
+        {
+          "en": "Our budget is not big, so we will cook at the hotel.",
+          "pt": "Nosso orçamento não é grande, então vamos cozinhar no hotel."
+        },
+        {
+          "en": "If it rains, we will visit a museum.",
+          "pt": "Se chover, vamos visitar um museu."
+        },
+        {
+          "en": "The journey takes about five hours by train.",
+          "pt": "A viagem leva cerca de cinco horas de trem."
+        },
+        {
+          "en": "I can't wait for this adventure!",
+          "pt": "Mal posso esperar por esta aventura!"
+        }
+      ],
+      "focus": "destination, itinerary, budget, booking",
+      "theory": [
+        "Um bom plano de viagem responde: Where? (destino) When? (datas) How much? (orçamento) What are we going to do? (roteiro). Palavras do projeto: destination (destino) · itinerary (roteiro) · budget (orçamento) · booking (reserva) · accommodation (hospedagem) · sightseeing (passeio turístico) · landmark (ponto turístico famoso) · tour guide (guia turístico). Schedule, luggage, journey, adventure e dream você já conhece de módulos anteriores.",
+        "Para apresentar o plano, misture os tempos que você aprendeu: presente para fatos (The flight takes ten hours), going to para planos (We are going to visit three cities), will para decisões e promessas (We will send you photos), e condicionais para imprevistos (If it rains, we will visit a museum).",
+        "Exemplo de abertura: 'Our destination is Lisbon. We are going to travel in July for ten days. Our budget is two thousand dollars. First, we will visit the old town. Then we are going to take a train to the beach. If the weather is good, we will swim every day.' Percebeu? Tudo isso você já sabe dizer."
+      ],
+      "tip": {
+        "text": "Escolha um destino que você realmente quer conhecer. Projeto com vontade de verdade rende frases melhores — e você sai com um plano pronto para usar.",
+        "title": "Dica de projeto"
+      },
+      "title": "Planejando a viagem dos sonhos"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Cumprimento + tema com going to: abertura clara e correta.",
+          "options": [
+            "In conclusion, hello everyone.",
+            "Hello, everyone. Today I am going to talk about my trip.",
+            "Trip talk today me hello."
+          ],
+          "prompt": "Qual frase abre bem uma apresentação?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Conclusion fecha a apresentação. Introduction abre e audience é a plateia.",
+          "options": [
+            "audience",
+            "introduction",
+            "conclusion"
+          ],
+          "prompt": "A parte final da apresentação, com sua opinião, é a…"
+        },
+        {
+          "answer": 0,
+          "audio": "Thank you for listening.",
+          "explanation": "Thank you for listening = obrigado por escutar, fechamento clássico.",
+          "options": [
+            "Thank you for listening.",
+            "Thank you for leaving.",
+            "Thanks you for listen."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Descrever com palavras simples mantém a comunicação — habilidade real de nível A2.",
+          "options": [
+            "parar a apresentação",
+            "descrever: 'the thing you use to take photos'",
+            "falar a palavra em português e seguir"
+          ],
+          "prompt": "Você esqueceu a palavra 'camera'. A melhor saída é…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Today I am going to talk about my dream trip.",
+          "pt": "Hoje vou falar sobre a viagem dos meus sonhos."
+        },
+        {
+          "en": "First, let me show you the map.",
+          "pt": "Primeiro, deixe-me mostrar o mapa."
+        },
+        {
+          "en": "In conclusion, I am proud of this plan.",
+          "pt": "Para concluir, tenho orgulho deste plano."
+        },
+        {
+          "en": "Thank you for listening. Any questions?",
+          "pt": "Obrigado por escutar. Alguma pergunta?"
+        },
+        {
+          "en": "This slide shows our budget.",
+          "pt": "Este slide mostra nosso orçamento."
+        },
+        {
+          "en": "She made a beautiful poster for the class.",
+          "pt": "Ela fez um cartaz lindo para a turma."
+        }
+      ],
+      "focus": "introduction, conclusion, summary, outline",
+      "theory": [
+        "Uma apresentação curta e boa tem três partes: introduction (introdução: quem você é e qual é o tema), o meio com 3 ideias principais ligadas por conectores (first, then, after that), e conclusion (conclusão: sua opinião ou plano). Ferramentas: outline (roteiro da apresentação) · slide (slide) · handout (folha de apoio para a plateia) · summary (resumo no fim). Presentation, poster e audience você já conhece de módulos anteriores.",
+        "Frases de abertura prontas: 'Hello, everyone. My name is Ana, and today I am going to talk about my trip.' Para fechar: 'In conclusion, this trip is my dream because I love the sea. Thank you for listening. Any questions?'",
+        "Durante a apresentação, fale devagar e olhe para as pessoas, não só para os slides. Se esquecer uma palavra, descreva com palavras simples que você sabe: 'the thing you use to take photos' no lugar de camera. Isso também é saber inglês."
+      ],
+      "tip": {
+        "text": "Pratique em voz alta três vezes, não só lendo em silêncio. A boca também precisa aprender o caminho das frases.",
+        "title": "Segredo de quem apresenta bem"
+      },
+      "title": "Apresentando com começo, meio e fim"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Goal é meta/objetivo: My goal is to…",
+          "options": [
+            "My memory is to speak English.",
+            "My luggage is to speak English.",
+            "My goal is to speak English on my trip."
+          ],
+          "prompt": "Qual frase expressa uma meta futura?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Continue + -ing: continue studying. As outras opções não são verbos aqui.",
+          "options": [
+            "continue",
+            "congratulations",
+            "certificate"
+          ],
+          "prompt": "Complete: 'I want to ___ studying English next year.'"
+        },
+        {
+          "answer": 1,
+          "audio": "Congratulations! You did it!",
+          "explanation": "Congratulations! You did it! é a frase da formatura: parabéns, você conseguiu.",
+          "options": [
+            "Com licença! Pode repetir?",
+            "Parabéns! Você conseguiu!",
+            "Boa viagem! Até logo!"
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "O A2 é o iniciante completo para situações familiares e rotina — sem promessas irreais.",
+          "options": [
+            "entender qualquer filme sem legenda",
+            "escrever um romance em inglês",
+            "resolver situações de viagem, loja e saúde"
+          ],
+          "prompt": "Segundo a checklist, um aluno A2 consegue…"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I am proud of my progress this year.",
+          "pt": "Tenho orgulho do meu progresso este ano."
+        },
+        {
+          "en": "My goal is to travel and speak English.",
+          "pt": "Minha meta é viajar e falar inglês."
+        },
+        {
+          "en": "I want to continue studying next year.",
+          "pt": "Quero continuar estudando no ano que vem."
+        },
+        {
+          "en": "This certificate is a big achievement for me.",
+          "pt": "Este certificado é uma grande conquista para mim."
+        },
+        {
+          "en": "Keep in touch! Good luck with your dream.",
+          "pt": "Mantenha contato! Boa sorte com seu sonho."
+        },
+        {
+          "en": "Congratulations! You did it!",
+          "pt": "Parabéns! Você conseguiu!"
+        }
+      ],
+      "focus": "progress, achievement, confidence, continue",
+      "theory": [
+        "Chegou a hora de olhar para trás. No A1, você aprendeu a se apresentar, falar da rotina, da família, da casa, de comida, compras, cidade, clima, saúde básica, hobbies, passado e planos. No A2, você passou a falar de experiências (present perfect), contar histórias, dar conselhos, comparar, resolver problemas em lojas e serviços, e se preparar para uma prova.",
+        "Checklist honesta do iniciante completo: consigo me apresentar e conversar sobre temas familiares · entendo avisos, e-mails e textos curtos · escrevo mensagens e historinhas simples · falo do passado, de planos e de condições · resolvo situações de viagem, loja e saúde · descrevo pessoas, lugares e fotos. Se você marca a maioria, o A1+A2 está de pé.",
+        "E agora? Continue com revisão espaçada dos cartões, séries e músicas com legenda em inglês, e conversas curtas toda semana. O próximo nível, B1, aprofunda opiniões, histórias e planos — mas isso é outra seção, para quando você quiser. Palavras para guardar: progress (progresso) · achievement (conquista) · confidence (confiança) · pronunciation (pronúncia) · vocabulary (vocabulário) · grammar (gramática) · continue (continuar) · next step (próximo passo)."
+      ],
+      "tip": {
+        "text": "Este curso te leva ao iniciante completo (A1+A2) com base sólida — não a 'fluência em 30 dias'. Quem promete isso está vendendo ilusão. Progresso de verdade é o que você construiu módulo a módulo.",
+        "title": "Sem promessa mágica"
+      },
+      "title": "Checklist can-do e próximos passos"
+    }
+  ],
+  "number": 40,
+  "section": "A2",
+  "subtitle": "Planejar, apresentar e celebrar o caminho",
+  "title": "Projeto final e formatura",
+  "vocab": [
+    {
+      "en": "destination",
+      "exampleEn": "Our destination is a beach town.",
+      "examplePt": "Nosso destino é uma cidade de praia.",
+      "ipa": "/ˌdestɪˈneɪʃən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "destino"
+    },
+    {
+      "en": "itinerary",
+      "exampleEn": "Here is our itinerary for July.",
+      "examplePt": "Aqui está nosso roteiro para julho.",
+      "ipa": "/aɪˈtɪnəreri/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "roteiro de viagem"
+    },
+    {
+      "en": "budget",
+      "exampleEn": "We have a small budget.",
+      "examplePt": "Temos um orçamento pequeno.",
+      "ipa": "/ˈbʌdʒɪt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "orçamento"
+    },
+    {
+      "en": "booking",
+      "exampleEn": "I made a booking for two nights.",
+      "examplePt": "Fiz uma reserva para duas noites.",
+      "ipa": "/ˈbʊkɪŋ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "reserva"
+    },
+    {
+      "en": "accommodation",
+      "exampleEn": "Our accommodation is near the beach.",
+      "examplePt": "Nossa hospedagem fica perto da praia.",
+      "ipa": "/əˌkɑməˈdeɪʃən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "hospedagem"
+    },
+    {
+      "en": "sightseeing",
+      "exampleEn": "We went sightseeing in the old town.",
+      "examplePt": "Fizemos passeio turístico na cidade velha.",
+      "ipa": "/ˈsaɪtsiɪŋ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "passeio turístico"
+    },
+    {
+      "en": "landmark",
+      "exampleEn": "The tower is a famous landmark.",
+      "examplePt": "A torre é um ponto turístico famoso.",
+      "ipa": "/ˈlændmɑrk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "ponto turístico famoso"
+    },
+    {
+      "en": "tour guide",
+      "exampleEn": "Our tour guide knows the city well.",
+      "examplePt": "Nosso guia turístico conhece bem a cidade.",
+      "ipa": "/tʊr ɡaɪd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "guia turístico"
+    },
+    {
+      "en": "summary",
+      "exampleEn": "Write a short summary at the end.",
+      "examplePt": "Escreva um resumo curto no fim.",
+      "ipa": "/ˈsʌməri/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "resumo"
+    },
+    {
+      "en": "introduction",
+      "exampleEn": "Start with a short introduction.",
+      "examplePt": "Comece com uma introdução curta.",
+      "ipa": "/ˌɪntrəˈdʌkʃən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "introdução"
+    },
+    {
+      "en": "conclusion",
+      "exampleEn": "In conclusion, thank you all.",
+      "examplePt": "Para concluir, obrigado a todos.",
+      "ipa": "/kənˈkluʒən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "conclusão"
+    },
+    {
+      "en": "slide",
+      "exampleEn": "This slide shows a map.",
+      "examplePt": "Este slide mostra um mapa.",
+      "ipa": "/slaɪd/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "slide"
+    },
+    {
+      "en": "outline",
+      "exampleEn": "Make an outline before you present.",
+      "examplePt": "Faça um roteiro antes de apresentar.",
+      "ipa": "/ˈaʊtlaɪn/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "roteiro, esquema (da apresentação)"
+    },
+    {
+      "en": "handout",
+      "exampleEn": "Give a handout to the audience.",
+      "examplePt": "Entregue uma folha de apoio à plateia.",
+      "ipa": "/ˈhændaʊt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "folha de apoio (para a plateia)"
+    },
+    {
+      "en": "show",
+      "exampleEn": "Let me show you the photos.",
+      "examplePt": "Deixe-me mostrar as fotos.",
+      "ipa": "/ʃoʊ/",
+      "lesson": 2,
+      "note": "passado: showed; particípio: shown",
+      "pos": "verbo",
+      "pt": "mostrar"
+    },
+    {
+      "en": "explain",
+      "exampleEn": "Can you explain that again?",
+      "examplePt": "Você pode explicar isso de novo?",
+      "ipa": "/ɪkˈspleɪn/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "explicar"
+    },
+    {
+      "en": "progress",
+      "exampleEn": "Your progress is amazing.",
+      "examplePt": "Seu progresso é incrível.",
+      "ipa": "/ˈprɑɡres/",
+      "lesson": 3,
+      "note": "incontável",
+      "pos": "substantivo",
+      "pt": "progresso"
+    },
+    {
+      "en": "achievement",
+      "exampleEn": "Finishing the course is an achievement.",
+      "examplePt": "Terminar o curso é uma conquista.",
+      "ipa": "/əˈtʃivmənt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "conquista"
+    },
+    {
+      "en": "confidence",
+      "exampleEn": "Practice gives you confidence.",
+      "examplePt": "A prática dá confiança.",
+      "ipa": "/ˈkɑnfɪdəns/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "confiança"
+    },
+    {
+      "en": "pronunciation",
+      "exampleEn": "Your pronunciation is much better now.",
+      "examplePt": "Sua pronúncia está muito melhor agora.",
+      "ipa": "/prəˌnʌnsiˈeɪʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "pronúncia"
+    },
+    {
+      "en": "continue",
+      "exampleEn": "Continue practicing every week.",
+      "examplePt": "Continue praticando toda semana.",
+      "ipa": "/kənˈtɪnju/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "continuar"
+    },
+    {
+      "en": "review",
+      "exampleEn": "Review your cards every day.",
+      "examplePt": "Revise seus cartões todo dia.",
+      "ipa": "/rɪˈvju/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "revisar; revisão"
+    },
+    {
+      "en": "memory",
+      "exampleEn": "This photo is a happy memory.",
+      "examplePt": "Esta foto é uma lembrança feliz.",
+      "ipa": "/ˈmeməri/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "lembrança, memória"
+    },
+    {
+      "en": "speaking",
+      "exampleEn": "My speaking is better now.",
+      "examplePt": "Minha fala está melhor agora.",
+      "ipa": "/ˈspiːkɪŋ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "fala, conversação"
+    },
+    {
+      "en": "grammar",
+      "exampleEn": "English grammar is not so hard now.",
+      "examplePt": "A gramática do inglês não é tão difícil agora.",
+      "ipa": "/ˈɡræmər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "gramática"
+    },
+    {
+      "en": "congratulations",
+      "exampleEn": "Congratulations on your new job!",
+      "examplePt": "Parabéns pelo novo emprego!",
+      "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "parabéns"
+    },
+    {
+      "en": "keep in touch",
+      "exampleEn": "Let's keep in touch by email.",
+      "examplePt": "Vamos manter contato por e-mail.",
+      "ipa": "/kip ɪn tʌtʃ/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "manter contato"
+    },
+    {
+      "en": "good luck",
+      "exampleEn": "Good luck with your trip!",
+      "examplePt": "Boa sorte com sua viagem!",
+      "ipa": "/ɡʊd lʌk/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "boa sorte"
+    },
+    {
+      "en": "well done",
+      "exampleEn": "Well done, Ana! Great presentation.",
+      "examplePt": "Muito bem, Ana! Ótima apresentação.",
+      "ipa": "/wel dʌn/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "muito bem, parabéns pelo trabalho"
+    },
+    {
+      "en": "checklist",
+      "exampleEn": "Use the checklist to review your progress.",
+      "examplePt": "Use a lista para revisar seu progresso.",
+      "ipa": "/ˈtʃeklɪst/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "lista de verificação"
+    },
+    {
+      "en": "next step",
+      "exampleEn": "The next step is level B1.",
+      "examplePt": "O próximo passo é o nível B1.",
+      "ipa": "/nekst step/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "próximo passo"
+    }
+  ]
+}

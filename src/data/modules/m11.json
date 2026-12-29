@@ -1,0 +1,603 @@
+{
+  "canDo": [
+    "Pergunto e respondo como está o tempo",
+    "Nomeio as estações e os meses do ano",
+    "Digo o que eu e outras pessoas estamos fazendo agora"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Hi, Maya! What's the weather like today?",
+        "pt": "Oi, Maya! Como está o tempo hoje?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "It's cold and snowy. Look outside!",
+        "pt": "Está frio e nevando. Olha lá fora!",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Wow! It's snowing! In Brazil, January is hot and sunny.",
+        "pt": "Uau! Está nevando! No Brasil, janeiro é quente e ensolarado.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Here, January is winter. Are you wearing a coat today?",
+        "pt": "Aqui, janeiro é inverno. Você está usando um casaco hoje?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Yes, I am. I'm wearing a coat and a hat.",
+        "pt": "Sim, estou. Estou usando um casaco e um gorro.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Good. The children are playing in the snow now.",
+        "pt": "Ótimo. As crianças estão brincando na neve agora.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I'd like a photo! I'm going outside now.",
+        "pt": "Eu gostaria de uma foto! Estou saindo agora.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Have fun! And Ana... don't eat the snow!",
+        "pt": "Divirta-se! E Ana... não coma a neve!",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Ha! OK. See you in class!",
+        "pt": "Ha! Tá bom. Te vejo na aula!",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Ana acorda em janeiro, olha pela janela e liga para Maya. É a primeira neve da vida dela.",
+    "title": "Um dia de neve"
+  },
+  "goal": "Falar do clima, das estações e dos meses, e dizer o que está acontecendo agora.",
+  "icon": "🌦️",
+  "id": "m11",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "A pergunta pronta é What's the weather like today? Guarde a frase inteira, sem traduzir palavra por palavra.",
+          "options": [
+            "What's the weather like today?",
+            "What weather is today?",
+            "How is the weather making today?"
+          ],
+          "prompt": "Como você pergunta \"Como está o tempo hoje?\" em inglês?"
+        },
+        {
+          "answer": 1,
+          "audio": "It's rainy.",
+          "explanation": "Você ouviu It's rainy (está chuvoso). Sunny é ensolarado e snowy é com neve.",
+          "options": [
+            "It's snowy.",
+            "It's rainy.",
+            "It's sunny."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "Para falar do clima, o sujeito é it: It's cold. I'm cold significa \"eu estou com frio\".",
+          "options": [
+            "Is",
+            "I'm",
+            "It's"
+          ],
+          "prompt": "Complete: \"___ cold today. I need a coat.\" (Está frio hoje. Preciso de um casaco.)"
+        },
+        {
+          "answer": 1,
+          "explanation": "Windy é ventando (wind = vento) e cloudy é nublado (cloud = nuvem).",
+          "options": [
+            "It's snowy and cold.",
+            "It's windy and cloudy.",
+            "It's warm and sunny."
+          ],
+          "prompt": "Qual frase significa \"Está ventando e nublado\"?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "What's the weather like today?",
+          "pt": "Como está o tempo hoje?"
+        },
+        {
+          "en": "It's sunny and warm.",
+          "pt": "Está ensolarado e agradável."
+        },
+        {
+          "en": "It's rainy today.",
+          "pt": "Está chuvoso hoje."
+        },
+        {
+          "en": "I'm cold. Is it cold outside?",
+          "pt": "Estou com frio. Está frio lá fora?"
+        },
+        {
+          "en": "It's windy and cool.",
+          "pt": "Está ventando e fresquinho."
+        }
+      ],
+      "focus": "it's sunny / rainy / cold…",
+      "theory": [
+        "Para perguntar como está o tempo, usamos uma frase pronta: What's the weather like today? (Como está o tempo hoje?). Repare que ela não tem tradução palavra por palavra: guarde a frase inteira, como um bloco. Para responder, usamos it is (ou it's) + adjetivo: It's sunny. (Está ensolarado.) · It's rainy. (Está chuvoso.) · It's cloudy. (Está nublado.) · It's windy. (Está ventando.) · It's snowy. (Está nevando / com neve.)",
+        "Para temperatura, os adjetivos são: hot (quente), warm (agradável, morninho), cool (fresquinho) e cold (frio). It's hot today. (Está quente hoje.) · It's cold in winter. (É frio no inverno.) Também dá para juntar dois: It's sunny and warm. (Está ensolarado e agradável.)",
+        "Cuidado com a diferença entre o clima e a pessoa: It's hot fala do tempo; I'm hot fala de você (estou com calor). Do mesmo jeito, It's cold é o tempo frio, e I'm cold é eu estou com frio. O sujeito muda tudo!"
+      ],
+      "tip": {
+        "text": "Em português dizemos \"está fazendo sol\" e \"está fazendo frio\", mas em inglês não existe esse \"fazendo\": nada de \"it's making sun\". O inglês usa só it is + adjetivo: It's sunny. It's cold. Simples assim.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "What's the weather like? O clima de hoje"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Fall é outono nos Estados Unidos (autumn no inglês britânico). Spring é primavera e winter é inverno.",
+          "options": [
+            "winter",
+            "spring",
+            "fall"
+          ],
+          "prompt": "Como se diz \"outono\" no inglês americano?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Antes de meses e estações usamos in: in January, in winter, in summer.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "prompt": "Complete: \"It's cold ___ January in New York.\""
+        },
+        {
+          "answer": 1,
+          "audio": "July",
+          "explanation": "Você ouviu July (julho), com a força no final: dju-LÁI. June é junho e January é janeiro.",
+          "options": [
+            "June",
+            "July",
+            "January"
+          ],
+          "prompt": "Ouça e escolha o mês que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "Meses começam com maiúscula (May) e pedem in antes: in May.",
+          "options": [
+            "My birthday is on May.",
+            "My birthday is in may.",
+            "My birthday is in May."
+          ],
+          "prompt": "Qual é a escrita correta?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "It's hot in summer.",
+          "pt": "É quente no verão."
+        },
+        {
+          "en": "It's snowy in January.",
+          "pt": "Neva em janeiro. (nos Estados Unidos)"
+        },
+        {
+          "en": "My birthday is in May.",
+          "note": "birthday = aniversário; você vai rever essa palavra no módulo 15.",
+          "pt": "Meu aniversário é em maio."
+        },
+        {
+          "en": "Spring is warm and rainy.",
+          "pt": "A primavera é agradável e chuvosa."
+        },
+        {
+          "en": "Is it cold in December in Brazil?",
+          "pt": "É frio em dezembro no Brasil?"
+        }
+      ],
+      "focus": "spring, summer, fall, winter · January…December",
+      "theory": [
+        "As quatro estações são: spring (primavera), summer (verão), fall (outono) e winter (inverno). Nos Estados Unidos, o outono é fall; no inglês britânico, é autumn. As duas formas são compreendidas nos dois países. Para dizer \"no verão\", \"no inverno\", usamos in: in summer, in winter, in spring, in fall.",
+        "Os meses são: January (janeiro) · February (fevereiro) · March (março) · April (abril) · May (maio) · June (junho) · July (julho) · August (agosto) · September (setembro) · October (outubro) · November (novembro) · December (dezembro). Eles parecem com o português, o que ajuda muito — mas a pronúncia é bem diferente, então ouça cada um nos cartões de vocabulário.",
+        "Meses sempre começam com letra maiúscula em inglês; as estações, não: spring, summer, fall e winter são minúsculas (só ganham maiúscula no começo da frase) (January, não january), e usamos in antes deles: in January, in December. Um detalhe importante para brasileiros: as estações são invertidas nos Estados Unidos e na Europa. Quando é summer no Brasil (dezembro a março), é winter por lá. Por isso December é um mês frio em Nova York e quente em São Paulo!"
+      ],
+      "tip": {
+        "text": "Não leia os meses \"em português\": January soa mais ou menos \"DJÉ-niu-éri\", July é \"dju-LÁI\" e August é \"Ó-guest\". Clique no áudio de cada cartão e repita em voz alta: é a pronúncia que você vai ouvir na vida real.",
+        "title": "Macete de pronúncia"
+      },
+      "title": "Estações e meses do ano"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "O present continuous precisa do be + verbo-ing: I'm studying. Sem o am, a frase fica incompleta.",
+          "options": [
+            "I studying English now.",
+            "I'm studying English now.",
+            "I am study English now."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Run termina em consoante-vogal-consoante com sílaba forte, então o n dobra: running. O mesmo acontece com swim → swimming.",
+          "options": [
+            "runeing",
+            "runing",
+            "running"
+          ],
+          "prompt": "Como fica \"run\" com -ing?"
+        },
+        {
+          "answer": 0,
+          "audio": "She is reading a book now.",
+          "explanation": "Você ouviu \"She is reading a book now\" — está lendo agora. Para rotina (todo dia), seria She reads books every day.",
+          "options": [
+            "Ela está lendo um livro.",
+            "Ela lê livros todo dia.",
+            "Ela está escrevendo um livro."
+          ],
+          "prompt": "Ouça e escolha o significado do que você ouviu."
+        },
+        {
+          "answer": 0,
+          "explanation": "Com it usamos is: Is it snowing? O do/does é do present simple (rotina), não do continuous.",
+          "options": [
+            "Is",
+            "Are",
+            "Do"
+          ],
+          "prompt": "Complete a pergunta: \"___ it snowing today?\""
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'm studying English now.",
+          "pt": "Estou estudando inglês agora."
+        },
+        {
+          "en": "Look! It's raining.",
+          "note": "look = olha! (imperativo, módulo 9)",
+          "pt": "Olha! Está chovendo."
+        },
+        {
+          "en": "Tom is running in the park.",
+          "pt": "O Tom está correndo no parque."
+        },
+        {
+          "en": "Are you wearing sunglasses today?",
+          "pt": "Você está usando óculos de sol hoje?"
+        },
+        {
+          "en": "Maya isn't working now. She's reading.",
+          "pt": "A Maya não está trabalhando agora. Ela está lendo."
+        }
+      ],
+      "focus": "am/is/are + verbo-ing · now, today",
+      "theory": [
+        "Até aqui, você falou de rotinas e fatos (present simple). Agora vamos falar do que está acontecendo neste momento: é o present continuous. A fórmula é am/is/are + verbo com -ing: I am studying now. (Estou estudando agora.) · She is reading. (Ela está lendo.) · They are playing soccer. (Eles estão jogando futebol.) · It is raining. (Está chovendo.) Repare: o verbo be nunca some. \"I studying\" está errado; o certo é I'm studying.",
+        "A escrita do -ing tem três regrinhas: na maioria dos verbos, é só acrescentar -ing (read → reading, play → playing, study → studying). Se o verbo termina em -e mudo, o -e sai (make → making, dance → dancing). Se termina em consoante-vogal-consoante com sílaba forte, a última consoante dobra (run → running, swim → swimming, sit → sitting).",
+        "Negativa e pergunta seguem o padrão do be: I'm not working now. (Não estou trabalhando agora.) · Are you studying? — Yes, I am. / No, I'm not. · Is it raining? — Yes, it is. As palavrinhas que combinam com esse tempo são now (agora), right now (agora mesmo) e today (hoje, para algo temporário): Today I'm wearing a coat. (Hoje estou usando um casaco.)"
+      ],
+      "tip": {
+        "text": "O -ing termina em consoante, sem vogal depois: studying soa \"STÂ-di-ing\", e não \"estudíngui\". Segure o som final e pare — nada de acrescentar um \"i\" no fim das palavras em inglês.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Agora! O present continuous"
+    }
+  ],
+  "number": 11,
+  "section": "A1",
+  "subtitle": "Clima, estações, meses e o que está acontecendo agora",
+  "title": "Que tempo faz hoje?",
+  "vocab": [
+    {
+      "en": "weather",
+      "exampleEn": "What's the weather like?",
+      "examplePt": "Como está o tempo?",
+      "ipa": "/ˈweðər/",
+      "lesson": 1,
+      "note": "O th aqui é sonoro, como em the: língua entre os dentes, vibrando.",
+      "pos": "substantivo",
+      "pt": "tempo, clima"
+    },
+    {
+      "en": "sunny",
+      "exampleEn": "It's sunny today.",
+      "examplePt": "Está ensolarado hoje.",
+      "ipa": "/ˈsʌni/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "ensolarado"
+    },
+    {
+      "en": "rainy",
+      "exampleEn": "It's rainy and cold.",
+      "examplePt": "Está chuvoso e frio.",
+      "ipa": "/ˈreɪni/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "chuvoso"
+    },
+    {
+      "en": "cloudy",
+      "exampleEn": "It's cloudy this morning.",
+      "examplePt": "Está nublado esta manhã.",
+      "ipa": "/ˈklaʊdi/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "nublado"
+    },
+    {
+      "en": "windy",
+      "exampleEn": "It's windy today.",
+      "examplePt": "Está ventando hoje.",
+      "ipa": "/ˈwɪndi/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "ventando, com vento"
+    },
+    {
+      "en": "snowy",
+      "exampleEn": "It's snowy in winter.",
+      "examplePt": "Neva no inverno.",
+      "ipa": "/ˈsnoʊi/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "com neve, nevando"
+    },
+    {
+      "en": "hot",
+      "exampleEn": "It's hot in summer.",
+      "examplePt": "É quente no verão.",
+      "ipa": "/hɑt/",
+      "lesson": 1,
+      "note": "It's hot = o tempo está quente. I'm hot = estou com calor.",
+      "pos": "adjetivo",
+      "pt": "quente"
+    },
+    {
+      "en": "cold",
+      "exampleEn": "It's cold today.",
+      "examplePt": "Está frio hoje.",
+      "ipa": "/koʊld/",
+      "lesson": 1,
+      "note": "Termine a palavra no d, sem vogal depois: cold, não \"coldi\".",
+      "pos": "adjetivo",
+      "pt": "frio"
+    },
+    {
+      "en": "warm",
+      "exampleEn": "It's warm and sunny.",
+      "examplePt": "Está agradável e ensolarado.",
+      "ipa": "/wɔrm/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "agradável, morninho"
+    },
+    {
+      "en": "cool",
+      "exampleEn": "It's cool this evening.",
+      "examplePt": "Está fresquinho esta noite.",
+      "ipa": "/kul/",
+      "lesson": 1,
+      "note": "Cool também significa \"legal\" na gíria: That's cool! (Que legal!)",
+      "pos": "adjetivo",
+      "pt": "fresquinho"
+    },
+    {
+      "en": "spring",
+      "exampleEn": "Spring is rainy.",
+      "examplePt": "A primavera é chuvosa.",
+      "ipa": "/sprɪŋ/",
+      "lesson": 2,
+      "note": "Comece direto no s, sem vogal antes: spring, não \"ispring\".",
+      "pos": "substantivo",
+      "pt": "primavera"
+    },
+    {
+      "en": "summer",
+      "exampleEn": "I love summer.",
+      "examplePt": "Eu amo o verão.",
+      "ipa": "/ˈsʌmər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "verão"
+    },
+    {
+      "en": "fall",
+      "exampleEn": "Fall is cool and windy.",
+      "examplePt": "O outono é fresquinho e com vento.",
+      "ipa": "/fɔl/",
+      "lesson": 2,
+      "note": "No inglês britânico, outono é autumn.",
+      "pos": "substantivo",
+      "pt": "outono"
+    },
+    {
+      "en": "winter",
+      "exampleEn": "Winter is cold here.",
+      "examplePt": "O inverno é frio aqui.",
+      "ipa": "/ˈwɪntər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "inverno"
+    },
+    {
+      "en": "January",
+      "exampleEn": "It's cold in January.",
+      "examplePt": "É frio em janeiro.",
+      "ipa": "/ˈdʒænjuˌɛri/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "janeiro"
+    },
+    {
+      "en": "February",
+      "exampleEn": "February is hot in Brazil.",
+      "examplePt": "Fevereiro é quente no Brasil.",
+      "ipa": "/ˈfɛbruˌɛri/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "fevereiro"
+    },
+    {
+      "en": "March",
+      "exampleEn": "Spring starts in March.",
+      "examplePt": "A primavera começa em março.",
+      "ipa": "/mɑrtʃ/",
+      "lesson": 2,
+      "note": "start = começar (você revê esse verbo no módulo 13).",
+      "pos": "substantivo",
+      "pt": "março"
+    },
+    {
+      "en": "April",
+      "exampleEn": "April is rainy.",
+      "examplePt": "Abril é chuvoso.",
+      "ipa": "/ˈeɪprəl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "abril"
+    },
+    {
+      "en": "May",
+      "exampleEn": "My birthday is in May.",
+      "examplePt": "Meu aniversário é em maio.",
+      "ipa": "/meɪ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "maio"
+    },
+    {
+      "en": "June",
+      "exampleEn": "Summer starts in June.",
+      "examplePt": "O verão começa em junho.",
+      "ipa": "/dʒun/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "junho"
+    },
+    {
+      "en": "July",
+      "exampleEn": "July is hot and sunny.",
+      "examplePt": "Julho é quente e ensolarado.",
+      "ipa": "/dʒuˈlaɪ/",
+      "lesson": 2,
+      "note": "A força vai no final: dju-LÁI.",
+      "pos": "substantivo",
+      "pt": "julho"
+    },
+    {
+      "en": "August",
+      "exampleEn": "August is windy.",
+      "examplePt": "Agosto é ventoso.",
+      "ipa": "/ˈɔɡəst/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "agosto"
+    },
+    {
+      "en": "September",
+      "exampleEn": "Fall starts in September.",
+      "examplePt": "O outono começa em setembro.",
+      "ipa": "/sɛpˈtɛmbər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "setembro"
+    },
+    {
+      "en": "October",
+      "exampleEn": "October is cool.",
+      "examplePt": "Outubro é fresquinho.",
+      "ipa": "/ɑkˈtoʊbər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "outubro"
+    },
+    {
+      "en": "November",
+      "exampleEn": "It's cloudy in November.",
+      "examplePt": "É nublado em novembro.",
+      "ipa": "/noʊˈvɛmbər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "novembro"
+    },
+    {
+      "en": "December",
+      "exampleEn": "December is snowy here.",
+      "examplePt": "Dezembro tem neve aqui.",
+      "ipa": "/dɪˈsɛmbər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "dezembro"
+    },
+    {
+      "en": "rain",
+      "exampleEn": "It's raining now.",
+      "examplePt": "Está chovendo agora.",
+      "ipa": "/reɪn/",
+      "lesson": 3,
+      "pos": "substantivo/verbo",
+      "pt": "chuva; chover"
+    },
+    {
+      "en": "snow",
+      "exampleEn": "Look! It's snowing.",
+      "examplePt": "Olha! Está nevando.",
+      "ipa": "/snoʊ/",
+      "lesson": 3,
+      "pos": "substantivo/verbo",
+      "pt": "neve; nevar"
+    },
+    {
+      "en": "sun",
+      "exampleEn": "The sun is hot today.",
+      "examplePt": "O sol está quente hoje.",
+      "ipa": "/sʌn/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "sol"
+    },
+    {
+      "en": "outside",
+      "exampleEn": "The children are playing outside.",
+      "examplePt": "As crianças estão brincando lá fora.",
+      "ipa": "/ˌaʊtˈsaɪd/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "lá fora"
+    },
+    {
+      "en": "umbrella",
+      "exampleEn": "Ana is carrying an umbrella.",
+      "examplePt": "A Ana está carregando um guarda-chuva.",
+      "ipa": "/ʌmˈbrɛlə/",
+      "lesson": 3,
+      "note": "carry = carregar.",
+      "pos": "substantivo",
+      "pt": "guarda-chuva"
+    },
+    {
+      "en": "sunglasses",
+      "exampleEn": "Tom is wearing sunglasses.",
+      "examplePt": "O Tom está usando óculos de sol.",
+      "ipa": "/ˈsʌnˌɡlæsɪz/",
+      "lesson": 3,
+      "note": "Sempre no plural, como \"óculos\": these sunglasses.",
+      "pos": "substantivo",
+      "pt": "óculos de sol"
+    }
+  ]
+}

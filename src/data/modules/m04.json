@@ -1,0 +1,621 @@
+{
+  "canDo": [
+    "Nomeio cômodos e objetos da casa",
+    "Uso a, an e the",
+    "Faço plurais regulares e os irregulares comuns",
+    "Uso there is/are e preposições de lugar"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Welcome to my apartment, Maya!",
+        "pt": "Bem-vinda ao meu apartamento, Maya!",
+        "speaker": "Ana"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Thank you! It's small and nice.",
+        "pt": "Obrigada! É pequeno e legal."
+      },
+      {
+        "en": "This is the living room. There is a sofa and a table.",
+        "pt": "Esta é a sala de estar. Tem um sofá e uma mesa.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "And the kitchen?",
+        "pt": "E a cozinha?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "The kitchen is next to the living room.",
+        "pt": "A cozinha é ao lado da sala de estar.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Where is your bedroom?",
+        "pt": "Onde é o seu quarto?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "It's behind the kitchen. There is a bed and a desk.",
+        "pt": "É atrás da cozinha. Tem uma cama e uma escrivaninha.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Where is your computer?",
+        "pt": "Onde está o seu computador?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "It's on the desk, next to the window.",
+        "pt": "Está sobre a escrivaninha, ao lado da janela.",
+        "speaker": "Ana"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Your apartment is nice, Ana!",
+        "pt": "Seu apartamento é legal, Ana!"
+      }
+    ],
+    "setting": "Ana mostra o apartamento novo para Maya.",
+    "title": "O apartamento da Ana"
+  },
+  "goal": "Descrever sua casa, dizer o que há nela e onde as coisas estão.",
+  "icon": "🏠",
+  "id": "m04",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Apartment começa com som de vogal, então é an apartment.",
+          "options": [
+            "an",
+            "a",
+            "the"
+          ],
+          "prompt": "Complete: '___ apartment'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Profissão leva a/an: She is a teacher. Sem artigo (She is teacher) está errado, e an só vem antes de som de vogal.",
+          "options": [
+            "She is teacher.",
+            "She is a teacher.",
+            "She is an teacher."
+          ],
+          "prompt": "Como se diz 'Ela é professora'?"
+        },
+        {
+          "answer": 2,
+          "audio": "the book",
+          "explanation": "Você ouviu the book (o livro, aquele específico). An book não existe: book começa com consoante.",
+          "options": [
+            "a book",
+            "an book",
+            "the book"
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 0,
+          "explanation": "Plural não leva a/an: books and pens (livros e canetas).",
+          "options": [
+            "Books and pens.",
+            "A books and a pens.",
+            "An books and an pens."
+          ],
+          "prompt": "Qual frase está certa?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "A table and a chair.",
+          "pt": "Uma mesa e uma cadeira."
+        },
+        {
+          "en": "An apartment and a house.",
+          "pt": "Um apartamento e uma casa."
+        },
+        {
+          "en": "She's a teacher. I'm a student.",
+          "pt": "Ela é professora. Eu sou aluno(a)."
+        },
+        {
+          "en": "The book is on the table.",
+          "note": "on (sobre) você estuda na lição 3 deste módulo.",
+          "pt": "O livro está sobre a mesa."
+        },
+        {
+          "en": "A pen, a pencil and a bag.",
+          "pt": "Uma caneta, um lápis e uma bolsa/mochila."
+        },
+        {
+          "en": "The lamp and the clock.",
+          "pt": "A luminária e o relógio."
+        }
+      ],
+      "focus": "a / an / the + objetos",
+      "theory": [
+        "Em português você diz 'uma mesa', 'um apartamento'. Em inglês, esse 'um/uma' é a ou an: a table (uma mesa) · a book (um livro) · a chair (uma cadeira). Use an quando a palavra seguinte começa com som de vogal: an apartment (um apartamento) · an uncle (um tio) · an hour (uma hora — o h é mudo, então o som é de vogal). O que manda é o som, não a letra: a university tem som de 'iu' no começo, então é a, não an.",
+        "O a/an aparece quando você fala de uma coisa qualquer, pela primeira vez, ou diz a profissão de alguém: She's a teacher. (Ela é professora.) I'm a student. (Eu sou aluno.) Repare que em português a gente omite o artigo na profissão ('ela é professora'), mas em inglês ele é obrigatório.",
+        "Já the é 'o/a/os/as' para uma coisa específica, que você e a outra pessoa já conhecem: the kitchen (a cozinha — a da nossa casa) · the book (o livro — aquele de que falamos). The não muda: the table, the tables, the kitchen. E nunca use a/an com plural: 'a books' não existe — plural vai sem artigo ou com the: books, the books."
+      ],
+      "tip": {
+        "text": "'She is teacher' está errado: profissão em inglês sempre leva a/an — She is a teacher. I'm a student. He's a doctor. Guarde o bloco inteiro.",
+        "title": "Profissão pede a/an"
+      },
+      "title": "A table, an apartment, the kitchen: a/an/the"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Consoante + y vira -ies: baby → babies. Já key é vogal + y: keys.",
+          "options": [
+            "babys",
+            "babies",
+            "babyes"
+          ],
+          "prompt": "Qual é o plural de baby?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Two chairs é plural, então there are.",
+          "options": [
+            "is",
+            "am",
+            "are"
+          ],
+          "prompt": "Complete: 'There ___ two chairs in the kitchen.'"
+        },
+        {
+          "answer": 0,
+          "audio": "There is a sofa in the living room.",
+          "explanation": "Você ouviu There is a sofa in the living room: um sofá só.",
+          "options": [
+            "Tem um sofá na sala.",
+            "Tem dois sofás na sala.",
+            "Não tem sofá na sala."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Key termina em vogal + y, então é só -s: keys.",
+          "options": [
+            "keies",
+            "keys",
+            "keyes"
+          ],
+          "prompt": "Qual é o plural de key?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "There is a sofa in the living room.",
+          "pt": "Tem um sofá na sala de estar."
+        },
+        {
+          "en": "There are two bedrooms and a bathroom.",
+          "pt": "Tem dois quartos e um banheiro."
+        },
+        {
+          "en": "There is a table in the kitchen.",
+          "pt": "Tem uma mesa na cozinha."
+        },
+        {
+          "en": "There aren't any children in the house.",
+          "pt": "Não tem crianças na casa."
+        },
+        {
+          "en": "Books, pens and keys.",
+          "pt": "Livros, canetas e chaves."
+        },
+        {
+          "en": "Two babies and three families.",
+          "pt": "Dois bebês e três famílias."
+        }
+      ],
+      "focus": "plural -s/-es/-ies · there is / there are",
+      "theory": [
+        "O plural em inglês, na maioria das vezes, é só acrescentar -s: book → books · table → tables · chair → chairs · room → rooms. Se a palavra termina em -s, -x, -ch ou -sh, acrescente -es: class → classes · box → boxes · watch → watches. Se termina em consoante + y, o y vira i e entra -es: baby → babies · family → families. Mas vogal + y é só -s: key → keys · day → days.",
+        "Alguns plurais são especiais e você já conhece vários: child → children · man → men · woman → women · person → people. Guarde esses quatro pares; eles aparecem o tempo todo.",
+        "Para dizer o que existe em um lugar, use there is (há/tem, singular) e there are (há/tem, plural): There is a sofa in the living room. (Tem um sofá na sala.) · There are two bedrooms. (Tem dois quartos.) A negativa é there isn't / there aren't: There isn't a garden. (Não tem jardim.) Repare que o português usa 'tem' para tudo; o inglês separa singular e plural — e o que manda é a coisa que vem depois: there is a table, there are tables."
+      ],
+      "tip": {
+        "text": "Olhe para a palavra seguinte: uma coisa só, there is; duas ou mais, there are. There is a bed. There are two beds. Nunca 'there is two beds'.",
+        "title": "There is ou there are?"
+      },
+      "title": "There is a sofa: plurais e there is/are"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Embaixo é under: under the table. On é sobre e next to é ao lado.",
+          "options": [
+            "The book is on the table.",
+            "The book is next to the table.",
+            "The book is under the table."
+          ],
+          "prompt": "Como se diz 'O livro está embaixo da mesa'?"
+        },
+        {
+          "answer": 0,
+          "audio": "Where is the key?",
+          "explanation": "Where is the key? pergunta por uma coisa: It's on the desk.",
+          "options": [
+            "It's on the desk.",
+            "They're on the desk.",
+            "She's on the desk."
+          ],
+          "prompt": "Ouça a pergunta e escolha a resposta certa."
+        },
+        {
+          "answer": 1,
+          "explanation": "O adjetivo vem antes do substantivo: a big, new house.",
+          "options": [
+            "A house big and new.",
+            "A big, new house.",
+            "Big a house new."
+          ],
+          "prompt": "Qual frase está certa?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Ao lado é next to. Behind é atrás e in front of é na frente.",
+          "options": [
+            "in front of",
+            "behind",
+            "next to"
+          ],
+          "prompt": "Complete: 'The lamp is ___ the bed.' (ao lado da cama)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The book is on the table.",
+          "pt": "O livro está sobre a mesa."
+        },
+        {
+          "en": "Where is the key? — It's in the bag.",
+          "pt": "Onde está a chave? — Está na bolsa."
+        },
+        {
+          "en": "The chair is next to the desk.",
+          "pt": "A cadeira está ao lado da escrivaninha."
+        },
+        {
+          "en": "The bag is behind the door.",
+          "pt": "A bolsa está atrás da porta."
+        },
+        {
+          "en": "My apartment is small and nice.",
+          "pt": "Meu apartamento é pequeno e legal."
+        },
+        {
+          "en": "A big house and a new computer.",
+          "pt": "Uma casa grande e um computador novo."
+        }
+      ],
+      "focus": "in / on / under / next to / behind / in front of",
+      "theory": [
+        "Para dizer onde algo está, o inglês usa preposições curtinhas: in (em/dentro de) · on (sobre, em cima de) · under (embaixo de) · next to (ao lado de) · behind (atrás de) · in front of (na frente de). Exemplos: The book is on the table. (O livro está sobre a mesa.) · The bag is under the chair. (A bolsa está embaixo da cadeira.) · The lamp is next to the bed. (A luminária está ao lado da cama.)",
+        "A pergunta é Where is…? para uma coisa e Where are…? para várias: Where is the key? — It's on the desk. (Onde está a chave? — Está sobre a escrivaninha.) Where are the books? — They're in the bag. (Onde estão os livros? — Estão na bolsa.) Repare no it's e no they're respondendo pela coisa.",
+        "Para descrever a casa, junte tudo: My apartment is small. (Meu apartamento é pequeno.) · The house is big and new. (A casa é grande e nova.) Os adjetivos big (grande), small (pequeno) e new (novo) vêm antes do substantivo quando acompanham ele: a big house (uma casa grande), a small kitchen (uma cozinha pequena) — o contrário da ordem do português."
+      ],
+      "tip": {
+        "text": "Em inglês é a big house, nunca 'a house big'. O adjetivo vem primeiro: a new phone, a small room, a happy family.",
+        "title": "Adjetivo antes do substantivo"
+      },
+      "title": "Where is the book? Onde as coisas estão"
+    }
+  ],
+  "number": 4,
+  "section": "A1",
+  "subtitle": "Casa e objetos, a/an/the, plurais e there is/are",
+  "title": "Minha casa",
+  "vocab": [
+    {
+      "en": "table",
+      "exampleEn": "A table and two chairs.",
+      "examplePt": "Uma mesa e duas cadeiras.",
+      "ipa": "/ˈteɪbəl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "mesa"
+    },
+    {
+      "en": "chair",
+      "exampleEn": "A chair and a table.",
+      "examplePt": "Uma cadeira e uma mesa.",
+      "ipa": "/tʃer/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "cadeira"
+    },
+    {
+      "en": "bed",
+      "exampleEn": "A bed and a lamp.",
+      "examplePt": "Uma cama e uma luminária.",
+      "ipa": "/bed/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "cama"
+    },
+    {
+      "en": "sofa",
+      "exampleEn": "A sofa and a table.",
+      "examplePt": "Um sofá e uma mesa.",
+      "ipa": "/ˈsoʊfə/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "sofá"
+    },
+    {
+      "en": "desk",
+      "exampleEn": "A desk and a chair.",
+      "examplePt": "Uma escrivaninha e uma cadeira.",
+      "ipa": "/desk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "escrivaninha, mesa de trabalho"
+    },
+    {
+      "en": "lamp",
+      "exampleEn": "A lamp and a bed.",
+      "examplePt": "Uma luminária e uma cama.",
+      "ipa": "/læmp/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "luminária, abajur"
+    },
+    {
+      "en": "book",
+      "exampleEn": "A book and a pen.",
+      "examplePt": "Um livro e uma caneta.",
+      "ipa": "/bʊk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "livro"
+    },
+    {
+      "en": "pen",
+      "exampleEn": "A pen and a pencil.",
+      "examplePt": "Uma caneta e um lápis.",
+      "ipa": "/pen/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "caneta"
+    },
+    {
+      "en": "pencil",
+      "exampleEn": "A pencil and a book.",
+      "examplePt": "Um lápis e um livro.",
+      "ipa": "/ˈpensəl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "lápis"
+    },
+    {
+      "en": "bag",
+      "exampleEn": "A bag and a key.",
+      "examplePt": "Uma bolsa e uma chave.",
+      "ipa": "/bæɡ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "bolsa, sacola"
+    },
+    {
+      "en": "key",
+      "exampleEn": "Where is the key?",
+      "examplePt": "Onde está a chave?",
+      "ipa": "/kiː/",
+      "lesson": 1,
+      "note": "Plural: keys.",
+      "pos": "substantivo",
+      "pt": "chave"
+    },
+    {
+      "en": "computer",
+      "exampleEn": "A computer and a desk.",
+      "examplePt": "Um computador e uma escrivaninha.",
+      "ipa": "/kəmˈpjuːtər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "computador"
+    },
+    {
+      "en": "clock",
+      "exampleEn": "A clock and a lamp.",
+      "examplePt": "Um relógio e uma luminária.",
+      "ipa": "/klɑːk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "relógio (de parede/mesa)"
+    },
+    {
+      "en": "house",
+      "exampleEn": "A house and an apartment.",
+      "examplePt": "Uma casa e um apartamento.",
+      "ipa": "/haʊs/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "casa"
+    },
+    {
+      "en": "apartment",
+      "exampleEn": "An apartment and a house.",
+      "examplePt": "Um apartamento e uma casa.",
+      "ipa": "/əˈpɑːrtmənt/",
+      "lesson": 2,
+      "note": "No inglês britânico, flat.",
+      "pos": "substantivo",
+      "pt": "apartamento"
+    },
+    {
+      "en": "room",
+      "exampleEn": "There are three rooms.",
+      "examplePt": "Tem três cômodos.",
+      "ipa": "/ruːm/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "cômodo, quarto (genérico)"
+    },
+    {
+      "en": "kitchen",
+      "exampleEn": "There is a table in the kitchen.",
+      "examplePt": "Tem uma mesa na cozinha.",
+      "ipa": "/ˈkɪtʃɪn/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "cozinha"
+    },
+    {
+      "en": "bathroom",
+      "exampleEn": "There is a bathroom.",
+      "examplePt": "Tem um banheiro.",
+      "ipa": "/ˈbæθruːm/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "banheiro"
+    },
+    {
+      "en": "bedroom",
+      "exampleEn": "There are two bedrooms.",
+      "examplePt": "Tem dois quartos.",
+      "ipa": "/ˈbedruːm/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "quarto (de dormir)"
+    },
+    {
+      "en": "living room",
+      "exampleEn": "The sofa is in the living room.",
+      "examplePt": "O sofá está na sala de estar.",
+      "ipa": "/ˈlɪvɪŋ ruːm/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "sala de estar"
+    },
+    {
+      "en": "door",
+      "exampleEn": "The door and the window.",
+      "examplePt": "A porta e a janela.",
+      "ipa": "/dɔːr/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "porta"
+    },
+    {
+      "en": "window",
+      "exampleEn": "The window and the door.",
+      "examplePt": "A janela e a porta.",
+      "ipa": "/ˈwɪndoʊ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "janela"
+    },
+    {
+      "en": "wall",
+      "exampleEn": "The wall and the floor.",
+      "examplePt": "A parede e o chão.",
+      "ipa": "/wɔːl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "parede"
+    },
+    {
+      "en": "floor",
+      "exampleEn": "The floor and the wall.",
+      "examplePt": "O chão e a parede.",
+      "ipa": "/flɔːr/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "chão, piso; andar"
+    },
+    {
+      "en": "in",
+      "exampleEn": "The book is in the bag.",
+      "examplePt": "O livro está na bolsa.",
+      "ipa": "/ɪn/",
+      "lesson": 3,
+      "pos": "preposição",
+      "pt": "em, dentro de"
+    },
+    {
+      "en": "on",
+      "exampleEn": "The pen is on the desk.",
+      "examplePt": "A caneta está sobre a escrivaninha.",
+      "ipa": "/ɑːn/",
+      "lesson": 3,
+      "pos": "preposição",
+      "pt": "sobre, em cima de"
+    },
+    {
+      "en": "under",
+      "exampleEn": "The bag is under the table.",
+      "examplePt": "A bolsa está embaixo da mesa.",
+      "ipa": "/ˈʌndər/",
+      "lesson": 3,
+      "pos": "preposição",
+      "pt": "embaixo de"
+    },
+    {
+      "en": "next to",
+      "exampleEn": "The lamp is next to the bed.",
+      "examplePt": "A luminária está ao lado da cama.",
+      "ipa": "/nekst tuː/",
+      "lesson": 3,
+      "pos": "preposição",
+      "pt": "ao lado de"
+    },
+    {
+      "en": "behind",
+      "exampleEn": "The chair is behind the door.",
+      "examplePt": "A cadeira está atrás da porta.",
+      "ipa": "/bɪˈhaɪnd/",
+      "lesson": 3,
+      "pos": "preposição",
+      "pt": "atrás de"
+    },
+    {
+      "en": "in front of",
+      "exampleEn": "The sofa is in front of the window.",
+      "examplePt": "O sofá está na frente da janela.",
+      "ipa": "/ɪn frʌnt ʌv/",
+      "lesson": 3,
+      "pos": "preposição",
+      "pt": "na frente de"
+    },
+    {
+      "en": "big",
+      "exampleEn": "A big house.",
+      "examplePt": "Uma casa grande.",
+      "ipa": "/bɪɡ/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "grande"
+    },
+    {
+      "en": "small",
+      "exampleEn": "A small kitchen.",
+      "examplePt": "Uma cozinha pequena.",
+      "ipa": "/smɔːl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "pequeno"
+    },
+    {
+      "en": "new",
+      "exampleEn": "A new phone.",
+      "examplePt": "Um telefone novo.",
+      "ipa": "/nuː/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "novo"
+    }
+  ]
+}

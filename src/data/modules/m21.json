@@ -1,0 +1,621 @@
+{
+  "canDo": [
+    "Pergunto se alguém já fez algo alguma vez",
+    "Conto experiências que já tive (ou nunca tive)",
+    "Uso particípios regulares e irregulares comuns"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Ana, have you ever lived abroad?",
+        "pt": "Ana, você já morou no exterior alguma vez?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Yes — this is my first time living abroad, and I love it.",
+        "pt": "Sim — é minha primeira vez morando no exterior, e eu adoro.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Have you ever seen snow?",
+        "pt": "Você já viu neve alguma vez?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "No, I've never seen snow. But I've swum in the ocean many times.",
+        "pt": "Não, eu nunca vi neve. Mas já nadei no oceano muitas vezes.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I've camped in the mountains twice. It was an amazing adventure.",
+        "pt": "Eu já acampei nas montanhas duas vezes. Foi uma aventura incrível.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I've never camped, but I've climbed a mountain once.",
+        "pt": "Eu nunca acampei, mas já subi uma montanha uma vez.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Have you ever tasted sushi?",
+        "pt": "Você já provou sushi alguma vez?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Yes, I've tried it before. And you? Have you ever eaten feijoada?",
+        "pt": "Sim, já experimentei antes. E você? Já comeu feijoada alguma vez?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "No, never! But Tom has eaten it, and he loved it.",
+        "pt": "Não, nunca! Mas o Tom já comeu, e ele adorou.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Then come to my house on Sunday. It was an unforgettable experience for Tom!",
+        "pt": "Então venha à minha casa no domingo. Foi uma experiência inesquecível para o Tom!",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Na aula, Ms. Carter pede que os alunos conversem sobre experiências. Ana fala com Maya.",
+    "title": "Experiências de vida"
+  },
+  "goal": "Falar de experiências de vida com have/has + particípio, ever e never.",
+  "icon": "🌍",
+  "id": "m21",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Com he/she/it usamos has: She has visited three countries.",
+          "options": [
+            "has",
+            "have",
+            "is"
+          ],
+          "prompt": "Complete: She ___ visited three countries."
+        },
+        {
+          "answer": 1,
+          "explanation": "Experiência de vida pede Have you ever + particípio: Have you ever eaten sushi?",
+          "options": [
+            "Do you ever eat sushi yesterday?",
+            "Have you ever eaten sushi?",
+            "Are you ever eaten sushi?"
+          ],
+          "prompt": "Como perguntar \"Você já comeu sushi alguma vez?\""
+        },
+        {
+          "answer": 2,
+          "explanation": "Com data definida (last year), usamos past simple: I visited Canada last year. O present perfect não combina com yesterday/last year.",
+          "options": [
+            "I've visited Canada last year.",
+            "I have visit Canada last year.",
+            "I visited Canada last year."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 2,
+          "audio": "Have you ever seen snow?",
+          "explanation": "A frase ouvida foi Have you ever seen snow? (Você já viu neve alguma vez?)",
+          "options": [
+            "Have you ever seen the sea?",
+            "Did you ever see snow?",
+            "Have you ever seen snow?"
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Have you ever visited another country?",
+          "pt": "Você já visitou outro país alguma vez?"
+        },
+        {
+          "en": "I've visited Canada and Mexico.",
+          "pt": "Eu já visitei o Canadá e o México."
+        },
+        {
+          "en": "Maya has tried Brazilian food.",
+          "pt": "A Maya já experimentou comida brasileira."
+        },
+        {
+          "en": "Have they ever seen snow?",
+          "pt": "Eles já viram neve alguma vez?"
+        },
+        {
+          "en": "Yes, I have. / No, I haven't.",
+          "note": "Respostas curtas do present perfect.",
+          "pt": "Sim, já. / Não, nunca."
+        }
+      ],
+      "focus": "have/has + particípio · ever",
+      "theory": [
+        "Bem-vindo à Seção 2! Até aqui você falou do presente (I work), do passado com data (I worked yesterday) e de planos (I'm going to travel). Agora vem uma ideia nova: falar de experiências de vida, sem dizer quando aconteceram. Para isso o inglês usa o present perfect: have/has + particípio passado do verbo. Exemplos: I have visited Canada. · She has tried sushi. · We have seen snow.",
+        "A forma é: I/you/we/they have + particípio · he/she/it has + particípio. Na conversa, contraímos quase sempre: I've visited Canada. · She's tried sushi. · We've seen snow. Repare: o particípio não muda; quem muda é have/has.",
+        "Para perguntar sobre experiências, usamos ever (= alguma vez na vida): Have you ever visited another country? A resposta curta é Yes, I have. ou No, I haven't. E atenção: com present perfect não dizemos quando. Nada de yesterday ou last year nessa frase — se você quer dar a data, volte ao past simple: I visited Canada in 2023."
+      ],
+      "tip": {
+        "text": "Em português dizemos \"Você já visitou outro país?\" e o \"já\" faz o trabalho. Em inglês, a pergunta de experiência pede ever: Have you ever visited another country? Sem o ever a frase até existe, mas perde o sentido de \"alguma vez na vida\".",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Have you ever…? Experiências"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "O trio é see–saw–seen. No present perfect: Have you ever seen…?",
+          "options": [
+            "seen",
+            "saw",
+            "seeing"
+          ],
+          "prompt": "Qual é o particípio de see?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Experiência com volta = been: Ana has been to Canada twice (ela já foi e voltou).",
+          "options": [
+            "gone",
+            "been",
+            "went"
+          ],
+          "prompt": "Complete: Ana has ___ to Canada twice."
+        },
+        {
+          "answer": 1,
+          "explanation": "Depois de haven't vem o particípio: done (do–did–done).",
+          "options": [
+            "do",
+            "done",
+            "did"
+          ],
+          "prompt": "Complete: They haven't ___ their homework."
+        },
+        {
+          "answer": 2,
+          "audio": "She's written a book.",
+          "explanation": "She's written a book fala da experiência/resultado, sem data: ela já escreveu um livro.",
+          "options": [
+            "Ela está escrevendo um livro agora.",
+            "Ela escreveu um livro ontem.",
+            "Ela já escreveu um livro."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I've been to the beach many times.",
+          "pt": "Eu já fui à praia muitas vezes."
+        },
+        {
+          "en": "Tom has eaten feijoada.",
+          "pt": "O Tom já comeu feijoada."
+        },
+        {
+          "en": "Have you ever flown in a plane?",
+          "pt": "Você já voou de avião alguma vez?"
+        },
+        {
+          "en": "She's written a book.",
+          "pt": "Ela já escreveu um livro."
+        },
+        {
+          "en": "We haven't done our homework.",
+          "note": "Negativa: haven't/hasn't + particípio.",
+          "pt": "Nós não fizemos nossa lição de casa."
+        }
+      ],
+      "focus": "visited · been · seen · eaten · done",
+      "theory": [
+        "O particípio dos verbos regulares é igual ao passado: visit → visited, try → tried, watch → watched. Fácil! O trabalho está nos irregulares, que você já conhece do passado, mas alguns mudam de novo no particípio: go → went → gone (mas be → was/were → been); see → saw → seen; eat → ate → eaten; do → did → done; write → wrote → written; take → took → taken.",
+        "Outros particípios frequentes: have → had, make → made, buy → bought, think → thought, meet → met, speak → spoken, drive → driven, fly → flown, swim → swum, sing → sung, break → broken, choose → chosen, forget → forgotten, wear → worn, win → won, lose → lost, read → read (a escrita não muda, mas a pronúncia é /red/).",
+        "Um caso especial: been × gone. I've been to Canada = eu já fui ao Canadá (e voltei). She has gone to Canada = ela foi para o Canadá (e ainda está lá). Para experiências de vida, o que você vai usar quase sempre é been."
+      ],
+      "tip": {
+        "text": "Aprenda cada verbo irregular como um trio: go–went–gone, see–saw–seen. Você já sabe duas formas do M17; agora só falta a terceira. Os flashcards desta seção vão reciclar esses trios.",
+        "title": "Macete dos três tempos"
+      },
+      "title": "Particípios: regulares e irregulares"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Never já nega: I've never flown. Nada de haven't junto.",
+          "options": [
+            "I've never flown.",
+            "I haven't never flown.",
+            "I never have fly."
+          ],
+          "prompt": "Qual frase significa \"Eu nunca voei de avião\"?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Contamos com número + times: three times (três vezes). Once = uma vez, twice = duas.",
+          "options": [
+            "three",
+            "third",
+            "thrice"
+          ],
+          "prompt": "Complete: She's visited Brazil ___ times."
+        },
+        {
+          "answer": 1,
+          "explanation": "A resposta curta do present perfect usa have: No, I haven't.",
+          "options": [
+            "I don't",
+            "I haven't",
+            "I wasn't"
+          ],
+          "prompt": "Complete a conversa: — Have you ever surfed? — No, ___."
+        },
+        {
+          "answer": 2,
+          "audio": "I've never camped.",
+          "explanation": "A frase ouvida foi I've never camped (eu nunca acampei).",
+          "options": [
+            "I've camped many times.",
+            "I camped last year.",
+            "I've never camped."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I've never seen snow.",
+          "pt": "Eu nunca vi neve."
+        },
+        {
+          "en": "She's been to Paris once.",
+          "pt": "Ela já foi a Paris uma vez."
+        },
+        {
+          "en": "We've camped in the mountains many times.",
+          "pt": "Nós já acampamos nas montanhas muitas vezes."
+        },
+        {
+          "en": "Have you tried this food before?",
+          "pt": "Você já experimentou esta comida antes?"
+        },
+        {
+          "en": "Tom has never surfed.",
+          "pt": "O Tom nunca surfou."
+        }
+      ],
+      "focus": "never · once/twice · before",
+      "theory": [
+        "Para dizer que algo nunca aconteceu na sua vida, use never com o verbo na afirmativa: I've never seen snow. · She's never flown. Repare: never já é a negação, então não usamos haven't junto. Errado: I haven't never seen snow.",
+        "Para contar quantas vezes: once (uma vez), twice (duas vezes), three times (três vezes), many times (muitas vezes). I've been to Rio twice. E before (= antes) fecha a ideia de experiência: Have you tried this before? — Yes, I've tried it before.",
+        "Juntando tudo, você já consegue uma conversa inteira de experiências: Have you ever camped in the mountains? — No, I've never camped, but I've climbed a mountain once. É o tipo de conversa que abre portas com qualquer pessoa, em qualquer país."
+      ],
+      "tip": {
+        "text": "I've never tried sushi já significa \"eu nunca experimentei sushi\". Se colocar haven't + never, você nega duas vezes — e em inglês padrão isso é erro.",
+        "title": "Never não precisa de not"
+      },
+      "title": "Never, once, twice, many times"
+    }
+  ],
+  "number": 21,
+  "section": "A2",
+  "subtitle": "Present perfect e experiências de vida",
+  "title": "Já fez isso alguma vez?",
+  "vocab": [
+    {
+      "en": "experience",
+      "exampleEn": "It was an amazing experience.",
+      "examplePt": "Foi uma experiência incrível.",
+      "ipa": "/ɪkˈspɪriəns/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "experiência"
+    },
+    {
+      "en": "ever",
+      "exampleEn": "Have you ever visited Canada?",
+      "examplePt": "Você já visitou o Canadá alguma vez?",
+      "ipa": "/ˈevər/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "alguma vez (na vida)"
+    },
+    {
+      "en": "abroad",
+      "exampleEn": "She has lived abroad.",
+      "examplePt": "Ela já morou no exterior.",
+      "ipa": "/əˈbrɔd/",
+      "lesson": 1,
+      "pos": "advérbio",
+      "pt": "no exterior / para o exterior"
+    },
+    {
+      "en": "adventure",
+      "exampleEn": "Camping was a great adventure.",
+      "examplePt": "Acampar foi uma grande aventura.",
+      "ipa": "/ədˈventʃər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "aventura"
+    },
+    {
+      "en": "amazing",
+      "exampleEn": "The trip was amazing.",
+      "examplePt": "A viagem foi incrível.",
+      "ipa": "/əˈmeɪzɪŋ/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "incrível"
+    },
+    {
+      "en": "island",
+      "exampleEn": "Have you ever visited an island?",
+      "examplePt": "Você já visitou uma ilha alguma vez?",
+      "ipa": "/ˈaɪlənd/",
+      "lesson": 1,
+      "note": "O s é mudo: diz-se /ˈaɪlənd/.",
+      "pos": "substantivo",
+      "pt": "ilha"
+    },
+    {
+      "en": "ocean",
+      "exampleEn": "They've swum in the ocean.",
+      "examplePt": "Eles já nadaram no oceano.",
+      "ipa": "/ˈoʊʃən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "oceano"
+    },
+    {
+      "en": "mountain",
+      "exampleEn": "We climbed a mountain last year.",
+      "examplePt": "Nós subimos uma montanha no ano passado.",
+      "ipa": "/ˈmaʊntən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "montanha"
+    },
+    {
+      "en": "climb",
+      "exampleEn": "Have you ever climbed a tree?",
+      "examplePt": "Você já subiu numa árvore alguma vez?",
+      "ipa": "/klaɪm/",
+      "lesson": 1,
+      "note": "O b final é mudo.",
+      "pos": "verbo",
+      "pt": "escalar / subir"
+    },
+    {
+      "en": "camp",
+      "exampleEn": "We've camped near the river.",
+      "examplePt": "Nós já acampamos perto do rio.",
+      "ipa": "/kæmp/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "acampar"
+    },
+    {
+      "en": "tent",
+      "exampleEn": "Our tent was small but comfortable.",
+      "examplePt": "Nossa barraca era pequena, mas confortável.",
+      "ipa": "/tent/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "barraca"
+    },
+    {
+      "en": "waterfall",
+      "exampleEn": "She's seen a big waterfall.",
+      "examplePt": "Ela já viu uma cachoeira grande.",
+      "ipa": "/ˈwɔtərfɔl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "cachoeira"
+    },
+    {
+      "en": "desert",
+      "exampleEn": "Have you ever been to a desert?",
+      "examplePt": "Você já foi a um deserto alguma vez?",
+      "ipa": "/ˈdezərt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "deserto"
+    },
+    {
+      "en": "cave",
+      "exampleEn": "They explored a cave.",
+      "examplePt": "Eles exploraram uma caverna.",
+      "ipa": "/keɪv/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "caverna"
+    },
+    {
+      "en": "explore",
+      "exampleEn": "I love exploring new cities.",
+      "examplePt": "Eu adoro explorar cidades novas.",
+      "ipa": "/ɪkˈsplɔr/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "explorar"
+    },
+    {
+      "en": "discover",
+      "exampleEn": "We discovered a beautiful beach.",
+      "examplePt": "Nós descobrimos uma praia linda.",
+      "ipa": "/dɪˈskʌvər/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "descobrir"
+    },
+    {
+      "en": "surf",
+      "exampleEn": "Tom has never surfed.",
+      "examplePt": "O Tom nunca surfou.",
+      "ipa": "/sɜrf/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "surfar"
+    },
+    {
+      "en": "ski",
+      "exampleEn": "Have you ever skied?",
+      "examplePt": "Você já esquiou alguma vez?",
+      "ipa": "/ski/",
+      "lesson": 2,
+      "note": "Passado/particípio: skied.",
+      "pos": "verbo",
+      "pt": "esquiar"
+    },
+    {
+      "en": "dive",
+      "exampleEn": "She dived into the pool.",
+      "examplePt": "Ela mergulhou na piscina.",
+      "ipa": "/daɪv/",
+      "lesson": 2,
+      "note": "Passado: dived (também dove nos EUA).",
+      "pos": "verbo",
+      "pt": "mergulhar"
+    },
+    {
+      "en": "volcano",
+      "exampleEn": "Have you ever seen a volcano?",
+      "examplePt": "Você já viu um vulcão alguma vez?",
+      "ipa": "/vɑlˈkeɪnoʊ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "vulcão"
+    },
+    {
+      "en": "theater",
+      "exampleEn": "We've been to the theater twice.",
+      "examplePt": "Nós já fomos ao teatro duas vezes.",
+      "ipa": "/ˈθiətər/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "teatro",
+      "note": "Grafia britânica: theatre."
+    },
+    {
+      "en": "festival",
+      "exampleEn": "The festival was amazing.",
+      "examplePt": "O festival foi incrível.",
+      "ipa": "/ˈfestəvəl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "festival / festa"
+    },
+    {
+      "en": "taste",
+      "exampleEn": "Have you ever tasted feijoada?",
+      "examplePt": "Você já provou feijoada alguma vez?",
+      "ipa": "/teɪst/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "provar / experimentar (comida)"
+    },
+    {
+      "en": "collect",
+      "exampleEn": "He collects old coins.",
+      "examplePt": "Ele coleciona moedas antigas.",
+      "ipa": "/kəˈlekt/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "colecionar / juntar"
+    },
+    {
+      "en": "competition",
+      "exampleEn": "She won the competition.",
+      "examplePt": "Ela venceu a competição.",
+      "ipa": "/ˌkɑmpəˈtɪʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "competição"
+    },
+    {
+      "en": "prize",
+      "exampleEn": "Tom has won a prize.",
+      "examplePt": "O Tom já ganhou um prêmio.",
+      "ipa": "/praɪz/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "prêmio"
+    },
+    {
+      "en": "marathon",
+      "exampleEn": "Have you ever run a marathon?",
+      "examplePt": "Você já correu uma maratona alguma vez?",
+      "ipa": "/ˈmærəθɑn/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "maratona"
+    },
+    {
+      "en": "perform",
+      "exampleEn": "Maya has performed on stage.",
+      "examplePt": "A Maya já se apresentou no palco.",
+      "ipa": "/pərˈfɔrm/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "se apresentar / atuar"
+    },
+    {
+      "en": "stage",
+      "exampleEn": "The singer was on stage.",
+      "examplePt": "A cantora estava no palco.",
+      "ipa": "/steɪdʒ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "palco"
+    },
+    {
+      "en": "someday",
+      "exampleEn": "Someday I want to visit Japan.",
+      "examplePt": "Algum dia eu quero visitar o Japão.",
+      "ipa": "/ˈsʌmdeɪ/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "algum dia (no futuro)"
+    },
+    {
+      "en": "imagine",
+      "exampleEn": "Imagine a house on an island.",
+      "examplePt": "Imagine uma casa numa ilha.",
+      "ipa": "/ɪˈmædʒɪn/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "imaginar"
+    },
+    {
+      "en": "unforgettable",
+      "exampleEn": "It was an unforgettable trip.",
+      "examplePt": "Foi uma viagem inesquecível.",
+      "ipa": "/ˌʌnfərˈɡetəbəl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "inesquecível"
+    },
+    {
+      "en": "twice",
+      "exampleEn": "I've been to Rio twice.",
+      "examplePt": "Eu já fui ao Rio duas vezes.",
+      "ipa": "/twaɪs/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "duas vezes"
+    },
+    {
+      "en": "before",
+      "exampleEn": "Have you tried this before?",
+      "examplePt": "Você já experimentou isso antes?",
+      "ipa": "/bɪˈfɔr/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "antes"
+    }
+  ]
+}

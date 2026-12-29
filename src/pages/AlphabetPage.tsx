@@ -1,0 +1,110 @@
+import { useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowLeft, SpellCheck } from 'lucide-react';
+import { ALPHABET } from '../data/alphabet';
+import { AudioBtn, ChoiceExercise } from '../components/ui';
+import { speak } from '../services/speech';
+import { useProgress } from '../context/ProgressContext';
+import { shuffle } from '../lib/core';
+
+const SPELL_WORDS = [
+  { word: 'ANA', pt: 'nome da nossa personagem' },
+  { word: 'HOTEL', pt: 'hotel' },
+  { word: 'BRAZIL', pt: 'Brasil' },
+  { word: 'WATER', pt: 'água' },
+  { word: 'HAPPY', pt: 'feliz' },
+  { word: 'FAMILY', pt: 'família' },
+  { word: 'JULY', pt: 'julho' },
+  { word: 'GYM', pt: 'academia' },
+];
+
+export default function AlphabetPage() {
+  const { progress, addXp } = useProgress();
+  const [selected, setSelected] = useState(ALPHABET[0]);
+  const [quizIdx, setQuizIdx] = useState(0);
+  const [quizKey, setQuizKey] = useState(0);
+
+  const sayLetter = (letter: string) =>
+    speak(letter, { voice: progress.settings.voice, rate: 0.85 });
+
+  const quiz = useMemo(() => {
+    const item = SPELL_WORDS[quizIdx % SPELL_WORDS.length];
+    const wrong = shuffle(SPELL_WORDS.filter((w) => w.word !== item.word)).slice(0, 2).map((w) => w.word);
+    return { item, options: shuffle([item.word, ...wrong]) };
+  }, [quizIdx, quizKey]);
+
+  return (
+    <div className="mx-auto max-w-5xl px-4 pb-24 pt-6">
+      <Link to="/" className="inline-flex items-center gap-1 text-sm font-bold text-ink-500 hover:text-coral-500">
+        <ArrowLeft size={16} /> Trilha
+      </Link>
+      <h1 className="mt-3 font-display text-4xl font-extrabold">O alfabeto em inglês</h1>
+      <p className="mt-2 max-w-2xl text-ink-500 dark:text-ink-300">
+        Toque numa letra para ouvir o <strong>nome</strong> dela: A é “êi”, E é “í”, H é “êitch”, W é “dâbol-iú”.
+        É assim que você soletra seu nome, e-mail e endereço em inglês.
+      </p>
+
+      <div className="mt-8 grid gap-6 lg:grid-cols-[1fr_340px]">
+        <div className="grid grid-cols-4 gap-2 sm:grid-cols-6">
+          {ALPHABET.map((l) => (
+            <button
+              key={l.letter}
+              type="button"
+              onClick={() => { setSelected(l); sayLetter(l.letter); }}
+              className={`rounded-2xl border-2 py-4 text-center transition active:scale-95 ${
+                selected.letter === l.letter
+                  ? 'border-coral-500 bg-coral-50 dark:bg-ink-800'
+                  : 'border-ink-100 bg-white hover:border-ink-900 dark:border-ink-700 dark:bg-ink-900'
+              }`}
+            >
+              <span className="block font-display text-3xl font-extrabold">{l.letter}</span>
+              <span className="text-xs font-bold text-ink-400">{l.approxPt}</span>
+            </button>
+          ))}
+        </div>
+
+        <aside className="card h-fit p-6 lg:sticky lg:top-24">
+          <div className="flex items-center justify-between">
+            <span className="font-display text-7xl font-extrabold">{selected.letter}<span className="text-4xl text-ink-300">{selected.letter.toLowerCase()}</span></span>
+            <AudioBtn text={selected.letter} label={`Ouvir a letra ${selected.letter}`} />
+          </div>
+          <p className="mt-3 text-lg">Nome da letra: <strong>{selected.nameIpa}</strong> — soa como <strong>“{selected.approxPt}”</strong></p>
+          <div className="mt-4 flex items-center gap-3 rounded-2xl bg-ink-50 p-4 dark:bg-ink-800">
+            <AudioBtn text={selected.example} />
+            <div>
+              <p className="font-extrabold">{selected.letter} is for {selected.example}</p>
+              <p className="text-sm text-ink-500 dark:text-ink-300">{selected.example} = {selected.examplePt}</p>
+            </div>
+          </div>
+          {selected.note && <p className="mt-4 rounded-2xl bg-honey-100 p-4 text-sm font-medium text-ink-800">{selected.note}</p>}
+          <button
+            type="button"
+            className="btn-soft mt-5 w-full"
+            onClick={() => speak(ALPHABET.map((l) => l.letter).join('. '), { voice: progress.settings.voice, rate: 0.8 })}
+          >
+            Ouvir o alfabeto inteiro
+          </button>
+        </aside>
+      </div>
+
+      <section className="card mt-10 p-6 sm:p-8">
+        <h2 className="flex items-center gap-2 font-display text-2xl font-bold"><SpellCheck className="text-coral-500" /> Treino de soletração</h2>
+        <p className="mt-1 text-sm text-ink-500 dark:text-ink-300">Ouça as letras e descubra a palavra — como soletrar um nome ao telefone.</p>
+        <div className="mt-5">
+          <ChoiceExercise
+            key={`${quizIdx}-${quizKey}`}
+            prompt={`Qual palavra foi soletrada? (${quiz.item.pt})`}
+            audio={quiz.item.word.split('').join('. ')}
+            options={quiz.options}
+            answer={quiz.item.word}
+            explanation={`${quiz.item.word.split('').join('-')} = ${quiz.item.word.toLowerCase()} (${quiz.item.pt}).`}
+            onSolved={(errors) => addXp(Math.max(4, 10 - errors * 2))}
+          />
+        </div>
+        <button type="button" className="btn-soft mt-5" onClick={() => { setQuizIdx(quizIdx + 1); setQuizKey(quizKey + 1); }}>
+          Próxima palavra
+        </button>
+      </section>
+    </div>
+  );
+}

@@ -1,0 +1,578 @@
+{
+  "canDo": [
+    "Distingo contáveis de incontáveis",
+    "Uso much/many/a few/a little corretamente",
+    "Uso someone/anywhere/nothing etc."
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "How many people are coming on Saturday?",
+        "pt": "Quantas pessoas vêm no sábado?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Several friends. Maybe eight people.",
+        "pt": "Vários amigos. Talvez oito pessoas.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "We have a lot of sandwiches, but not much juice.",
+        "pt": "Temos muitos sanduíches, mas pouco suco.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I can buy a few bottles of juice and some fruit.",
+        "pt": "Posso comprar algumas garrafas de suco e umas frutas.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Good. Do we have any water?",
+        "pt": "Bom. Temos copos?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "We have a few, but not enough for everyone.",
+        "pt": "Temos alguns, mas não o suficiente para todo mundo.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I'll bring some more. Is there anything else?",
+        "pt": "Vou trazer mais alguns. Tem mais alguma coisa?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Someone should bring food. Maya has one.",
+        "pt": "Alguém deveria trazer uma bola. A Maya tem uma.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Perfect. Then we have everything we need.",
+        "pt": "Perfeito. Então temos tudo de que precisamos.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Great! Nothing can stop our picnic now.",
+        "pt": "Ótimo! Nada pode parar nosso piquenique agora.",
+        "speaker": "Tom"
+      }
+    ],
+    "setting": "Ana e Tom conferem o que levar para o piquenique de sábado.",
+    "title": "Preparando o piquenique"
+  },
+  "goal": "Falar de quantidades com precisão e usar someone, anything, nothing e companhia.",
+  "icon": "🧮",
+  "id": "m27",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "People é contável plural: how many people.",
+          "options": [
+            "many",
+            "much",
+            "a lot"
+          ],
+          "prompt": "Complete: 'How ___ people live in this house?'"
+        },
+        {
+          "answer": 2,
+          "explanation": "Rice é incontável: much rice.",
+          "options": [
+            "many",
+            "few",
+            "much"
+          ],
+          "prompt": "Complete: 'We don't have ___ rice.'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Advice é incontável em inglês: some advice, sem plural e sem a/an.",
+          "options": [
+            "She gave me some advices.",
+            "She gave me some advice.",
+            "She gave me an advice."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 0,
+          "audio": "How much money do you have?",
+          "explanation": "How much money = quanto dinheiro (money é incontável).",
+          "options": [
+            "Quanto dinheiro você tem?",
+            "Quantos livros você tem?",
+            "Quanto tempo você tem?"
+          ],
+          "prompt": "Ouça e escolha o que a pessoa pergunta."
+        }
+      ],
+      "examples": [
+        {
+          "en": "How many students are in your class?",
+          "pt": "Quantos alunos tem na sua turma?"
+        },
+        {
+          "en": "How much sugar do you want?",
+          "pt": "Quanto açúcar você quer?"
+        },
+        {
+          "en": "We don't have much time today.",
+          "pt": "A gente não tem muito tempo hoje."
+        },
+        {
+          "en": "There are a lot of books on the table.",
+          "pt": "Tem muitos livros na mesa."
+        },
+        {
+          "en": "I need some information about the course.",
+          "pt": "Preciso de informações sobre o curso."
+        }
+      ],
+      "focus": "much × many · a lot of · how much / how many",
+      "theory": [
+        "Alguns substantivos contam um a um: one apple, two apples — são contáveis e têm plural. Outros não se contam assim: water, rice, money, information — são incontáveis, não têm plural e combinam com verbo no singular: The water is cold. Para contar incontáveis, usamos recipientes e medidas: a bottle of water, a cup of coffee, a piece of cake.",
+        "Para perguntar quantidade: How many apples…? (contável, plural) e How much water…? (incontável). Nas respostas negativas e perguntas, much e many são comuns: We don't have many eggs. · There isn't much time. Nas frases afirmativas, o inglês do dia a dia prefere a lot of para os dois: We have a lot of eggs. · She has a lot of money.",
+        "Cuidado com palavras que em português contam, mas em inglês não: information (informações), advice (conselhos), furniture (móveis), homework (lição de casa) e bread (pão, no geral). Nunca diga informations ou advices: diga some information, a piece of advice."
+      ],
+      "tip": {
+        "text": "Money é incontável: How much money…? e nunca 'many moneys'. O mesmo vale para people? Não! People é plural contável: How many people…? Guarde os dois lados.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Contável ou incontável?"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Minutes é contável plural: a few minutes.",
+          "options": [
+            "a little",
+            "much",
+            "a few"
+          ],
+          "prompt": "Complete: 'I need ___ minutes to finish.' (alguns minutos)"
+        },
+        {
+          "answer": 1,
+          "explanation": "Water é incontável: a little water.",
+          "options": [
+            "a few",
+            "a little",
+            "many"
+          ],
+          "prompt": "Complete: 'There is ___ water in the bottle.' (um pouco de água)"
+        },
+        {
+          "answer": 2,
+          "explanation": "No já nega sozinho: I have no time. Não combine com don't.",
+          "options": [
+            "I don't have no time.",
+            "I don't have some time.",
+            "I have no time."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 0,
+          "audio": "We have enough food for everyone.",
+          "explanation": "Enough food for everyone = comida suficiente para todos.",
+          "options": [
+            "Temos comida suficiente para todos.",
+            "Não temos comida suficiente.",
+            "Temos pouca comida."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I have a few questions about the homework.",
+          "pt": "Tenho algumas perguntas sobre a lição de casa."
+        },
+        {
+          "en": "There is a little milk in the fridge.",
+          "pt": "Tem um pouco de leite na geladeira."
+        },
+        {
+          "en": "Do you have any brothers or sisters?",
+          "pt": "Você tem irmãos ou irmãs?"
+        },
+        {
+          "en": "Sorry, we have no bread today.",
+          "pt": "Desculpe, não temos pão hoje."
+        },
+        {
+          "en": "We have plenty of time, don't worry.",
+          "pt": "Temos tempo de sobra, não se preocupe."
+        }
+      ],
+      "focus": "a few / a little · some / any / no · enough",
+      "theory": [
+        "A few (alguns, poucos) vai com contáveis no plural: a few friends, a few minutes. A little (um pouco) vai com incontáveis: a little water, a little time. Repare no a: a few e a little são positivos ('tem um pouco'). Sem o a, few e little soam negativos ('quase nada'): Few people came. (Quase ninguém veio.)",
+        "Some aparece em frases afirmativas e em ofertas/pedidos: I have some questions. · Would you like some tea? Any aparece em perguntas e negativas: Do you have any questions? · I don't have any money. E no + substantivo também nega, sem don't: I have no money. (= I don't have any money.) Nunca junte os dois: I don't have no money está errado.",
+        "Enough significa 'suficiente' e vem depois de adjetivo (big enough) e antes de substantivo (enough time): We have enough food for everyone. E several é 'vários' (mais que a few): several days, several people. Plenty of é 'de sobra': We have plenty of time."
+      ],
+      "tip": {
+        "text": "A few friends = alguns amigos (positivo). Few friends = poucos amigos (quase nenhum, tom triste). O a muda o humor da frase: com a, tem; sem a, quase não tem.",
+        "title": "Macete do a"
+      },
+      "title": "Um pouco, alguns, nenhum"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Com don't, usamos anyone: I don't know anyone.",
+          "options": [
+            "someone",
+            "anyone",
+            "no one"
+          ],
+          "prompt": "Complete: 'I don't know ___ in this city.' (ninguém)"
+        },
+        {
+          "answer": 2,
+          "explanation": "Frase afirmativa sobre pessoa: someone.",
+          "options": [
+            "Anyone",
+            "Anything",
+            "Someone"
+          ],
+          "prompt": "Complete: '___ is at the door.' (alguém)"
+        },
+        {
+          "answer": 0,
+          "explanation": "Everyone combina com verbo no singular: everyone is.",
+          "options": [
+            "Everyone is here.",
+            "Everyone are here.",
+            "Everyone be here."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 1,
+          "audio": "I have nothing to do today.",
+          "explanation": "Nothing to do = nada para fazer.",
+          "options": [
+            "Tenho muita coisa para fazer hoje.",
+            "Não tenho nada para fazer hoje.",
+            "Tenho algo para fazer hoje."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Someone is waiting for you outside.",
+          "pt": "Alguém está esperando você lá fora."
+        },
+        {
+          "en": "Did you buy anything at the market?",
+          "pt": "Você comprou alguma coisa no mercado?"
+        },
+        {
+          "en": "Nothing is impossible with practice.",
+          "pt": "Nada é impossível com prática."
+        },
+        {
+          "en": "Everyone in my class is friendly.",
+          "pt": "Todo mundo na minha turma é simpático."
+        },
+        {
+          "en": "Let's go somewhere quiet to study.",
+          "pt": "Vamos a algum lugar tranquilo para estudar."
+        }
+      ],
+      "focus": "someone / anyone / no one · something / anything / nothing · somewhere…",
+      "theory": [
+        "Os compostos seguem a mesma lógica de some/any/no. Pessoas: someone (alguém), anyone (alguém/ninguém em perguntas e negativas), no one (ninguém), everyone (todo mundo). Coisas: something, anything, nothing, everything. Lugares: somewhere, anywhere, nowhere, everywhere.",
+        "Em afirmativas, some-: Someone is at the door. · I want something to eat. Em perguntas e negativas, any-: Is anyone here? · I don't see anything. Com no-, a frase já é negativa sem don't: Nothing happened. · No one knows. E every- fala de todos: Everyone is here. · Everything is fine.",
+        "Essas palavras combinam com verbo no singular: Everyone is happy (não are). E depois delas pode vir adjetivo com to: something interesting, somewhere quiet. Para dizer 'nada para fazer': nothing to do. É uma estrutura que você vai usar muito: I have nothing to do today."
+      ],
+      "tip": {
+        "text": "Em português dizemos 'não vi nada' (duas negações). Em inglês é uma só: I didn't see anything ou I saw nothing. Nunca I didn't see nothing.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Alguém, algo, em algum lugar"
+    }
+  ],
+  "number": 27,
+  "section": "A2",
+  "subtitle": "Much, many, a few, a little e compostos de some/any/no",
+  "title": "Quanto tem? Quantidades",
+  "vocab": [
+    {
+      "en": "amount",
+      "exampleEn": "A small amount of sugar is enough.",
+      "examplePt": "Uma pequena quantidade de açúcar é suficiente.",
+      "ipa": "/əˈmaʊnt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "quantidade (incontável)"
+    },
+    {
+      "en": "several",
+      "exampleEn": "I have several books about Brazil.",
+      "examplePt": "Tenho vários livros sobre o Brasil.",
+      "ipa": "/ˈsevrəl/",
+      "lesson": 1,
+      "pos": "determinante",
+      "pt": "vários"
+    },
+    {
+      "en": "plenty of",
+      "exampleEn": "We have plenty of chairs.",
+      "examplePt": "Temos cadeiras de sobra.",
+      "ipa": "/ˈplenti əv/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "de sobra, muito"
+    },
+    {
+      "en": "a lot of",
+      "exampleEn": "She has a lot of friends.",
+      "examplePt": "Ela tem muitos amigos.",
+      "ipa": "/ə ˈlɑːt əv/",
+      "lesson": 1,
+      "pos": "expressão",
+      "pt": "muito(s)"
+    },
+    {
+      "en": "bottle",
+      "exampleEn": "A bottle of water, please.",
+      "examplePt": "Uma garrafa de água, por favor.",
+      "ipa": "/ˈbɑːtl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "garrafa"
+    },
+    {
+      "en": "glass",
+      "exampleEn": "Can I have a glass of juice?",
+      "examplePt": "Posso pegar um copo de suco?",
+      "ipa": "/ɡlæs/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "copo; vidro"
+    },
+    {
+      "en": "box",
+      "exampleEn": "There is a box of chocolates here.",
+      "examplePt": "Tem uma caixa de chocolates aqui.",
+      "ipa": "/bɑːks/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "caixa"
+    },
+    {
+      "en": "piece",
+      "exampleEn": "Would you like a piece of cake?",
+      "examplePt": "Você gostaria de um pedaço de bolo?",
+      "ipa": "/piːs/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "pedaço, peça"
+    },
+    {
+      "en": "slice",
+      "exampleEn": "I ate a slice of pizza.",
+      "examplePt": "Comi uma fatia de pizza.",
+      "ipa": "/slaɪs/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "fatia"
+    },
+    {
+      "en": "carton",
+      "exampleEn": "We need a carton of milk.",
+      "examplePt": "Precisamos de uma caixa de leite.",
+      "ipa": "/ˈkɑːrtn/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "caixa (de leite/suco)"
+    },
+    {
+      "en": "a few",
+      "exampleEn": "I have a few dollars with me.",
+      "examplePt": "Tenho alguns dólares comigo.",
+      "ipa": "/ə ˈfjuː/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "alguns, poucos"
+    },
+    {
+      "en": "a little",
+      "exampleEn": "Add a little salt to the soup.",
+      "examplePt": "Adicione um pouco de sal à sopa.",
+      "ipa": "/ə ˈlɪtl/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "um pouco (de)"
+    },
+    {
+      "en": "enough",
+      "exampleEn": "Is the soup hot enough?",
+      "examplePt": "A sopa está quente o bastante?",
+      "ipa": "/ɪˈnʌf/",
+      "lesson": 2,
+      "pos": "determinante",
+      "pt": "suficiente, o bastante"
+    },
+    {
+      "en": "none",
+      "exampleEn": "None of the students were late.",
+      "examplePt": "Nenhum dos alunos se atrasou.",
+      "ipa": "/nʌn/",
+      "lesson": 2,
+      "pos": "pronome",
+      "pt": "nenhum(a)"
+    },
+    {
+      "en": "each",
+      "exampleEn": "Each student has a book.",
+      "examplePt": "Cada aluno tem um livro.",
+      "ipa": "/iːtʃ/",
+      "lesson": 2,
+      "pos": "determinante",
+      "pt": "cada"
+    },
+    {
+      "en": "every",
+      "exampleEn": "I study English every day.",
+      "examplePt": "Estudo inglês todo dia.",
+      "ipa": "/ˈevri/",
+      "lesson": 2,
+      "pos": "determinante",
+      "pt": "todo, cada"
+    },
+    {
+      "en": "all",
+      "exampleEn": "All my friends like music.",
+      "examplePt": "Todos os meus amigos gostam de música.",
+      "ipa": "/ɔːl/",
+      "lesson": 2,
+      "pos": "determinante",
+      "pt": "todo(s), tudo"
+    },
+    {
+      "en": "both",
+      "exampleEn": "Both Ana and Maya are here.",
+      "examplePt": "Tanto a Ana quanto a Maya estão aqui.",
+      "ipa": "/boʊθ/",
+      "lesson": 2,
+      "pos": "determinante",
+      "pt": "ambos, os dois"
+    },
+    {
+      "en": "someone",
+      "exampleEn": "Someone left a bag here.",
+      "examplePt": "Alguém deixou uma bolsa aqui.",
+      "ipa": "/ˈsʌmwʌn/",
+      "lesson": 3,
+      "pos": "pronome",
+      "pt": "alguém"
+    },
+    {
+      "en": "anyone",
+      "exampleEn": "Does anyone know the answer?",
+      "examplePt": "Alguém sabe a resposta?",
+      "ipa": "/ˈeniwʌn/",
+      "lesson": 3,
+      "pos": "pronome",
+      "pt": "alguém / ninguém (perguntas e negativas)"
+    },
+    {
+      "en": "no one",
+      "exampleEn": "No one was at home.",
+      "examplePt": "Ninguém estava em casa.",
+      "ipa": "/ˈnoʊ wʌn/",
+      "lesson": 3,
+      "pos": "pronome",
+      "pt": "ninguém"
+    },
+    {
+      "en": "everyone",
+      "exampleEn": "Everyone enjoyed the party.",
+      "examplePt": "Todo mundo gostou da festa.",
+      "ipa": "/ˈevriwʌn/",
+      "lesson": 3,
+      "pos": "pronome",
+      "pt": "todo mundo"
+    },
+    {
+      "en": "something",
+      "exampleEn": "I want something sweet.",
+      "examplePt": "Quero algo doce.",
+      "ipa": "/ˈsʌmθɪŋ/",
+      "lesson": 3,
+      "pos": "pronome",
+      "pt": "algo, alguma coisa"
+    },
+    {
+      "en": "anything",
+      "exampleEn": "I didn't eat anything this morning.",
+      "examplePt": "Não comi nada esta manhã.",
+      "ipa": "/ˈeniθɪŋ/",
+      "lesson": 3,
+      "pos": "pronome",
+      "pt": "algo / nada (perguntas e negativas)"
+    },
+    {
+      "en": "nothing",
+      "exampleEn": "There is nothing in the box.",
+      "examplePt": "Não tem nada na caixa.",
+      "ipa": "/ˈnʌθɪŋ/",
+      "lesson": 3,
+      "pos": "pronome",
+      "pt": "nada"
+    },
+    {
+      "en": "everything",
+      "exampleEn": "Everything is ready for dinner.",
+      "examplePt": "Tudo está pronto para o jantar.",
+      "ipa": "/ˈevriθɪŋ/",
+      "lesson": 3,
+      "pos": "pronome",
+      "pt": "tudo"
+    },
+    {
+      "en": "somewhere",
+      "exampleEn": "My keys are somewhere in my bag.",
+      "examplePt": "Minhas chaves estão em algum lugar da minha bolsa.",
+      "ipa": "/ˈsʌmwer/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "em algum lugar"
+    },
+    {
+      "en": "anywhere",
+      "exampleEn": "I can't find my phone anywhere.",
+      "examplePt": "Não consigo encontrar meu celular em lugar nenhum.",
+      "ipa": "/ˈeniwer/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "em algum lugar / em lugar nenhum"
+    },
+    {
+      "en": "nowhere",
+      "exampleEn": "There is nowhere to sit.",
+      "examplePt": "Não tem onde sentar.",
+      "ipa": "/ˈnoʊwer/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "em lugar nenhum"
+    },
+    {
+      "en": "everywhere",
+      "exampleEn": "There are flowers everywhere in spring.",
+      "examplePt": "Tem flores em todo lugar na primavera.",
+      "ipa": "/ˈevriwer/",
+      "lesson": 3,
+      "pos": "advérbio",
+      "pt": "em todo lugar"
+    }
+  ]
+}

@@ -1,0 +1,616 @@
+{
+  "canDo": [
+    "Nomeio comidas e bebidas comuns",
+    "Digo o que eu gosto, amo e odeio",
+    "Peço comida e bebida com I'd like e pergunto o preço"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "I am hungry. Do you like this café?",
+        "pt": "Estou com fome. Você gosta deste café?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Yes, I like it very much. The soup is delicious.",
+        "pt": "Sim, gosto muito. A sopa é deliciosa.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I'd like a sandwich and some juice, please.",
+        "pt": "Eu gostaria de um sanduíche e um pouco de suco, por favor.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I'd like rice, chicken and salad. And some water, please.",
+        "pt": "Eu gostaria de arroz, frango e salada. E um pouco de água, por favor.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Do you like cooking at home?",
+        "pt": "Você gosta de cozinhar em casa?",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I love cooking. I cook rice and beans every Sunday.",
+        "pt": "Eu adoro cozinhar. Eu cozinho arroz e feijão todo domingo.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I hate cooking, but I love eating!",
+        "pt": "Eu odeio cozinhar, mas adoro comer!",
+        "speaker": "Maya"
+      },
+      {
+        "en": "How much is the sandwich?",
+        "pt": "Quanto custa o sanduíche?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "It's six dollars. And the juice is three dollars.",
+        "pt": "São seis dólares. E o suco é três dólares.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Great. I'd like some chocolate cake too, please.",
+        "pt": "Ótimo. Eu gostaria de um pouco de bolo de chocolate também, por favor.",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Ana e Maya almoçam em um café perto da escola.",
+    "title": "Almoço no café"
+  },
+  "goal": "Nomear comidas e bebidas, dizer do que você gosta e pedir algo para comer ou beber com educação.",
+  "icon": "🍽️",
+  "id": "m07",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Fome e sede usam o verbo be: I am hungry / I am thirsty.",
+          "options": [
+            "I have hungry.",
+            "I am hungry.",
+            "I hungry am."
+          ],
+          "prompt": "Como se diz 'Estou com fome' em inglês?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Water é incontável, então não leva a/an: I drink water.",
+          "options": [
+            "I drink a water.",
+            "I drink water.",
+            "I drink an water."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 0,
+          "audio": "She eats an egg.",
+          "explanation": "Você ouviu 'She eats an egg': an antes de som de vogal e eats com -s de terceira pessoa.",
+          "options": [
+            "She eats an egg.",
+            "She eats a egg.",
+            "She eat an egg."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Quem quer água está com sede: thirsty.",
+          "options": [
+            "hungry",
+            "thirsty",
+            "tired"
+          ],
+          "prompt": "Complete: I am ___. I want water."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I eat bread and cheese in the morning.",
+          "pt": "Eu como pão e queijo de manhã."
+        },
+        {
+          "en": "She drinks coffee every day.",
+          "pt": "Ela bebe café todos os dias."
+        },
+        {
+          "en": "I am hungry. I want a sandwich.",
+          "note": "want aqui é só a fórmula 'I want…' para pedir; o padrão mais educado vem na lição 3.",
+          "pt": "Estou com fome. Quero um sanduíche."
+        },
+        {
+          "en": "He eats an apple after lunch.",
+          "pt": "Ele come uma maçã depois do almoço."
+        },
+        {
+          "en": "We drink water and juice at dinner.",
+          "pt": "Nós bebemos água e suco no jantar."
+        }
+      ],
+      "focus": "vocabulário de comida e bebida",
+      "theory": [
+        "Comida e bebida são das primeiras coisas de que você precisa em outro país. Algumas palavras são quase iguais ao português (banana, chocolate, pizza, salad), mas a pronúncia muda: banana é /bəˈnænə/, com a sílaba forte no meio, e chocolate é /ˈtʃɑːklət/, com só duas sílabas na prática. Ouça cada palavra no cartão e repita em voz alta.",
+        "Repare que muitas comidas não levam a/an porque são incontáveis (não contamos 'um arroz, dois arrozes'): rice, bread, cheese, milk, water, coffee. Dizemos I like rice, I drink water — sem artigo. Já itens contáveis levam a/an no singular: an apple, an egg, a sandwich, a banana.",
+        "Para dizer que você está com fome ou sede, inglês usa o verbo be, não have: I am hungry (estou com fome) · I am thirsty (estou com sede). É o mesmo padrão de I am tired. Nada de 'I have hungry'."
+      ],
+      "tip": {
+        "text": "Não traduza 'estou com fome' palavra por palavra. Em inglês é I am hungry, com be. E cuidado com hot: para comida, hot pode ser 'quente' ou 'apimentado'; o contexto decide.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Food and drinks: o básico da mesa"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Com he (Tom), like ganha -s: Tom likes coffee.",
+          "options": [
+            "like",
+            "likes",
+            "liking"
+          ],
+          "prompt": "Complete: Tom ___ coffee."
+        },
+        {
+          "answer": 1,
+          "explanation": "Depois de like, o verbo vai na forma -ing: I like cooking.",
+          "options": [
+            "I like cook.",
+            "I like cooking.",
+            "I like to cooking."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 0,
+          "audio": "Do you like fish?",
+          "explanation": "A pergunta foi 'Do you like fish?', então a resposta curta é 'Yes, I do.'",
+          "options": [
+            "Yes, I do.",
+            "Yes, I like.",
+            "Yes, I am."
+          ],
+          "prompt": "Ouça a pergunta e escolha a melhor resposta."
+        },
+        {
+          "answer": 2,
+          "explanation": "Depois de hate, usamos a forma -ing: She hates washing clothes.",
+          "options": [
+            "wash",
+            "washes",
+            "washing"
+          ],
+          "prompt": "Complete: She hates ___ clothes."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I like pizza and salad.",
+          "pt": "Eu gosto de pizza e salada."
+        },
+        {
+          "en": "Maya loves chocolate.",
+          "pt": "Maya adora chocolate."
+        },
+        {
+          "en": "He hates cooking.",
+          "pt": "Ele odeia cozinhar."
+        },
+        {
+          "en": "Do you like fish?",
+          "pt": "Você gosta de peixe?"
+        },
+        {
+          "en": "She likes reading very much.",
+          "pt": "Ela gosta muito de ler."
+        }
+      ],
+      "focus": "gostos com substantivo e com verbo em -ing",
+      "theory": [
+        "Para falar de gostos, três verbos resolvem quase tudo: like (gostar), love (amar/adorar) e hate (odiar). Depois deles pode vir um substantivo: I like pizza · She loves chocolate · They hate coffee. Lembre do -s com he/she/it: He likes rice, nunca 'He like rice'.",
+        "Depois de like/love/hate também pode vir outro verbo na forma -ing: I like cooking · She loves reading · He hates washing clothes. Essa forma -ing depois de verbo de gosto é muito comum e você vai vê-la de novo no módulo de hobbies.",
+        "Para perguntar, use do/does: Do you like fish? — Yes, I do. / No, I don't. Does Tom like salad? — Yes, he does. E para intensificar, very much vai no fim: I like pizza very much. Não diga 'I like very much pizza'."
+      ],
+      "tip": {
+        "text": "Em português dizemos 'gosto de cozinhar'; em inglês, o segundo verbo ganha -ing: I like cooking. Não use 'I like cook' nem 'I like to cooking' neste nível — like + -ing é o padrão seguro aqui.",
+        "title": "Gostar de fazer algo"
+      },
+      "title": "I like, I love, I hate"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "I'd like + please é a fórmula educada de pedido.",
+          "options": [
+            "I want coffee now.",
+            "I'd like a coffee, please.",
+            "Give me coffee."
+          ],
+          "prompt": "Qual é o pedido mais educado?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Water é incontável; em pedidos usamos some: some water.",
+          "options": [
+            "some",
+            "a",
+            "an"
+          ],
+          "prompt": "Complete o pedido: I'd like ___ water, please."
+        },
+        {
+          "answer": 0,
+          "audio": "How much is the sandwich?",
+          "explanation": "How much is the sandwich? pergunta o preço.",
+          "options": [
+            "Quanto custa o sanduíche?",
+            "Você gosta do sanduíche?",
+            "Onde está o sanduíche?"
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 1,
+          "explanation": "Em frase negativa, usa-se any: We don't have any sugar. Some aparece mais em frases afirmativas e pedidos.",
+          "options": [
+            "some",
+            "any",
+            "a"
+          ],
+          "prompt": "Complete: \"We don't have ___ sugar.\""
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'd like a coffee, please.",
+          "pt": "Eu gostaria de um café, por favor."
+        },
+        {
+          "en": "I'd like some water, please.",
+          "note": "some + incontável em pedido.",
+          "pt": "Eu gostaria de um pouco de água, por favor."
+        },
+        {
+          "en": "Do you have any juice?",
+          "pt": "Vocês têm algum suco?"
+        },
+        {
+          "en": "How much is the sandwich?",
+          "pt": "Quanto custa o sanduíche?"
+        },
+        {
+          "en": "I'd like some rice and chicken, please.",
+          "pt": "Eu gostaria de arroz e frango, por favor."
+        }
+      ],
+      "focus": "I'd like, some/any em pedidos e how much",
+      "theory": [
+        "I want (eu quero) funciona, mas pode soar direto demais com estranhos. A forma educada de pedir é I'd like, contração de I would like: I'd like a coffee, please · I'd like some water. Guarde I'd like como uma fórmula pronta de pedido — a gramática completa do would vem mais tarde.",
+        "Em pedidos e ofertas, usamos some para quantidades indefinidas de incontáveis e plurais: some water, some rice, some apples. Em perguntas de pedido, some continua sendo o normal: I'd like some water, please. Já any aparece mais em perguntas gerais e negativas: Do you have any juice? · I don't have any sugar. Neste módulo, some em pedidos é o essencial.",
+        "Para perguntar o preço de comida e bebida, use How much is it? ou How much is the sandwich? A resposta vem com o valor: It's five dollars. E feche o pedido com please e thank you — educação conta muito em inglês."
+      ],
+      "tip": {
+        "text": "I'd like + item + please. Exemplo: I'd like some juice, please. É simples, educado e funciona em café, restaurante e na casa de amigos.",
+        "title": "Pedido educado em 3 peças"
+      },
+      "title": "I'd like…: pedindo com educação"
+    }
+  ],
+  "number": 7,
+  "section": "A1",
+  "subtitle": "Comida, gostos e pedidos com I'd like",
+  "title": "Comer e beber",
+  "vocab": [
+    {
+      "en": "bread",
+      "exampleEn": "I eat bread in the morning.",
+      "examplePt": "Eu como pão de manhã.",
+      "ipa": "/bred/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "pão"
+    },
+    {
+      "en": "cheese",
+      "exampleEn": "She likes cheese.",
+      "examplePt": "Ela gosta de queijo.",
+      "ipa": "/tʃiːz/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "queijo"
+    },
+    {
+      "en": "egg",
+      "exampleEn": "He eats an egg every morning.",
+      "examplePt": "Ele come um ovo toda manhã.",
+      "ipa": "/eɡ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "ovo"
+    },
+    {
+      "en": "milk",
+      "exampleEn": "I drink milk at night.",
+      "examplePt": "Eu bebo leite à noite.",
+      "ipa": "/mɪlk/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "leite"
+    },
+    {
+      "en": "coffee",
+      "exampleEn": "Tom drinks coffee every day.",
+      "examplePt": "Tom bebe café todos os dias.",
+      "ipa": "/ˈkɔːfi/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "café"
+    },
+    {
+      "en": "tea",
+      "exampleEn": "Maya likes tea very much.",
+      "examplePt": "Maya gosta muito de chá.",
+      "ipa": "/tiː/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "chá"
+    },
+    {
+      "en": "water",
+      "exampleEn": "We drink water at lunch.",
+      "examplePt": "Nós bebemos água no almoço.",
+      "ipa": "/ˈwɔːtər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "água"
+    },
+    {
+      "en": "juice",
+      "exampleEn": "I like juice.",
+      "examplePt": "Eu gosto de suco.",
+      "ipa": "/dʒuːs/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "suco"
+    },
+    {
+      "en": "rice",
+      "exampleEn": "She cooks rice and beans.",
+      "examplePt": "Ela cozinha arroz e feijão.",
+      "ipa": "/raɪs/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "arroz"
+    },
+    {
+      "en": "beans",
+      "exampleEn": "I like rice and beans.",
+      "examplePt": "Eu gosto de arroz e feijão.",
+      "ipa": "/biːnz/",
+      "lesson": 1,
+      "note": "Beans é plural em inglês, mesmo falando do prato.",
+      "pos": "substantivo",
+      "pt": "feijão"
+    },
+    {
+      "en": "chicken",
+      "exampleEn": "He eats chicken and salad.",
+      "examplePt": "Ele come frango e salada.",
+      "ipa": "/ˈtʃɪkɪn/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "frango"
+    },
+    {
+      "en": "fish",
+      "exampleEn": "Do you like fish?",
+      "examplePt": "Você gosta de peixe?",
+      "ipa": "/fɪʃ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "peixe"
+    },
+    {
+      "en": "meat",
+      "exampleEn": "They don't eat meat.",
+      "examplePt": "Eles não comem carne.",
+      "ipa": "/miːt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "carne"
+    },
+    {
+      "en": "salad",
+      "exampleEn": "I like salad with lunch.",
+      "examplePt": "Eu gosto de salada no almoço.",
+      "ipa": "/ˈsæləd/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "salada"
+    },
+    {
+      "en": "soup",
+      "exampleEn": "She makes soup on Sunday.",
+      "examplePt": "Ela faz sopa no domingo.",
+      "ipa": "/suːp/",
+      "lesson": 1,
+      "note": "Make soup: fazer sopa.",
+      "pos": "substantivo",
+      "pt": "sopa"
+    },
+    {
+      "en": "fruit",
+      "exampleEn": "I eat fruit every day.",
+      "examplePt": "Eu como fruta todos os dias.",
+      "ipa": "/fruːt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "fruta"
+    },
+    {
+      "en": "apple",
+      "exampleEn": "She eats an apple after lunch.",
+      "examplePt": "Ela come uma maçã depois do almoço.",
+      "ipa": "/ˈæpəl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "maçã"
+    },
+    {
+      "en": "banana",
+      "exampleEn": "He likes bananas.",
+      "examplePt": "Ele gosta de bananas.",
+      "ipa": "/bəˈnænə/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "banana"
+    },
+    {
+      "en": "orange",
+      "exampleEn": "I'd like an orange, please.",
+      "examplePt": "Eu gostaria de uma laranja, por favor.",
+      "ipa": "/ˈɔːrɪndʒ/",
+      "lesson": 2,
+      "note": "Orange também é a cor laranja (módulo 8).",
+      "pos": "substantivo",
+      "pt": "laranja"
+    },
+    {
+      "en": "strawberry",
+      "exampleEn": "I love strawberries.",
+      "examplePt": "Eu adoro morangos.",
+      "ipa": "/ˈstrɔːberi/",
+      "lesson": 2,
+      "note": "Plural: strawberries.",
+      "pos": "substantivo",
+      "pt": "morango"
+    },
+    {
+      "en": "chocolate",
+      "exampleEn": "Maya loves chocolate.",
+      "examplePt": "Maya adora chocolate.",
+      "ipa": "/ˈtʃɑːklət/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "chocolate"
+    },
+    {
+      "en": "cake",
+      "exampleEn": "We eat cake on her birthday.",
+      "examplePt": "Nós comemos bolo no aniversário dela.",
+      "ipa": "/keɪk/",
+      "lesson": 3,
+      "note": "Birthday = aniversário.",
+      "pos": "substantivo",
+      "pt": "bolo"
+    },
+    {
+      "en": "pizza",
+      "exampleEn": "They like pizza very much.",
+      "examplePt": "Eles gostam muito de pizza.",
+      "ipa": "/ˈpiːtsə/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "pizza"
+    },
+    {
+      "en": "sandwich",
+      "exampleEn": "I'd like a sandwich, please.",
+      "examplePt": "Eu gostaria de um sanduíche, por favor.",
+      "ipa": "/ˈsænwɪtʃ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "sanduíche"
+    },
+    {
+      "en": "vegetable",
+      "exampleEn": "She eats vegetables every day.",
+      "examplePt": "Ela come legumes todos os dias.",
+      "ipa": "/ˈvedʒtəbəl/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "legume; verdura"
+    },
+    {
+      "en": "potato",
+      "exampleEn": "He likes potatoes.",
+      "examplePt": "Ele gosta de batatas.",
+      "ipa": "/pəˈteɪtoʊ/",
+      "lesson": 3,
+      "note": "Plural: potatoes.",
+      "pos": "substantivo",
+      "pt": "batata"
+    },
+    {
+      "en": "tomato",
+      "exampleEn": "I like tomatoes in my salad.",
+      "examplePt": "Eu gosto de tomates na minha salada.",
+      "ipa": "/təˈmeɪtoʊ/",
+      "lesson": 3,
+      "note": "Plural: tomatoes.",
+      "pos": "substantivo",
+      "pt": "tomate"
+    },
+    {
+      "en": "sugar",
+      "exampleEn": "Do you have any sugar?",
+      "examplePt": "Você tem açúcar?",
+      "ipa": "/ˈʃʊɡər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "açúcar"
+    },
+    {
+      "en": "salt",
+      "exampleEn": "I don't like salt in my food.",
+      "examplePt": "Eu não gosto de sal na minha comida.",
+      "ipa": "/sɔːlt/",
+      "lesson": 3,
+      "note": "Food = comida.",
+      "pos": "substantivo",
+      "pt": "sal"
+    },
+    {
+      "en": "hungry",
+      "exampleEn": "I am hungry.",
+      "examplePt": "Estou com fome.",
+      "ipa": "/ˈhʌŋɡri/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "com fome"
+    },
+    {
+      "en": "thirsty",
+      "exampleEn": "She is thirsty.",
+      "examplePt": "Ela está com sede.",
+      "ipa": "/ˈθɜːrsti/",
+      "lesson": 1,
+      "note": "O th de thirsty é o som surdo /θ/, com a língua entre os dentes.",
+      "pos": "adjetivo",
+      "pt": "com sede"
+    },
+    {
+      "en": "delicious",
+      "exampleEn": "This soup is delicious.",
+      "examplePt": "Esta sopa está deliciosa.",
+      "ipa": "/dɪˈlɪʃəs/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "delicioso(a)"
+    },
+    {
+      "en": "sweet",
+      "exampleEn": "I like sweet tea.",
+      "examplePt": "Eu gosto de chá doce.",
+      "ipa": "/swiːt/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "doce"
+    }
+  ]
+}

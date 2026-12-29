@@ -1,0 +1,628 @@
+{
+  "canDo": [
+    "Digo meus hobbies e pergunto os dos outros",
+    "Uso play, go e do com atividades",
+    "Digo com que frequência faço cada atividade"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "What do you do in your free time, Tom?",
+        "pt": "O que você faz no seu tempo livre, Tom?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I play soccer twice a week. And I love video games.",
+        "pt": "Jogo futebol duas vezes por semana. E amo videogames.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I do yoga three times a week. I enjoy it a lot.",
+        "pt": "Faço yoga três vezes por semana. Curto muito.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "In Brazil, I play volleyball every weekend.",
+        "pt": "No Brasil, jogo vôlei todo fim de semana.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Are you good at volleyball?",
+        "pt": "Você é boa em vôlei?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Yes! And I love swimming too.",
+        "pt": "Sim! E amo nadar também.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "We can go swimming on Saturday at the gym.",
+        "pt": "Podemos ir nadar no sábado na academia.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Great! How often do you go swimming?",
+        "pt": "Ótimo! Com que frequência você vai nadar?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Once a week. It's fun and good exercise.",
+        "pt": "Uma vez por semana. É divertido e um bom exercício.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "And after swimming, we can play chess at my house.",
+        "pt": "E depois de nadar, podemos jogar xadrez na minha casa.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Perfect. I love weekends here!",
+        "pt": "Perfeito. Amo os fins de semana aqui!",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Sexta-feira depois da aula. Ana, Tom e Maya conversam sobre hobbies e combinam um programa.",
+    "title": "Planos para o fim de semana"
+  },
+  "goal": "Falar dos meus hobbies, do que eu gosto de fazer e com que frequência faço.",
+  "icon": "⚽",
+  "id": "m14",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Atividades em -ing pedem go: go swimming, go running, go fishing.",
+          "options": [
+            "go",
+            "do",
+            "play"
+          ],
+          "prompt": "Complete: \"I ___ swimming every week.\""
+        },
+        {
+          "answer": 1,
+          "explanation": "Instrumentos pedem the: play the guitar, play the piano.",
+          "options": [
+            "— (nada)",
+            "the",
+            "a"
+          ],
+          "prompt": "Complete: \"She plays ___ guitar.\""
+        },
+        {
+          "answer": 2,
+          "audio": "He plays tennis on Saturdays.",
+          "explanation": "Você ouviu \"He plays tennis on Saturdays\" — play + esporte de bola.",
+          "options": [
+            "Ele faz yoga aos sábados.",
+            "Ele vai pescar aos sábados.",
+            "Ele joga tênis aos sábados."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 1,
+          "explanation": "Yoga combina com do. Soccer pede play e chess também pede play.",
+          "options": [
+            "go chess",
+            "do yoga",
+            "do soccer"
+          ],
+          "prompt": "Qual combinação está correta?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I play soccer on Saturdays.",
+          "pt": "Jogo futebol aos sábados."
+        },
+        {
+          "en": "Maya plays the piano very well.",
+          "note": "very well = muito bem.",
+          "pt": "A Maya toca piano muito bem."
+        },
+        {
+          "en": "We go swimming in summer.",
+          "pt": "Nós vamos nadar no verão."
+        },
+        {
+          "en": "Tom does yoga in the morning.",
+          "note": "Com he/she, do vira does: Tom does yoga.",
+          "pt": "O Tom faz yoga de manhã."
+        },
+        {
+          "en": "Do you play chess?",
+          "pt": "Você joga xadrez?"
+        }
+      ],
+      "focus": "play soccer · go swimming · do yoga",
+      "theory": [
+        "Para hobbies e esportes, três verbos dividem o trabalho, e cada atividade tem o seu par certo. Play vai com esportes de bola, jogos e instrumentos: play soccer (jogar futebol), play tennis, play basketball, play volleyball, play chess (jogar xadrez), play video games, play the guitar (tocar violão/guitarra), play the piano. Repare no the antes de instrumentos: play the guitar, play the piano.",
+        "Go vai com atividades terminadas em -ing, geralmente fora de casa: go swimming (ir nadar), go running (ir correr), go dancing (ir dançar), go fishing (ir pescar), go camping (ir acampar), go hiking (fazer trilha), go cycling (andar de bicicleta). E do vai com atividades em geral e exercícios: do yoga, do exercise (fazer exercício), do homework (fazer a lição de casa).",
+        "Não existe uma regra perfeita — são combinações para guardar juntas, como blocos: play + esporte/jogo/instrumento, go + atividade-ing, do + yoga/exercise/homework. Quando aprender uma atividade nova, aprenda o verbo junto com ela. E um detalhe cultural: nos Estados Unidos, futebol é soccer; football por lá é o futebol americano. No inglês britânico, futebol é football mesmo."
+      ],
+      "tip": {
+        "text": "Nada de \"play swimming\" ou \"go soccer\": cada atividade tem seu verbo. E instrumento pede the: play the guitar (não \"play guitar\" no inglês cuidadoso). Guarde os blocos inteiros: play the piano, go swimming, do yoga.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Play, go ou do? As combinações certas"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Depois de enjoy, a atividade vem com -ing: I enjoy cooking. Nunca enjoy to + verbo.",
+          "options": [
+            "cook",
+            "to cook",
+            "cooking"
+          ],
+          "prompt": "Complete: \"I enjoy ___.\" (curto cozinhar)"
+        },
+        {
+          "answer": 0,
+          "explanation": "A combinação é be good at: She's good at painting (ela é boa em pintura).",
+          "options": [
+            "at",
+            "on",
+            "in"
+          ],
+          "prompt": "Complete: \"She's good ___ painting.\""
+        },
+        {
+          "answer": 1,
+          "audio": "He loves running.",
+          "explanation": "Você ouviu \"He loves running\" — love + atividade-ing. Hate seria odiar.",
+          "options": [
+            "Ele odeia correr.",
+            "Ele ama correr.",
+            "Ele é bom correndo."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "O hobby é photography (fotografia). Photograph é a foto ou fotografar.",
+          "options": [
+            "My hobby is photograph.",
+            "I hobby photography.",
+            "My hobby is photography."
+          ],
+          "prompt": "Como se diz \"Meu hobby é fotografia\"?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I love dancing.",
+          "pt": "Amo dançar."
+        },
+        {
+          "en": "Ana enjoys cooking Brazilian food.",
+          "pt": "A Ana curte cozinhar comida brasileira."
+        },
+        {
+          "en": "My hobby is photography.",
+          "pt": "Meu hobby é fotografia."
+        },
+        {
+          "en": "Tom is good at chess.",
+          "pt": "O Tom é bom em xadrez."
+        },
+        {
+          "en": "I'm not good at singing, but it's fun!",
+          "pt": "Não sou bom cantando, mas é divertido!"
+        }
+      ],
+      "focus": "like/love/hate/enjoy + -ing · be good at",
+      "theory": [
+        "Você já conhece like, love e hate com substantivos (I like pizza). Agora eles ganham um parceiro novo: o verbo com -ing, para falar de atividades. I like swimming. (Gosto de nadar.) · I love dancing. (Amo dançar.) · I hate running. (Odeio correr.) O verbo novo deste módulo é enjoy (curtir, aproveitar), que funciona do mesmo jeito: I enjoy cooking. (Curto cozinhar.) Depois de like/love/hate/enjoy, a atividade sempre vem com -ing — nada de \"I enjoy to cook\".",
+        "As atividades com -ing também viram substantivos de hobby: swimming (natação), running (corrida), dancing (dança), singing (canto), cooking (culinária), drawing (desenho), painting (pintura), fishing (pesca), camping (acampamento), hiking (trilha) e cycling (ciclismo). My hobby is photography. (Meu hobby é fotografia.) · Her hobby is painting. (O hobby dela é pintura.)",
+        "Para dizer que alguém é bom em algo: be good at + atividade. I'm good at chess. (Sou bom em xadrez.) · She's good at singing. (Ela é boa cantando / em canto.) E o contrário: I'm not good at drawing. (Não sou bom desenhando.) Para fechar, duas palavras de avaliação: fun (divertido) e interesting (interessante): Camping is fun! (Acampar é divertido!)"
+      ],
+      "tip": {
+        "text": "Depois de enjoy, nunca use to: I enjoy cooking (não \"I enjoy to cook\"). O mesmo vale para like/love/hate falando de atividades neste curso: I like swimming, I love dancing. Atividade depois de gosto = -ing.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "I love swimming! Gostos com -ing"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Duas vezes é twice: twice a week. Uma vez é once a week; três em diante usa times.",
+          "options": [
+            "two times a week",
+            "twice a week",
+            "twice in week"
+          ],
+          "prompt": "Como se diz \"duas vezes por semana\"?"
+        },
+        {
+          "answer": 2,
+          "explanation": "How often pergunta frequência. How many é quantidade e what time é a hora.",
+          "options": [
+            "How many",
+            "What time",
+            "How often"
+          ],
+          "prompt": "Complete a pergunta: \"___ do you play tennis?\" (Com que frequência…?)"
+        },
+        {
+          "answer": 0,
+          "audio": "She does yoga three times a week.",
+          "explanation": "Você ouviu \"She does yoga three times a week\" — três vezes por semana.",
+          "options": [
+            "Ela faz yoga três vezes por semana.",
+            "Ela faz yoga todo dia.",
+            "Ela faz yoga uma vez por semana."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 0,
+          "explanation": "Weekend é fim de semana: every weekend. Free time é tempo livre e hobby é passatempo.",
+          "options": [
+            "weekend",
+            "free time",
+            "hobby"
+          ],
+          "prompt": "Complete: \"We go camping every ___.\" (todo fim de semana)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "How often do you go swimming?",
+          "pt": "Com que frequência você vai nadar?"
+        },
+        {
+          "en": "I play soccer twice a week.",
+          "pt": "Jogo futebol duas vezes por semana."
+        },
+        {
+          "en": "We go hiking every weekend.",
+          "pt": "Fazemos trilha todo fim de semana."
+        },
+        {
+          "en": "She does yoga three times a week.",
+          "pt": "Ela faz yoga três vezes por semana."
+        },
+        {
+          "en": "What do you do in your free time?",
+          "pt": "O que você faz no seu tempo livre?"
+        }
+      ],
+      "focus": "once/twice a week · every weekend",
+      "theory": [
+        "Para perguntar a frequência de um hobby: How often do you play soccer? (Com que frequência você joga futebol?). As respostas mais úteis: once a week (uma vez por semana), twice a week (duas vezes por semana), three times a week (três vezes por semana). Once e twice são palavras especiais para uma e duas vezes; de três em diante, é número + times: four times a month (quatro vezes por mês).",
+        "Você também pode usar every + período: every day (todo dia), every week (toda semana), every weekend (todo fim de semana), every Saturday (todo sábado). E os advérbios de frequência do módulo 6 continuam valendo: I always go running in the morning. (Sempre vou correr de manhã.) · She sometimes plays tennis. (Às vezes ela joga tênis.) · I never go camping. (Nunca vou acampar.)",
+        "Juntando tudo, você já conversa sobre lazer como um adulto: What do you do in your free time? (O que você faz no seu tempo livre?) · I play soccer twice a week and I go swimming on weekends. (Jogo futebol duas vezes por semana e vou nadar nos fins de semana.) Free time é tempo livre, e weekend é o fim de semana — sábado e domingo."
+      ],
+      "tip": {
+        "text": "Once (uma vez) e twice (duas vezes) não seguem o padrão número + times: prefira \"once a week\" para frequência (é a forma padrão). Decore o trio: once a week, twice a week, three times a week.",
+        "title": "Macete do once/twice"
+      },
+      "title": "How often? Com que frequência?"
+    }
+  ],
+  "number": 14,
+  "section": "A1",
+  "subtitle": "Hobbies, play/go/do e com que frequência",
+  "title": "Tempo livre",
+  "vocab": [
+    {
+      "en": "hobby",
+      "exampleEn": "My hobby is photography.",
+      "examplePt": "Meu hobby é fotografia.",
+      "ipa": "/ˈhɑbi/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "passatempo, hobby"
+    },
+    {
+      "en": "soccer",
+      "exampleEn": "I play soccer on Saturdays.",
+      "examplePt": "Jogo futebol aos sábados.",
+      "ipa": "/ˈsɑkər/",
+      "lesson": 1,
+      "note": "Nos EUA, futebol é soccer; football é o futebol americano. No inglês britânico, futebol é football.",
+      "pos": "substantivo",
+      "pt": "futebol"
+    },
+    {
+      "en": "tennis",
+      "exampleEn": "She plays tennis very well.",
+      "examplePt": "Ela joga tênis muito bem.",
+      "ipa": "/ˈtɛnɪs/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "tênis (esporte)"
+    },
+    {
+      "en": "basketball",
+      "exampleEn": "Tom plays basketball at school.",
+      "examplePt": "O Tom joga basquete na escola.",
+      "ipa": "/ˈbæskɪtˌbɔl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "basquete"
+    },
+    {
+      "en": "volleyball",
+      "exampleEn": "We play volleyball on the beach.",
+      "examplePt": "Jogamos vôlei na praia.",
+      "ipa": "/ˈvɑliˌbɔl/",
+      "lesson": 1,
+      "note": "beach = praia.",
+      "pos": "substantivo",
+      "pt": "vôlei"
+    },
+    {
+      "en": "chess",
+      "exampleEn": "Do you play chess?",
+      "examplePt": "Você joga xadrez?",
+      "ipa": "/tʃɛs/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "xadrez"
+    },
+    {
+      "en": "guitar",
+      "exampleEn": "He plays the guitar.",
+      "examplePt": "Ele toca violão.",
+      "ipa": "/ɡɪˈtɑr/",
+      "lesson": 1,
+      "note": "Com play, instrumento pede the: play the guitar.",
+      "pos": "substantivo",
+      "pt": "violão, guitarra"
+    },
+    {
+      "en": "piano",
+      "exampleEn": "Maya plays the piano.",
+      "examplePt": "A Maya toca piano.",
+      "ipa": "/piˈænoʊ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "piano"
+    },
+    {
+      "en": "video game",
+      "exampleEn": "I play video games with Tom.",
+      "examplePt": "Jogo videogame com o Tom.",
+      "ipa": "/ˈvɪdioʊ ˌɡeɪm/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "videogame, jogo de videogame"
+    },
+    {
+      "en": "team",
+      "exampleEn": "Our soccer team is good.",
+      "examplePt": "Nosso time de futebol é bom.",
+      "ipa": "/tim/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "time, equipe"
+    },
+    {
+      "en": "player",
+      "exampleEn": "She's a volleyball player.",
+      "examplePt": "Ela é jogadora de vôlei.",
+      "ipa": "/ˈpleɪər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "jogador, jogadora"
+    },
+    {
+      "en": "swimming",
+      "exampleEn": "I go swimming in summer.",
+      "examplePt": "Vou nadar no verão.",
+      "ipa": "/ˈswɪmɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "natação; nadando"
+    },
+    {
+      "en": "running",
+      "exampleEn": "He loves running.",
+      "examplePt": "Ele ama correr.",
+      "ipa": "/ˈrʌnɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "corrida; correndo"
+    },
+    {
+      "en": "dancing",
+      "exampleEn": "I love dancing.",
+      "examplePt": "Amo dançar.",
+      "ipa": "/ˈdænsɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "dança; dançando"
+    },
+    {
+      "en": "singing",
+      "exampleEn": "She's good at singing.",
+      "examplePt": "Ela é boa cantando.",
+      "ipa": "/ˈsɪŋɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "canto; cantando"
+    },
+    {
+      "en": "cooking",
+      "exampleEn": "Ana enjoys cooking.",
+      "examplePt": "A Ana curte cozinhar.",
+      "ipa": "/ˈkʊkɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "culinária; cozinhando"
+    },
+    {
+      "en": "drawing",
+      "exampleEn": "I'm not good at drawing.",
+      "examplePt": "Não sou bom desenhando.",
+      "ipa": "/ˈdrɔɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "desenho; desenhando"
+    },
+    {
+      "en": "painting",
+      "exampleEn": "Her hobby is painting.",
+      "examplePt": "O hobby dela é pintura.",
+      "ipa": "/ˈpeɪntɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "pintura; pintando"
+    },
+    {
+      "en": "fishing",
+      "exampleEn": "We go fishing on weekends.",
+      "examplePt": "Vamos pescar nos fins de semana.",
+      "ipa": "/ˈfɪʃɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "pesca; pescando"
+    },
+    {
+      "en": "camping",
+      "exampleEn": "Camping is fun!",
+      "examplePt": "Acampar é divertido!",
+      "ipa": "/ˈkæmpɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "acampamento; acampando"
+    },
+    {
+      "en": "hiking",
+      "exampleEn": "We go hiking every weekend.",
+      "examplePt": "Fazemos trilha todo fim de semana.",
+      "ipa": "/ˈhaɪkɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "trilha; fazendo trilha"
+    },
+    {
+      "en": "cycling",
+      "exampleEn": "I go cycling in the park.",
+      "examplePt": "Ando de bicicleta no parque.",
+      "ipa": "/ˈsaɪklɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "ciclismo; andando de bicicleta"
+    },
+    {
+      "en": "photography",
+      "exampleEn": "My hobby is photography.",
+      "examplePt": "Meu hobby é fotografia.",
+      "ipa": "/fəˈtɑɡrəfi/",
+      "lesson": 3,
+      "note": "A força vai no meio: fə-TÁ-grə-fi.",
+      "pos": "substantivo",
+      "pt": "fotografia"
+    },
+    {
+      "en": "yoga",
+      "exampleEn": "She does yoga three times a week.",
+      "examplePt": "Ela faz yoga três vezes por semana.",
+      "ipa": "/ˈjoʊɡə/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "yoga"
+    },
+    {
+      "en": "exercise",
+      "exampleEn": "I exercise every morning.",
+      "examplePt": "Faço exercício toda manhã.",
+      "ipa": "/ˈɛksərˌsaɪz/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "exercício (físico)"
+    },
+    {
+      "en": "gym",
+      "exampleEn": "Tom goes to the gym every day.",
+      "examplePt": "O Tom vai à academia todo dia.",
+      "ipa": "/dʒɪm/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "academia"
+    },
+    {
+      "en": "movie",
+      "exampleEn": "I love movies.",
+      "examplePt": "Amo filmes.",
+      "ipa": "/ˈmuvi/",
+      "lesson": 3,
+      "note": "Movie é o termo americano; film também é usado, mais no britânico.",
+      "pos": "substantivo",
+      "pt": "filme"
+    },
+    {
+      "en": "reading",
+      "pt": "leitura; lendo",
+      "ipa": "/ˈridɪŋ/",
+      "pos": "substantivo",
+      "exampleEn": "I love reading in the evening.",
+      "examplePt": "Amo ler à noite.",
+      "lesson": 3
+    },
+    {
+      "en": "enjoy",
+      "exampleEn": "I enjoy cooking.",
+      "examplePt": "Curto cozinhar.",
+      "ipa": "/ɪnˈdʒɔɪ/",
+      "lesson": 2,
+      "note": "Enjoy + atividade-ing, nunca enjoy to.",
+      "pos": "verbo",
+      "pt": "curtir, aproveitar"
+    },
+    {
+      "en": "practice",
+      "exampleEn": "I practice the piano every day.",
+      "examplePt": "Treino piano todo dia.",
+      "ipa": "/ˈpræktɪs/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "praticar, treinar"
+    },
+    {
+      "en": "fun",
+      "exampleEn": "Camping is fun!",
+      "examplePt": "Acampar é divertido!",
+      "ipa": "/fʌn/",
+      "lesson": 3,
+      "pos": "adjetivo/substantivo",
+      "pt": "divertido; diversão"
+    },
+    {
+      "en": "interesting",
+      "exampleEn": "Chess is interesting.",
+      "examplePt": "Xadrez é interessante.",
+      "ipa": "/ˈɪntrəstɪŋ/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "interessante"
+    },
+    {
+      "en": "weekend",
+      "exampleEn": "We go hiking every weekend.",
+      "examplePt": "Fazemos trilha todo fim de semana.",
+      "ipa": "/ˈwikˌɛnd/",
+      "lesson": 3,
+      "note": "Nos EUA: on the weekend; no britânico: at the weekend.",
+      "pos": "substantivo",
+      "pt": "fim de semana"
+    },
+    {
+      "en": "free time",
+      "exampleEn": "What do you do in your free time?",
+      "examplePt": "O que você faz no seu tempo livre?",
+      "ipa": "/fri taɪm/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "tempo livre"
+    }
+  ]
+}

@@ -1,0 +1,633 @@
+{
+  "canDo": [
+    "Falo da minha rotina no present simple (I/you/we/they)",
+    "Digo os dias da semana",
+    "Digo as horas com o'clock e half past",
+    "Pergunto when e what time"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Ana, what time do you get up?",
+        "pt": "Ana, a que horas você levanta?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I get up at six o'clock.",
+        "pt": "Eu levanto às seis horas.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Six o'clock! I get up at seven thirty.",
+        "pt": "Seis horas! Eu levanto às sete e trinta.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I take a shower and I have breakfast.",
+        "pt": "Eu tomo banho e tomo café da manhã.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "When do you study English?",
+        "pt": "Quando você estuda inglês?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I study in the evening, at home.",
+        "pt": "Eu estudo à noite, em casa.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I study on Saturday and Sunday.",
+        "pt": "Eu estudo no sábado e no domingo.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "What time do you go to bed?",
+        "pt": "A que horas você vai para a cama?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I go to bed at eleven. And you?",
+        "pt": "Eu vou para a cama às onze. E você?",
+        "speaker": "Tom"
+      },
+      {
+        "speaker": "Ana",
+        "en": "I go to bed at ten o'clock.",
+        "pt": "Eu vou para a cama às dez horas."
+      }
+    ],
+    "setting": "Ana e Tom comparam a rotina antes da aula.",
+    "title": "A rotina da Ana e do Tom"
+  },
+  "goal": "Falar da sua rotina, dos dias da semana e das horas.",
+  "icon": "⏰",
+  "id": "m05",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Com we, o verbo fica na forma base: We study. Studies é para he/she, do próximo módulo.",
+          "options": [
+            "study",
+            "studies",
+            "studying"
+          ],
+          "prompt": "Complete: 'We ___ English on Tuesday.'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Dia da semana leva on: on Monday, on Friday, on Sunday.",
+          "options": [
+            "in Friday",
+            "on Friday",
+            "at Friday"
+          ],
+          "prompt": "Como se diz 'na sexta-feira'?"
+        },
+        {
+          "answer": 2,
+          "audio": "Wednesday",
+          "explanation": "Você ouviu Wednesday (quarta-feira), o dia do d quase mudo.",
+          "options": [
+            "Tuesday",
+            "Thursday",
+            "Wednesday"
+          ],
+          "prompt": "Ouça e escolha o dia que você ouviu."
+        },
+        {
+          "answer": 0,
+          "explanation": "Com they, forma base sem -s: They read books.",
+          "options": [
+            "They read books.",
+            "They reads books.",
+            "They reading books."
+          ],
+          "prompt": "Qual frase está certa?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I study English on Monday.",
+          "pt": "Eu estudo inglês na segunda."
+        },
+        {
+          "en": "We work on Friday.",
+          "pt": "Nós trabalhamos na sexta."
+        },
+        {
+          "en": "They read books at home.",
+          "pt": "Eles leem livros em casa."
+        },
+        {
+          "en": "You speak English and Portuguese.",
+          "note": "Portuguese (português) é palavra de reconhecimento, como English.",
+          "pt": "Você fala inglês e português."
+        },
+        {
+          "en": "I listen and I write.",
+          "pt": "Eu escuto e eu escrevo."
+        },
+        {
+          "en": "We watch TV on Sunday.",
+          "note": "TV é palavra de reconhecimento.",
+          "pt": "Nós assistimos TV no domingo."
+        }
+      ],
+      "focus": "present simple com I / you / we / they · dias da semana",
+      "theory": [
+        "Para falar de rotina e de coisas que acontecem sempre, o inglês usa o present simple: o verbo na forma base, sem mudar nada, com I, you, we e they. I study English. (Eu estudo inglês.) · You speak English. (Você fala inglês.) · We work on Monday. (Nós trabalhamos na segunda.) · They read books. (Eles leem livros.) Repare: nada de -s no fim do verbo com essas pessoas — o -s do he/she é o assunto do próximo módulo.",
+        "Os dias da semana são sempre com letra maiúscula: Monday (segunda) · Tuesday (terça) · Wednesday (quarta) · Thursday (quinta) · Friday (sexta) · Saturday (sábado) · Sunday (domingo). Para dizer 'na segunda', use on: on Monday, on Friday. E a semana de trabalho é de Monday a Friday; Saturday e Sunday são o fim de semana, the weekend.",
+        "Três lugares da rotina: work (trabalho/trabalhar) · school (escola) · home (casa, o lar). Repare nos blocos: I work. (Eu trabalho.) · We study at school. (Nós estudamos na escola.) · They read at home. (Eles leem em casa.) O at aqui é bloco pronto: at school, at home, at work."
+      ],
+      "tip": {
+        "text": "Wednesday se escreve com um d que quase não se ouve: pronuncia-se algo como 'uénz-dei'. E todos os dias terminam em -day, que soa 'dei', não 'dái'.",
+        "title": "Wednesday é o dia difícil"
+      },
+      "title": "I study, we work: present simple"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Meia hora é half past: It's half past seven (ou seven thirty).",
+          "options": [
+            "It's seven o'clock.",
+            "It's half past seven.",
+            "It's seven half."
+          ],
+          "prompt": "Como se diz 'São sete e meia'?"
+        },
+        {
+          "answer": 2,
+          "audio": "It's half past six.",
+          "explanation": "Você ouviu half past six: seis e meia, 6:30.",
+          "options": [
+            "6:00",
+            "7:30",
+            "6:30"
+          ],
+          "prompt": "Ouça e escolha a hora que você ouviu."
+        },
+        {
+          "answer": 0,
+          "explanation": "Hora leva at: at six o'clock. On é para dia e in the morning é bloco do pedaço do dia.",
+          "options": [
+            "at",
+            "on",
+            "in"
+          ],
+          "prompt": "Complete: 'I get up ___ six o'clock.'"
+        },
+        {
+          "answer": 1,
+          "explanation": "Hora usa it's: It's seven o'clock, mesmo com 'são' em português.",
+          "options": [
+            "They are seven o'clock.",
+            "It's seven o'clock.",
+            "Is seven o'clock."
+          ],
+          "prompt": "Qual frase está certa?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "What time is it? — It's seven o'clock.",
+          "pt": "Que horas são? — São sete horas."
+        },
+        {
+          "en": "It's half past six. I get up.",
+          "pt": "São seis e meia. Eu levanto."
+        },
+        {
+          "en": "I take a shower in the morning.",
+          "pt": "Eu tomo banho de manhã."
+        },
+        {
+          "en": "We have breakfast at seven thirty.",
+          "pt": "Nós tomamos café da manhã às sete e trinta."
+        },
+        {
+          "en": "I brush my teeth in the morning and at night.",
+          "pt": "Eu escovo os dentes de manhã e à noite."
+        },
+        {
+          "en": "What time do you get up? — At six o'clock.",
+          "pt": "A que horas você levanta? — Às seis horas."
+        }
+      ],
+      "focus": "o'clock / half past · rotina da manhã",
+      "theory": [
+        "Para dizer a hora cheia, use o'clock: It's seven o'clock. (São sete horas.) · It's ten o'clock. (São dez horas.) Repare que a hora em inglês usa it's (é), no singular, mesmo quando em português dizemos 'são'. Para a meia hora, há duas formas: half past seven (sete e meia, literalmente 'meia hora depois das sete') e seven thirty (sete e trinta), muito comum no inglês americano. As duas estão certas.",
+        "A pergunta é What time is it? (Que horas são?) e, para a rotina, What time do you get up? (A que horas você levanta?) — guarde esse do you como bloco pronto; as perguntas com do são o coração do próximo módulo. Para dizer 'às sete', use at: at seven o'clock, at half past six.",
+        "A rotina da manhã em blocos: get up (levantar da cama) · take a shower (tomar banho) · brush my teeth (escovar os dentes) · have breakfast (tomar café da manhã). E os pedaços do dia: morning (manhã) · afternoon (tarde) · evening (noite, começo) · night (noite). Com eles, o bloco é in the morning (de manhã), in the afternoon (à tarde), in the evening (à noite) — mas at night (à noite, para dormir)."
+      ],
+      "tip": {
+        "text": "Half past seven é 7:30, não 7:30 'menos meia'. Half é metade e past é 'depois de': meia hora depois das sete. Não confunda com o alemão ou com o nosso 'sete e meia' ao contrário.",
+        "title": "Half past é 'e meia'"
+      },
+      "title": "What time is it? As horas"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Quando é when: When do you study? What é 'o quê' e where é 'onde'.",
+          "options": [
+            "What do you study?",
+            "Where do you study?",
+            "When do you study?"
+          ],
+          "prompt": "Como se pergunta 'Quando você estuda?'"
+        },
+        {
+          "answer": 0,
+          "explanation": "Listen pede to: listen to music.",
+          "options": [
+            "to",
+            "at",
+            "on"
+          ],
+          "prompt": "Complete: 'They listen ___ music in the evening.'"
+        },
+        {
+          "answer": 1,
+          "audio": "I go to bed at ten.",
+          "explanation": "Você ouviu I go to bed at ten: 'Eu vou para a cama às dez'.",
+          "options": [
+            "Eu levanto às dez.",
+            "Eu vou para a cama às dez.",
+            "Eu durmo às dez da manhã."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        },
+        {
+          "answer": 2,
+          "explanation": "Refeição com have não leva the: have dinner, have lunch, have breakfast.",
+          "options": [
+            "We have the dinner at seven.",
+            "We dinner at seven.",
+            "We have dinner at seven."
+          ],
+          "prompt": "Qual frase está certa?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "When do you study? — I study in the evening.",
+          "pt": "Quando você estuda? — Eu estudo à noite."
+        },
+        {
+          "en": "We have lunch at twelve thirty.",
+          "pt": "Nós almoçamos às doze e trinta."
+        },
+        {
+          "en": "I cook dinner at home.",
+          "pt": "Eu cozinho o jantar em casa."
+        },
+        {
+          "en": "They listen to music in the afternoon.",
+          "pt": "Eles ouvem música à tarde."
+        },
+        {
+          "en": "I go to bed at ten o'clock.",
+          "pt": "Eu vou para a cama às dez horas."
+        },
+        {
+          "en": "We sleep at night.",
+          "pt": "Nós dormimos à noite."
+        }
+      ],
+      "focus": "when / what time · refeições e noite",
+      "theory": [
+        "Para perguntar quando algo acontece na rotina, use when (quando) com o bloco do you: When do you study? (Quando você estuda?) — I study in the evening. (Eu estudo à noite.) · When do you work? — I work on Monday, Tuesday and Wednesday. E what time pergunta a hora exata: What time do you have lunch? (A que horas você almoça?) — At twelve thirty. (Às doze e trinta.)",
+        "As refeições: breakfast (café da manhã) · lunch (almoço) · dinner (jantar). Com elas, o verbo é have: have breakfast, have lunch, have dinner — é o have que você conhece de 'ter', aqui no sentido de 'fazer a refeição'. Os verbos da mesa: eat (comer) · drink (beber) · cook (cozinhar). I cook dinner at home. (Eu cozinho o jantar em casa.) · We eat lunch at school. (Nós almoçamos na escola.)",
+        "Para fechar o dia: listen to music (ouvir música) · watch TV (assistir TV) · read a book (ler um livro) · go to bed (ir para a cama) · sleep (dormir). Repare que listen pede to antes da coisa ouvida: listen to music. E go to bed é bloco pronto, sem the: I go to bed at ten. (Eu vou para a cama às dez.)"
+      ],
+      "tip": {
+        "text": "Ouvir música é listen to music, nunca 'listen music'. O to faz parte do bloco: listen to music, listen to the teacher.",
+        "title": "Listen to, sempre com to"
+      },
+      "title": "When do you study? Rotina completa"
+    }
+  ],
+  "number": 5,
+  "section": "A1",
+  "subtitle": "Present simple, horas e dias da semana",
+  "title": "Minha rotina",
+  "vocab": [
+    {
+      "en": "Monday",
+      "exampleEn": "We work on Monday.",
+      "examplePt": "Nós trabalhamos na segunda.",
+      "ipa": "/ˈmʌndeɪ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "segunda-feira"
+    },
+    {
+      "en": "Tuesday",
+      "exampleEn": "I study on Tuesday.",
+      "examplePt": "Eu estudo na terça.",
+      "ipa": "/ˈtuːzdeɪ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "terça-feira"
+    },
+    {
+      "en": "Wednesday",
+      "exampleEn": "They work on Wednesday.",
+      "examplePt": "Eles trabalham na quarta.",
+      "ipa": "/ˈwenzdeɪ/",
+      "lesson": 1,
+      "note": "O primeiro d quase não se ouve.",
+      "pos": "substantivo",
+      "pt": "quarta-feira"
+    },
+    {
+      "en": "Thursday",
+      "exampleEn": "We study on Thursday.",
+      "examplePt": "Nós estudamos na quinta.",
+      "ipa": "/ˈθɜːrzdeɪ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "quinta-feira"
+    },
+    {
+      "en": "Friday",
+      "exampleEn": "I work on Friday.",
+      "examplePt": "Eu trabalho na sexta.",
+      "ipa": "/ˈfraɪdeɪ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "sexta-feira"
+    },
+    {
+      "en": "Saturday",
+      "exampleEn": "They read on Saturday.",
+      "examplePt": "Eles leem no sábado.",
+      "ipa": "/ˈsætərdeɪ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "sábado"
+    },
+    {
+      "en": "Sunday",
+      "exampleEn": "We read on Sunday.",
+      "examplePt": "Nós lemos no domingo.",
+      "ipa": "/ˈsʌndeɪ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "domingo"
+    },
+    {
+      "en": "work",
+      "exampleEn": "I work on Monday.",
+      "examplePt": "Eu trabalho na segunda.",
+      "ipa": "/wɜːrk/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "trabalhar; trabalho"
+    },
+    {
+      "en": "school",
+      "exampleEn": "We study at school.",
+      "examplePt": "Nós estudamos na escola.",
+      "ipa": "/skuːl/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "escola"
+    },
+    {
+      "en": "home",
+      "exampleEn": "They read at home.",
+      "examplePt": "Eles leem em casa.",
+      "ipa": "/hoʊm/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "casa, lar"
+    },
+    {
+      "en": "study",
+      "exampleEn": "I study English.",
+      "examplePt": "Eu estudo inglês.",
+      "ipa": "/ˈstʌdi/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "estudar"
+    },
+    {
+      "en": "read",
+      "exampleEn": "We read books.",
+      "examplePt": "Nós lemos livros.",
+      "ipa": "/riːd/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "ler"
+    },
+    {
+      "en": "write",
+      "exampleEn": "I write in English.",
+      "examplePt": "Eu escrevo em inglês.",
+      "ipa": "/raɪt/",
+      "lesson": 1,
+      "note": "O w é mudo: soa 'ráit'.",
+      "pos": "verbo",
+      "pt": "escrever"
+    },
+    {
+      "en": "speak",
+      "exampleEn": "You speak English.",
+      "examplePt": "Você fala inglês.",
+      "ipa": "/spiːk/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "falar"
+    },
+    {
+      "en": "listen",
+      "exampleEn": "I listen to Ms. Carter.",
+      "examplePt": "Eu escuto a professora Carter.",
+      "ipa": "/ˈlɪsən/",
+      "lesson": 1,
+      "note": "O t é mudo e listen pede to: listen to music.",
+      "pos": "verbo",
+      "pt": "escutar, ouvir"
+    },
+    {
+      "en": "watch",
+      "exampleEn": "We watch TV on Sunday.",
+      "examplePt": "Nós assistimos TV no domingo.",
+      "ipa": "/wɑːtʃ/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "assistir, ver"
+    },
+    {
+      "en": "get up",
+      "exampleEn": "I get up at six o'clock.",
+      "examplePt": "Eu levanto às seis horas.",
+      "ipa": "/ɡet ʌp/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "levantar (da cama)"
+    },
+    {
+      "en": "take a shower",
+      "exampleEn": "I take a shower in the morning.",
+      "examplePt": "Eu tomo banho de manhã.",
+      "ipa": "/teɪk ə ˈʃaʊər/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "tomar banho"
+    },
+    {
+      "en": "brush",
+      "exampleEn": "I brush my teeth.",
+      "examplePt": "Eu escovo os dentes.",
+      "ipa": "/brʌʃ/",
+      "lesson": 2,
+      "note": "Teeth é 'dentes' (plural de tooth).",
+      "pos": "verbo",
+      "pt": "escovar"
+    },
+    {
+      "en": "breakfast",
+      "exampleEn": "We have breakfast at seven.",
+      "examplePt": "Nós tomamos café da manhã às sete.",
+      "ipa": "/ˈbrekfəst/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "café da manhã"
+    },
+    {
+      "en": "morning",
+      "exampleEn": "I study in the morning.",
+      "examplePt": "Eu estudo de manhã.",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "manhã"
+    },
+    {
+      "en": "o'clock",
+      "exampleEn": "It's seven o'clock.",
+      "examplePt": "São sete horas.",
+      "ipa": "/əˈklɑːk/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "em ponto (hora cheia)"
+    },
+    {
+      "en": "half past",
+      "exampleEn": "It's half past seven.",
+      "examplePt": "São sete e meia.",
+      "ipa": "/hæf pæst/",
+      "lesson": 2,
+      "pos": "expressão",
+      "pt": "e meia (hora)"
+    },
+    {
+      "en": "afternoon",
+      "exampleEn": "I work in the afternoon.",
+      "examplePt": "Eu trabalho à tarde.",
+      "ipa": "/ˌæftərˈnuːn/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "tarde"
+    },
+    {
+      "en": "evening",
+      "exampleEn": "We study in the evening.",
+      "examplePt": "Nós estudamos à noite.",
+      "ipa": "/ˈiːvnɪŋ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "noite (começo)"
+    },
+    {
+      "en": "night",
+      "exampleEn": "I sleep at night.",
+      "examplePt": "Eu durmo à noite.",
+      "ipa": "/naɪt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "noite"
+    },
+    {
+      "en": "lunch",
+      "exampleEn": "We have lunch at twelve.",
+      "examplePt": "Nós almoçamos às doze.",
+      "ipa": "/lʌntʃ/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "almoço"
+    },
+    {
+      "en": "dinner",
+      "exampleEn": "I cook dinner at home.",
+      "examplePt": "Eu cozinho o jantar em casa.",
+      "ipa": "/ˈdɪnər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "jantar"
+    },
+    {
+      "en": "eat",
+      "exampleEn": "They eat lunch at school.",
+      "examplePt": "Eles almoçam na escola.",
+      "ipa": "/iːt/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "comer"
+    },
+    {
+      "en": "drink",
+      "exampleEn": "We eat and drink at home.",
+      "examplePt": "Nós comemos e bebemos em casa.",
+      "ipa": "/drɪŋk/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "beber"
+    },
+    {
+      "en": "cook",
+      "exampleEn": "We cook on Sunday.",
+      "examplePt": "Nós cozinhamos no domingo.",
+      "ipa": "/kʊk/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "cozinhar"
+    },
+    {
+      "en": "sleep",
+      "exampleEn": "I sleep at night.",
+      "examplePt": "Eu durmo à noite.",
+      "ipa": "/sliːp/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "dormir"
+    },
+    {
+      "en": "go to bed",
+      "exampleEn": "I go to bed at ten.",
+      "examplePt": "Eu vou para a cama às dez.",
+      "ipa": "/ɡoʊ tuː bed/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "ir para a cama"
+    },
+    {
+      "en": "music",
+      "exampleEn": "They listen to music.",
+      "examplePt": "Eles ouvem música.",
+      "ipa": "/ˈmjuːzɪk/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "música"
+    }
+  ]
+}

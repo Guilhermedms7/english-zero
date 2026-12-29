@@ -1,0 +1,627 @@
+{
+  "canDo": [
+    "Conto de 0 a 100",
+    "Digo e pergunto a idade",
+    "Digo meu número de telefone dígito a dígito",
+    "Faço perguntas e negações com be e respondo curto"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Ana, how old are you?",
+        "pt": "Ana, quantos anos você tem?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I'm twenty-five. And you?",
+        "pt": "Tenho vinte e cinco. E você?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "I'm twenty-seven.",
+        "pt": "Tenho vinte e sete.",
+        "speaker": "Tom"
+      },
+      {
+        "en": "I'm twenty-five too!",
+        "pt": "Eu também tenho vinte e cinco!",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Maya, is that your phone?",
+        "pt": "Maya, aquele é o seu telefone?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "No, it isn't. This is my phone.",
+        "pt": "Não, não é. Este é o meu telefone.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "What's your phone number, Ana?",
+        "pt": "Qual é o seu número de telefone, Ana?",
+        "speaker": "Tom"
+      },
+      {
+        "en": "Five five five, zero one three four.",
+        "pt": "555-0134.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Five five five, zero one three four. Thank you!",
+        "pt": "555-0134. Obrigado!",
+        "speaker": "Tom"
+      },
+      {
+        "en": "You're welcome!",
+        "pt": "De nada!",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Ana, Tom e Maya se conhecendo melhor depois da aula.",
+    "title": "Idade e telefone"
+  },
+  "goal": "Contar até 100, dizer sua idade e seu telefone e fazer perguntas com be.",
+  "icon": "🔢",
+  "id": "m02",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Eight é 8. Seven é 7 e nine é 9.",
+          "options": [
+            "8",
+            "7",
+            "9"
+          ],
+          "prompt": "Qual número é 'eight'?"
+        },
+        {
+          "answer": 1,
+          "audio": "three",
+          "explanation": "Você ouviu three (três), com o som do th no começo.",
+          "options": [
+            "two",
+            "three",
+            "ten"
+          ],
+          "prompt": "Ouça e escolha o número que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "Idade usa o verbo be: I'm eleven (ou I'm eleven years old).",
+          "options": [
+            "I have eleven years.",
+            "I eleven years old.",
+            "I'm eleven."
+          ],
+          "prompt": "Como se diz 'Tenho onze anos'?"
+        },
+        {
+          "answer": 0,
+          "explanation": "12 é twelve — um dos dois números rebeldes, junto com eleven (11).",
+          "options": [
+            "twelve",
+            "twelf",
+            "twenteen"
+          ],
+          "prompt": "Qual é a escrita certa do número 12?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "One, two, three, four, five!",
+          "pt": "Um, dois, três, quatro, cinco!"
+        },
+        {
+          "en": "Six, seven, eight, nine, ten.",
+          "pt": "Seis, sete, oito, nove, dez."
+        },
+        {
+          "en": "Eleven and twelve.",
+          "pt": "Onze e doze."
+        },
+        {
+          "en": "I'm ten. She's eleven.",
+          "pt": "Tenho dez anos. Ela tem onze."
+        },
+        {
+          "en": "How old are you? — I'm twelve.",
+          "pt": "Quantos anos você tem? — Tenho doze."
+        }
+      ],
+      "focus": "zero / one / two / … / twelve",
+      "theory": [
+        "Os primeiros números são palavras para guardar de cor: zero (0) · one (1) · two (2) · three (3) · four (4) · five (5) · six (6) · seven (7) · eight (8) · nine (9) · ten (10) · eleven (11) · twelve (12). Repare que eleven e twelve não seguem padrão nenhum: são os dois 'rebeldes' que todo aluno decora.",
+        "A pronúncia pede atenção em três deles: three começa com o som do th, com a língua entre os dentes (não é 'tri'); eight soa como 'eit', sem som de g nem de h; e two soa 'tu', o w é mudo. Zero, em número de telefone, muitas vezes vira oh (o som da letra O).",
+        "Com os números você já fala de idade: a pergunta pronta é How old are you? (Quantos anos você tem?) e a resposta usa be: I'm twenty. (Tenho vinte anos.) Guarde isso: em inglês idade é com be (ser/estar), nunca com have (ter) como no português."
+      ],
+      "tip": {
+        "text": "Nada de 'I have twenty years': idade em inglês é I'm twenty ou I'm twenty years old. O have fica para posse, que você vê no próximo módulo.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Zero, one, two… números até 12"
+    },
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "audio": "fifty",
+          "explanation": "Você ouviu fifty (50), com a força no começo e sem o som de n no fim.",
+          "options": [
+            "fifteen (15)",
+            "fifty (50)",
+            "five (5)"
+          ],
+          "prompt": "Ouça e escolha o número que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "40 é forty, sem u — mesmo four (4) tendo u.",
+          "options": [
+            "fourty",
+            "fourten",
+            "forty"
+          ],
+          "prompt": "Como se escreve 40?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Seventy é 70 e three é 3: seventy-three é 73.",
+          "options": [
+            "73",
+            "37",
+            "703"
+          ],
+          "prompt": "Qual é o número 'seventy-three'?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Telefone é dígito a dígito: 55 pode ser double five (ou five five), nunca fifty-five.",
+          "options": [
+            "fifty-five",
+            "double five",
+            "five-ty five"
+          ],
+          "prompt": "No telefone 555-0134, como você fala o começo '55'?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Thirteen, fourteen, fifteen.",
+          "pt": "Treze, quatorze, quinze."
+        },
+        {
+          "en": "Twenty-one, thirty-five, ninety-nine.",
+          "pt": "Vinte e um, trinta e cinco, noventa e nove."
+        },
+        {
+          "en": "I'm twenty-five. He's thirty.",
+          "pt": "Tenho vinte e cinco anos. Ele tem trinta."
+        },
+        {
+          "en": "What's your phone number? — Five five five, zero one three four.",
+          "pt": "Qual é o seu número de telefone? — 555-0134."
+        },
+        {
+          "en": "One hundred!",
+          "pt": "Cem!"
+        }
+      ],
+      "focus": "13–19 com -teen · dezenas com -ty · telefone",
+      "theory": [
+        "De 13 a 19, os números terminam em -teen: thirteen (13) · fourteen (14) · fifteen (15) · sixteen (16) · seventeen (17) · eighteen (18) · nineteen (19). Atenção às grafias que mudam: thirteen (não 'threeteen'), fifteen (não 'fiveteen') e eighteen (com um t só). A sílaba forte é o -teen: thir-TEEN, fif-TEEN.",
+        "As dezenas terminam em -ty: twenty (20) · thirty (30) · forty (40) · fifty (50) · sixty (60) · seventy (70) · eighty (80) · ninety (90) · one hundred (100). Para montar 21, 35, 99, junte dezena e unidade com hífen: twenty-one, thirty-five, ninety-nine. E cuidado: forty não tem u (não é 'fourty'), e a sílaba forte das dezenas é a primeira: TWEN-ty, FIF-ty. É essa força que separa fifteen (15) de fifty (50) na hora de ouvir.",
+        "Número de telefone se fala dígito a dígito: 555-0134 vira five five five, zero one three four. O zero costuma ser oh, e dígito repetido pode ser double: 55 é double five. A pergunta pronta é What's your phone number? (Qual é o seu número de telefone?) — phone é telefone e number é número."
+      ],
+      "tip": {
+        "text": "15 é fif-TEEN (força no fim, com som de n) e 50 é FIF-ty (força no começo, sem n). Confundir os dois é o erro clássico — e muda o preço das coisas!",
+        "title": "Fifteen ou fifty?"
+      },
+      "title": "Thirteen, twenty, one hundred: o padrão"
+    },
+    {
+      "checks": [
+        {
+          "answer": 2,
+          "explanation": "Com she, o be é is — e na pergunta ele vem primeiro: Is she a student?",
+          "options": [
+            "Are",
+            "Am",
+            "Is"
+          ],
+          "prompt": "Complete a pergunta: '___ she a student?'"
+        },
+        {
+          "answer": 0,
+          "audio": "Are you Ana?",
+          "explanation": "Are you Ana? se responde Yes, I am — sem contração no fim da resposta curta.",
+          "options": [
+            "Yes, I am.",
+            "Yes, I'm.",
+            "Yes, she is."
+          ],
+          "prompt": "Ouça a pergunta e escolha a resposta certa."
+        },
+        {
+          "answer": 1,
+          "explanation": "A negação de is é isn't: She isn't Canadian. Aren't é para you/we/they.",
+          "options": [
+            "She not Canadian.",
+            "She isn't Canadian.",
+            "She aren't Canadian."
+          ],
+          "prompt": "Como se diz 'Ela não é canadense'?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Perto de você é this: This is my phone. That é para o que está longe.",
+          "options": [
+            "That is my phone.",
+            "These is my phone.",
+            "This is my phone."
+          ],
+          "prompt": "O telefone está na sua mão. Você diz:"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Are you Tom? — Yes, I am.",
+          "pt": "Você é o Tom? — Sim, sou."
+        },
+        {
+          "en": "Is she a teacher? — No, she isn't. She's a student.",
+          "pt": "Ela é professora? — Não, não é. Ela é aluna."
+        },
+        {
+          "en": "I'm not American. I'm Brazilian.",
+          "pt": "Eu não sou americana. Sou brasileira."
+        },
+        {
+          "en": "This is my phone. That is your phone.",
+          "note": "my/your você estuda no próximo módulo; aqui são blocos prontos.",
+          "pt": "Este é meu telefone. Aquele é seu telefone."
+        },
+        {
+          "en": "How old is he? — He's thirty-one.",
+          "pt": "Quantos anos ele tem? — Ele tem trinta e um."
+        },
+        {
+          "en": "Are they happy? — Yes, they are.",
+          "pt": "Eles estão felizes? — Sim, estão."
+        }
+      ],
+      "focus": "be negativo · perguntas · respostas curtas · this/that",
+      "theory": [
+        "Para negar com be, coloque not depois do verbo: I am not (I'm not) · you are not (you aren't) · he/she/it is not (isn't) · we are not (we aren't) · they are not (they aren't). Repare que com I a contração é I'm not — não existe 'I amn't'. Exemplo: She's not Brazilian. She's Mexican. (Ela não é brasileira. Ela é mexicana.)",
+        "Para perguntar, inverta a ordem: o verbo vem antes da pessoa. Am I late? (Estou atrasado/a?) · Are you Ana? (Você é a Ana?) · Is she a teacher? (Ela é professora?) · Are they friends? (Eles são amigos?). A resposta curta repete o verbo: Yes, I am. / No, I'm not. · Yes, she is. / No, she isn't. · Yes, they are. / No, they aren't. Detalhe: na resposta afirmativa curta não há contração no fim — é Yes, I am, nunca 'Yes, I'm'.",
+        "Para apontar coisas, use this (este/esta/isto, perto de você) e that (aquele/aquela/aquilo, longe): This is my phone. (Este é meu telefone.) · That is Maya. (Aquela é a Maya.) Com idade, a pergunta completa é How old is she? — She's twenty. (Quantos anos ela tem? — Ela tem vinte.) E quando alguém disser Thank you!, responda You're welcome! (De nada!)."
+      ],
+      "tip": {
+        "text": "Responder só Yes ou No soa seco em inglês. Use a resposta curta com o verbo: Yes, I am. / No, she isn't. É curta, educada e mostra que você entendeu a pergunta.",
+        "title": "Resposta curta não é só 'yes'"
+      },
+      "title": "Are you Ana? Perguntas e negações com be"
+    }
+  ],
+  "number": 2,
+  "section": "A1",
+  "subtitle": "Números de 0 a 100, idade e telefone",
+  "title": "Quantos anos você tem?",
+  "vocab": [
+    {
+      "en": "zero",
+      "exampleEn": "Zero, one, two!",
+      "examplePt": "Zero, um, dois!",
+      "ipa": "/ˈzɪroʊ/",
+      "lesson": 1,
+      "note": "No telefone, zero costuma ser falado oh.",
+      "pos": "número",
+      "pt": "zero"
+    },
+    {
+      "en": "one",
+      "exampleEn": "One, two, three.",
+      "examplePt": "Um, dois, três.",
+      "ipa": "/wʌn/",
+      "lesson": 1,
+      "pos": "número",
+      "pt": "um"
+    },
+    {
+      "en": "two",
+      "exampleEn": "Two friends.",
+      "examplePt": "Dois amigos.",
+      "ipa": "/tuː/",
+      "lesson": 1,
+      "pos": "número",
+      "pt": "dois"
+    },
+    {
+      "en": "three",
+      "exampleEn": "Three students.",
+      "examplePt": "Três alunos.",
+      "ipa": "/θriː/",
+      "lesson": 1,
+      "note": "Começa com o th, língua entre os dentes.",
+      "pos": "número",
+      "pt": "três"
+    },
+    {
+      "en": "four",
+      "exampleEn": "Four, five, six.",
+      "examplePt": "Quatro, cinco, seis.",
+      "ipa": "/fɔːr/",
+      "lesson": 1,
+      "pos": "número",
+      "pt": "quatro"
+    },
+    {
+      "en": "five",
+      "exampleEn": "I'm five.",
+      "examplePt": "Tenho cinco anos.",
+      "ipa": "/faɪv/",
+      "lesson": 1,
+      "pos": "número",
+      "pt": "cinco"
+    },
+    {
+      "en": "six",
+      "exampleEn": "Six and seven.",
+      "examplePt": "Seis e sete.",
+      "ipa": "/sɪks/",
+      "lesson": 1,
+      "pos": "número",
+      "pt": "seis"
+    },
+    {
+      "en": "seven",
+      "exampleEn": "Seven, eight, nine.",
+      "examplePt": "Sete, oito, nove.",
+      "ipa": "/ˈsevən/",
+      "lesson": 1,
+      "pos": "número",
+      "pt": "sete"
+    },
+    {
+      "en": "eight",
+      "exampleEn": "Eight, nine, ten.",
+      "examplePt": "Oito, nove, dez.",
+      "ipa": "/eɪt/",
+      "lesson": 1,
+      "note": "Soa 'eit': o gh é mudo.",
+      "pos": "número",
+      "pt": "oito"
+    },
+    {
+      "en": "nine",
+      "exampleEn": "Nine students.",
+      "examplePt": "Nove alunos.",
+      "ipa": "/naɪn/",
+      "lesson": 1,
+      "pos": "número",
+      "pt": "nove"
+    },
+    {
+      "en": "ten",
+      "exampleEn": "I'm ten.",
+      "examplePt": "Tenho dez anos.",
+      "ipa": "/ten/",
+      "lesson": 1,
+      "pos": "número",
+      "pt": "dez"
+    },
+    {
+      "en": "eleven",
+      "exampleEn": "Eleven and twelve.",
+      "examplePt": "Onze e doze.",
+      "ipa": "/ɪˈlevən/",
+      "lesson": 1,
+      "pos": "número",
+      "pt": "onze"
+    },
+    {
+      "en": "twelve",
+      "exampleEn": "She's twelve.",
+      "examplePt": "Ela tem doze anos.",
+      "ipa": "/twelv/",
+      "lesson": 1,
+      "pos": "número",
+      "pt": "doze"
+    },
+    {
+      "en": "thirteen",
+      "exampleEn": "Thirteen, fourteen, fifteen.",
+      "examplePt": "Treze, quatorze, quinze.",
+      "ipa": "/ˌθɜːrˈtiːn/",
+      "lesson": 2,
+      "pos": "número",
+      "pt": "treze"
+    },
+    {
+      "en": "fourteen",
+      "exampleEn": "He's fourteen.",
+      "examplePt": "Ele tem quatorze anos.",
+      "ipa": "/ˌfɔːrˈtiːn/",
+      "lesson": 2,
+      "pos": "número",
+      "pt": "quatorze"
+    },
+    {
+      "en": "fifteen",
+      "exampleEn": "Fifteen students.",
+      "examplePt": "Quinze alunos.",
+      "ipa": "/ˌfɪfˈtiːn/",
+      "lesson": 2,
+      "note": "Força no -teen: fif-TEEN. Não confunda com fifty (50).",
+      "pos": "número",
+      "pt": "quinze"
+    },
+    {
+      "en": "sixteen",
+      "exampleEn": "Sixteen and seventeen.",
+      "examplePt": "Dezesseis e dezessete.",
+      "ipa": "/ˌsɪksˈtiːn/",
+      "lesson": 2,
+      "pos": "número",
+      "pt": "dezesseis"
+    },
+    {
+      "en": "seventeen",
+      "exampleEn": "She's seventeen.",
+      "examplePt": "Ela tem dezessete anos.",
+      "ipa": "/ˌsevənˈtiːn/",
+      "lesson": 2,
+      "pos": "número",
+      "pt": "dezessete"
+    },
+    {
+      "en": "eighteen",
+      "exampleEn": "Eighteen, nineteen, twenty.",
+      "examplePt": "Dezoito, dezenove, vinte.",
+      "ipa": "/ˌeɪˈtiːn/",
+      "lesson": 2,
+      "note": "Um t só: eighteen.",
+      "pos": "número",
+      "pt": "dezoito"
+    },
+    {
+      "en": "nineteen",
+      "exampleEn": "Nineteen friends.",
+      "examplePt": "Dezenove amigos.",
+      "ipa": "/ˌnaɪnˈtiːn/",
+      "lesson": 2,
+      "pos": "número",
+      "pt": "dezenove"
+    },
+    {
+      "en": "twenty",
+      "exampleEn": "I'm twenty.",
+      "examplePt": "Tenho vinte anos.",
+      "ipa": "/ˈtwenti/",
+      "lesson": 2,
+      "pos": "número",
+      "pt": "vinte"
+    },
+    {
+      "en": "thirty",
+      "exampleEn": "Thirty-one, thirty-two.",
+      "examplePt": "Trinta e um, trinta e dois.",
+      "ipa": "/ˈθɜːrti/",
+      "lesson": 2,
+      "pos": "número",
+      "pt": "trinta"
+    },
+    {
+      "en": "forty",
+      "exampleEn": "He's forty.",
+      "examplePt": "Ele tem quarenta anos.",
+      "ipa": "/ˈfɔːrti/",
+      "lesson": 2,
+      "note": "Sem u: forty, não 'fourty'.",
+      "pos": "número",
+      "pt": "quarenta"
+    },
+    {
+      "en": "fifty",
+      "exampleEn": "Fifty students.",
+      "examplePt": "Cinquenta alunos.",
+      "ipa": "/ˈfɪfti/",
+      "lesson": 2,
+      "note": "Força no começo: FIF-ty. Não confunda com fifteen (15).",
+      "pos": "número",
+      "pt": "cinquenta"
+    },
+    {
+      "en": "sixty",
+      "exampleEn": "Sixty and seventy.",
+      "examplePt": "Sessenta e setenta.",
+      "ipa": "/ˈsɪksti/",
+      "lesson": 2,
+      "pos": "número",
+      "pt": "sessenta"
+    },
+    {
+      "en": "seventy",
+      "exampleEn": "Seventy-three.",
+      "examplePt": "Setenta e três.",
+      "ipa": "/ˈsevənti/",
+      "lesson": 2,
+      "pos": "número",
+      "pt": "setenta"
+    },
+    {
+      "en": "eighty",
+      "exampleEn": "Eighty, ninety, one hundred.",
+      "examplePt": "Oitenta, noventa, cem.",
+      "ipa": "/ˈeɪti/",
+      "lesson": 2,
+      "pos": "número",
+      "pt": "oitenta"
+    },
+    {
+      "en": "ninety",
+      "exampleEn": "Ninety-nine!",
+      "examplePt": "Noventa e nove!",
+      "ipa": "/ˈnaɪnti/",
+      "lesson": 2,
+      "pos": "número",
+      "pt": "noventa"
+    },
+    {
+      "en": "hundred",
+      "exampleEn": "One hundred students.",
+      "examplePt": "Cem alunos.",
+      "ipa": "/ˈhʌndrəd/",
+      "lesson": 3,
+      "pos": "número",
+      "pt": "cem, cento"
+    },
+    {
+      "en": "phone",
+      "exampleEn": "My phone number is five five five.",
+      "examplePt": "Meu número de telefone é 555.",
+      "ipa": "/foʊn/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "telefone, celular"
+    },
+    {
+      "en": "number",
+      "exampleEn": "What's your phone number?",
+      "examplePt": "Qual é o seu número de telefone?",
+      "ipa": "/ˈnʌmbər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "número"
+    },
+    {
+      "en": "this",
+      "exampleEn": "This is Ana.",
+      "examplePt": "Esta é a Ana.",
+      "ipa": "/ðɪs/",
+      "lesson": 3,
+      "pos": "pronome",
+      "pt": "este, esta, isto (perto)"
+    },
+    {
+      "en": "that",
+      "exampleEn": "That is Maya.",
+      "examplePt": "Aquela é a Maya.",
+      "ipa": "/ðæt/",
+      "lesson": 3,
+      "pos": "pronome",
+      "pt": "aquele, aquela, aquilo (longe)"
+    },
+    {
+      "en": "how old",
+      "exampleEn": "How old are you?",
+      "examplePt": "Quantos anos você tem?",
+      "ipa": "/haʊ oʊld/",
+      "lesson": 3,
+      "pos": "expressão",
+      "pt": "quantos anos (idade)"
+    }
+  ]
+}

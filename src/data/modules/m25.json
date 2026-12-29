@@ -1,0 +1,600 @@
+{
+  "canDo": [
+    "Digo o que tenho que fazer",
+    "Distingo mustn't de don't have to",
+    "Dou conselhos com should"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Maya, what are the rules here?",
+        "pt": "Maya, quais são as regras aqui?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "We have to arrive at nine, and phones must be silent in class.",
+        "pt": "Nós temos que chegar às nove, e os celulares devem ficar no silencioso na aula.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Do we have to wear a uniform?",
+        "pt": "Nós temos que usar uniforme?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "No, we don't have to. But we mustn't smoke inside the building.",
+        "pt": "Não, não precisamos. Mas não podemos fumar dentro do prédio.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "I had to get up at six today. I'm tired.",
+        "pt": "Eu tive que acordar às seis hoje. Estou cansada.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "You should sleep earlier. And you shouldn't drink coffee at night.",
+        "pt": "Você deveria dormir mais cedo. E não deveria tomar café à noite.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "You're right. What should I do about the exam?",
+        "pt": "Você tem razão. O que eu devo fazer sobre a prova?",
+        "speaker": "Ana"
+      },
+      {
+        "en": "You should study a little every day. You don't need to hurry.",
+        "pt": "Você deveria estudar um pouco todos os dias. Você não precisa se apressar.",
+        "speaker": "Maya"
+      },
+      {
+        "en": "Thank you for your advice!",
+        "pt": "Obrigada pelo seu conselho!",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Anytime. Oh, and we must respect Ms. Carter's rules — she is very polite, but she checks our homework every day.",
+        "pt": "Quando quiser. Ah, e nós devemos respeitar as regras da Ms. Carter — ela é muito educada, mas ela confere nossa lição de casa todos os dias.",
+        "speaker": "Maya"
+      }
+    ],
+    "setting": "Primeiro dia de Ana na nova turma. Maya explica as regras e dá conselhos.",
+    "title": "As regras da escola"
+  },
+  "goal": "Falar de obrigações, proibições, ausência de obrigação e conselhos.",
+  "icon": "📋",
+  "id": "m25",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Com she usamos has to: She has to study tonight.",
+          "options": [
+            "has to",
+            "have to",
+            "musts"
+          ],
+          "prompt": "Complete: She ___ study tonight."
+        },
+        {
+          "answer": 1,
+          "explanation": "O passado de have to é had to: I had to get up at five.",
+          "options": [
+            "have to",
+            "had to",
+            "must to"
+          ],
+          "prompt": "Complete no passado: Yesterday I ___ get up at five."
+        },
+        {
+          "answer": 2,
+          "explanation": "Regras e placas usam must + verbo base: You must stop.",
+          "options": [
+            "You have stop.",
+            "You must to stop.",
+            "You must stop."
+          ],
+          "prompt": "Numa placa de trânsito, o mais natural é:"
+        },
+        {
+          "answer": 2,
+          "audio": "I have to work on Saturday.",
+          "explanation": "I have to work on Saturday expressa obrigação.",
+          "options": [
+            "Eu trabalhei no sábado passado.",
+            "Eu quero trabalhar no sábado.",
+            "Eu tenho que trabalhar no sábado."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I have to work on Saturday.",
+          "pt": "Eu tenho que trabalhar no sábado."
+        },
+        {
+          "en": "She has to study tonight.",
+          "pt": "Ela tem que estudar hoje à noite."
+        },
+        {
+          "en": "You must stop at a red light.",
+          "pt": "Você deve parar no sinal vermelho."
+        },
+        {
+          "en": "I had to get up early yesterday.",
+          "pt": "Eu tive que acordar cedo ontem."
+        },
+        {
+          "en": "Do you have to work tomorrow?",
+          "pt": "Você tem que trabalhar amanhã?"
+        }
+      ],
+      "focus": "I have to work · You must stop",
+      "theory": [
+        "Para dizer que algo é obrigatório, você tem duas ferramentas. Have to é a mais comum no dia a dia, para obrigações que vêm de fora (trabalho, escola, regras): I have to work on Saturday. · She has to study tonight. Repare: he/she/it usa has to. No passado: I had to work yesterday.",
+        "Must também é obrigação, mas soa mais forte e formal — é a voz das regras, placas e autoridades: You must stop at a red light. · Passengers must wear seat belts. Também usamos must para obrigações que sentimos por dentro: I must call my mother today.",
+        "A pergunta com have to usa do/does: Do you have to work tomorrow? — Yes, I do. / No, I don't. Com must, a pergunta é menos comum no dia a dia; para perguntar sobre obrigação, prefira have to."
+      ],
+      "tip": {
+        "text": "Na conversa normal, have to vence: I have to go now. Must aparece mais em regras escritas e quando você quer dar ênfase. Se estiver em dúvida, escolha have to.",
+        "title": "Have to no dia a dia"
+      },
+      "title": "Have to e must: obrigação"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "\"Não precisa\" é don't have to. Mustn't seria proibição.",
+          "options": [
+            "don't have to",
+            "mustn't",
+            "must to"
+          ],
+          "prompt": "A festa começa às oito; chegar às sete é opcional. Complete: You ___ come early."
+        },
+        {
+          "answer": 1,
+          "explanation": "Proibição pede mustn't: You mustn't park here.",
+          "options": [
+            "don't have to",
+            "mustn't",
+            "needn't to"
+          ],
+          "prompt": "Complete a placa: You ___ park here. It's forbidden."
+        },
+        {
+          "answer": 1,
+          "explanation": "Com she: doesn't have to (não precisa trabalhar aos domingos).",
+          "options": [
+            "mustn't to",
+            "doesn't have to",
+            "don't has to"
+          ],
+          "prompt": "Complete: She ___ work on Sundays. It's her day off."
+        },
+        {
+          "answer": 2,
+          "audio": "You mustn't smoke here.",
+          "explanation": "You mustn't smoke here é proibição: você não pode fumar aqui.",
+          "options": [
+            "Você não precisa fumar aqui.",
+            "Você tem que fumar aqui.",
+            "Você não pode fumar aqui."
+          ],
+          "prompt": "Ouça e escolha o significado."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You mustn't smoke in the hospital.",
+          "pt": "Você não pode fumar no hospital. (proibido)"
+        },
+        {
+          "en": "You don't have to come early.",
+          "pt": "Você não precisa chegar cedo."
+        },
+        {
+          "en": "She doesn't have to work on Sundays.",
+          "pt": "Ela não precisa trabalhar aos domingos."
+        },
+        {
+          "en": "I need to buy milk.",
+          "pt": "Eu preciso comprar leite."
+        },
+        {
+          "en": "We don't need to hurry. We have time.",
+          "pt": "Nós não precisamos nos apressar. Temos tempo."
+        }
+      ],
+      "focus": "You mustn't smoke here × You don't have to come",
+      "theory": [
+        "Esta é uma das distinções mais importantes do inglês — e uma armadilha clássica. Mustn't = proibido, não pode de jeito nenhum: You mustn't smoke in the hospital. Don't have to = não precisa, não é necessário (mas pode, se quiser): You don't have to come early. A festa começa às oito.",
+        "Compare com a mesma situação: You mustn't park here. (é proibido estacionar aqui — multa!) × You don't have to park here. There's a parking lot near the station. (não precisa estacionar aqui; há outra opção). Trocar um pelo outro muda completamente a mensagem.",
+        "O mesmo vale para doesn't have to: She doesn't have to work on Sundays. (ela não precisa trabalhar aos domingos). E need to entra na família: I need to buy milk (preciso comprar leite) e a negativa I don't need to buy milk (não preciso comprar)."
+      ],
+      "tip": {
+        "text": "\"Não precisa\" nunca é mustn't. Mustn't é proibição forte. Para \"não precisa\", use don't have to ou don't need to. Confundir os dois pode transformar um convite gentil numa proibição!",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Mustn't × don't have to: proibido × não precisa"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Conselho pede should: You should rest.",
+          "options": [
+            "You should rest.",
+            "You mustn't rest.",
+            "You don't have rest."
+          ],
+          "prompt": "Seu amigo está cansado. O conselho natural é:"
+        },
+        {
+          "answer": 0,
+          "explanation": "Conselho negativo: shouldn't — He shouldn't smoke.",
+          "options": [
+            "shouldn't",
+            "mustn't to",
+            "don't should"
+          ],
+          "prompt": "Complete: He ___ smoke. It's bad for his health."
+        },
+        {
+          "answer": 1,
+          "explanation": "What should I do? é a pergunta clássica para pedir conselho.",
+          "options": [
+            "What must I to do?",
+            "What should I do?",
+            "What do I should?"
+          ],
+          "prompt": "Como pedir um conselho?"
+        },
+        {
+          "answer": 2,
+          "audio": "You should see a doctor.",
+          "explanation": "A frase ouvida foi You should see a doctor (você deveria ir ao médico).",
+          "options": [
+            "You mustn't see a doctor.",
+            "You don't have to see a doctor today, it's forbidden.",
+            "You should see a doctor."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You should rest today.",
+          "pt": "Você deveria descansar hoje."
+        },
+        {
+          "en": "You shouldn't smoke.",
+          "pt": "Você não deveria fumar."
+        },
+        {
+          "en": "Should I call her?",
+          "pt": "Eu deveria ligar para ela?"
+        },
+        {
+          "en": "What should I do?",
+          "pt": "O que eu devo fazer?"
+        },
+        {
+          "en": "She should see a dentist.",
+          "pt": "Ela deveria ir ao dentista."
+        }
+      ],
+      "focus": "You should rest · You shouldn't smoke",
+      "theory": [
+        "Should é a palavra do conselho: o que é bom fazer, sem ser obrigação. You should rest. · You should study a little every day. · She should see a doctor. A forma é should + verbo base, igual para todo mundo: I should, she should, they should.",
+        "A negativa é shouldn't: You shouldn't smoke. · He shouldn't work so much. E a pergunta pede conselho: Should I call her? — Yes, you should. / No, you shouldn't. What should I do? é uma das perguntas mais úteis do inglês.",
+        "Compare a força das palavras: must/have to = obrigação (regra) · should = conselho (boa ideia) · don't have to = não precisa · mustn't = proibido. Com essas quatro, você navega regras, saúde, trabalho e convivência sem tropeçar."
+      ],
+      "tip": {
+        "text": "Em português, \"você deveria\" pode soar como cobrança. Em inglês, should é leve e amigável — é o tom de um conselho de amigo: You should try this restaurant!",
+        "title": "Should não é \"deveria\" pesado"
+      },
+      "title": "Should: conselhos e recomendações"
+    }
+  ],
+  "number": 25,
+  "section": "A2",
+  "subtitle": "Have to, must, should e need to",
+  "title": "Você tem que… você deveria…",
+  "vocab": [
+    {
+      "en": "rule",
+      "exampleEn": "You must follow the rules.",
+      "examplePt": "Você deve seguir as regras.",
+      "ipa": "/rul/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "regra"
+    },
+    {
+      "en": "law",
+      "exampleEn": "It's against the law.",
+      "examplePt": "É contra a lei.",
+      "ipa": "/lɔ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "lei"
+    },
+    {
+      "en": "uniform",
+      "exampleEn": "Students have to wear a uniform.",
+      "examplePt": "Os alunos têm que usar uniforme.",
+      "ipa": "/ˈjunɪfɔrm/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "uniforme"
+    },
+    {
+      "en": "helmet",
+      "exampleEn": "You must wear a helmet.",
+      "examplePt": "Você deve usar capacete.",
+      "ipa": "/ˈhelmɪt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "capacete"
+    },
+    {
+      "en": "seat belt",
+      "exampleEn": "Passengers must wear seat belts.",
+      "examplePt": "Os passageiros devem usar cinto de segurança.",
+      "ipa": "/sit bɛlt/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "cinto de segurança"
+    },
+    {
+      "en": "license",
+      "exampleEn": "You need a license to drive.",
+      "examplePt": "Você precisa de carteira para dirigir.",
+      "ipa": "/ˈlaɪsəns/",
+      "lesson": 1,
+      "note": "Driver's license = carteira de motorista (EUA).",
+      "pos": "substantivo",
+      "pt": "licença / carteira de motorista"
+    },
+    {
+      "en": "forbidden",
+      "exampleEn": "Smoking is forbidden here.",
+      "examplePt": "Fumar é proibido aqui.",
+      "ipa": "/fərˈbɪdən/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "proibido"
+    },
+    {
+      "en": "allowed",
+      "exampleEn": "Dogs are allowed in the park.",
+      "examplePt": "Cachorros são permitidos no parque.",
+      "ipa": "/əˈlaʊd/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "permitido"
+    },
+    {
+      "en": "necessary",
+      "exampleEn": "Is it necessary to book?",
+      "examplePt": "É necessário reservar?",
+      "ipa": "/ˈnesəseri/",
+      "lesson": 1,
+      "pos": "adjetivo",
+      "pt": "necessário"
+    },
+    {
+      "en": "boss",
+      "exampleEn": "My boss has to travel tomorrow.",
+      "examplePt": "Meu chefe tem que viajar amanhã.",
+      "ipa": "/bɔs/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "chefe"
+    },
+    {
+      "en": "employee",
+      "exampleEn": "Employees must arrive at nine.",
+      "examplePt": "Os funcionários devem chegar às nove.",
+      "ipa": "/ɪmˈplɔɪi/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "funcionário(a)"
+    },
+    {
+      "en": "must",
+      "exampleEn": "You must stop at a red light.",
+      "examplePt": "Você deve parar no sinal vermelho.",
+      "ipa": "/mʌst/",
+      "lesson": 2,
+      "pos": "verbo modal",
+      "pt": "dever / ter que (regra)"
+    },
+    {
+      "en": "should",
+      "exampleEn": "You should rest.",
+      "examplePt": "Você deveria descansar.",
+      "ipa": "/ʃʊd/",
+      "lesson": 2,
+      "note": "O l é mudo: /ʃʊd/.",
+      "pos": "verbo modal",
+      "pt": "deveria (conselho)"
+    },
+    {
+      "en": "advice",
+      "exampleEn": "Thank you for your advice.",
+      "examplePt": "Obrigado pelo seu conselho.",
+      "ipa": "/ədˈvaɪs/",
+      "lesson": 2,
+      "note": "Advice não tem plural: some advice, a piece of advice.",
+      "pos": "substantivo",
+      "pt": "conselho"
+    },
+    {
+      "en": "safety",
+      "exampleEn": "Safety is very important.",
+      "examplePt": "A segurança é muito importante.",
+      "ipa": "/ˈseɪfti/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "segurança"
+    },
+    {
+      "en": "risky",
+      "exampleEn": "It's risky to swim here.",
+      "examplePt": "É arriscado nadar aqui.",
+      "ipa": "/ˈrɪski/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "arriscado"
+    },
+    {
+      "en": "slow down",
+      "exampleEn": "You must slow down near the school.",
+      "examplePt": "Você deve diminuir a velocidade perto da escola.",
+      "ipa": "/sloʊ daʊn/",
+      "lesson": 2,
+      "pos": "verbo frasal",
+      "pt": "diminuir a velocidade; ir com calma"
+    },
+    {
+      "en": "smoke",
+      "exampleEn": "You mustn't smoke here.",
+      "examplePt": "Você não pode fumar aqui.",
+      "ipa": "/smoʊk/",
+      "lesson": 2,
+      "pos": "verbo",
+      "pt": "fumar / fumaça"
+    },
+    {
+      "en": "parking lot",
+      "exampleEn": "There's a parking lot near the station.",
+      "examplePt": "Há um estacionamento perto da estação.",
+      "ipa": "/ˈpɑrkɪŋ lɑt/",
+      "lesson": 2,
+      "note": "No Reino Unido: car park.",
+      "pos": "substantivo",
+      "pt": "estacionamento"
+    },
+    {
+      "en": "silent",
+      "exampleEn": "Phones must be silent in class.",
+      "examplePt": "Os celulares devem ficar no silencioso na aula.",
+      "ipa": "/ˈsaɪlənt/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "silencioso / no silencioso"
+    },
+    {
+      "en": "respect",
+      "exampleEn": "We must respect the rules.",
+      "examplePt": "Nós devemos respeitar as regras.",
+      "ipa": "/rɪˈspekt/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "respeito / respeitar"
+    },
+    {
+      "en": "polite",
+      "exampleEn": "It's polite to say thank you.",
+      "examplePt": "É educado dizer obrigado.",
+      "ipa": "/pəˈlaɪt/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "educado / gentil"
+    },
+    {
+      "en": "dentist",
+      "exampleEn": "You should see a dentist.",
+      "examplePt": "Você deveria ir ao dentista.",
+      "ipa": "/ˈdentɪst/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "dentista"
+    },
+    {
+      "en": "workout",
+      "exampleEn": "You should do a short workout every day.",
+      "examplePt": "Você deveria fazer um treino curto todos os dias.",
+      "ipa": "/ˈwɜrkaʊt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "treino; exercício físico"
+    },
+    {
+      "en": "diet",
+      "exampleEn": "A healthy diet is important.",
+      "examplePt": "Uma alimentação saudável é importante.",
+      "ipa": "/ˈdaɪət/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "dieta / alimentação"
+    },
+    {
+      "en": "healthy",
+      "exampleEn": "She eats healthy food.",
+      "examplePt": "Ela come comida saudável.",
+      "ipa": "/ˈhelθi/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "saudável"
+    },
+    {
+      "en": "habit",
+      "exampleEn": "Reading is a good habit.",
+      "examplePt": "Ler é um bom hábito.",
+      "ipa": "/ˈhæbɪt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "hábito"
+    },
+    {
+      "en": "test",
+      "exampleEn": "We have to study for the test.",
+      "examplePt": "Nós temos que estudar para a prova.",
+      "ipa": "/test/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "teste; prova"
+    },
+    {
+      "en": "hurry",
+      "exampleEn": "We don't need to hurry.",
+      "examplePt": "Nós não precisamos nos apressar.",
+      "ipa": "/ˈhɜri/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "apressar-se / pressa"
+    },
+    {
+      "en": "follow",
+      "exampleEn": "You must follow the rules.",
+      "examplePt": "Você deve seguir as regras.",
+      "ipa": "/ˈfɑloʊ/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "seguir"
+    },
+    {
+      "en": "against",
+      "exampleEn": "It's against the rules.",
+      "examplePt": "É contra as regras.",
+      "ipa": "/əˈɡenst/",
+      "lesson": 3,
+      "pos": "preposição",
+      "pt": "contra"
+    },
+    {
+      "en": "passenger",
+      "exampleEn": "Passengers must wear seat belts.",
+      "examplePt": "Os passageiros devem usar cinto de segurança.",
+      "ipa": "/ˈpæsɪndʒər/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "passageiro(a)"
+    }
+  ]
+}

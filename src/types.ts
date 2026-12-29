@@ -1,0 +1,72 @@
+export interface Example { en: string; pt: string; note?: string }
+export interface Check {
+  prompt: string;
+  options: string[];
+  answer: number;
+  explanation: string;
+  audio?: string;
+}
+export interface Lesson {
+  title: string;
+  focus: string;
+  theory: string[];
+  tip: { title: string; text: string };
+  examples: Example[];
+  checks: Check[];
+}
+export interface VocabItem {
+  en: string;
+  pt: string;
+  ipa: string;
+  pos: string;
+  lesson: number;
+  exampleEn: string;
+  examplePt: string;
+  note?: string;
+  moduleId?: string;
+  section?: 'A1' | 'A2';
+}
+export interface DialogueLine { speaker: string; en: string; pt: string }
+export interface CourseModule {
+  id: string;
+  section: 'A1' | 'A2';
+  number: number;
+  title: string;
+  subtitle: string;
+  goal: string;
+  canDo: string[];
+  icon: string;
+  lessons: Lesson[];
+  vocab: VocabItem[];
+  dialogue: { title: string; setting: string; lines: DialogueLine[] };
+}
+export type ReviewGrade = 'again' | 'hard' | 'good' | 'easy';
+export interface SrsCard {
+  intervalDays: number;
+  ease: number;
+  repetitions: number;
+  lapses: number;
+  dueDate: string;
+  lastReviewedDate: string | null;
+}
+export interface Settings {
+  theme: 'light' | 'dark';
+  voice: 'en-US' | 'en-GB';
+  rate: number;
+  showTranslation: boolean;
+  unlockAll: boolean;
+  dailyGoalXp: number;
+  newCardsPerDay: number;
+}
+export interface Progress {
+  xp: number;
+  completedLessons: string[];
+  completedDialogues: string[];
+  srs: Record<string, SrsCard>;
+  studyDays: string[];
+  xpByDay: Record<string, number>;
+  newCardsDay: string;
+  newCardsCount: number;
+  examBest: Record<string, number>;
+  settings: Settings;
+}

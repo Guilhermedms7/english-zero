@@ -1,0 +1,602 @@
+{
+  "canDo": [
+    "Digo o que quero, preciso, decidi e planejo fazer",
+    "Digo do que gosto e no que sou bom ou boa",
+    "Respondo a perguntas simples de uma entrevista",
+    "Escrevo um e-mail curto e educado para uma vaga"
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "en": "Good morning, Ana. Please sit down. Tell me about yourself.",
+        "pt": "Bom dia, Ana. Por favor, sente-se. Fale um pouco de você.",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "Good morning. I'm from Brazil, and I want to work in a school.",
+        "pt": "Bom dia. Eu sou do Brasil e quero trabalhar em uma escola.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Why do you want this position?",
+        "pt": "Por que você quer esta vaga?",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "I enjoy working with children, and I'm good at organizing projects.",
+        "pt": "Eu gosto de trabalhar com crianças e sou boa em organizar projetos.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "What are your skills?",
+        "pt": "Quais são suas habilidades?",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "I'm organized, responsible and punctual. I also need to improve my English, so I keep practicing every day.",
+        "pt": "Eu sou organizada, responsável e pontual. Também preciso melhorar meu inglês, então continuo praticando todos os dias.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Can you work on weekends?",
+        "pt": "Você pode trabalhar nos fins de semana?",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "Yes, I am available on weekends.",
+        "pt": "Sim, eu estou disponível nos fins de semana.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "When can you start?",
+        "pt": "Quando você pode começar?",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "I can start next Monday. I decided to learn everything about the job.",
+        "pt": "Eu posso começar na próxima segunda-feira. Eu decidi aprender tudo sobre o trabalho.",
+        "speaker": "Ana"
+      },
+      {
+        "en": "Great. Welcome to the team, Ana!",
+        "pt": "Ótimo. Bem-vinda à equipe, Ana!",
+        "speaker": "Ms. Carter"
+      },
+      {
+        "en": "Thank you so much! I hope to do a great job.",
+        "pt": "Muito obrigada! Eu espero fazer um ótimo trabalho.",
+        "speaker": "Ana"
+      }
+    ],
+    "setting": "Ana se candidatou a uma vaga de assistente em uma escola e foi chamada para uma entrevista com a gerente, Ms. Carter.",
+    "title": "A entrevista da Ana"
+  },
+  "goal": "Falar das suas habilidades, dos seus planos de trabalho e escrever um e-mail simples para se candidatar a uma vaga.",
+  "icon": "💼",
+  "id": "m31",
+  "lessons": [
+    {
+      "checks": [
+        {
+          "answer": 1,
+          "explanation": "Depois de want, o segundo verbo vem com to: I want to work.",
+          "options": [
+            "work",
+            "to work",
+            "working"
+          ],
+          "prompt": "Complete: \"I want ___ in a hospital.\""
+        },
+        {
+          "answer": 2,
+          "explanation": "Decide pede to + verbo na forma base: decided to apply. O passado fica só no primeiro verbo.",
+          "options": [
+            "She decided apply for the position.",
+            "She decided to applies for the position.",
+            "She decided to apply for the position."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 0,
+          "audio": "I need to improve my English.",
+          "explanation": "A frase ouvida usa need to + verbo na forma base: I need to improve my English.",
+          "options": [
+            "I need to improve my English.",
+            "I need improve my English.",
+            "I needed to improves my English."
+          ],
+          "prompt": "Ouça e escolha o que você ouviu."
+        },
+        {
+          "answer": 2,
+          "explanation": "Plan também pede to: We plan to start in June.",
+          "options": [
+            "We plan start in June.",
+            "We plan starting in June.",
+            "We plan to start in June."
+          ],
+          "prompt": "Como se diz \"Nós planejamos começar em junho\"?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I want to work in a school.",
+          "pt": "Eu quero trabalhar em uma escola."
+        },
+        {
+          "en": "She needs to improve her English.",
+          "pt": "Ela precisa melhorar o inglês dela."
+        },
+        {
+          "en": "We decided to apply for the job.",
+          "pt": "Nós decidimos nos candidatar ao emprego."
+        },
+        {
+          "en": "He plans to start a training course.",
+          "pt": "Ele planeja começar um curso de capacitação."
+        },
+        {
+          "en": "I hope to get an interview.",
+          "pt": "Eu espero conseguir uma entrevista."
+        },
+        {
+          "en": "Do you want to learn to drive?",
+          "pt": "Você quer aprender a dirigir?"
+        }
+      ],
+      "focus": "want / need / decide / plan / learn / hope + to + verbo",
+      "theory": [
+        "Alguns verbos em inglês pedem um segundo verbo com to no meio: want to work (querer trabalhar), need to study (precisar estudar), decide to apply (decidir se candidatar), plan to travel (planejar viajar), learn to drive (aprender a dirigir) e hope to get the job (esperar conseguir o emprego). O segundo verbo fica sempre na forma base, sem -s e sem -ed: She wants to work here, nunca She wants to works.",
+        "Repare que o to faz o papel do nosso infinitivo: em português dizemos \"quero trabalhar\" e o segundo verbo já vem no infinitivo; em inglês, o to precisa aparecer. Esquecer o to é um erro clássico de brasileiro: diga I want to learn, não I want learn. Na negativa e na pergunta, nada muda no segundo verbo: I don't want to leave. Do you plan to stay?",
+        "Esses verbos são perfeitos para falar de planos de trabalho: I decided to apply for this position. I plan to start in June. I need to improve my English. E para o futuro com esperança: I hope to work with your team."
+      ],
+      "tip": {
+        "text": "Em português, \"preciso ir\" não tem palavra entre os verbos. Em inglês, o to é obrigatório depois de want, need, decide, plan, learn e hope: I need to go. Pense no to como uma ponte que nunca pode faltar.",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "Quero, preciso, decidi: verbo + to"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Enjoy pede o segundo verbo com -ing: enjoy working.",
+          "options": [
+            "working",
+            "to work",
+            "work"
+          ],
+          "prompt": "Complete: \"I enjoy ___ with people.\""
+        },
+        {
+          "answer": 1,
+          "explanation": "Depois da preposição at, o verbo ganha -ing: good at organizing.",
+          "options": [
+            "I'm good at organize projects.",
+            "I'm good at organizing projects.",
+            "I'm good at to organize projects."
+          ],
+          "prompt": "Qual frase está correta?"
+        },
+        {
+          "answer": 2,
+          "audio": "Keep practicing every day.",
+          "explanation": "Keep + -ing significa continuar fazendo: Keep practicing = continue praticando.",
+          "options": [
+            "Pare de praticar todos os dias.",
+            "Comece a praticar amanhã.",
+            "Continue praticando todos os dias."
+          ],
+          "prompt": "Ouça e escolha o significado da frase."
+        },
+        {
+          "answer": 1,
+          "explanation": "Finish pede -ing: finished writing.",
+          "options": [
+            "She finished to write the e-mail.",
+            "She finished writing the e-mail.",
+            "She finished write the e-mail."
+          ],
+          "prompt": "Como se diz \"Ela terminou de escrever o e-mail\"?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I enjoy working with children.",
+          "pt": "Eu gosto de trabalhar com crianças."
+        },
+        {
+          "en": "She finished writing her resume.",
+          "pt": "Ela terminou de escrever o currículo dela."
+        },
+        {
+          "en": "Keep practicing every day.",
+          "pt": "Continue praticando todos os dias."
+        },
+        {
+          "en": "I'm good at solving problems.",
+          "pt": "Eu sou bom/boa em resolver problemas."
+        },
+        {
+          "en": "He is interested in learning English.",
+          "pt": "Ele tem interesse em aprender inglês."
+        },
+        {
+          "en": "Are you good at working in a team?",
+          "pt": "Você é bom/boa em trabalhar em equipe?"
+        }
+      ],
+      "focus": "enjoy / finish / keep + -ing · be good at + -ing",
+      "theory": [
+        "Outros verbos pedem o segundo verbo com -ing: enjoy working with people (gostar de trabalhar com pessoas), finish writing the e-mail (terminar de escrever o e-mail) e keep practicing (continuar praticando). Você já conhece esse padrão com like, love e hate desde o A1; agora ele cresce com enjoy, finish e keep.",
+        "Para falar de habilidades, use be good at + -ing: I'm good at organizing projects (sou bom/boa em organizar projetos). O contrário é be bad at: He's bad at remembering names. E para interesses: I'm interested in learning new things. Depois de preposição (at, in, of, about), o verbo sempre ganha -ing.",
+        "Resumo rápido para não confundir: want, need, decide, plan, learn e hope pedem to; enjoy, finish e keep pedem -ing. Alguns verbos aceitam os dois com sentidos parecidos neste nível, como like e love, que você já usa com -ing e agora também com to."
+      ],
+      "tip": {
+        "text": "Viu uma preposição antes do verbo? Então o verbo ganha -ing: good at organizing, interested in learning, thank you for helping. Essa regra vale sempre e salva você em muitas frases.",
+        "title": "Macete da preposição"
+      },
+      "title": "Gosto de fazer, sou bom em: verbo + -ing"
+    },
+    {
+      "checks": [
+        {
+          "answer": 0,
+          "explanation": "Tell me about yourself é o pedido clássico para você se apresentar na entrevista.",
+          "options": [
+            "Fale um pouco de você.",
+            "Conte uma história engraçada.",
+            "Fale do seu chefe atual."
+          ],
+          "prompt": "Numa entrevista, o que significa \"Tell me about yourself\"?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Dear + sobrenome é a abertura educada padrão de e-mails formais.",
+          "options": [
+            "Hey! What's up?",
+            "Dear Ms. Carter,",
+            "Hi hi hi,"
+          ],
+          "prompt": "Qual abertura é adequada para um e-mail formal?"
+        },
+        {
+          "answer": 0,
+          "audio": "When can you start?",
+          "explanation": "A pergunta foi When can you start? (quando você pode começar?), então a resposta fala da data de início.",
+          "options": [
+            "Yes, I can start next Monday.",
+            "Yes, I am from Brazil.",
+            "Yes, I like coffee."
+          ],
+          "prompt": "Ouça a pergunta e escolha a melhor resposta."
+        },
+        {
+          "answer": 2,
+          "explanation": "Best regards (atenciosamente) é o fechamento formal mais comum e seguro.",
+          "options": [
+            "See you, bye bye!",
+            "Kisses,",
+            "Best regards,"
+          ],
+          "prompt": "Como fechar um e-mail formal de forma educada?"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Tell me about yourself.",
+          "pt": "Fale um pouco de você."
+        },
+        {
+          "en": "I'm organized, responsible and punctual.",
+          "pt": "Eu sou organizado(a), responsável e pontual."
+        },
+        {
+          "en": "I am writing to apply for the position of assistant.",
+          "pt": "Escrevo para me candidatar à vaga de assistente."
+        },
+        {
+          "en": "My resume is attached.",
+          "pt": "Meu currículo está anexado."
+        },
+        {
+          "en": "I can start next week.",
+          "pt": "Eu posso começar na semana que vem."
+        },
+        {
+          "en": "Thank you for your time. Best regards, Ana",
+          "pt": "Obrigada pelo seu tempo. Atenciosamente, Ana"
+        }
+      ],
+      "focus": "perguntas de entrevista · Dear… / I am writing to… / Best regards",
+      "theory": [
+        "Numa entrevista simples, as perguntas mais comuns são: Tell me about yourself (fale de você), Why do you want this job? (por que você quer este emprego?), What are your skills? (quais são suas habilidades?), Can you work on weekends? e When can you start? Responda com frases curtas e verdadeiras: I'm organized and punctual. I'm good at working in a team. I can start next Monday.",
+        "Para se candidatar por e-mail, use uma estrutura simples e educada: comece com Dear Ms. Carter, (prezada Sra. Carter), diga o motivo com I am writing to apply for the position of… (escrevo para me candidatar à vaga de…), fale de você em duas ou três frases, mencione o anexo com My resume is attached e feche com Best regards, seguido do seu nome.",
+        "Evite contrações no e-mail formal (use I am, não I'm) e seja direto: quem lê recebe muitos e-mails. Um e-mail curto, claro e educado passa uma impressão muito melhor do que um texto longo e confuso."
+      ],
+      "tip": {
+        "text": "\"Currículo\" em inglês americano é resume (pronúncia aproximada: RÉ-zu-mei); no inglês britânico, CV. E \"vaga\" é position ou job opening — position e job opening são as opções mais seguras para \"vaga\" neste nível (vacancy também existe em anúncios).",
+        "title": "Cuidado, brasileiro!"
+      },
+      "title": "A entrevista e o e-mail da vaga"
+    }
+  ],
+  "number": 31,
+  "section": "A2",
+  "subtitle": "Habilidades, planos e um e-mail formal simples",
+  "title": "Trabalho e entrevista",
+  "vocab": [
+    {
+      "en": "interview",
+      "exampleEn": "I have an interview tomorrow.",
+      "examplePt": "Eu tenho uma entrevista amanhã.",
+      "ipa": "/ˈɪntərvjuː/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "entrevista"
+    },
+    {
+      "en": "resume",
+      "exampleEn": "My resume is attached.",
+      "examplePt": "Meu currículo está anexado.",
+      "ipa": "/ˈrezəmeɪ/",
+      "lesson": 3,
+      "note": "No inglês britânico, diz-se CV.",
+      "pos": "substantivo",
+      "pt": "currículo"
+    },
+    {
+      "en": "application",
+      "exampleEn": "I sent my application yesterday.",
+      "examplePt": "Eu enviei minha candidatura ontem.",
+      "ipa": "/ˌæpləˈkeɪʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "candidatura; inscrição"
+    },
+    {
+      "en": "apply for",
+      "exampleEn": "I decided to apply for this position.",
+      "examplePt": "Eu decidi me candidatar a esta vaga.",
+      "ipa": "/əˈplaɪ fɔːr/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "candidatar-se a"
+    },
+    {
+      "en": "position",
+      "exampleEn": "She wants the position of assistant.",
+      "examplePt": "Ela quer a vaga de assistente.",
+      "ipa": "/pəˈzɪʃən/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "vaga; cargo"
+    },
+    {
+      "en": "career",
+      "exampleEn": "I want a career in education.",
+      "examplePt": "Eu quero uma carreira na área de educação.",
+      "ipa": "/kəˈrɪr/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "carreira"
+    },
+    {
+      "en": "employer",
+      "exampleEn": "My employer is very fair.",
+      "examplePt": "Meu empregador é muito justo.",
+      "ipa": "/ɪmˈplɔɪər/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "empregador(a)"
+    },
+    {
+      "en": "colleague",
+      "exampleEn": "My colleagues are friendly and helpful.",
+      "examplePt": "Meus colegas de trabalho são simpáticos e prestativos.",
+      "ipa": "/ˈkɑːliːɡ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "colega de trabalho"
+    },
+    {
+      "en": "shift",
+      "exampleEn": "My shift starts at nine in the morning.",
+      "examplePt": "Meu turno começa às nove da manhã.",
+      "ipa": "/ʃɪft/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "turno (de trabalho)"
+    },
+    {
+      "en": "solution",
+      "exampleEn": "I'm good at finding solutions.",
+      "examplePt": "Eu sou bom/boa em encontrar soluções.",
+      "ipa": "/səˈluːʃən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "solução"
+    },
+    {
+      "en": "agenda",
+      "exampleEn": "The agenda for the meeting is ready.",
+      "examplePt": "A pauta da reunião está pronta.",
+      "ipa": "/əˈdʒendə/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "pauta; agenda"
+    },
+    {
+      "en": "salary",
+      "exampleEn": "The salary is good for a first job.",
+      "examplePt": "O salário é bom para um primeiro emprego.",
+      "ipa": "/ˈsæləri/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "salário"
+    },
+    {
+      "en": "part-time",
+      "exampleEn": "I want a part-time job.",
+      "examplePt": "Eu quero um emprego de meio período.",
+      "ipa": "/ˌpɑːrt ˈtaɪm/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "de meio período"
+    },
+    {
+      "en": "full-time",
+      "exampleEn": "She works full-time at a bank.",
+      "examplePt": "Ela trabalha em período integral em um banco.",
+      "ipa": "/ˌfʊl ˈtaɪm/",
+      "lesson": 2,
+      "pos": "adjetivo",
+      "pt": "de período integral"
+    },
+    {
+      "en": "training",
+      "exampleEn": "He plans to start a training course.",
+      "examplePt": "Ele planeja começar um curso de capacitação.",
+      "ipa": "/ˈtreɪnɪŋ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "capacitação; treinamento"
+    },
+    {
+      "en": "certificate",
+      "exampleEn": "I have a certificate in English.",
+      "examplePt": "Eu tenho um certificado de inglês.",
+      "ipa": "/sərˈtɪfɪkət/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "certificado"
+    },
+    {
+      "en": "communication",
+      "exampleEn": "Communication is an important skill.",
+      "examplePt": "Comunicação é uma habilidade importante.",
+      "ipa": "/kəˌmjuːnəˈkeɪʃən/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "comunicação"
+    },
+    {
+      "en": "skill",
+      "exampleEn": "What are your skills?",
+      "examplePt": "Quais são suas habilidades?",
+      "ipa": "/skɪl/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "habilidade"
+    },
+    {
+      "en": "organized",
+      "exampleEn": "I'm organized and responsible.",
+      "examplePt": "Eu sou organizado(a) e responsável.",
+      "ipa": "/ˈɔːrɡənaɪzd/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "organizado(a)"
+    },
+    {
+      "en": "responsible",
+      "exampleEn": "She is a responsible employee.",
+      "examplePt": "Ela é uma funcionária responsável.",
+      "ipa": "/rɪˈspɑːnsəbəl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "responsável"
+    },
+    {
+      "en": "creative",
+      "exampleEn": "He is creative and punctual.",
+      "examplePt": "Ele é criativo e pontual.",
+      "ipa": "/kriˈeɪtɪv/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "criativo(a)"
+    },
+    {
+      "en": "punctual",
+      "exampleEn": "Please be punctual for the interview.",
+      "examplePt": "Por favor, seja pontual para a entrevista.",
+      "ipa": "/ˈpʌŋktʃuəl/",
+      "lesson": 3,
+      "pos": "adjetivo",
+      "pt": "pontual"
+    },
+    {
+      "en": "promotion",
+      "exampleEn": "She hopes to get a promotion next year.",
+      "examplePt": "Ela espera conseguir uma promoção no ano que vem.",
+      "ipa": "/prəˈmoʊʃən/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "promoção (no trabalho)"
+    },
+    {
+      "en": "improve",
+      "exampleEn": "I need to improve my English.",
+      "examplePt": "Eu preciso melhorar meu inglês.",
+      "ipa": "/ɪmˈpruːv/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "melhorar"
+    },
+    {
+      "en": "achieve",
+      "exampleEn": "I want to achieve my goals.",
+      "examplePt": "Eu quero alcançar meus objetivos.",
+      "ipa": "/əˈtʃiːv/",
+      "lesson": 1,
+      "pos": "verbo",
+      "pt": "alcançar; conquistar"
+    },
+    {
+      "en": "challenge",
+      "exampleEn": "Learning English is a fun challenge.",
+      "examplePt": "Aprender inglês é um desafio divertido.",
+      "ipa": "/ˈtʃælɪndʒ/",
+      "lesson": 1,
+      "pos": "substantivo",
+      "pt": "desafio"
+    },
+    {
+      "en": "opportunity",
+      "exampleEn": "This job is a great opportunity.",
+      "examplePt": "Este emprego é uma ótima oportunidade.",
+      "ipa": "/ˌɑːpərˈtuːnəti/",
+      "lesson": 2,
+      "pos": "substantivo",
+      "pt": "oportunidade"
+    },
+    {
+      "en": "attach",
+      "exampleEn": "Please attach your resume.",
+      "examplePt": "Por favor, anexe seu currículo.",
+      "ipa": "/əˈtætʃ/",
+      "lesson": 3,
+      "pos": "verbo",
+      "pt": "anexar"
+    },
+    {
+      "en": "attachment",
+      "exampleEn": "The attachment is my certificate.",
+      "examplePt": "O anexo é meu certificado.",
+      "ipa": "/əˈtætʃmənt/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "anexo"
+    },
+    {
+      "en": "overtime",
+      "exampleEn": "I sometimes work overtime on Fridays.",
+      "examplePt": "Eu às vezes faço hora extra nas sextas-feiras.",
+      "ipa": "/ˈoʊvərtaɪm/",
+      "lesson": 3,
+      "pos": "substantivo",
+      "pt": "hora extra"
+    }
+  ]
+}
