@@ -58,7 +58,7 @@ export default function SectionPage() {
   const anyMatch = groups.some((g) => g.mods.length > 0);
 
   // Zigue-zague do mapa (px): vai e volta, também no celular.
-  const ZIG = [0, 52, 80, 52, 0, -52, -80, -52];
+  const ZIG = [0, 72, 122, 72, 0, -72, -122, -72];
 
   const renderBalloon = (mod: ModuleMeta) => {
     const index = MODULE_META.indexOf(mod);
@@ -129,27 +129,41 @@ export default function SectionPage() {
     const isCurrent = nextInSection?.moduleId === mod.id;
     const selected = selectedId === mod.id;
     const offset = ZIG[posInGroup % ZIG.length];
+    const labelFirst = offset > 0;
+    const label = (
+      <span className={`w-[7.25rem] shrink-0 rounded-2xl bg-white/75 px-3 py-2 backdrop-blur-sm dark:bg-ink-900/75 sm:w-40 ${labelFirst ? 'text-right' : 'text-left'}`}>
+        <span className="block text-[11px] font-black uppercase tracking-widest text-ink-400">{moduleLabel(mod)}</span>
+        <span className={`block text-sm font-extrabold leading-snug ${unlocked ? 'text-ink-700 dark:text-ink-100' : 'text-ink-400'}`}>{mod.title}</span>
+      </span>
+    );
     return (
-      <div key={mod.id} className="flex flex-col items-center">
-        <div className="flex flex-col items-center transition-transform" style={{ transform: `translateX(${offset}px)` }}>
-          {isCurrent && !selected && (
-            <span className="bounce-soft z-10 -mb-2 rounded-2xl border-2 border-ink-200 bg-white px-3 py-1.5 text-xs font-black uppercase tracking-widest text-grape-600 shadow-card dark:border-ink-700 dark:bg-ink-900 dark:text-grape-300">
-              Começar
-            </span>
-          )}
-          <button
-            type="button"
-            aria-expanded={selected}
-            aria-label={`${moduleLabel(mod)}: ${mod.title}${done ? ' (concluído)' : !unlocked ? ' (bloqueado)' : isCurrent ? ' (você está aqui)' : ''}`}
-            onClick={() => setSelectedId(selected ? null : mod.id)}
-            className={`node h-20 w-20 text-4xl ${done || isCurrent || unlocked ? `node-done ${colors.node}` : 'node-locked'} ${isCurrent ? 'node-current ring-4 ring-white dark:ring-ink-950' : ''} ${unlocked && !done && !isCurrent ? 'opacity-85' : ''}`}
-          >
-            {done ? <Check size={38} strokeWidth={3.5} /> : !unlocked ? <Lock size={32} /> : isCurrent ? <Star size={36} fill="currentColor" /> : <span aria-hidden>{mod.icon}</span>}
-          </button>
-          <span className="mt-2 max-w-[11rem] text-center">
-            <span className="block text-[11px] font-black uppercase tracking-widest text-ink-400">{moduleLabel(mod)}</span>
-            <span className={`block text-sm font-extrabold leading-snug ${unlocked ? 'text-ink-700 dark:text-ink-100' : 'text-ink-400'}`}>{mod.title}</span>
-          </span>
+      <div key={mod.id} className="flex w-full flex-col items-center">
+        <div className="flex items-center gap-3 transition-transform sm:gap-4" style={{ transform: `translateX(calc(${offset}px * var(--zig-scale)))` }}>
+          {labelFirst && label}
+          <div className="flex shrink-0 flex-col items-center">
+            {isCurrent && !selected && (
+              <span className="bounce-soft z-10 -mb-2 rounded-2xl border-2 border-ink-200 bg-white px-3 py-1.5 text-xs font-black uppercase tracking-widest text-grape-600 shadow-card dark:border-ink-700 dark:bg-ink-900 dark:text-grape-300">
+                Começar
+              </span>
+            )}
+            <button
+              type="button"
+              aria-expanded={selected}
+              aria-label={`${moduleLabel(mod)}: ${mod.title}${done ? ' (concluído)' : !unlocked ? ' (bloqueado)' : isCurrent ? ' (você está aqui)' : ''}`}
+              onClick={() => setSelectedId(selected ? null : mod.id)}
+              className={`node h-[5.5rem] w-[5.5rem] text-[2.6rem] ${done || isCurrent || unlocked ? `node-done ${colors.node}` : 'node-locked'} ${isCurrent ? 'node-current ring-4 ring-white dark:ring-ink-950' : ''} ${unlocked && !done && !isCurrent ? 'opacity-90' : ''}`}
+            >
+              {done ? <Check size={42} strokeWidth={3.5} /> : isCurrent ? <Star size={40} fill="currentColor" /> : (
+                <span aria-hidden className={!unlocked ? 'opacity-55 grayscale' : undefined}>{mod.icon}</span>
+              )}
+              {!unlocked && (
+                <span className="absolute -bottom-1 -right-1 flex h-8 w-8 items-center justify-center rounded-full border-[3px] border-[#f1f0fb] bg-ink-500 text-white dark:border-ink-950 dark:bg-ink-700" aria-hidden>
+                  <Lock size={14} strokeWidth={3} />
+                </span>
+              )}
+            </button>
+          </div>
+          {!labelFirst && label}
         </div>
         {selected && renderBalloon(mod)}
       </div>
@@ -157,7 +171,12 @@ export default function SectionPage() {
   };
 
   return (
-    <div className="mx-auto max-w-md px-4 pb-28">
+    <div className="relative mx-auto max-w-xl px-4 pb-28">
+      {/* Decoração discreta das laterais no desktop */}
+      <span className="pointer-events-none absolute -left-52 top-72 hidden select-none text-6xl opacity-[0.13] xl:block floaty" aria-hidden>🎧</span>
+      <span className="pointer-events-none absolute -right-52 top-[34rem] hidden select-none text-6xl opacity-[0.13] xl:block floaty" aria-hidden>💬</span>
+      <span className="pointer-events-none absolute -left-48 top-[58rem] hidden select-none text-6xl opacity-[0.13] xl:block floaty" aria-hidden>📚</span>
+      <span className="pointer-events-none absolute -right-48 top-[82rem] hidden select-none text-6xl opacity-[0.13] xl:block floaty" aria-hidden>⭐</span>
       <div className="flex items-center justify-between gap-3">
         <Link to="/" className="inline-flex items-center gap-1 text-sm font-extrabold text-ink-500 hover:text-grape-600">
           <ArrowLeft size={17} strokeWidth={3} /> Todas as seções
@@ -248,7 +267,7 @@ export default function SectionPage() {
         return (
           <section key={group.id} className="mt-8">
             <button type="button"
-              className="flex w-full items-center justify-between gap-4 rounded-full border-2 border-b-4 border-ink-200 bg-white px-5 py-3.5 text-left transition active:translate-y-0.5 dark:border-ink-700 dark:bg-ink-900"
+              className="sticky top-[4.5rem] z-30 flex w-full items-center justify-between gap-4 rounded-full border-2 border-b-4 border-ink-200 bg-white px-5 py-3.5 text-left shadow-card transition active:translate-y-0.5 dark:border-ink-700 dark:bg-ink-900"
               onClick={() => setOpenGroups((prev) => ({ ...prev, [group.id]: !prev[group.id] }))}
               aria-expanded={open}>
               <h2 className="font-display text-lg font-black">{group.title}</h2>
@@ -258,9 +277,9 @@ export default function SectionPage() {
               </span>
             </button>
             {open && (
-              <div className="relative py-10">
-                <div className="absolute bottom-14 left-1/2 top-14 -translate-x-1/2 border-l-4 border-dashed border-ink-300/70 dark:border-ink-700" aria-hidden />
-                <div className="relative flex flex-col items-center gap-9">
+              <div className="relative py-8">
+                <div className="absolute bottom-14 left-1/2 top-14 -translate-x-1/2 border-l-4 border-dashed border-ink-300/50 dark:border-ink-700/70" aria-hidden />
+                <div className="relative flex flex-col items-center gap-6">
                   {group.mods.map((mod, i) => renderNode(mod, i))}
                 </div>
               </div>
