@@ -5,6 +5,7 @@ import {
   MoreHorizontal, Settings, Trophy, Type, Volume2, X, Zap ,
 } from 'lucide-react';
 import TrailPage from './pages/TrailPage';
+import LogoMark from './components/LogoMark';
 import SectionPage from './pages/SectionPage';
 import { useProgress } from './context/ProgressContext';
 import { buildQueue, streakDays, todayISO } from './lib/core';
@@ -91,7 +92,7 @@ export default function App() {
     return (
       <NavLink key={to} to={to} end={to === '/'} aria-current={active ? 'page' : undefined}
         className={`ez-nav-item ${active ? 'ez-nav-active' : ''}`}>
-        <Icon size={19} aria-hidden /> {label}
+        <Icon size={19} strokeWidth={1.6} aria-hidden /> {label}
         {to === '/flashcards' && dueCount > 0 && (
           <span className="ez-nav-badge" aria-label={`${dueCount} cartões para revisar`}>{dueCount}</span>
         )}
@@ -106,7 +107,7 @@ export default function App() {
           {/* Sidebar desktop */}
           <aside className="ez-sidebar fixed inset-y-0 left-0 z-40 hidden w-[260px] flex-col md:flex">
             <Link to="/" className="flex items-center gap-3 px-5 pb-2 pt-6" aria-label="english-zero — início">
-              <span className="ez-logo" aria-hidden>e0</span>
+              <LogoMark />
               <span className="text-lg font-semibold tracking-tight text-[var(--ez-text)]">
                 english-<span className="text-[var(--ez-accent)]">zero</span>
               </span>
@@ -126,17 +127,17 @@ export default function App() {
           <header className="ez-topbar sticky top-0 z-40 md:ml-[260px]">
             <div className="mx-auto flex h-14 max-w-[1200px] items-center gap-4 px-4 sm:px-6">
               <Link to="/" className="flex items-center gap-2.5 md:hidden" aria-label="english-zero — início">
-                <span className="ez-logo" aria-hidden>e0</span>
+                <LogoMark />
                 <span className="font-semibold tracking-tight text-[var(--ez-text)]">english-zero</span>
               </Link>
               <p className="hidden text-[15px] font-semibold text-[var(--ez-text)] md:block">{pageTitle}</p>
               <div className="ml-auto flex items-center gap-2 text-sm tabular-nums text-[var(--ez-muted)]"
                 aria-label={`Ofensiva de ${streak} dias, ${progress.xp} XP, meta de hoje ${todayXp} de ${progress.settings.dailyGoalXp} XP`}>
                 <span className="ez-pill ez-pill-streak" title="Ofensiva (dias seguidos)">
-                  <Flame size={15} className="text-orange-400" aria-hidden /> {streak} {streak === 1 ? 'dia' : 'dias'}
+                  <Flame size={15} strokeWidth={1.7} className="text-orange-300" aria-hidden /> {streak} {streak === 1 ? 'dia' : 'dias'}
                 </span>
                 <span className="ez-pill" title="XP total">
-                  <Zap size={15} className="text-amber-400" aria-hidden /> {progress.xp} XP
+                  <Zap size={15} strokeWidth={1.7} className="text-amber-300" aria-hidden /> {progress.xp} XP
                 </span>
                 <span className="ez-pill" title="Meta diária">
                   <span className="h-2 w-2 rounded-full bg-[var(--ez-accent)]" aria-hidden />
@@ -183,8 +184,8 @@ export default function App() {
               <div role="menu" aria-label="Mais destinos" className="ez-card mx-3 mb-2 grid grid-cols-3 gap-1 p-2">
                 {NAV.filter((i) => !MOBILE_MAIN.includes(i.to)).map(({ to, label, icon: Icon }) => (
                   <NavLink key={to} to={to} role="menuitem"
-                    className={`flex flex-col items-center gap-1 rounded-xl px-2 py-3 text-sm ${isActive(to) ? 'font-semibold text-[var(--ez-accent)]' : 'text-[var(--ez-muted)]'}`}>
-                    <Icon size={20} aria-hidden /> {label}
+                    className={`flex flex-col items-center gap-1 rounded-xl px-2 py-3 text-sm ${isActive(to) ? 'font-semibold text-[var(--ez-accent-light)]' : 'text-[var(--ez-muted)]'}`}>
+                    <Icon size={20} strokeWidth={1.6} aria-hidden /> {label}
                   </NavLink>
                 ))}
               </div>
@@ -194,15 +195,15 @@ export default function App() {
                 const active = isActive(to, to === '/');
                 return (
                   <NavLink key={to} to={to} end={to === '/'} aria-current={active ? 'page' : undefined}
-                    className={`flex flex-col items-center gap-1 py-2.5 text-xs ${active ? 'font-semibold text-[var(--ez-accent)]' : 'text-[var(--ez-muted)]'}`}>
-                    <Icon size={21} aria-hidden /> {label}
+                    className={`flex flex-col items-center gap-1 py-2.5 text-xs ${active ? 'font-semibold text-[var(--ez-accent-light)]' : 'text-[var(--ez-muted)]'}`}>
+                    <Icon size={21} strokeWidth={1.6} aria-hidden /> {label}
                   </NavLink>
                 );
               })}
               <button type="button" aria-expanded={moreOpen} aria-haspopup="menu"
                 onClick={() => setMoreOpen(!moreOpen)}
                 className="flex flex-col items-center gap-1 py-2.5 text-xs text-[var(--ez-muted)]">
-                {moreOpen ? <X size={21} aria-hidden /> : <MoreHorizontal size={21} aria-hidden />} Mais
+                {moreOpen ? <X size={21} strokeWidth={1.6} aria-hidden /> : <MoreHorizontal size={21} strokeWidth={1.6} aria-hidden />} Mais
               </button>
             </div>
           </nav>
