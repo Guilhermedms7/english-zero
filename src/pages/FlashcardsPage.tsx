@@ -66,7 +66,7 @@ export default function FlashcardsPage() {
           </button>
         ))}
         <button type="button" onClick={() => { setPracticeAll(!practiceAll); setPos(0); setSessionKey(sessionKey + 1); }}
-          className={`chip px-4 py-2 text-sm ${practiceAll ? 'bg-grape-600 text-white shadow-[0_3px_0_0_#312e81]' : 'bg-ink-100 dark:bg-ink-800'}`}>
+          className={`chip px-4 py-2 text-sm ${practiceAll ? 'bg-grape-600 hover:bg-grape-500 text-white shadow-[0_3px_0_0_#312e81]' : 'bg-ink-100 dark:bg-ink-800'}`}>
           Praticar tudo ({unlocked.length})
         </button>
       </div>

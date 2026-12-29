@@ -30,7 +30,7 @@ export function VocabPage() {
         </label>
         {(['all', 'A1', 'A2', 'B1', 'B2'] as const).map((s) => (
           <button key={s} type="button" onClick={() => setSection(s)}
-            className={`chip px-5 py-3 text-sm transition ${section === s ? 'bg-grape-500 text-white shadow-[0_3px_0_0_#3730a3]' : 'bg-ink-100 text-ink-600 hover:bg-grape-100 hover:text-grape-700 dark:bg-ink-800 dark:text-ink-200 dark:hover:bg-grape-700/30 dark:hover:text-grape-200'}`}>
+            className={`chip px-5 py-3 text-sm transition ${section === s ? 'bg-grape-600 hover:bg-grape-500 text-white shadow-[0_3px_0_0_#3730a3]' : 'bg-ink-100 text-ink-600 hover:bg-grape-100 hover:text-grape-700 dark:bg-ink-800 dark:text-ink-200 dark:hover:bg-grape-700/30 dark:hover:text-grape-200'}`}>
             {s === 'all' ? 'Tudo' : s}
           </button>
         ))}
