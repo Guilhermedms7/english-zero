@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowLeft, Download, Moon, Sun, Trash2, Upload } from 'lucide-react';
 import { useProgress } from '../context/ProgressContext';
 import { speak } from '../services/speech';
-import type { Progress } from '../types';
+import { normalizeProgress } from '../lib/progress';
 
 export default function SettingsPage() {
   const { progress, setSettings, resetAll, importProgress } = useProgress();
@@ -23,8 +23,8 @@ export default function SettingsPage() {
 
   const importBackup = async (file: File) => {
     try {
-      const data = JSON.parse(await file.text()) as Progress;
-      if (!data || typeof data.xp !== 'number' || !Array.isArray(data.completedLessons)) throw new Error('formato');
+      const data = normalizeProgress(JSON.parse(await file.text()));
+      if (!data) throw new Error('formato');
       importProgress(data);
       setMsg('Backup importado! Seu progresso foi restaurado.');
     } catch {

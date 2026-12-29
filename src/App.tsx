@@ -1,5 +1,6 @@
+import { useState } from 'react';
 import { NavLink, Route, Routes, useLocation } from 'react-router-dom';
-import { BookOpenText, Home, Layers, Settings, Trophy, Type } from 'lucide-react';
+import { AudioLines, BookOpenText, Ellipsis, Home, Layers, Settings, Trophy, Type } from 'lucide-react';
 import TrailPage from './pages/TrailPage';
 import SectionPage from './pages/SectionPage';
 import LessonPage from './pages/LessonPage';
@@ -19,12 +20,17 @@ const NAV = [
   { to: '/flashcards', label: 'Flashcards', icon: Layers },
   { to: '/vocabulario', label: 'Vocabulário', icon: BookOpenText },
   { to: '/gramatica', label: 'Gramática', icon: BookOpenText },
+  { to: '/sons', label: 'Sons', icon: AudioLines },
   { to: '/simulado', label: 'Simulados', icon: Trophy },
   { to: '/configuracoes', label: 'Config.', icon: Settings },
 ];
 
+const MOBILE_MAIN = NAV.slice(0, 4);
+const MOBILE_MORE = NAV.slice(4);
+
 export default function App() {
   const { progress } = useProgress();
+  const [moreOpen, setMoreOpen] = useState(false);
   const { pathname } = useLocation();
   const onTrail = pathname === '/' || pathname.startsWith('/trilha/');
   return (
@@ -65,14 +71,31 @@ export default function App() {
         </Routes>
       </main>
 
-      <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-ink-100 bg-white/95 backdrop-blur dark:border-ink-800 dark:bg-ink-900/95 md:hidden">
+      {moreOpen && (
+        <div className="fixed inset-x-0 bottom-[68px] z-40 border-t border-ink-100 bg-white/95 backdrop-blur dark:border-ink-800 dark:bg-ink-900/95 md:hidden">
+          <div className="grid grid-cols-4">
+            {MOBILE_MORE.map(({ to, label, icon: Icon }) => (
+              <NavLink key={to} to={to} onClick={() => setMoreOpen(false)}
+                className={({ isActive }) => `flex flex-col items-center gap-1 py-3 text-[11px] font-bold ${isActive ? 'text-coral-500' : 'text-ink-400'}`}>
+                <Icon size={20} /> {label}
+              </NavLink>
+            ))}
+          </div>
+        </div>
+      )}
+      <nav aria-label="Navegação principal" className="fixed inset-x-0 bottom-0 z-40 border-t border-ink-100 bg-white/95 backdrop-blur dark:border-ink-800 dark:bg-ink-900/95 md:hidden">
         <div className="grid grid-cols-5">
-          {NAV.slice(0, 5).map(({ to, label, icon: Icon }) => (
-            <NavLink key={to} to={to} end={to === '/'}
+          {MOBILE_MAIN.map(({ to, label, icon: Icon }) => (
+            <NavLink key={to} to={to} end={to === '/'} onClick={() => setMoreOpen(false)}
               className={({ isActive }) => `flex flex-col items-center gap-1 py-3 text-[11px] font-bold ${(to === '/' ? onTrail : isActive) ? 'text-coral-500' : 'text-ink-400'}`}>
               <Icon size={20} /> {label}
             </NavLink>
           ))}
+          <button type="button" aria-expanded={moreOpen} aria-label="Mais destinos"
+            onClick={() => setMoreOpen((v) => !v)}
+            className={`flex flex-col items-center gap-1 py-3 text-[11px] font-bold ${moreOpen || MOBILE_MORE.some(({ to }) => pathname === to) ? 'text-coral-500' : 'text-ink-400'}`}>
+            <Ellipsis size={20} /> Mais
+          </button>
         </div>
       </nav>
     </div>
