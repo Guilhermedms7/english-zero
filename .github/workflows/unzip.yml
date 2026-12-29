@@ -1,0 +1,21 @@
+name: extract-project
+on:
+  push:
+    branches: [feat/b1-b2]
+    paths: [english-zero.zip]
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract project
+        run: |
+          unzip -o english-zero.zip
+          rm english-zero.zip .github/workflows/unzip.yml .github/workflows/ci.yml docs/mapa-a1-a2.md
+          git config user.name "Guilherme Damasceno Oliveira"
+          git config user.email "168147841+Guilhermedms7@users.noreply.github.com"
+          git add -A
+          git commit -m "feat: A1+A2 melhorado e seções B1/B2 (80 módulos)"
+          git push
