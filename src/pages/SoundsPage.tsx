@@ -1,10 +1,11 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Ear } from 'lucide-react';
 import { SOUND_GROUPS } from '../data/alphabet';
 import { AudioBtn, ChoiceExercise } from '../components/ui';
 import { shuffle } from '../lib/core';
 import { useProgress } from '../context/ProgressContext';
+import { preloadAudio } from '../services/speech';
 
 export default function SoundsPage() {
   const { addXp } = useProgress();
@@ -15,6 +16,9 @@ export default function SoundsPage() {
     const heard = Math.random() < 0.5 ? pair.a : pair.b;
     return { group, pair, heard, options: shuffle([pair.a, pair.b]) };
   }, [quizKey]);
+
+  // O par do quiz é o áudio mais clicado da página: pré-carrega os dois.
+  useEffect(() => { preloadAudio([quiz.pair.a, quiz.pair.b]); }, [quiz]);
 
   return (
     <div className="mx-auto max-w-5xl px-4 pb-24 pt-6">

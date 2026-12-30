@@ -52,19 +52,66 @@ function loadShard(text: string): Promise<Record<string, string>> {
 let current: HTMLAudioElement | null = null;
 let generation = 0;
 
+/**
+ * O manifesto guarda caminho relativo ("audio/<hash>.mp3"). Sem a barra
+ * inicial, em rota aninhada (/licao/m01/1, /leitura/x) o navegador busca
+ * /licao/m01/audio/... — 404, espera e queda para o TTS. Absolutiza aqui.
+ */
+function absoluteUrl(url: string): string {
+  return url.startsWith('/') || url.startsWith('http') ? url : `/${url}`;
+}
+
+/**
+ * Elementos já criados/pré-carregados por URL: reaproveitar evita nova
+ * busca+decodificação a cada clique (o nome do arquivo é hash do
+ * conteúdo e o _headers manda cache imutável, então nunca fica velho).
+ */
+const audioCache = new Map<string, HTMLAudioElement>();
+function getAudio(url: string): HTMLAudioElement {
+  let audio = audioCache.get(url);
+  if (!audio) {
+    audio = new Audio(url);
+    audio.preload = 'auto';
+    audioCache.set(url, audio);
+  }
+  return audio;
+}
+
+/**
+ * Pré-carrega os MP3 dos textos (manifesto + arquivo) em segundo plano,
+ * para o clique tocar na hora. Sem isso, o primeiro clique numa letra
+ * espera baixar o shard do manifesto (as 26 letras estão espalhadas
+ * pelos 8 shards) e só depois busca o MP3 — a "demora às vezes".
+ * Texto sem MP3 é ignorado; repetir a chamada não refaz nada.
+ */
+export function preloadAudio(texts: string[]): void {
+  for (const raw of texts) {
+    const text = raw.trim();
+    if (!text) continue;
+    void loadShard(text).then((files) => {
+      const url = files[text];
+      if (url) getAudio(absoluteUrl(url)).load();
+    });
+  }
+}
+
 async function playMp3(text: string, opts: SpeakOpts, gen: number): Promise<boolean> {
   const files = await loadShard(text);
   if (gen !== generation) return true; // cancelado: não cair para TTS
-  const url = files[text];
-  if (!url) return false;
+  const file = files[text];
+  if (!file) return false;
+  const url = absoluteUrl(file);
   return new Promise<boolean>((resolve) => {
-    const audio = new Audio(url);
+    const audio = getAudio(url);
     current = audio;
+    try { audio.currentTime = 0; } catch { /* ainda sem metadados: toca do início mesmo assim */ }
     audio.playbackRate = (opts.rate ?? 1) * (opts.slow ? 0.7 : 1);
     let settled = false;
     const done = (ok: boolean) => { if (!settled) { settled = true; resolve(ok); } };
     audio.onended = () => done(true);
-    audio.onerror = () => done(false);
+    // Erro (rede/404): descarta o elemento para a próxima tentativa
+    // buscar de novo, em vez de reaproveitar um áudio quebrado.
+    audio.onerror = () => { audioCache.delete(url); done(false); };
     audio.play().catch(() => done(false));
     // Cancelamento (stopSpeaking/outra fala) pausa o áudio sem disparar
     // ended; observa a geração para a sequência não ficar pendurada.

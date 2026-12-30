@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowLeft, SpellCheck } from 'lucide-react';
 import { ALPHABET } from '../data/alphabet';
 import { AudioBtn, ChoiceExercise } from '../components/ui';
-import { speak, speakSequence, stopSpeaking } from '../services/speech';
+import { preloadAudio, speak, speakSequence, stopSpeaking } from '../services/speech';
 import { useProgress } from '../context/ProgressContext';
 import { shuffle } from '../lib/core';
 
@@ -25,6 +25,25 @@ export default function AlphabetPage() {
   const [quizKey, setQuizKey] = useState(0);
 
   useEffect(() => stopSpeaking, []);
+
+  // Pré-carrega as 26 letras em segundo plano (são MP3 de 5–8 KB): sem
+  // isso, o primeiro clique em cada shard do manifesto espera o
+  // download antes de sair som. A palavra de exemplo da letra
+  // selecionada entra junto, uma de cada vez.
+  useEffect(() => {
+    const letters = ALPHABET.map((l) => l.letter);
+    const w = window as Window & {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+    if (w.requestIdleCallback) {
+      const id = w.requestIdleCallback(() => preloadAudio(letters), { timeout: 1500 });
+      return () => w.cancelIdleCallback?.(id);
+    }
+    const id = window.setTimeout(() => preloadAudio(letters), 300);
+    return () => window.clearTimeout(id);
+  }, []);
+  useEffect(() => { preloadAudio([selected.example]); }, [selected]);
 
   const sayLetter = (letter: string) =>
     speak(letter, { voice: progress.settings.voice, rate: 0.85 });

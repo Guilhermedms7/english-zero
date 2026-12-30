@@ -1,0 +1,9 @@
+# Cloudflare Pages: arquivos com hash no nome nunca mudam de conteúdo
+# (MP3 é audio/<hash>.mp3; JS/CSS do Vite levam hash no build), então
+# podem ficar em cache para sempre. Sem isso, cada clique num áudio
+# podia revalidar no servidor antes de tocar — a demora intermitente.
+/audio/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
