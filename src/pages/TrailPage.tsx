@@ -31,7 +31,7 @@ export default function TrailPage() {
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
         {/* ── Coluna principal ─────────────────────────────── */}
         <div className="min-w-0">
-          <section aria-label="Continuar estudando" className="ez-card ez-hero p-6 sm:p-8">
+          <section aria-label="Continuar estudando" className="ez-card ez-hero p-5 sm:p-8">
             <p className="ez-seal tracking-[0.14em]">Do zero ao B2 · teoria em português</p>
             <h1 className="mt-4 text-4xl font-bold tracking-tight text-[var(--ez-text)]">english-zero</h1>
             <p className="mt-2.5 max-w-xl leading-relaxed text-[var(--ez-muted)]">
@@ -41,7 +41,7 @@ export default function TrailPage() {
 
             <div className="mt-8">
               <div className="flex items-baseline justify-between gap-4 text-sm">
-                <span className="text-[var(--ez-muted)]">Progresso geral do curso</span>
+                <span className="min-w-0 text-[var(--ez-muted)]">Progresso geral do curso</span>
                 <span className="shrink-0 tabular-nums text-[var(--ez-muted)]">
                   {lessonsDone} / {STATS.lessons} lições concluídas
                 </span>
@@ -99,7 +99,7 @@ export default function TrailPage() {
 
                 if (locked) {
                   return (
-                    <article key={s.id} className="ez-card flex items-center justify-between gap-4 px-6 py-5 opacity-70">
+                    <article key={s.id} className="ez-card flex items-center justify-between gap-3 px-5 py-5 opacity-70 sm:gap-4 sm:px-6">
                       <div className="min-w-0">
                         <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
                           <span className="ez-section-label">Seção {s.num} · {s.id}</span>
@@ -120,7 +120,7 @@ export default function TrailPage() {
                 }
 
                 return (
-                  <article key={s.id} className="ez-card p-6">
+                  <article key={s.id} className="ez-card p-5 sm:p-6">
                     <div className="flex items-start justify-between gap-4">
                       <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
                         <span className="ez-section-label">Seção {s.num} · {s.id}</span>
@@ -172,7 +172,7 @@ export default function TrailPage() {
         <aside className="flex min-w-0 flex-col gap-6 lg:sticky lg:top-20">
           <QuickReview />
 
-          <section aria-label="Outras ferramentas" className="ez-card p-6">
+          <section aria-label="Outras ferramentas" className="ez-card p-5 sm:p-6">
             <h2 className="text-base font-semibold text-[var(--ez-text)]">Atalhos de prática</h2>
             <ul className="mt-2 flex flex-col text-sm">
               {[
@@ -248,7 +248,7 @@ function QuickReview() {
   };
 
   return (
-    <section aria-label="Revisão rápida" className="ez-card p-6">
+    <section aria-label="Revisão rápida" className="ez-card p-5 sm:p-6">
       <div className="flex items-center justify-between gap-3">
         <h2 className="text-base font-semibold text-[var(--ez-text)]">Revisão rápida</h2>
         <Link to="/flashcards" className="ez-link inline-flex items-center gap-1 text-sm">
