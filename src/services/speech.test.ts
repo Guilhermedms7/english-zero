@@ -1,14 +1,18 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { speak, speakSequence, spokenText, stopSpeaking } from './speech';
+import { preloadAudio, speak, speakSequence, spokenText, stopSpeaking } from './speech';
 
 class FakeAudio {
   static instances: FakeAudio[] = [];
   playbackRate = 1;
   paused = false;
+  preload = '';
+  currentTime = 0;
+  plays = 0;
+  load() { /* pré-carregamento simulado */ }
   onended: (() => void) | null = null;
   onerror: (() => void) | null = null;
   constructor(public src: string) { FakeAudio.instances.push(this); }
-  play() { return Promise.resolve(); }
+  play() { this.plays++; return Promise.resolve(); }
   pause() { this.paused = true; }
 }
 
@@ -27,7 +31,7 @@ describe('speak', () => {
     speak("I'm Ana.", { slow: true });
     await vi.waitFor(() => expect(FakeAudio.instances).toHaveLength(1));
 
-    expect(FakeAudio.instances[0].src).toMatch(/audio\/.+\.mp3/);
+    expect(FakeAudio.instances[0].src).toMatch(/^\/audio\/.+\.mp3$/);
     expect(FakeAudio.instances[0].playbackRate).toBeCloseTo(0.7);
     expect(tts).not.toHaveBeenCalled();
   });
@@ -59,10 +63,12 @@ describe('speakSequence', () => {
     FakeAudio.instances[0].onended?.();
     await vi.waitFor(() => expect(FakeAudio.instances).toHaveLength(2));
     FakeAudio.instances[1].onended?.();
-    await vi.waitFor(() => expect(FakeAudio.instances).toHaveLength(3));
-    FakeAudio.instances[2].onended?.();
+    // O segundo A reaproveita o elemento pré-carregado do primeiro.
+    await vi.waitFor(() => expect(FakeAudio.instances[0].plays).toBe(2));
+    expect(FakeAudio.instances).toHaveLength(2);
+    FakeAudio.instances[0].onended?.();
 
-    for (const a of FakeAudio.instances) expect(a.src).toMatch(/audio\/.+\.mp3/);
+    for (const a of FakeAudio.instances) expect(a.src).toMatch(/^\/audio\/.+\.mp3$/);
     expect(tts).not.toHaveBeenCalled();
   });
 });
@@ -73,5 +79,27 @@ describe('spokenText', () => {
     expect(spokenText("Ana's book is here, Ana!")).toBe("Anna's book is here, Anna!");
     expect(spokenText('I ate a banana and an apple.')).toBe('I ate a banana and an apple.');
     expect(spokenText('Tom, Maya and Ms. Carter are here.')).toBe('Tom, Maya and Ms. Carter are here.');
+  });
+});
+
+describe('preloadAudio', () => {
+  it('pré-carrega letra e reaproveita o mesmo elemento no clique', async () => {
+    vi.stubGlobal('Audio', FakeAudio);
+    vi.stubGlobal('speechSynthesis', { speak: vi.fn(), cancel: vi.fn(), getVoices: () => [] });
+
+    preloadAudio(['Q', 'Z']);
+    await vi.waitFor(() => expect(FakeAudio.instances).toHaveLength(2));
+    for (const a of FakeAudio.instances) {
+      expect(a.src).toMatch(/^\/audio\/.+\.mp3$/);
+      expect(a.preload).toBe('auto');
+    }
+
+    // Clicar na letra pré-carregada não cria elemento novo (sem nova busca).
+    speak('Q');
+    await vi.waitFor(() => expect(FakeAudio.instances).toHaveLength(2));
+    // Repetir o preload também não duplica.
+    preloadAudio(['Q', 'Z']);
+    await new Promise((r) => setTimeout(r, 20));
+    expect(FakeAudio.instances).toHaveLength(2);
   });
 });

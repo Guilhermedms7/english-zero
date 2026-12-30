@@ -76,7 +76,7 @@ input[type='range']:focus-visible { outline: 3px solid #818cf8; outline-offset: 
 .ez-card { border-radius: 16px; background: var(--ez-surface); border: 1px solid var(--ez-border); }
 .ez-sidebar { background: var(--ez-sidebar); border-right: 1px solid var(--ez-border); }
 .ez-topbar { background: color-mix(in srgb, var(--ez-bg) 88%, transparent); border-bottom: 1px solid var(--ez-border); backdrop-filter: blur(8px); }
-.ez-bottombar { background: color-mix(in srgb, var(--ez-surface) 94%, transparent); border-top: 1px solid var(--ez-border); backdrop-filter: blur(8px); }
+.ez-bottombar { background: color-mix(in srgb, var(--ez-surface) 94%, transparent); border-top: 1px solid var(--ez-border); backdrop-filter: blur(8px); padding-bottom: env(safe-area-inset-bottom); }
 .ez-nav-item { @apply relative flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-[15px] transition-colors; color: var(--ez-muted); }
 .ez-nav-item:hover { background: var(--ez-surface-2); color: var(--ez-text); }
 .ez-nav-item svg { color: var(--ez-icon); }
@@ -99,7 +99,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ez-accent); out
 
 .ez-nav-group { @apply px-3.5 pb-1.5 text-[11px] font-semibold uppercase tracking-widest; color: var(--ez-muted); }
 .ez-nav-badge { @apply ml-auto inline-flex min-w-6 items-center justify-center rounded-md px-1.5 py-0.5 text-xs font-semibold tabular-nums; background: var(--ez-accent-soft); color: var(--ez-accent-light); }
-.ez-pill { @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px]; border: 1px solid var(--ez-border); background: var(--ez-surface); }
+/* Pílula de estatística do topo: compacta e sem quebra no celular
+   (ícone + número), tamanho cheio a partir do sm. shrink-0/nowrap
+   impedem o esmagamento que sobrepunha logo e pílulas no mobile. */
+.ez-pill { @apply inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full px-2 py-1 text-xs sm:gap-1.5 sm:px-3 sm:py-1.5 sm:text-[13px]; border: 1px solid var(--ez-border); background: var(--ez-surface); }
 .ez-seal { @apply inline-flex items-center rounded-md px-2 py-1 text-[11px] font-semibold uppercase tracking-wider; background: var(--ez-accent-soft); color: var(--ez-accent-light); }
 /* Rótulo de seção neutro (branco/cinza claro no escuro) + selo atual em roxo claro suave */
 .ez-section-label { @apply text-[11px] font-semibold uppercase tracking-wider; color: var(--ez-label); }

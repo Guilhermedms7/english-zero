@@ -123,34 +123,41 @@ export default function App() {
             </div>
           </aside>
 
-          {/* Top bar minimalista */}
+          {/* Top bar minimalista. No celular, marca e pílulas são compactas
+              (só ícone + número, como no nihongo-zero) e nunca encolhem nem
+              quebram: cabem numa linha só de 360px a 430px. Os rótulos por
+              extenso ("dias", "XP") voltam a partir do sm. */}
           <header className="ez-topbar sticky top-0 z-40 md:ml-[260px]">
-            <div className="mx-auto flex h-14 max-w-[1200px] items-center gap-4 px-4 sm:px-6">
-              <Link to="/" className="flex items-center gap-2.5 md:hidden" aria-label="english-zero — início">
-                <LogoMark />
-                <span className="font-semibold tracking-tight text-[var(--ez-text)]">english-zero</span>
+            <div className="mx-auto flex h-14 max-w-[1200px] items-center gap-2 px-3 sm:gap-4 sm:px-6">
+              <Link to="/" className="flex shrink-0 items-center gap-2 md:hidden" aria-label="english-zero — início">
+                <LogoMark size={36} />
+                <span className="whitespace-nowrap text-[15px] font-semibold tracking-tight text-[var(--ez-text)]">
+                  english-<span className="text-[var(--ez-accent)]">zero</span>
+                </span>
               </Link>
               <nav aria-label="Você está aqui" className="hidden items-center gap-2 text-[15px] md:flex">
                 <Link to="/" className="font-medium text-[var(--ez-muted)] transition-colors hover:text-[var(--ez-text)]">Início</Link>
                 <span aria-hidden className="text-[var(--ez-muted)]">/</span>
                 <span aria-current="page" className="font-semibold text-[var(--ez-text)]">{pathname === '/' ? 'Trilha' : pageTitle}</span>
               </nav>
-              <div className="ml-auto flex items-center gap-2 text-sm tabular-nums text-[var(--ez-muted)]"
+              <div role="group" className="ml-auto flex shrink-0 items-center gap-1.5 text-sm tabular-nums text-[var(--ez-muted)] sm:gap-2"
                 aria-label={`Ofensiva de ${streak} dias, ${progress.xp} XP, meta de hoje ${todayXp} de ${progress.settings.dailyGoalXp} XP`}>
                 <span className="ez-pill ez-pill-streak" title="Ofensiva (dias seguidos)">
-                  <Flame size={15} strokeWidth={1.7} className="text-amber-500" aria-hidden /> {streak} {streak === 1 ? 'dia' : 'dias'}
+                  <Flame size={15} strokeWidth={1.7} className="shrink-0 text-amber-500" aria-hidden />
+                  {streak}<span className="hidden sm:inline">{` ${streak === 1 ? 'dia' : 'dias'}`}</span>
                 </span>
                 <span className="ez-pill" title="XP total">
-                  <Zap size={15} strokeWidth={1.7} className="text-yellow-400" aria-hidden /> {progress.xp} XP
+                  <Zap size={15} strokeWidth={1.7} className="shrink-0 text-yellow-400" aria-hidden />
+                  {progress.xp.toLocaleString('pt-BR')}<span className="hidden sm:inline"> XP</span>
                 </span>
                 <span className="ez-pill" title="Meta diária">
-                  <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden className="-rotate-90">
+                  <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden className="shrink-0 -rotate-90">
                     <circle cx="8" cy="8" r="6" fill="none" stroke="var(--ez-track)" strokeWidth="2.5" />
                     <circle cx="8" cy="8" r="6" fill="none" stroke="var(--ez-accent)" strokeWidth="2.5" strokeLinecap="round"
                       strokeDasharray={2 * Math.PI * 6}
                       strokeDashoffset={2 * Math.PI * 6 * (1 - Math.min(todayXp / progress.settings.dailyGoalXp, 1))} />
                   </svg>
-                  {todayXp}/{progress.settings.dailyGoalXp} XP
+                  {todayXp}/{progress.settings.dailyGoalXp}<span className="hidden sm:inline"> XP</span>
                 </span>
               </div>
             </div>
@@ -193,8 +200,9 @@ export default function App() {
               <div role="menu" aria-label="Mais destinos" className="ez-card mx-3 mb-2 grid grid-cols-3 gap-1 p-2">
                 {NAV.filter((i) => !MOBILE_MAIN.includes(i.to)).map(({ to, label, icon: Icon }) => (
                   <NavLink key={to} to={to} role="menuitem"
-                    className={`flex flex-col items-center gap-1 rounded-xl px-2 py-3 text-sm ${isActive(to) ? 'font-semibold text-[var(--ez-accent-light)]' : 'text-[var(--ez-muted)]'}`}>
-                    <Icon size={20} strokeWidth={1.6} aria-hidden /> {label}
+                    className={`flex min-w-0 flex-col items-center gap-1 rounded-xl px-1 py-3 text-[13px] sm:text-sm ${isActive(to) ? 'font-semibold text-[var(--ez-accent-light)]' : 'text-[var(--ez-muted)]'}`}>
+                    <Icon size={20} strokeWidth={1.6} aria-hidden />
+                    <span className="max-w-full truncate">{label}</span>
                   </NavLink>
                 ))}
               </div>
@@ -204,14 +212,15 @@ export default function App() {
                 const active = isActive(to, to === '/');
                 return (
                   <NavLink key={to} to={to} end={to === '/'} aria-current={active ? 'page' : undefined}
-                    className={`flex flex-col items-center gap-1 py-2.5 text-xs ${active ? 'font-semibold text-[var(--ez-accent-light)]' : 'text-[var(--ez-muted)]'}`}>
-                    <Icon size={21} strokeWidth={1.6} aria-hidden /> {label}
+                    className={`flex min-w-0 flex-col items-center gap-1 px-0.5 py-2.5 text-[11px] sm:text-xs ${active ? 'font-semibold text-[var(--ez-accent-light)]' : 'text-[var(--ez-muted)]'}`}>
+                    <Icon size={21} strokeWidth={1.6} aria-hidden />
+                    <span className="max-w-full truncate">{label}</span>
                   </NavLink>
                 );
               })}
               <button type="button" aria-expanded={moreOpen} aria-haspopup="menu"
                 onClick={() => setMoreOpen(!moreOpen)}
-                className="flex flex-col items-center gap-1 py-2.5 text-xs text-[var(--ez-muted)]">
+                className="flex min-w-0 flex-col items-center gap-1 px-0.5 py-2.5 text-[11px] text-[var(--ez-muted)] sm:text-xs">
                 {moreOpen ? <X size={21} strokeWidth={1.6} aria-hidden /> : <MoreHorizontal size={21} strokeWidth={1.6} aria-hidden />} Mais
               </button>
             </div>
